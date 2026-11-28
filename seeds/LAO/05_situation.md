@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-11-28 14:04 UTC）
+# 老挝项目周边近期态势（截至 2026-11-28 21:41 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -23,7 +23,6 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-27 18:39 UTC：China-Laos railway marks fifth anniversary with regional media showcase - Pattaya Mail
 - 2026-11-27 08:18 UTC：Xinhua Headlines: China, ASEAN join forces to build stronger community with shared future - Big News Network.com
-- 2026-11-26 03:30 UTC：Record 1,270 Tourists From Southeast Asia Enter China Through China-Laos Railway Under Visa-Free Travel Policy - Wake Up Singapore
 - 2026-11-24 14:04 UTC：China-ASEAN FTA 3.0 unlocks new opportunities as economic cooperation expands beyond traditional trade - Global Times
 - 2026-11-24 03:35 UTC：Laos Calls for Stronger Tourism Cooperation with Chongqing, ASEAN and Mekong Countries - ຂ່າວສານປະເທດລາວ
 - 2026-11-23 10:42 UTC：300+ Join ASEAN-China Week in Chongqing; ASEAN Official Says Transport Connects Economies - The Malaysian Reserve
