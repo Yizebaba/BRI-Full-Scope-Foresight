@@ -8,3 +8,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-11-28 02:25 UTC：M5.2，93 km W of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-11-28 02:25 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1579699&episodeid=1749196&eventtype=EQ 
