@@ -7,5 +7,4 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-11-25 01:00 UTC：Green 级 FL，Flood in Bolivia。https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=2&eventtype=FL 
 - 2026-11-17 00:00 UTC：Green 级 WF，Forest fires in Bolivia, Brazil。https://www.gdacs.org/report.aspx?eventid=1034085&episodeid=5&eventtype=WF 

@@ -12,3 +12,4 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-11-28 02:25 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1579699&episodeid=1749196&eventtype=EQ 
+- 2026-11-26 01:00 UTC：Green 级 FL，Flood in Argentina。https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=1&eventtype=FL 

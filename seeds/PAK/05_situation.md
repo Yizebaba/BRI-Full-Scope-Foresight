@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-11-29 02:58 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-11-29 11:47 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -70,19 +70,18 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
 - 2026-11-27 06:53 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
 - 2026-11-25 13:38 UTC：Security Forces Disperse Protesters During Gwadar Baloch Raaji Muchi Clashes - Balochistan Pulse。https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdnAzNGMzTXlTQTlrdGhTejdBTS1UV2FIeWNjSERmV3pCMDA2QW5WVU1CZ09LQjNTS2FoTVo3bGduZ1NPdVB5bGxQQTJ0bWYzSnF5SnQ5dEpfN25rQTAzWk00ZlpKTnM0MFpjNTVMc1ZxY1dWcFVIX3V3SEE4Q2xDWFliaEtRbEdBNmJ2ZnN1Rl9tMlh1dlpnbW9yYW1SSEVDYkZoeDRFTGNsTjJBVFpYV2doWVBYU3lYMGlHYWlFOHNXVFIxN1pQSnlmOTJvV25pTE9DZndVS0Rwb1BGeFVkLVQyYWsyQQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-11-29 07:23 UTC：From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond - CGTN
 - 2026-11-29 00:25 UTC：HERITAGE: GWADAR’S DISAPPEARING CRAFT - Dawn
 - 2026-11-28 18:31 UTC：Balochistan CM distributes appointment letters to 99 teachers in Gwadar - Gwadar Pro
-- 2026-11-28 18:31 UTC：CPEC's Matiari-Lahore HVDC project completes five years of operations - Gwadar Pro
 - 2026-11-28 16:25 UTC：Gwadar desalination plant produces 1 million gallons of drinking water daily - UrduPoint
 - 2026-11-28 00:54 UTC：Gwadar teachers receive job letters - The Express Tribune
-- 2026-11-28 00:05 UTC：CM bans transportation of Iranian oil via passenger buses on Makran route - Daily Times
 - 2026-11-27 16:03 UTC：Pakistan Seeks Duty-Free Chinese Market Access, Gwadar Port Revival - times of islamabad
 - 2026-11-27 15:28 UTC：CM Sarfraz Bugti Directly Reviews Public Complaints in Gwadar, Seeks Feedback from Citizens - https://quettavoice.com/
+- 2026-11-27 14:25 UTC：Gwadar Tehsil to Be Upgraded to Municipal Corporation, Bugti Announces - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
