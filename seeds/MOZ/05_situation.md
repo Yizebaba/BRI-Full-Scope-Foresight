@@ -8,4 +8,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-11-21 00:00 UTC：Green 级 WF，Forest fires in Mozambique。https://www.gdacs.org/report.aspx?eventid=1034139&episodeid=1&eventtype=WF 
-- 2026-11-20 00:00 UTC：Green 级 WF，Forest fires in Mozambique。https://www.gdacs.org/report.aspx?eventid=1034073&episodeid=5&eventtype=WF 

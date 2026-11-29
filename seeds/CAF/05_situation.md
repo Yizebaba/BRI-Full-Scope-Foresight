@@ -7,6 +7,9 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-11-23 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034120&episodeid=3&eventtype=WF 
-- 2026-11-21 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034100&episodeid=6&eventtype=WF 
-- 2026-11-16 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1033997&episodeid=18&eventtype=WF 
+- 2026-11-27 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034150&episodeid=1&eventtype=WF 
+- 2026-11-26 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034144&episodeid=2&eventtype=WF 
+- 2026-11-26 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034153&episodeid=1&eventtype=WF 
+- 2026-11-25 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034154&episodeid=1&eventtype=WF 
+- 2026-11-23 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034147&episodeid=2&eventtype=WF 
+- 2026-11-21 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034100&episodeid=7&eventtype=WF 
