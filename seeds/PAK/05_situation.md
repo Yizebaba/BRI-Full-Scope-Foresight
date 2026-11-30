@@ -36,7 +36,15 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-11-30 02:10 UTC）
+## 地震（USGS，M4.5+，近 7 天）
+
+- 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-11-30 02:48 UTC：Green 级 EQ，Earthquake in Pakistan。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ 
+
+# 巴基斯坦项目周边近期态势（截至 2026-11-30 12:12 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -48,19 +56,25 @@
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
-周边自然事件：扫描期间没有记录。
+周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
+- 2026-11-30 02:48 UTC，GDACS：Green 级 · Earthquake in Pakistan，距项目 169.4 km。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-11-27 08:00 UTC：Karakoram Highway | Facts, Completion Date, & Khunjerab Pass - Britannica
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
+- 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
+- 2026-11-29 19:00 UTC：‘Mansehra motorway projects to boost tourism’ - The News Pakistan
 - 2026-11-28 13:17 UTC：Ahsan pushes major CPEC projects, Gwadar shipping revival in China talks - Pakistan Observer
 - 2026-11-27 10:32 UTC：New Motorway Project Aims to Ease Traffic Burden on Karakoram Highway - Al Sadat Marketing
 - 2026-11-27 09:40 UTC：Ahsan Iqbal seeks to boost Pakistani exports with duty-free access to China - ARYnews.tv
 - 2026-11-26 19:00 UTC：Fazl warns of shutdown if barred from entering Sargodha - The News Pakistan
 - 2026-11-26 11:17 UTC：New Motorway to Ease Traffic Burden on Karakoram Highway - ProPakistani
-- 2026-11-25 00:51 UTC：CPEC: China-Pakistan Economic Corridor's Impact on Pakistan's Development and Economy - times of islamabad
 
 ## 卡洛特水电站（720 MW）
 
@@ -69,20 +83,6 @@
 ## 瓜达尔港
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
-- 2026-11-27 06:53 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-11-30 01:50 UTC：From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond - Modern Ghana
-- 2026-11-29 17:07 UTC：Balochistan CM distributes appointment letters to 99 teachers in Gwadar Breaking - Independent News Pakistan
-- 2026-11-29 07:23 UTC：From Karakoram to Arabian Sea, Ep. 12: Gwadar and Beyond - CGTN
-- 2026-11-29 00:25 UTC：HERITAGE: GWADAR’S DISAPPEARING CRAFT - Dawn
-- 2026-11-29 00:23 UTC：CM Bugti bans transport of oil in passenger buses - Dawn
-- 2026-11-28 18:31 UTC：CPEC's Matiari-Lahore HVDC project completes five years of operations - Gwadar Pro
-- 2026-11-28 16:25 UTC：Gwadar desalination plant produces 1 million gallons of drinking water daily - UrduPoint
-- 2026-11-28 00:54 UTC：Gwadar teachers receive job letters - The Express Tribune
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

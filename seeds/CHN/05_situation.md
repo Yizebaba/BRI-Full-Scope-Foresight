@@ -13,4 +13,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-11-28 01:17 UTC：M5.1，73 km NNW of Phôngsali, Laos。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b 
-- 2026-11-23 02:14 UTC：M4.9，39 km NW of Kuqa, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvh 

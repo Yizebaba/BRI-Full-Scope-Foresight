@@ -8,7 +8,6 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-11-29 08:38 UTC：M4.6，59 km NE of Lae, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf 
-- 2026-11-23 10:39 UTC：M4.6，30 km SW of Finschhafen, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucy7 
 
 ## 灾害警报（GDACS，近 14 天）
 
