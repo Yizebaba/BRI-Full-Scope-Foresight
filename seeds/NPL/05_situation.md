@@ -13,7 +13,7 @@
 
 - 2026-11-24 01:32 UTC：M5.3，67 km WNW of Mangan, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud3i 
 
-# 尼泊尔项目周边近期态势（截至 2026-11-29 20:24 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-11-30 02:10 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -21,12 +21,14 @@
 
 - 美国国务院旅行建议：Nepal - Level 2: Exercise Increased Caution（发布 Fri, 04 Sep 2026）。来源：https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 - 英国外交部旅行建议最近更新于 2026-10-01 13:09 UTC，更新说明：Removal of information about the Family Assistance Centre at the British Embassy Kathmandu (‘Warnings and insurance’ page).。来源：https://www.gov.uk/foreign-travel-advice/nepal 
+- IODA 近 7 天记录到全国性网络中断告警 2 条。来源：IODA 互联网中断检测（佐治亚理工），https://ioda.inetintel.cc.gatech.edu/
 
 ## 沙布鲁贝西—热索瓦加迪公路
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-11-29 13:58 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-11-29 03:36 UTC：Three months after Bhotekoshi flood, Rasuwa remains cut off by road - The Kathmandu Post。https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzJ1OFdjSnh6MEViM015U3J4bjBiQkEwMHJDXzBKNi13TkQwRThDdThwc25sMlJZaUIxbjFCMXFBY0ZRXzFVTjl2cjhKcHVlWnVEdzBBbFdySWhJVEdTdXh4S0VSTjNSNUNPdEV6b2VWdE1PTXBoRjlES1dsU2FvWkJJWElUZ2FDUHJPUjdHcWU3cDE3QXZsekFZTXlWSC12a2d2UlRSalpaTzRVbmRxMkZn?oc=5
 - 2026-11-27 13:15 UTC：Home Minister Prioritizes Own Constituency Over Flood Victims - Hamro Patro。https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZmRueGRqcVA0SmV1STBzYmpCMVo4OUJaS3gwYklnYkUwZThWcGd0ZWV6MFdYdTBGZ2ttbVZxanpDT3dsX2FmNUhHWGF4ZTdSQzM0eGV1clc3TGRvNDNkRGFxeElNa0FqRWIzbU9PN1VHNGsyRGQwakM0VkM5cVdBRjRDNXpfdExxWDB4ZlF4dnpheFpKYlBGYzNnMHRUOEdraUxrVDl3N1oxTjN4bkg1dEtHa0kxTll5UnJ5Q3VYSWg?oc=5
 - 2026-11-26 04:18 UTC：Three months after Bhotekoshi floods: Reconstruction slow, livelihoods under strain - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxQOENhZzVaYV9NQjhoc0pJZUszaWZVYzFGV3dwOXVMQTRIeVp1ZTNGSC1SM0I4R1pnNUJwbXFZQnVtVlh6cUFiM2wzMFdGYVJyMGlnOUN6dVdMMVQzR3BwUzREMUFsSDM5YkltM1RFcnYyZ0w3eVd2OHZITnA4SFVOUFJOdVBlS1JSOWRxSEl1VWhpaC01R1I5MHRibi1kYjFZZ0t6Mno3TzVOcl82cExocmd6UmJmOHZOSHJZblc2WGJ3aloxY19UM0lR?oc=5
@@ -47,6 +49,7 @@
 - 2026-11-29 13:58 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-11-29 03:36 UTC：Three months after Bhotekoshi flood, Rasuwa remains cut off by road - The Kathmandu Post。https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzJ1OFdjSnh6MEViM015U3J4bjBiQkEwMHJDXzBKNi13TkQwRThDdThwc25sMlJZaUIxbjFCMXFBY0ZRXzFVTjl2cjhKcHVlWnVEdzBBbFdySWhJVEdTdXh4S0VSTjNSNUNPdEV6b2VWdE1PTXBoRjlES1dsU2FvWkJJWElUZ2FDUHJPUjdHcWU3cDE3QXZsekFZTXlWSC12a2d2UlRSalpaTzRVbmRxMkZn?oc=5
 - 2026-11-26 05:36 UTC：Flood Victims Face Hardship Amidst Government Inaction and Ample Funds - Ratopati。https://news.google.com/rss/articles/CBMiswFBVV95cUxQeWlFbndOdnNJQjgzYmtTeTl5OEs2MDZ0dEplNkRTbVh0SWpGSnB4Nlk5NGpfS2hBb3RQZTNyQWRxZ3FabFExUjF0aFpIeUZhRG8tYklSOXN6cXRtblkwdVRwS0xzQm5HRnAzRGJ3aV9DSzZsRjVsR2dRSjhDZ2RxQURaRXlSOHFZMjI1bDVpRzRqOVRIaWJLNC1IakNDNmZldlo4V1dZRl9KR1dJcjBZakxmQQ?oc=5
+- 2026-11-25 05:09 UTC：Distribution of house rent money begins for 970 Bhotekoshi flood-affected families - OnlineKhabar English News。https://news.google.com/rss/articles/CBMif0FVX3lxTE1zNGJmN2tONHBVR0tNcEtBbE8tNjZkNVg1cFlhamNIUVhUSlpRbFhNcGQtVFZMdWFoUEEwUE1JWGZxZ29LcE9fV3ROaFh2WFc5T0xMSkN1aDN3T01WUVpxZEd1TzY4ODIxZnpFa1BKcmczdmZvVll1UVJSblZVZW8?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-29 07:15 UTC：Infrastructure at Korala checkpoint remains incomplete four years after DPR survey - OnlineKhabar English News

@@ -4,7 +4,3 @@
 
 - 美国国务院旅行建议：Peru - Level 2: Exercise Increased Caution（Fri, 04 Sep 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.per.html 
 - World Monitor 汇总的旅行建议级别：caution
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-11-22 21:35 UTC：M5.4，9 km N of Carhuamayo, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf 
