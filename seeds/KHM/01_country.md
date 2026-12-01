@@ -25,7 +25,7 @@
 - 外国直接投资净流入：51.00 亿美元（2025 年）
 - 外债总额：196.03 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：8.0（2025 年）
-- 中央政府债务占 GDP（%）：50.3（2023 年）
+- 中央政府债务占 GDP（%）：28.0（2021 年）
 - 货物和服务出口占 GDP（%）：68.6（2025 年）
 - 货物和服务进口占 GDP（%）：67.4（2025 年）
 - 经常账户余额占 GDP（%）：-3.7（2025 年）
@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：150（2024 年）
 - 高技术出口占制成品出口（%）：5.32（2024 年）
 - 高技术出口（现价美元）：10.96 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,640 篇（OpenAlex），主要学科：Medicine（486）、Social Sciences（281）、Agricultural and Biological Sciences（188）、Environmental Science（100）、Business, Management and Accounting（74）、Computer Science（73）、Engineering（73）、Economics, Econometrics and Finance（60）
+- 2025 年有本国作者参与的论文约 1,370 篇（OpenAlex），主要学科：Medicine（305）、Social Sciences（274）、Agricultural and Biological Sciences（164）、Environmental Science（75）、Business, Management and Accounting（73）、Engineering（73）、Computer Science（70）、Economics, Econometrics and Finance（58）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/KHM ；Wikidata https://www.wikidata.org/ （CC0）。

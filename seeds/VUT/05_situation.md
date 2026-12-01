@@ -13,4 +13,3 @@
 
 - 2026-11-30 10:32 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1580116&episodeid=1749698&eventtype=EQ 
 - 2026-11-29 20:29 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1579983&episodeid=1749516&eventtype=EQ 
-- 2026-11-29 04:14 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1579891&episodeid=1749419&eventtype=EQ 

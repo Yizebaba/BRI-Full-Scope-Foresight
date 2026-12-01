@@ -7,4 +7,9 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-11-30 15:16 UTC：M4.7，22 km NE of El Bolsón, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit 
 - 2026-11-28 02:25 UTC：M5.2，93 km W of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-11-30 15:16 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1580148&episodeid=1749746&eventtype=EQ 

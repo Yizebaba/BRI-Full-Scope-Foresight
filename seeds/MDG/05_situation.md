@@ -7,5 +7,8 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-11-17 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034074&episodeid=7&eventtype=WF 
-- 2026-11-14 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034149&episodeid=2&eventtype=WF 
+- 2026-11-17 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034074&episodeid=8&eventtype=WF 
+- 2026-11-17 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034075&episodeid=8&eventtype=WF 
+- 2026-11-17 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034166&episodeid=1&eventtype=WF 
+- 2026-11-16 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034044&episodeid=11&eventtype=WF 
+- 2026-11-16 00:00 UTC：Green 级 WF，Forest fires in Madagascar。https://www.gdacs.org/report.aspx?eventid=1034051&episodeid=14&eventtype=WF 

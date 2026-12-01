@@ -4,7 +4,7 @@
 
 ## 本国政府与机构
 
-- 安娜·布爾納比奇（Ana Brnabić）：塞尔维亚现任国家元首。来源：Wikidata
+- 亞歷山大·丘皮奇：塞尔维亚现任国家元首。来源：Wikidata
 - 久罗·马楚特（Đuro Macut）：塞尔维亚现任政府首脑。来源：Wikidata
 - 塞尔维亚国会（National Assembly of Serbia）：塞尔维亚的立法机构。来源：Wikidata
 - 塞尔维亚政府各部门：AidData 记录中的借款方、受援方和项目实施方。

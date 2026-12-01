@@ -20,8 +20,8 @@
 - Hong Kong Branch of Bank of China：在菲律宾出现在 1 个项目中，涉及金额约 2.25 亿美元。例：2019 年 Hong Kong Branch of Bank of China provides $200 million term loan to DTC for Phase 1 of 4G/5G Telecommunicatio
 - 中国政府：在菲律宾出现在 37 个项目中，涉及金额约 1.76 亿美元。例：2018 年 Chinese Government provides USD 74.15 million grant — via ETCA — for Binondo-Intramuros Bridge Construction Pr；2018 年 Chinese Government provides USD 17.46 million grant — via ETCA — for Estrella-Pantaleon Bridge Expansion and R；2000 年 Chinese Government provides $7 million grant for establishment of the Philippines-Sino Center for Agricultural
 - CAMC：在菲律宾出现在 2 个项目中，涉及金额约 1.49 亿美元。例：2001 年 CAMC provides $34.9 million supplier credit for Banaoang Pump Irrigation Project (Linked to Project ID#34701)；2003 年 CAMC provides $24.9 million supplier credit for General Santos Fish Port Complex (GSFPC) Expansion and Improve
-- 中信集团（CITIC）：在菲律宾出现在 1 个项目中，涉及金额约 7510 万美元。例：2009 年 China CITIC Bank provides $50 million buyer's credit for Phase 2 3G Expansion and Phase 8A NCR and South Luzon
 - China CITIC Bank：在菲律宾出现在 1 个项目中，涉及金额约 7510 万美元。例：2009 年 China CITIC Bank provides $50 million buyer's credit for Phase 2 3G Expansion and Phase 8A NCR and South Luzon
+- 中信集团（CITIC）：在菲律宾出现在 1 个项目中，涉及金额约 7510 万美元。例：2009 年 China CITIC Bank provides $50 million buyer's credit for Phase 2 3G Expansion and Phase 8A NCR and South Luzon
 - China's Herbal Medical University/BioMedical Engineering Center：在菲律宾出现在 1 个项目中，涉及金额约 6377 万美元。例：2004 年 China's Herbal Medical University/BioMedical Engineering Center provides $28 million USD credit facility for p
 - 中国工商银行（ICBC）：在菲律宾出现在 1 个项目中，涉及金额约 1624 万美元。例：2021 年 ICBC participates in PHP 1.6 billion syndicated loan for Phases 3A and 3B of the Bataan Solar Project
 - 中国商务部（MOFCOM）：在菲律宾出现在 1 个项目中，涉及金额约 658 万美元。例：2020 年 MOFCOM provides RMB 40.6 million grant for Davao River Bridge (Bucana Bridge) Construction Project
@@ -32,6 +32,21 @@
 - 中国驻当地使领馆：在菲律宾出现在 21 个项目中，涉及金额约 42 万美元。例：2021 年 Chinese Embassy provides 20,000 food relief packages worth 8 million pesos to the Philippines (Linked to Proje；2021 年 Chinese Embassy donates medical equipment to combat COVID-19 worth PHP 3.86 million to Ilocos Norte in August ；2021 年 Chinese Consulate General in Davao donates 4,350 food “Friendship Bags' worth PHP 2.3 million to the Davao Cit
 - 中国海油（CNOOC）：在菲律宾出现在 1 个项目中，涉及金额约 10 万美元。例：2006 年 China National Offshore Oil Corporation (CNOOC) donated $50,000 to Philippine National Oil Company to aid vict
 - Chinese Enterprises’ Mutual Aid Group in Mindanao：在菲律宾出现在 1 个项目中，涉及金额约 5 万美元。例：2021 年 Chinese Enterprises’ Mutual Aid Group in Mindanao donates 4,350 food “Friendship Bags' worth PHP 2.3 million t
+
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：菲律宾对其出口 93.10 亿美元，自其进口 402.69 亿美元
+- 日本：菲律宾对其出口 115.72 亿美元，自其进口 112.40 亿美元
+- 美国：菲律宾对其出口 135.35 亿美元，自其进口 88.59 亿美元
+- 韩国：菲律宾对其出口 32.98 亿美元，自其进口 112.03 亿美元
+- 中国香港：菲律宾对其出口 123.29 亿美元，自其进口 19.70 亿美元
+- 印度尼西亚：菲律宾对其出口 9.66 亿美元，自其进口 108.70 亿美元
+- 泰国：菲律宾对其出口 29.02 亿美元，自其进口 78.47 亿美元
+- 新加坡：菲律宾对其出口 35.30 亿美元，自其进口 59.73 亿美元
+- 马来西亚：菲律宾对其出口 26.92 亿美元，自其进口 59.37 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：菲律宾对其出口 32.85 亿美元，自其进口 49.56 亿美元
+- 越南：菲律宾对其出口 15.28 亿美元，自其进口 58.71 亿美元
+- 德国：菲律宾对其出口 33.55 亿美元，自其进口 22.90 亿美元
 
 ## 发布旅行建议的外国政府
 

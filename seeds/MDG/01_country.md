@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：米夏埃爾·蘭德里亞尼里納（Michael Randrianirina）、安德里·拉乔利纳（Andry Rajoelina）；职位：马达加斯加总统（President of Madagascar）
+- 国家元首：安德里·拉乔利纳（Andry Rajoelina）、米夏埃爾·蘭德里亞尼里納（Michael Randrianirina）；职位：马达加斯加总统（President of Madagascar）
 - 政府首脑：马米蒂亚纳·拉乔纳里松（Mamitiana Rajaonarison）；职位：馬達加斯加總理（Prime Minister of Madagascar）
 - 立法机构：马达加斯加议会（Parliament of Madagascar）
 - 中央银行：马达加斯加中央银行（Central Bank of Madagascar）
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：22.00（2024 年）
 - 高技术出口占制成品出口（%）：0.96（2024 年）
 - 高技术出口（现价美元）：791 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,032 篇（OpenAlex），主要学科：Agricultural and Biological Sciences（300）、Medicine（195）、Environmental Science（126）、Social Sciences（74）、Engineering（38）、Biochemistry, Genetics and Molecular Biology（34）、Earth and Planetary Sciences（33）、Computer Science（32）
+- 2025 年有本国作者参与的论文约 1,036 篇（OpenAlex），主要学科：Agricultural and Biological Sciences（308）、Medicine（191）、Environmental Science（126）、Social Sciences（78）、Engineering（39）、Biochemistry, Genetics and Molecular Biology（34）、Earth and Planetary Sciences（33）、Computer Science（32）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/MDG ；Wikidata https://www.wikidata.org/ （CC0）。

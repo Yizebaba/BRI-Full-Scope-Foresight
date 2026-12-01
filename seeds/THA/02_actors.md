@@ -23,6 +23,21 @@
 - Overseas Chinese Affairs Office：在泰国出现在 2 个项目中。例：2009 年 Overseas Chinese Affairs Office sends traditional Chinese physicians to Thailand in March 2009；2012 年 Overseas Chinese Affairs Office sends traditional Chinese physicians to Thailand in March 2012
 - Consulate General of China in Chiang Mai：在泰国出现在 2 个项目中。例：2020 年 Consulate General of China in Chiang Mai donates masks to Thai Senate for epidemic prevention in Thailand in 2；2020 年 Consulate General of China in Chiang Mai donates funds and medical masks to Chiang Mai province for wildfires 
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：泰国对其出口 398.35 亿美元，自其进口 1076.32 亿美元
+- 美国：泰国对其出口 725.99 亿美元，自其进口 209.71 亿美元
+- 日本：泰国对其出口 235.52 亿美元，自其进口 296.57 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：泰国对其出口 53.32 亿美元，自其进口 257.09 亿美元
+- 马来西亚：泰国对其出口 134.75 亿美元，自其进口 147.68 亿美元
+- 越南：泰国对其出口 127.92 亿美元，自其进口 108.33 亿美元
+- 印度：泰国对其出口 158.72 亿美元，自其进口 60.02 亿美元
+- 阿联酋：泰国对其出口 44.90 亿美元，自其进口 167.55 亿美元
+- 新加坡：泰国对其出口 120.68 亿美元，自其进口 75.92 亿美元
+- 印度尼西亚：泰国对其出口 93.06 亿美元，自其进口 90.98 亿美元
+- 澳大利亚：泰国对其出口 120.47 亿美元，自其进口 52.98 亿美元
+- 中国香港：泰国对其出口 111.23 亿美元，自其进口 54.26 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Thailand - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tha.html

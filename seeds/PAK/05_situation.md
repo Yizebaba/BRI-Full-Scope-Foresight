@@ -44,7 +44,7 @@
 
 - 2026-11-30 02:48 UTC：Green 级 EQ，Earthquake in Pakistan。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-11-30 12:12 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-01 03:02 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -60,6 +60,7 @@
 - 2026-11-30 02:48 UTC，GDACS：Green 级 · Earthquake in Pakistan，距项目 169.4 km。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-11-30 13:21 UTC：What is the best month to visit Hunza? - UrduPoint
 - 2026-11-27 08:00 UTC：Karakoram Highway | Facts, Completion Date, & Khunjerab Pass - Britannica
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
@@ -67,13 +68,13 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-11-30 17:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
+- 2026-11-30 13:53 UTC：Government Plans New Motorways for Mansehra, Naran and Chilas - Pakwheels
+- 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 - 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
 - 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
 - 2026-11-29 19:00 UTC：‘Mansehra motorway projects to boost tourism’ - The News Pakistan
-- 2026-11-28 13:17 UTC：Ahsan pushes major CPEC projects, Gwadar shipping revival in China talks - Pakistan Observer
 - 2026-11-27 10:32 UTC：New Motorway Project Aims to Ease Traffic Burden on Karakoram Highway - Al Sadat Marketing
-- 2026-11-27 09:40 UTC：Ahsan Iqbal seeks to boost Pakistani exports with duty-free access to China - ARYnews.tv
-- 2026-11-26 19:00 UTC：Fazl warns of shutdown if barred from entering Sargodha - The News Pakistan
 - 2026-11-26 11:17 UTC：New Motorway to Ease Traffic Burden on Karakoram Highway - ProPakistani
 
 ## 卡洛特水电站（720 MW）

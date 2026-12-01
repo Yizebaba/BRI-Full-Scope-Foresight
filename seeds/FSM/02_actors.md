@@ -19,6 +19,21 @@
 - The Zhejiang Provincial Government：在密克罗尼西亚联邦出现在 1 个项目中。例：2007 年 The Zhejiang Provincial Government funds and implements a Biogas Demonstration Project in Micronesia (Linked t
 - People's Government of Guangdong Province：在密克罗尼西亚联邦出现在 1 个项目中。例：2017 年 People's Government of Guangdong Province provides grant for National Convention Center Construction Project
 
+## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
+
+- 泰国：密克罗尼西亚联邦对其出口 1.39 亿美元，自其进口 358 万美元
+- 中国：密克罗尼西亚联邦对其出口 2980 万美元，自其进口 5420 万美元
+- 美国：密克罗尼西亚联邦对其出口 67 万美元，自其进口 4843 万美元
+- 菲律宾：密克罗尼西亚联邦对其出口 2551 万美元，自其进口 874 万美元
+- 日本：密克罗尼西亚联邦对其出口 298 万美元，自其进口 2413 万美元
+- 韩国：密克罗尼西亚联邦对其出口 99 万美元，自其进口 722 万美元
+- 澳大利亚：密克罗尼西亚联邦对其出口 7 万美元，自其进口 560 万美元
+- 新加坡：密克罗尼西亚联邦对其出口 2 万美元，自其进口 553 万美元
+- 新西兰：密克罗尼西亚联邦对其出口 9648 美元，自其进口 388 万美元
+- 西班牙：密克罗尼西亚联邦对其出口 8 万美元，自其进口 225 万美元
+- 中国香港：密克罗尼西亚联邦对其出口 5 万美元，自其进口 206 万美元
+- 厄瓜多尔：密克罗尼西亚联邦对其出口 186 万美元，自其进口 无数据
+
 ## 国际与多边机构
 
 - 世界银行、国际货币基金组织（IMF）、亚洲基础设施投资银行（AIIB）、联合国相关机构：本组文档引用的数据来自世界银行、IMF PortWatch、UN Comtrade；具体贷款关系以各机构公开记录为准。

@@ -21,21 +21,6 @@
 - 葛洲坝集团（Gezhouba）：在尼日尔出现在 1 个项目中。例：2019 年 Chinese Embassy and China Gezhouba Group Company donate sanitation equipment to Tillabéri
 - 中国港湾工程（CHEC）：在尼日尔出现在 1 个项目中。例：2018 年 CHEC donates textbooks and other school supplies to the Kourtéré primary school in Niamey
 
-## 主要贸易伙伴（UN Comtrade，2024 年，本国申报）
-
-- 中国：尼日尔对其出口 8356 万美元，自其进口 3.10 亿美元
-- 马来西亚：尼日尔对其出口 2.89 亿美元，自其进口 2900 万美元
-- 新加坡：尼日尔对其出口 3.03 亿美元，自其进口 101 万美元
-- 尼日利亚：尼日尔对其出口 2647 万美元，自其进口 1.93 亿美元
-- 印度：尼日尔对其出口 无数据，自其进口 1.91 亿美元
-- 多哥：尼日尔对其出口 9472 万美元，自其进口 3045 万美元
-- 乍得：尼日尔对其出口 9073 万美元，自其进口 322 万美元
-- 法国：尼日尔对其出口 45 万美元，自其进口 6695 万美元
-- 阿尔及利亚：尼日尔对其出口 131 万美元，自其进口 5369 万美元
-- 泰国：尼日尔对其出口 无数据，自其进口 5414 万美元
-- 越南：尼日尔对其出口 7764 美元，自其进口 5312 万美元
-- 美国：尼日尔对其出口 165 万美元，自其进口 4808 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Niger - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ner.html

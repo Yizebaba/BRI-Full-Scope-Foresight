@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：343（2024 年）
 - 高技术出口占制成品出口（%）：0.81（2022 年）
 - 高技术出口（现价美元）：2.06 亿美元（2022 年）
-- 2025 年有本国作者参与的论文约 95,806 篇（OpenAlex），主要学科：Medicine（20,651）、Engineering（13,554）、Social Sciences（6,391）、Agricultural and Biological Sciences（6,032）、Materials Science（5,100）、Environmental Science（4,897）、Computer Science（4,295）、Biochemistry, Genetics and Molecular Biology（3,976）
+- 2025 年有本国作者参与的论文约 95,984 篇（OpenAlex），主要学科：Medicine（20,605）、Engineering（13,612）、Social Sciences（6,438）、Agricultural and Biological Sciences（6,049）、Materials Science（5,102）、Environmental Science（4,888）、Computer Science（4,249）、Biochemistry, Genetics and Molecular Biology（4,011）
 - 纳尔吉斯·穆罕默迪（Narges Mohammadi）：诺贝尔和平奖，2023 年
 - 考切尔·比尔卡尔（Caucher Birkar）：菲尔兹奖，2018 年
 - 玛丽亚姆·米尔扎哈尼（Maryam Mirzakhani）：菲尔兹奖，2014 年

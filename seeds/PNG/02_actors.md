@@ -29,6 +29,21 @@
 - 中国建筑（CSCEC）：在巴布亚新几内亚出现在 1 个项目中。例：2020 年 China State Construction Engineering Corporation donates epidemic prevention facilities and materials to Butuk
 - Shenzen, China：在巴布亚新几内亚出现在 1 个项目中。例：2021 年 Shenzen, China donates cultural and sport supplies to Butuka Academy, PNG in July 2021
 
+## 主要贸易伙伴（UN Comtrade，2024 年，本国申报）
+
+- 澳大利亚：巴布亚新几内亚对其出口 27.54 亿美元，自其进口 22.00 亿美元
+- 中国：巴布亚新几内亚对其出口 25.45 亿美元，自其进口 11.25 亿美元
+- 日本：巴布亚新几内亚对其出口 30.46 亿美元，自其进口 2.76 亿美元
+- 新加坡：巴布亚新几内亚对其出口 8.60 亿美元，自其进口 11.24 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：巴布亚新几内亚对其出口 9.27 亿美元，自其进口 4270 万美元
+- 韩国：巴布亚新几内亚对其出口 6.47 亿美元，自其进口 1.54 亿美元
+- 马来西亚：巴布亚新几内亚对其出口 3.95 亿美元，自其进口 3.08 亿美元
+- 泰国：巴布亚新几内亚对其出口 2.57 亿美元，自其进口 2.34 亿美元
+- 印度尼西亚：巴布亚新几内亚对其出口 1.96 亿美元，自其进口 2.57 亿美元
+- 菲律宾：巴布亚新几内亚对其出口 3.32 亿美元，自其进口 2064 万美元
+- 德国：巴布亚新几内亚对其出口 1.97 亿美元，自其进口 5903 万美元
+- 荷兰：巴布亚新几内亚对其出口 2.27 亿美元，自其进口 2762 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Papua New Guinea - Level 3: Reconsider Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.png.html
