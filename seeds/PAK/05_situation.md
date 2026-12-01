@@ -40,11 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-11-30 02:48 UTC：Green 级 EQ，Earthquake in Pakistan。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ 
-
-# 巴基斯坦项目周边近期态势（截至 2026-12-01 03:02 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-01 20:51 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -56,20 +52,18 @@
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-11-30 02:48 UTC，GDACS：Green 级 · Earthquake in Pakistan，距项目 169.4 km。https://www.gdacs.org/report.aspx?eventid=1580025&episodeid=1749605&eventtype=EQ
+周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-30 13:21 UTC：What is the best month to visit Hunza? - UrduPoint
-- 2026-11-27 08:00 UTC：Karakoram Highway | Facts, Completion Date, & Khunjerab Pass - Britannica
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-11-30 17:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
-- 2026-11-30 13:53 UTC：Government Plans New Motorways for Mansehra, Naran and Chilas - Pakwheels
+- 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
+- 2026-11-30 23:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
 - 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 - 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
 - 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
@@ -84,6 +78,19 @@
 ## 瓜达尔港
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-01 14:28 UTC：From space to livelihoods: China-Pakistan cooperation keeps expanding - CGTN
+- 2026-12-01 12:54 UTC：Pakistan Eyes India's INSTC Trade Corridor: Is China Planning A Bigger Eurasian Play? - Business Today
+- 2026-12-01 09:18 UTC：From Prison Bars To The Provincial Cabinet: The Political Struggle Of Maulana Hidayat Ur Rehman - The Friday Times
+- 2026-11-30 13:51 UTC：Gwadar Appoints 99 Secondary School Teachers on Merit - The Daily CPEC
+- 2026-11-30 09:17 UTC：Saudi firm eyes Pakistan's Gwadar port for Afghan gas exports - Nikkei Asia
+- 2026-11-30 06:45 UTC：Balochistan Cabinet Expanded: Hidayat ur Rehman and Zareen Magsi Take Oath as Ministers - Balochistan Pulse
+- 2026-11-30 06:30 UTC：From ‘Fisherman’s Son’ to Minister: Hidayatur Rehman’s Rise Challenges Balochistan’s Political Order - Balochistan Pulse
+- 2026-11-30 05:18 UTC：Pakistan Signs $50 Million Donkey Product Deal With China - The Daily CPEC
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-01 03:02 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-01 20:51 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,6 +24,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-01 06:01 UTC：Rasuwa Villages Affected by Flood Gain Access Via Locally Built Bridge - Ratopati。https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVNQQWFhQ2NZdWdKOExIcXBRTHAyYlB3bHI3SHgxLWFwVFZ2QzQ0M1FqWS1YeDMyRnJJdkhrdXltYnZCYmZDOC1CYW5UYTM4ZWRFcEJtbE1EQjByRnZ3NHpLU0tFeF9XLXQ5bkhHTlJDSjhhVGwwSnVmMWtZYUtuT0J0SFZDNzgzdHN4Y1NmTmVwbDJRc09TNEpuWjZlNDNSOEZ5TURtOUQ5em5NZFYwSm9zR2tfRUJOeHVoN1BkQkI?oc=5
 - 2026-11-30 11:54 UTC：Bhotekoshi flood victims still living in temporary shelters - Khabarhub。https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMkZLVXpfdjZrb2dKSVUtY080RDVRSVJ6Ym9GNGdPMWlydmVMNVNocy1GZE9EMjBlX1B5dC1US1hyVFIzSkgzUER0azFhdEMwZFpFZEd1dUM?oc=5
 - 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5
 - 2026-11-29 03:36 UTC：Three months after Bhotekoshi flood, Rasuwa remains cut off by road - The Kathmandu Post。https://news.google.com/rss/articles/CBMisgFBVV95cUxPYzJ1OFdjSnh6MEViM015U3J4bjBiQkEwMHJDXzBKNi13TkQwRThDdThwc25sMlJZaUIxbjFCMXFBY0ZRXzFVTjl2cjhKcHVlWnVEdzBBbFdySWhJVEdTdXh4S0VSTjNSNUNPdEV6b2VWdE1PTXBoRjlES1dsU2FvWkJJWElUZ2FDUHJPUjdHcWU3cDE3QXZsekFZTXlWSC12a2d2UlRSalpaTzRVbmRxMkZn?oc=5
@@ -55,13 +56,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-11-30 02:41 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
+- 2026-11-30 11:44 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-11-30 17:47 UTC：Nepal Bet Big on Hydropower and One Devastating Flood Just Put That Strategy to the Test - ZME Science。https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUktVUNLUzN2dHl0TGpOb0FNTXg0aFRCUTk0OER2Z1Z2M2hPTElnTmJreW1KcE9Ta1ZjODhaWm1BOHFIc2NVS3dUeE1kSy1KYnllWGo2bEs5RmZpOEIya3AxUFpUWE91ZXRMUkJGeXR3Z0luYWhycEpFcFRVNW9RZEwwZ0ZoWXl3M3h3ekxDdWtZZUx1SVNtV2R4bnp6Q05TSjU2ekpSczhhLWkycVFSWWtmVEpleEp4ek1YbVpaUWNQQQ?oc=5
 - 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUNSLXVVQ2ZhRVpIc0JCNmpYOG5ZSUNwX1NQR2l0U2k5c0djLWhtTWpnRkxJUHlnX3lYRkVZaVZyZFBmY1hmNVd5Zy1XLWo5MjQzblgxa3p1UXozUEtFT1FzNVB2VkZxZFV6N3dBZUUtMUNfYXpFZFB3OUUwaXgwRUYwRU1DQjg0S0RieU16bnRqMXpZMVplV1NaVkJPeE9NSjBoTHlpeXk2NlJZb3c0cGhuYWg0Zng3N0daZUpyWHZReGFOZmtqb0NB?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：

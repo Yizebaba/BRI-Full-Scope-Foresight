@@ -21,7 +21,3 @@
 
 - 2026-11-29 17:04 UTC：M4.5，61 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7 
 - 2026-11-28 13:15 UTC：M6.7，62 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-11-29 17:04 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1579967&episodeid=1749499&eventtype=EQ 

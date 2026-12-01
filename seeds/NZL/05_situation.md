@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-11-30 07:49 UTC：M4.6，64 km NNW of Arthurs Point, New Zealand。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegm 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-11-30 07:49 UTC：Green 级 EQ，Earthquake in New Zealand。https://www.gdacs.org/report.aspx?eventid=1580097&episodeid=1749675&eventtype=EQ 

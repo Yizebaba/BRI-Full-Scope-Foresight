@@ -4,3 +4,7 @@
 
 - 美国国务院旅行建议：Timor-Leste - Level 2: Exercise Increased Caution（Thu, 21 May 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tls.html 
 - World Monitor 汇总的旅行建议级别：caution
+
+## 地震（USGS，M4.5+，近 7 天）
+
+- 2026-12-01 07:20 UTC：M4.8，21 km NNW of Maliana, Timor Leste。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2 

@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-01 03:02 UTC）
+# 老挝项目周边近期态势（截至 2026-12-01 20:51 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -21,14 +21,14 @@
 - 2026-11-28 01:17 UTC，USGS 地震目录：M5.1 earthquake · 73 km NNW of Phôngsali, Laos，距项目 119.7 km。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-11-30 07:22 UTC：China-Laos Railway fuels Yunnan trade boom - China.org.cn
-- 2026-11-30 05:22 UTC：Feature: China-Laos Railway broadens horizons for Lao people - Xinhua
-- 2026-11-30 02:13 UTC：Laos-China Railway Marks Five Years of Operation, Boosting Trade and Connectivity - ຂ່າວສານປະເທດລາວ
-- 2026-11-29 03:03 UTC：Growth of Laos-China Railway offers opportunities for Thai exporters - Nation Thailand
-- 2026-11-27 18:39 UTC：China-Laos railway marks fifth anniversary with regional media showcase - Pattaya Mail
-- 2026-11-26 03:30 UTC：Record 1,270 Tourists From Southeast Asia Enter China Through China-Laos Railway Under Visa-Free Travel Policy - Wake Up Singapore
-- 2026-11-24 14:29 UTC：Yunnan welcomes largest inbound foreign tour group since opening of China-Laos Railway - 巴士的報
-- 2026-11-24 14:13 UTC：China-Laos Railway marks fifth birthday in Dalian - China Daily
+- 2026-12-01 16:41 UTC：Laos-China Railway expands Thailand's fruit export opportunities - FreshPlaza
+- 2026-12-01 14:42 UTC：China-Laos Railway massively expands reach after five years in operation - 巴士的報
+- 2026-12-01 12:20 UTC：China-Laos Railway brings new opportunities for rural revitalization in Yunnan - China.org.cn
+- 2026-12-01 06:38 UTC：FROM BUBBLE TEA TO A CROSS-BORDER BUSINESS - iChongqing
+- 2026-12-01 06:12 UTC：Chongqing–ASEAN Trade Rises 16.7%, Strengthening Regional Economic Ties - ຂ່າວສານປະເທດລາວ
+- 2026-12-01 01:44 UTC：China-Laos Railway broadens horizons for Lao people - Xinhua
+- 2026-11-30 23:04 UTC：Laos-China rail seen aiding Thai, Asean exports - The Star
+- 2026-11-30 14:31 UTC：China-ASEAN FTA 3.0 takes effect on Dec 1, unlocking new business opportunities through deeper institutional cooperation: experts - Global Times
 
 ## 南欧江梯级水电站（一期）
 
