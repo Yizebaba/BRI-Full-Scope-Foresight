@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-01 20:51 UTC）
+# 老挝项目周边近期态势（截至 2026-12-02 16:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -21,14 +21,14 @@
 - 2026-11-28 01:17 UTC，USGS 地震目录：M5.1 earthquake · 73 km NNW of Phôngsali, Laos，距项目 119.7 km。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-01 16:41 UTC：Laos-China Railway expands Thailand's fruit export opportunities - FreshPlaza
-- 2026-12-01 14:42 UTC：China-Laos Railway massively expands reach after five years in operation - 巴士的報
-- 2026-12-01 12:20 UTC：China-Laos Railway brings new opportunities for rural revitalization in Yunnan - China.org.cn
-- 2026-12-01 06:38 UTC：FROM BUBBLE TEA TO A CROSS-BORDER BUSINESS - iChongqing
-- 2026-12-01 06:12 UTC：Chongqing–ASEAN Trade Rises 16.7%, Strengthening Regional Economic Ties - ຂ່າວສານປະເທດລາວ
-- 2026-12-01 01:44 UTC：China-Laos Railway broadens horizons for Lao people - Xinhua
-- 2026-11-30 23:04 UTC：Laos-China rail seen aiding Thai, Asean exports - The Star
-- 2026-11-30 14:31 UTC：China-ASEAN FTA 3.0 takes effect on Dec 1, unlocking new business opportunities through deeper institutional cooperation: experts - Global Times
+- 2026-12-02 16:36 UTC：CHINA-YUNNAN-CHINA-LAOS RAILWAY-CULTURE & TOURISM-DEVELOPMENT (CN) - Big News Network.com
+- 2026-12-02 16:35 UTC：China-Laos Railway Carries More Than 82 Million Passengers in Five Years - UrduPoint
+- 2026-12-02 14:03 UTC：Five years on, the China-Laos Railway is changing lives - CGTN
+- 2026-12-02 09:50 UTC：China-Laos Railway handles over 82 mln passenger trips in 5 years since its start - 巴士的報
+- 2026-12-02 09:44 UTC：China-Laos Railway carries 82 million passengers in five years - The Star
+- 2026-12-02 08:50 UTC：CHINA-YUNNAN-CHINA-LAOS RAILWAY-5 YEARS (CN) - Malaysia Sun
+- 2026-12-02 08:18 UTC：Xinhua News | China-Laos Railway handles over 82 mln passenger trips in 5 years - Xinhua
+- 2026-12-02 07:12 UTC：China-Laos Railway improves cross-border travel for medical care - China.org.cn
 
 ## 南欧江梯级水电站（一期）
 

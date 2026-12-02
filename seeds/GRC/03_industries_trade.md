@@ -205,14 +205,14 @@
 | 制粉工业产品（HS 11，Products of the milling industry; malt, starches, inulin, wheat gluten） | 2 万美元 | 无数据 |
 | 木浆（HS 47，Pulp of wood or other fibrous cellulosic material; recovered (waste an） | 818 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-20 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 1316 次（前 30 天 1290 次），进口约 5045559 公吨，出口约 4028222 公吨。
-- Piraeus港：靠港 381 次，进口约 2372780 公吨，出口约 1955354 公吨
-- Eleusis港：靠港 165 次，进口约 226868 公吨，出口约 755557 公吨
-- Thessaloníki港：靠港 137 次，进口约 292316 公吨，出口约 244376 公吨
-- Asprópirgos港：靠港 133 次，进口约 129805 公吨，出口约 333278 公吨
-- Agioi Oil Terminal港：靠港 91 次，进口约 912746 公吨，出口约 512064 公吨
-- Volos港：靠港 68 次，进口约 32468 公吨，出口约 80006 公吨
+全国靠港 1290 次（前 30 天 1297 次），进口约 4517121 公吨，出口约 3998708 公吨。
+- Piraeus港：靠港 367 次，进口约 2193509 公吨，出口约 1906416 公吨
+- Eleusis港：靠港 159 次，进口约 250785 公吨，出口约 673633 公吨
+- Thessaloníki港：靠港 132 次，进口约 252125 公吨，出口约 276587 公吨
+- Asprópirgos港：靠港 132 次，进口约 98109 公吨，出口约 312837 公吨
+- Agioi Oil Terminal港：靠港 90 次，进口约 722988 公吨，出口约 575520 公吨
+- Volos港：靠港 72 次，进口约 32281 公吨，出口约 89304 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

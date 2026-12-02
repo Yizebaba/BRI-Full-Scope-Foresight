@@ -8,3 +8,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-01 07:20 UTC：M4.8，21 km NNW of Maliana, Timor Leste。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-01 07:20 UTC：Green 级 EQ，Earthquake in Timor-Leste。https://www.gdacs.org/report.aspx?eventid=1580349&episodeid=1749960&eventtype=EQ 

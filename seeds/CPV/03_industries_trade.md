@@ -169,13 +169,13 @@
 | 铁道车辆及设备（HS 86，Railway, tramway locomotives, rolling-stock and parts thereof; railway） | 386 美元 | 无数据 |
 | 其他植物纺织纤维（HS 53，Vegetable textile fibres; paper yarn and woven fabrics of paper yarn） | 153 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-20 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 121 次（前 30 天 115 次），进口约 129982 公吨，出口约 55205 公吨。
-- Porto Grande港：靠港 61 次，进口约 81728 公吨，出口约 50139 公吨
-- Porto Da Praia港：靠港 27 次，进口约 27666 公吨，出口约 4779 公吨
-- Palmeira港：靠港 18 次，进口约 10439 公吨，出口约 278 公吨
-- Sal Rei港：靠港 10 次，进口约 9769 公吨，出口约 0 公吨
-- Port Vale Knights港：靠港 5 次，进口约 380 公吨，出口约 9 公吨
+全国靠港 121 次（前 30 天 110 次），进口约 123274 公吨，出口约 52921 公吨。
+- Porto Grande港：靠港 59 次，进口约 81887 公吨，出口约 48646 公吨
+- Porto Da Praia港：靠港 26 次，进口约 20304 公吨，出口约 4051 公吨
+- Palmeira港：靠港 22 次，进口约 11569 公吨，出口约 94 公吨
+- Sal Rei港：靠港 11 次，进口约 9514 公吨，出口约 130 公吨
+- Port Vale Knights港：靠港 3 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

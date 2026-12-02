@@ -29,3 +29,7 @@ cucuta metropolitan police
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-01 15:27 UTC：M4.6，13 km ESE of Bagadó, Colombia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-01 15:27 UTC：Green 级 EQ，Earthquake in Colombia。https://www.gdacs.org/report.aspx?eventid=1580386&episodeid=1750001&eventtype=EQ 

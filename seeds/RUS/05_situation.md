@@ -19,5 +19,15 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-02 00:24 UTC：M4.7，20 km WNW of Tyrma, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4 
 - 2026-11-29 17:04 UTC：M4.5，61 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7 
 - 2026-11-28 13:15 UTC：M6.7，62 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-02 11:07 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580530&episodeid=1750179&eventtype=EQ 
+- 2026-12-02 10:01 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580522&episodeid=1750171&eventtype=EQ 
+- 2026-12-02 04:10 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580489&episodeid=1750125&eventtype=EQ 
+- 2026-12-02 02:58 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580480&episodeid=1750111&eventtype=EQ 
+- 2026-12-02 00:24 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580475&episodeid=1750121&eventtype=EQ 
+- 2026-12-01 12:52 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580367&episodeid=1750011&eventtype=EQ 

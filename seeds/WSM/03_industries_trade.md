@@ -179,9 +179,9 @@
 | 烟草（HS 24，Tobacco and manufactured tobacco substitutes; products, whether or not） | 2272 美元 | 无数据 |
 | 照相及电影用品（HS 37，Photographic or cinematographic goods） | 14 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-20 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 17 次（前 30 天 13 次），进口约 29923 公吨，出口约 1209 公吨。
-- Apia港：靠港 17 次，进口约 29923 公吨，出口约 1209 公吨
+全国靠港 16 次（前 30 天 16 次），进口约 25422 公吨，出口约 1207 公吨。
+- Apia港：靠港 16 次，进口约 25422 公吨，出口约 1207 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

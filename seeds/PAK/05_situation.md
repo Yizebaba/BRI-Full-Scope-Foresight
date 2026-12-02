@@ -40,7 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-01 20:51 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-02 16:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -62,12 +62,12 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
 - 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
 - 2026-11-30 23:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
 - 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 - 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
 - 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
-- 2026-11-29 19:00 UTC：‘Mansehra motorway projects to boost tourism’ - The News Pakistan
 - 2026-11-27 10:32 UTC：New Motorway Project Aims to Ease Traffic Burden on Karakoram Highway - Al Sadat Marketing
 - 2026-11-26 11:17 UTC：New Motorway to Ease Traffic Burden on Karakoram Highway - ProPakistani
 
@@ -81,16 +81,18 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
+- 2026-11-27 17:38 UTC：Motorcyclist killed in tractor collision - Lokmat Times。https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0tCQ3NqMUZNMXAyYW9hUHpOTldLRGpYVnFsUWxGdjhzN2FqazhsWVVnOTZBbmNOczhnM1RUU256TFNnbGRFMFdmYjV0S1hkZEtZVWI3TW40V01rRjFrb1JKUTdyclVXN2s2aVBYRnI1U0Nfa1RXUWdqaEdrM2s3Qnh5OXVPRERTS1Flc1Vn0gGTAUFVX3lxTFBxVFhXd3gxVHZMN2N4TmZDMHFONmR6aUNRRENsTmZEVUZObzRCNUhfckpRRWxKdXdNZlNHR1NqbWRxOFNQbmRpU3lOX3lKR1lybkM2UnAwRGp6ZDJNemJWTkdTWU9pNlRvYkxVQ3N2bDlXdWEwNDZRWkk0cExKU2RBdU5NZXV3ZHJMUklCemZGLUhkdw?oc=5
+- 2026-11-27 17:38 UTC：Newlywed couple attacked; bride injured - Lokmat Times。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmNKMUlUU29tbnNHQWVpN2pJcmVvVy1BZnU0T2NteTJmbkhsVFl0dmI1OFdUMVVybVNma1VHbXIyc3E0dm1JUlVSMmVoT1dNUGZ3LU9jVGgxRTVjRTZsbnl3VHRFbDdPUmg3dENsWXFsYmluXzRmRTZpLWxuOEo1Q3ozMUtoN1FFdmVV0gGQAUFVX3lxTE9TYjVnN3EyejFjeFVuMnlEM1F2VVJUYU9hS0pqd2M2eGh1bUMtdktWYTJBbHFqanMwME1fOUkwazVJVktMN0w1SlZ3VHppcE5EdFhDbE1TSmJOYUJBNE96YzNNS0tqRUNoWG0waW44TmJKMzNXU1d2V0phZFA4NjlPT1VTZUR2UGc3cERaZDZMSQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-02 14:27 UTC：Pakistan offers Russia seaport access to boost trade - TRT World
+- 2026-12-02 10:31 UTC：Makran coastal highway reopens after 24-hour closure in Gwadar - ARYnews.tv
+- 2026-12-02 09:02 UTC：Gwadar in focus as Russia looks to Connect Pakistan with 7,200km INSTC Trade Corridor - Daily Pakistan
 - 2026-12-01 14:28 UTC：From space to livelihoods: China-Pakistan cooperation keeps expanding - CGTN
 - 2026-12-01 12:54 UTC：Pakistan Eyes India's INSTC Trade Corridor: Is China Planning A Bigger Eurasian Play? - Business Today
 - 2026-12-01 09:18 UTC：From Prison Bars To The Provincial Cabinet: The Political Struggle Of Maulana Hidayat Ur Rehman - The Friday Times
-- 2026-11-30 13:51 UTC：Gwadar Appoints 99 Secondary School Teachers on Merit - The Daily CPEC
-- 2026-11-30 09:17 UTC：Saudi firm eyes Pakistan's Gwadar port for Afghan gas exports - Nikkei Asia
-- 2026-11-30 06:45 UTC：Balochistan Cabinet Expanded: Hidayat ur Rehman and Zareen Magsi Take Oath as Ministers - Balochistan Pulse
-- 2026-11-30 06:30 UTC：From ‘Fisherman’s Son’ to Minister: Hidayatur Rehman’s Rise Challenges Balochistan’s Political Order - Balochistan Pulse
-- 2026-11-30 05:18 UTC：Pakistan Signs $50 Million Donkey Product Deal With China - The Daily CPEC
+- 2026-12-01 08:00 UTC：CGTN: From space to livelihoods: China-Pakistan cooperation keeps expanding - riauone.com
+- 2026-12-01 07:10 UTC：Pakistan Junior League, 2022/23 Cricket Team Records & Stats - Cricinfo
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

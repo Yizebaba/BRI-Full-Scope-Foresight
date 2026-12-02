@@ -77,12 +77,12 @@
 | 炸药、烟火（HS 36，Explosives; pyrotechnic products; matches; pyrophoric alloys; certain） | 916 美元 | 无数据 |
 | 羊毛、动物毛（HS 51，Wool, fine or coarse animal hair; horsehair yarn and woven fabric） | 520 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-20 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 13 次（前 30 天 18 次），进口约 16359 公吨，出口约 1956 公吨。
-- Yap港：靠港 5 次，进口约 2074 公吨，出口约 704 公吨
-- Pohnpei港：靠港 4 次，进口约 494 公吨，出口约 1252 公吨
-- Kosrae港：靠港 2 次，进口约 2349 公吨，出口约 0 公吨
-- Chuuk港：靠港 2 次，进口约 11442 公吨，出口约 0 公吨
+全国靠港 15 次（前 30 天 18 次），进口约 8770 公吨，出口约 1361 公吨。
+- Yap港：靠港 5 次，进口约 1688 公吨，出口约 656 公吨
+- Chuuk港：靠港 4 次，进口约 6164 公吨，出口约 219 公吨
+- Pohnpei港：靠港 4 次，进口约 712 公吨，出口约 486 公吨
+- Kosrae港：靠港 2 次，进口约 206 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

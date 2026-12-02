@@ -81,10 +81,10 @@
 | 锌及其制品（HS 79，Zinc and articles thereof） | 201 美元 | 无数据 |
 | 其他植物纺织纤维（HS 53，Vegetable textile fibres; paper yarn and woven fabrics of paper yarn） | 116 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-20 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 21 次（前 30 天 21 次），进口约 120983 公吨，出口约 1570 公吨。
-- Port Vila港：靠港 15 次，进口约 118020 公吨，出口约 1032 公吨
-- Luganville港：靠港 6 次，进口约 2963 公吨，出口约 538 公吨
+全国靠港 22 次（前 30 天 20 次），进口约 18416 公吨，出口约 1740 公吨。
+- Port Vila港：靠港 15 次，进口约 12544 公吨，出口约 1314 公吨
+- Luganville港：靠港 7 次，进口约 5872 公吨，出口约 426 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

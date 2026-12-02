@@ -11,5 +11,14 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-02 13:17 UTC：M5，21 km W of Pariaman, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n 
 - 2026-11-28 20:20 UTC：M4.5，10 km ENE of Ambon, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6v 
 - 2026-11-28 11:07 UTC：M4.7，46 km S of Tobelo, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3f 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-02 15:59 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1580567&episodeid=1750224&eventtype=EQ 
+- 2026-12-02 13:17 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1580539&episodeid=1750190&eventtype=EQ 
+- 2026-12-02 10:33 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1580535&episodeid=1750185&eventtype=EQ 
+- 2026-12-01 12:11 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1580365&episodeid=1749977&eventtype=EQ 
+- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=6&eventtype=FL 
