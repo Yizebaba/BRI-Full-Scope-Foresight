@@ -115,20 +115,20 @@ Against the backdrop of deepening globalization and regional cooperation, the Be
 https://doi.org/10.1002/sd.70077
 ### China–Croatia Relations: Preview and Outlook（2020，Ludovika Egyetemi Kiadó eBooks，被引 1）
 
-The bilateral relations between Croatia and China have been friendly ever since the diplomatic relations were established in 1992. However, not much is going on in terms of economic relations and trade despite many efforts to intensify economic cooperation. In 2017, the first notable Chinese investment was realised in Croatia in the tourism sector, and a Chinese consortium won a tender to implement a politically important transport infrastructure project in Croatia. This chapter gives a review of the milestones of both political and economic relations since the Croatian independence to the present days. It also looks at relations within policy-specific frameworks such as Belt and Road Initiative, CEEC and China cooperation and China–EU relations. The conclusion includes the sectors with the most potentials and interests as well as the outlook of political and economic relations.Keywords: China, Croatia, bilateral relations, Chinese investment
+The bilateral relations between Croatia and China have been friendly ever since the diplomatic relations were established in 1992. However, not much is going on in terms of economic relations and trade despite many efforts to intensify economic cooperation. In 2017, the first notable Chinese investment was realised in Croatia in the tourism sector, and a Chinese consortium won a tender to implement a politically important transport infrastructure project in Croatia. This chapter gives a review of the milestones of both political and economic relations since the Croatian independence to the present days. It also looks at relations within policy-specific frameworks such as Belt and Road Initiative, CEEC and China cooperation and China–EU relations. The conclusion includes the sectors with the most potentials and interests as well as the outlook of political and economic relations. Keywords: China, Croatia, bilateral relations, Chinese investment
 
 https://doi.org/10.36250/00839_03
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 494）
-
-China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
-
-https://doi.org/10.1596/978-1-4648-1392-4
 ### Technical and Scale Efficiency Analysis of 25 Nort Mediterranean Ports: A Data Envelopment Analysis Approach（2020，International Journal of Economics and Finance，被引 10）
 
 The strategic position of the northern Mediterranean ports gained importance with the announcement of Chinese investments, which form part of the One Belt One Road project. The research presented in this paper focuses on small ports, which have not heretofore been the subject of interest. In the first half of 2019, both Croatia and Italy agreed on participation in the project, which aims to shorten the journey from China to central Europe by changing sea route destinations to ports in the Adriatic Sea. This paper examines the technical and scale efficiency of 25 ports in Croatia, Italy and Slovenia, as a possible prerequisite for investments. The research uses Data Envelopment Analysis (DEA) variable returns to scale an output-oriented model on a panel data sheet, for 25 ports in the period from 2009 to 2018. This research suggests that the number of efficient ports, in this case, is not directly related to the size of the port or to the country in which it is located. However, it is more often the case that larger ports are more efficient. For all inefficient ports, the DEA provides best practice examples to which ports should aspire and therefore highlights the practical implication of the work.
 
 https://doi.org/10.5539/ijef.v12n3p55
-### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 288）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 503）
+
+China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
+
+https://doi.org/10.1596/978-1-4648-1392-4
+### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 289）
 
 China's Belt and Road Initiative (BRI), launched in 2013, is rapidly subsuming much of China's political and economic involvement abroad. As a far‐reaching infrastructure development and investment strategy, officially involving more than 130 countries, the expansion of the BRI raises important questions about its environmental impacts and its implications for environmental governance. This article examines how China is actively and rapidly developing an institutional architecture for its envisioned “green BRI,” considering the key actors, policies, and initiatives involved in the environmental governance of the BRI. We find that the current institutional architecture of the “green BRI” relies on voluntary corporate self‐governance and a multitude of international and transnational sustainability initiatives. The effectiveness of the environmental governance of the BRI not only hinges on China's priorities and commitments, but also on the political willingness and capacity of BRI partner countries to maintain, implement, and enforce stringent environmental laws and regulations. We conclude by outlining several environmental governance challenges and an agenda for future research.
 
@@ -139,4 +139,4 @@ Speaking at the 17th Annual Conference of the Chinese Institute of Food Science 
 
 https://doi.org/10.1201/9781003198147-8
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

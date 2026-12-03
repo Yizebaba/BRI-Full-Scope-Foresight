@@ -23,6 +23,7 @@ Since December 2023, the ambassador of China to Solomon Islands is Cai Weiming. 
 Solomon Islands, formerly the British Solomon Islands Protectorate, gained its independence in 1978 and became known as Solomon Islands.
 Five years later, in 1983, Solomon Islands established diplomatic relations with the Republic of China (ROC) which it maintained until 2019 when Prime Minister Manasseh Sogavare severed the 36-year relationship with the Taiwanese government and began official recognition and diplomatic relations with the People's Republic of China (PRC). The Guardian and national newspaper the Solomon Star reported that Solomon Islands MPs had claimed both the PRC and ROC had offered hundreds of thousands of dollars in bribes to them, to influence the politics in their favour. A series of demonstrations and violent riots followed the government's decision leading to a 36-hour lockdown in the capital, a number of buildings were burnt down, and the deployment of police. Deakin University Professor Matthew Clarke deemed the switch an important step for China's Belt and Road Initiative goals.
 In 2006, riots in Solomon Islands resulted in the destruction of more than 60 Chinese-owned shops and prompted the Chinese government to evacuate 310 Chinese citizens.
+In September 2019, the Solomon Islands under Prime Minister Manasseh Sogavare voted to change alliances and recognize the PRC instead of Taiwan, prompting Taiwan to immediately terminate diplomatic relations and close its embassy. It was reported that Solomon Islands members of parliament were offered hundreds of thousands of dollars in bribes to switch recognition to the PRC. 
 Solomon Islands joined the Belt and Road Initiative (BRI) in 2019. 
 In 2019, China and the Solomon Islands signed a memorandum of understanding which incorporated blue economy cooperation.
 Effective 1 December 2024, China eliminated tariffs for goods imported from all of the countries that the United Nations categorizes as least developed and with which China has diplomatic relations, including Solomon Islands. 
@@ -33,13 +34,14 @@ In May 2026, Matthew Wale, a critic of Solomon Islands' relationship with China,
 
 
 === Lease of Tulagi ===
-In September 2019, Chinese state-owned conglomerate China Sam Enterprise Group secretly signed a lease agreement with the Tulagi provincial government for exclusive rights to the entire island. Leaked details of the agreement revealed provisions for a fishery base, operations centre, an airport, and an oil and gas terminal. A month later, the Solomon Islands attorney general overturned the agreement, citing trespass on national government powers, the failure of China Sam to register as a foreign investor, and the lack of vital details including a timeline.
+After recognizing the PRC, a Chinese state-owned company secured development rights to the entire island of Tulagi in a deal that could provide the PRC with military access to the island. In September 2019, state-owned conglomerate China Sam Enterprise Group secretly signed a lease agreement with the Tulagi provincial government for exclusive rights to the entire island. Leaked details of the agreement revealed provisions for a fishery base, operations centre, an airport, and an oil and gas terminal. A month later, the Solomon Islands attorney general overturned the agreement, citing trespass on national government powers, the failure of China Sam to register as a foreign investor, and the lack of vital details including a timeline.
 
 
-=== Security pact ===
+=== 2022 security pact ===
 In March 2022, China and Solomon Islands signed a draft security pact that, according to leaked photos, allows Honiara to ask Beijing to send in law enforcement and military personnel to Solomon Islands to assist in "maintaining social order" or "protecting people's lives and property". The deal also permits Chinese ships to conduct replenish and stopover in Solomon Islands and to use the "relevant forces of China" to "protect the safety of Chinese personnel and other major projects in Solomon Islands" and to allow for aerial surveillance of the Pacific islands and Australia.
 The Solomon Islands government announced the agreement was part of an effort to "respond to Solomon Islands' soft and hard domestic threats" as part of the nation's national security strategy, referring to the violent 2021 Solomon Islands unrest over the Prime Minister's decision to switch recognition from the ROC to the PRC. The Australian government, being both a neighbour of Solomon Islands and a strategic rival to China, voiced great concern over this development. Particularly, Australia and some of its allies including New Zealand were concerned that this might be the start of permanent Chinese military bases being placed near Australia. Australian Prime Minister Scott Morrison said the pact was "a reminder of the constant pressure and threats that present in our region to our own national security". Similar, New Zealand Prime Minister Jacinda Ardern expressed concern that the security pact would lead to the militarisation of the South Pacific. In February 2024, Al Jazeera reported that the New Zealand Government had lobbied French Polynesian and New Caledonian officials into taking a position on the Chinese—Solomon Islands security pact.
-In 2025, Chinese police under the Ministry of Public Security operating in Solomon Islands began to implement a local pilot program based upon the Fengqiao experience. The pilot was suspended following local backlash about mass surveillance.
+In 2025, Chinese police under the Ministry of Public Security operating in Solomon Islands began to implement a local pilot program based upon the Fengqiao experience. The pilot was suspended following local backlash about mass surveillance. 
+On 25 November 2026, the Solomon Islands signed a security pact with Australia. The news was preceded by reports on 24 November that the Solomon Islands would not renew its 2022 security agreement with China when it expires in 2027. Former Solomon Islands Prime Minister Manasseh Sogavare criticised Prime Minister Matthew Wale's GREAT coalition government for abrogating the security deal with China, saying "the Solomon Islands must be clear about its own interests. We cannot afford to lose sight of our national priorities while trying to accommodate the expectations of others." In response, Chinese Foreign Ministry spokesperson Guo Jiakun stated that China was not seeking geopolitical rivalry in its relations with Pacific countries and that it "does not target any third party and is not subject to third party influence."
 
 
 === Visit by Wang Yi ===
@@ -57,7 +59,7 @@ China offered money for Daniel Suidani's life treatment if he stopped opposing C
 
 === 2024 elections in Solomon Islands and implications ===
 
-The National Interest reflected that the 2024 Solomon Islands general election will have major strategic implications in the struggle between the United States and China over influence in the Pacific. According to The National Interest, Solomon Islanders voted for change yet due to Solomon Islands' political structure, politicians sympathetic to China assumed power.
+The National Interest reflected that the 2024 Solomon Islands general election will have major strategic implications in the struggle between the United States and China over influence in the Pacific. According to The National Interest, Solomon Islanders voted for change yet due to Solomon Islands' political structure, politicians sympathetic to China assumed power. In November 2026, the Solomon Islands signed a security pact with Australia as its "primary security partner" and states "there will be no foreign military or security base" in the country. 
 
 
 == See also ==
@@ -68,10 +70,6 @@ Sino-Pacific relations
 
 
 == References ==
-
-
-== Further reading ==
-Cavanough, Edward Acton (2024). Divided Isles: Solomon Islands and the China Switch. Manchester University Press. ISBN 9781526178350.
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Solomon_Islands_relations（CC BY-SA 4.0）
 
@@ -115,9 +113,7 @@ The Ownership, Unity and Responsibility Party (or OUR Party) is a political part
   摘要：Growth picked up to 3.6 percent in 2025 largely driven by mining offsetting the structural decline in logging. Global economic headwinds are expected to dampen growth in 2026. Without mining governance and tax reforms, rising infrastructure spending will push public debt above the government's 35 percent of GDP threshold. Remittances offer a poverty-reduction channel, but inflationary pressures risk eroding real gains. Risks are firmly tilted to the downside.
 - 2026-04-02 · Brief · Solomon Islands Gender Landscape。http://documents.worldbank.org/curated/en/099944207032241525
   摘要：This briefing showcases the gender landscape in Solomon Islands on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
-- 2026-03-31 · Country Partnership Framework · Solomon Islands - Country Partnership Framework for the Period of FY2026-FY2031
-（项目：SB-Country Partnerships Framework - Solomon Islands -- P505113）。http://documents.worldbank.org/curated/en/099040626213514937
-  摘要：The World Bank Group’s Country Partnership Framework (CPF) for the Solomon Islands sets out a new phase of engagement aligned with the government’s long-term development priorities and the WBG Small States Strategy, with the objective of supporting the country’s transition out of fragility through improved connectivity, access to affordable energy, and stronger economic governance and fiscal resilience. Despite resilience demonstrated in overcoming past conflict and social unrest, hosting major international events, and sustaining stability as a remote small island nation, economic growth has remained modest and heavily constrained by declining logging revenues, underdeveloped alternative sectors, high aid dependence, weak human capital outcomes, and significant structural barriers to private sector–led growth. These challenges are compounded by geographic dispersion, complex land tenure, skill gaps, limited finance, high energy costs, regulatory bottlenecks, a severe digital divide, and pronounced spatial and youth unemployment disparities. Drawing on lessons from past engagements and stakeholder consultations, the CPF emphasizes a simplified and focused program centered on high-impact “lighthouse” interventions, proactive risk management to address shocks and fragility, early upstream engagement to de-risk private investment in priority sectors, and a strong local presence to ensure readiness and effective implementation, thereby laying the foundation for more inclusive and
 - 2026-11-17 · Project Paper · Project Paper（项目：SB-Solomon Islands Contingent Emergency Project -- P516826）。http://documents.worldbank.org/curated/en/099111726073046209
+- 2026-11-17 · Project Paper · Project Paper（项目：SB-Solomon Islands Contingent Emergency Project -- P516826）。http://documents.worldbank.org/curated/en/099111726073042848
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

@@ -44,6 +44,11 @@ China–Yugoslavia relations
 
 ## 与“一带一路”相关的条目（维基百科导言）
 
+### Chen Bo (diplomat)
+
+Chen Bo (Chinese: 陈波; born January 1970) is a Chinese diplomat who has served as president of the China Institute of International Studies since August 2023. She was the Chinese ambassador to Bosnia and Herzegovina from 2015 to 2019 and the ambassador to Serbia from 2019 to 2023.
+
+来源：https://en.wikipedia.org/wiki/Chen_Bo_%28diplomat%29
 ### Cooperation between China and Central and Eastern European Countries
 
 Cooperation between China and Central and Eastern European Countries (China-CEE, China-CEEC, also 14+1; formerly 17+1 from 2019 to 2021 and 16+1 from 2021 to 2022) is an initiative by the Chinese Ministry of Foreign Affairs to promote business and investment relations between China and 14 countries of Central and Eastern Europe (CEE, CEEC): Albania, Bosnia and Herzegovina, Bulgaria, Croatia, the Czech Republic, Greece, Hungary, Montenegro, North Macedonia, Poland, Romania, Serbia, Slovakia, and Slovenia. Prior to their 2022 withdrawal, Estonia, Latvia, and Lithuania were members of the initiative.
@@ -78,22 +83,22 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 494）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 503）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 485）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 215）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 219）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
@@ -108,7 +113,7 @@ https://doi.org/10.51235/kt.2025.25.1-2.25
 In the context of Belt and Road cooperation, China and the central and eastern European countries have been developing the cooperation under the frame of “17+1” multilateral cooperation mechanism, with remarkable outcome achieved. With the increasing exchanges and cooperation in the fields of economy and trade, education, humanities and so on, the number of Chinese-funded enterprises in central and eastern European countries has been increasing, the demand of international integrated talents with strong cross-cultural communication ability is on the rise. This paper aims to find a resolution of cultivating qualified talents with the capacity in both cross-cultural communication and academic majors, by carrying out a study on the joint master program between two higher educational institutions of China and eastern Europe. Tianjin University of Technology and Education of China together with University of Banja Luka in Bosnia-Herzegovina has carried out an online joint program for masters majoring in economics and trade with mutual recognition of academic credits. The study evaluated the result of the joint program through various interviews and data analyses, which showed good an outcome in promoting mutual understanding and academic major improvement. The paper described in detail the profits of the program for the students, the teachers and universities from both sides and then further listed the future cooperation strategies and steps from the aspects of governments, universities and faculties, etc. Hope this study can provide a good example of joint talent-cultivation for the higher educational institutions between China and the central and eastern European countries, thus providing talent support for the cooperation between China and Bosnia-Herzegovina (BiH) and even for the development of the Belt and Road Initiative.
 
 https://doi.org/10.11648/j.her.20220702.13
-### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 116）
+### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 119）
 
 China’s commercial ties with the outside world have long been symbolized by the ancient Silk Road, which began as a tortuous trading network of mountain paths and sea routes that provided a lifeline for the Chinese economy. Now the leadership in Beijing is reviving the concept with an ambitious plan to build and upgrade highways, railways, ports, and other infrastructure throughout Asia and Europe designed to enrich the economies of China and some 60 of its nearby trading partners. The so-called Belt and Road Initiative has generated enthusiasm and high hopes but also skepticism and wariness. And as big as China’s ambitions are, many obstacles stand in the way. In this volume of essays edited by Sean Miner and Simeon Djankov, PIIE experts analyze the initiative’s opportunities for China and the world, along with the logistical problems and political, economic, and security implications that have generated concerns.
 
@@ -119,4 +124,4 @@ The “Belt and Road (B&R) Initiative” is an innovative idea proposed by China
 
 https://doi.org/10.3390/su10124370
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

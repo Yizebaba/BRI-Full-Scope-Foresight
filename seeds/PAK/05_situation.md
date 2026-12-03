@@ -40,7 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-02 16:43 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-03 18:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -65,11 +65,11 @@
 - 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
 - 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
 - 2026-11-30 23:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
+- 2026-11-30 13:53 UTC：Government Plans New Motorways for Mansehra, Naran and Chilas - Pakwheels
 - 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 - 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
 - 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
-- 2026-11-27 10:32 UTC：New Motorway Project Aims to Ease Traffic Burden on Karakoram Highway - Al Sadat Marketing
-- 2026-11-26 11:17 UTC：New Motorway to Ease Traffic Burden on Karakoram Highway - ProPakistani
+- 2026-11-28 13:17 UTC：Ahsan pushes major CPEC projects, Gwadar shipping revival in China talks - Pakistan Observer
 
 ## 卡洛特水电站（720 MW）
 
@@ -80,19 +80,21 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
-- 2026-11-27 17:38 UTC：Motorcyclist killed in tractor collision - Lokmat Times。https://news.google.com/rss/articles/CBMijgFBVV95cUxQY0tCQ3NqMUZNMXAyYW9hUHpOTldLRGpYVnFsUWxGdjhzN2FqazhsWVVnOTZBbmNOczhnM1RUU256TFNnbGRFMFdmYjV0S1hkZEtZVWI3TW40V01rRjFrb1JKUTdyclVXN2s2aVBYRnI1U0Nfa1RXUWdqaEdrM2s3Qnh5OXVPRERTS1Flc1Vn0gGTAUFVX3lxTFBxVFhXd3gxVHZMN2N4TmZDMHFONmR6aUNRRENsTmZEVUZObzRCNUhfckpRRWxKdXdNZlNHR1NqbWRxOFNQbmRpU3lOX3lKR1lybkM2UnAwRGp6ZDJNemJWTkdTWU9pNlRvYkxVQ3N2bDlXdWEwNDZRWkk0cExKU2RBdU5NZXV3ZHJMUklCemZGLUhkdw?oc=5
-- 2026-11-27 17:38 UTC：Newlywed couple attacked; bride injured - Lokmat Times。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYmNKMUlUU29tbnNHQWVpN2pJcmVvVy1BZnU0T2NteTJmbkhsVFl0dmI1OFdUMVVybVNma1VHbXIyc3E0dm1JUlVSMmVoT1dNUGZ3LU9jVGgxRTVjRTZsbnl3VHRFbDdPUmg3dENsWXFsYmluXzRmRTZpLWxuOEo1Q3ozMUtoN1FFdmVV0gGQAUFVX3lxTE9TYjVnN3EyejFjeFVuMnlEM1F2VVJUYU9hS0pqd2M2eGh1bUMtdktWYTJBbHFqanMwME1fOUkwazVJVktMN0w1SlZ3VHppcE5EdFhDbE1TSmJOYUJBNE96YzNNS0tqRUNoWG0waW44TmJKMzNXU1d2V0phZFA4NjlPT1VTZUR2UGc3cERaZDZMSQ?oc=5
+- 2026-12-03 13:04 UTC：Chinese companies suspend direct operations at Pakistan's Gwadar Port amid Baloch attacks, operations... - Moneycontrol.com。https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGFlTzJGN3YyV21rSV9DenlIQUF3cVVmNkM5VzNIZmdGZHpXVEd2dlhETmpZWlRiVi1Cb2dsc2V2TVpaeE9FeDhoM2FsTVpYeGNpN1hKd1NJaDAxX2t4QXdXRmdQbFJra0JXYVV3eWFKcDJmeTNxMXRRakdIdGNseExPVXZfSGl0ZTlQTldWVDhVZm1PRDhyZ3BDOWhNTUk1WDd0Z1EyTnVveTYtZzBTNFhHOWtoOHlZUmFGekNBMlk4bTJRMVZCb3piWUpUTFFnMzVKa2ZuV3hBZzVrUGJycHI0d1NkMVV3RFMxZDFQWWI5cmpzR1NVZDExeDlQVDZoUHNJRNIBigJBVV95cUxObERLWnprR3dmcXpYWDBMOVdheC1MQWVMQkJlTVBvNlRQa2hreDA2NzRrTjJmek9pZXFSQk1zWkJKcnI4bTZWNWdLcFRLbUV5TmE3b25sOE0xSENhQTlGaGhMTjE2NU9ZSndUZDg1T3NfZkdWN2RpVHpEOThqbWxiSVZweEd3a2NPZE9wSDFjb2pzekV2ZW1QOGxZM3lFakQ4WS1YdElVNmtjZEc0TVR5T1lwbjNLUXFlWkMyTzgza2g4Nm5lVmJlWUtFWFR0T2k5RWNMZWJsUXo1My1SNWlxMW81UllmNGlzRmE3RzBnM1JIN1F6S1UwY0s0UkE5TDktMDFYOGY0RlJvUQ?oc=5
+- 2026-12-03 09:40 UTC：BLA-BLF attacks force China to shift Gwadar operations to Karachi, dealing fresh blow to CPEC - Lokmat Times。https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaDhPR3I5QS1MeHVnZzBfZ2F4dWRYN3RJUEl3d2Iyem80cjlJU3E1bDhoOEFrT2U5R2E5eXpjcU5LekdMZ1JmUGZIa21KZmk5V25HWE1Rc1o3cVpXOUx1NWFNVThCSHpVdG11cmhmdlNCZjJ2VG5iZVNnNkZHWHFfV0NHT3pzNV9GdGsyMGo5aEFpY2RBSHFQcGJILWRHZVVoVlQzaEdUdXRMODhTT0NrOWk5TWNqcVdxaUlhd1l5WlJkWUlMWDZzWWFFQnd0cEdMRHAzYjlfdmdnY03SAeIBQVVfeXFMTmJvbVNoRHRRVG5TT1pCeGlSUnZDWXVMYVRORngxYU5EY3d3ajJXajdCTUJEbDUyTG9MRnNOVXhoSWJYZ1pON2RzZG13MHFDTERyVnZwdVNlSW5BSF83Y0Q1SHhjdFBwZkZQeFlkSGJyMUFlY3pjbnFCMUo5UWVCSmdyNWpMa1YxR2dIYmwzRm9jbUwwa19YOUNpT29vOEdOa1M5VWJrbllzX1ZqMERVWjlMSGZFbVh4T09UU3U5aFpXOXdULWo0SEtVMnM2TlE4Z2owME9iYkdwajJfX3duMnV1dw?oc=5
+- 2026-12-03 08:54 UTC：Chinese Firms Halt On-Ground Operations At Pakistan's Gwadar Port, Shift Control To Karachi Amid Baloch Threats - Swarajya。https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjM4WHBNVUJ1Wk9JTzkyOUVpQXRVeGFSUzhpUmlNdzZWWGFyeEptWEdKX1o4andrVndVUEIyYmN3aFpwM2lEcjNHdnk2SUtVYTBBdHVOa01xTnE2bV9PNTY5TnJvb1FldkRGRVV6dlNkcmJtYldBa2ExdDgzU3hVXzJyVElNTVp3bnRZYjZhVzVoUjNPSFNlbkZTWFJtSDQtdm9LRGRHdG04Qllnak5SV3RVeXg5TEFCOGcxOEZQREZpcnRRWUNUSXZDMUs3RExvU29COWxfUzhoNkky0gHsAUFVX3lxTFBFWFhXZlFhTTd4X0l0enhlbmhNUHloeURDcFF5VmlQSEQ1ZXllMFJzS3QxZXg1TzZDNXZCQVZnbDJYQnNoUTBiekxpZGZUR0FkZm9VcUFlS3BmbGhnT2RXY0dtanBieVEzRlZ4MUJ6OEFoTFZzZGFob3hkLUVGUUQzUTFoalJQendxelBlbllmRF9hQkhFWEJ0dGJJUFZQTlJfOTVpbWpBeElidG9PcERPQmpzMzFqNnlHYzJEZ1ZYbDlweEtScFNFMnFiT2FHS2NSY2pHVkdIUldBREtveUR5X2s2WVljOU9kSVJY?oc=5
+- 2026-12-03 01:48 UTC：Search for missing Gwadar official yields no clue - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYcE5xNThibXRjVXp5UDhPQnd1dlJhVFlUX25WWnlVSlFScWlRVlZjNkh0YVRKUC10U0RVX0dhbFVGZDRmcFVkcw?oc=5
+- 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-02 14:27 UTC：Pakistan offers Russia seaport access to boost trade - TRT World
+- 2026-12-03 15:33 UTC：Beyond Pasni and Gwadar: Pakistan’s Eurasian Connectivity Ambitions - The Diplomat – Asia-Pacific Current Affairs Magazine
+- 2026-12-02 22:41 UTC：Chinese firms pause Gwadar port operations, shift management to Karachi - NewsBytes
+- 2026-12-02 18:41 UTC：China-Pakistan Women Training Base Named Asia Philanthropy Impact Project - Gwadar Pro
+- 2026-12-02 13:30 UTC：Pakistan offers Russia access to Gwadar as Moscow, Islamabad deepen trade ties - Ednews.net
 - 2026-12-02 10:31 UTC：Makran coastal highway reopens after 24-hour closure in Gwadar - ARYnews.tv
 - 2026-12-02 09:02 UTC：Gwadar in focus as Russia looks to Connect Pakistan with 7,200km INSTC Trade Corridor - Daily Pakistan
 - 2026-12-01 14:28 UTC：From space to livelihoods: China-Pakistan cooperation keeps expanding - CGTN
-- 2026-12-01 12:54 UTC：Pakistan Eyes India's INSTC Trade Corridor: Is China Planning A Bigger Eurasian Play? - Business Today
 - 2026-12-01 09:18 UTC：From Prison Bars To The Provincial Cabinet: The Political Struggle Of Maulana Hidayat Ur Rehman - The Friday Times
-- 2026-12-01 08:00 UTC：CGTN: From space to livelihoods: China-Pakistan cooperation keeps expanding - riauone.com
-- 2026-12-01 07:10 UTC：Pakistan Junior League, 2022/23 Cricket Team Records & Stats - Cricinfo
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

@@ -126,7 +126,7 @@ https://doi.org/10.2139/ssrn.5873002
 В статье анализируется место Таджикистана в рамках инициативы Китая «Пояс и Путь» и «Глобальные Ворота» Европейского Союза. Отмечено, что сотрудничество с Китаем и Евросоюзом в развитии экономической и социальной сферы страны является своевременным и важным, а также имеет взаимовыгодную выгоду. Автор отмечает, что на фоне развивающейся большой игры оба проекта подчеркивают стратегически выгодное положение Центральной Азии, открывающее новые перспективы и возможности. Так как, основной частью и ключевой территорией проекта «Пояс и путь» является регион Центральной Азии.
 
 https://openalex.org/W7214830439
-### Politics or profits along the “Silk Road”: what drives Chinese farms in Tajikistan and helps them thrive?（2016，Eurasian Geography and Economics，被引 60）
+### Politics or profits along the “Silk Road”: what drives Chinese farms in Tajikistan and helps them thrive?（2016，Eurasian Geography and Economics，被引 56）
 
 China’s influence in neighboring Central Asian states is growing at a fast pace. Since the launch of the One Belt, One Road (OBOR) initiative to accelerate China’s engagement in Central Asia and beyond, nearly all Chinese activity in this region has been gathered under OBOR. OBOR now seems to cover a plethora of spatially and temporally expanding state and privately driven projects. In this paper, I discuss large- and small-scale Chinese farm enterprises in Tajikistan, in which discussions around China’s “global land investments” and OBOR intersect. Beneath abstract conceptualizations of OBOR and the Chinese presence in Central Asia, my analysis shows that Chinese land investments in Tajikistan are shaped by Chinese dynamics of agrarian change and are contingent upon country-specific conditions. Rather than state-led endeavors as is often assumed, the main Chinese actors in Tajik agriculture are capitalist yet partially state-embedded enterprises driven by profit-oriented goals. Chinese farm enterprises tap into specific market demands that are either unanswered or underdeveloped in Tajikistan, or which have emerged due to the growing number of Chinese consumers in Tajikistan. The nature and drivers of Chinese land acquisitions in Tajikistan shed light on the various, sometimes competing, factors driving China’s broader foreign “land rush,” in Central Asia (and beyond).
 
@@ -147,4 +147,4 @@ This chapter discusses the rationale from Beijing behind the Silk Road Economic 
 
 https://doi.org/10.4324/9781351024945-5
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

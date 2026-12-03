@@ -158,31 +158,31 @@ Emba Hunutlu power station is a 1320 MW coal fired power station in Turkey in Ad
 （无摘要）
 
 https://doi.org/10.2307/j.ctv1rcf2bf.16
-### TURKEY AND ONE BELT ONE ROAD INITIATIVE（2018，AYBU AVESIS，被引 0）
-
-（无摘要）
-
-https://openalex.org/W7132171435
 ### Belt and Road Initiative: Challenges and Prospects for Turkey（2020，AYBU AVESIS，被引 0）
 
 （无摘要）
 
 https://openalex.org/W7132749439
+### TURKEY AND ONE BELT ONE ROAD INITIATIVE（2018，AYBU AVESIS，被引 0）
+
+（无摘要）
+
+https://openalex.org/W7132171435
 ### CHINESE BELT AND ROAD INITIATIVE AND TURKEY’S MIDDLE CORRIDOR（2020，Modern Oriental Studies，被引 1）
 
 （无摘要）
 
 https://openalex.org/W3114699569
-### Belt and Road Project and Turkey’s Central Asian goals（2019，Cappadocia Journal of Area Studies (CJAS) Cappadocia University，被引 0）
-
-（无摘要）
-
-https://openalex.org/W7128456743
 ### Exploring the structure and influence factors of trade competitive advantage network along the Belt and Road（2020，Physica A Statistical Mechanics and its Applications，被引 46）
 
 （无摘要）
 
 https://doi.org/10.1016/j.physa.2020.125057
+### Belt and Road Project and Turkey’s Central Asian goals（2019，Cappadocia Journal of Area Studies (CJAS) Cappadocia University，被引 0）
+
+（无摘要）
+
+https://openalex.org/W7128456743
 ### Kanal Istanbul, Turkey's Middle Corridor, and the Belt and Road Initiative（2021，TED University - AVESIS，被引 0）
 
 （无摘要）
@@ -194,4 +194,4 @@ The Middle Corridor Initiative is also called the Middle Corridor Project, and i
 
 https://doi.org/10.4324/9780429203039-88
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

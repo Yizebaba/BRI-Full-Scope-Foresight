@@ -132,4 +132,4 @@ Foreign relations of Uruguay
 - 2026-11-19 · Loan Agreement · Official Documents- Loan Agreement for Loan K061-UY.pdf（项目：UY-Uruguay: Fostering Competitiveness, Private Investment and Jobs DPF DDO -- P513691）。http://documents.worldbank.org/curated/en/099111926151519761
 - 2026-11-06 · Climate Co-Benefits Assessment · Climate Finance Assessment (P513691)（项目：UY-Uruguay: Fostering Competitiveness, Private Investment and Jobs DPF DDO -- P513691）。http://documents.worldbank.org/curated/en/099110626132042051
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

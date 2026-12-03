@@ -100,4 +100,4 @@ Marco Rubio’s diplomatic efforts in the Caribbean, particularly in anti-narcot
 - 2025-10-07 · Brief · Prosperity Data360 Gender Country Snapshots : Guyana。http://documents.worldbank.org/curated/en/099809310132545594
   摘要：This Factsheet provides an overview of the gender sector according to key performance indicators.
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

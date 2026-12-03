@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-02 16:43 UTC）
+# 老挝项目周边近期态势（截至 2026-12-03 18:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -17,18 +17,17 @@
 
 ## 中老铁路
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-11-28 01:17 UTC，USGS 地震目录：M5.1 earthquake · 73 km NNW of Phôngsali, Laos，距项目 119.7 km。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b
+周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-02 16:36 UTC：CHINA-YUNNAN-CHINA-LAOS RAILWAY-CULTURE & TOURISM-DEVELOPMENT (CN) - Big News Network.com
-- 2026-12-02 16:35 UTC：China-Laos Railway Carries More Than 82 Million Passengers in Five Years - UrduPoint
-- 2026-12-02 14:03 UTC：Five years on, the China-Laos Railway is changing lives - CGTN
-- 2026-12-02 09:50 UTC：China-Laos Railway handles over 82 mln passenger trips in 5 years since its start - 巴士的報
-- 2026-12-02 09:44 UTC：China-Laos Railway carries 82 million passengers in five years - The Star
-- 2026-12-02 08:50 UTC：CHINA-YUNNAN-CHINA-LAOS RAILWAY-5 YEARS (CN) - Malaysia Sun
-- 2026-12-02 08:18 UTC：Xinhua News | China-Laos Railway handles over 82 mln passenger trips in 5 years - Xinhua
-- 2026-12-02 07:12 UTC：China-Laos Railway improves cross-border travel for medical care - China.org.cn
+- 2026-12-03 15:06 UTC：Lao minister: China-Laos Railway took country from landlocked to land-linked - CGTN
+- 2026-12-03 15:06 UTC：Lao minister: China-Laos Railway boosts transport and tourism - CGTN
+- 2026-12-03 14:51 UTC：China-Laos Railway brings immense benefits to Laos: Lao minister - Xinhua
+- 2026-12-03 14:29 UTC：Xinhua Headlines: High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods - India's News.Net
+- 2026-12-03 14:17 UTC：China-Laos Railway transforms cross-border connections, creates new opportunities - 巴士的報
+- 2026-12-03 14:01 UTC：Xinhua Headlines: High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods - Xinhua
+- 2026-12-03 14:00 UTC：Five Years on the China-Laos Railway: Across Mountains and Valleys, Transforming Countless Lives - PR Newswire
+- 2026-12-03 12:50 UTC：CHINA-LAOS RAILWAY-FIFTH ANNIVERSARY (CN) - Malaysia Sun
 
 ## 南欧江梯级水电站（一期）
 

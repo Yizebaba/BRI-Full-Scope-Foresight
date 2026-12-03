@@ -133,10 +133,10 @@ https://openalex.org/W7211440831
 This chapter is the quantitative component for the research project on the economic impact of diplomatic engagement with Taiwan and China. We apply the Difference-in-Differences (DID) approach to investigate whether an event that occurred in a certain year leads to better or worse economic performance – be it the severance of diplomatic ties with Taiwan in exchange for the recognition of China, or the launch of significant Chinese investment programs in the region. According to our empirical results, South Africa’s economy did not improve after it cut ties with Taiwan in 1998. Croatia, the Czech Republic, Hungary, Montenegro and Slovenia also did not perform better economically, relative to Turkey, after the launch of China’s 16+1 initiative, which excluded Ankara. Results from Latin America and the Caribbean also cast doubt on Beijing’s assertions that the Belt and Road Initiative (BRI) brings great economic benefits to its partners. In Oceania, Tonga, which switched recognition to China in 1998, has still not shown stronger economic performance than neighboring countries, while Taiwan’s partner, Tuvalu, has enjoyed positive economic growth relative to its control country.
 
 https://doi.org/10.4324/9781003371427-4
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 215）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 219）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

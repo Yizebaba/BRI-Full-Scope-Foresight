@@ -4,7 +4,7 @@
 
 ## 国家概况（维基百科）
 
-Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with three-fourths of its population living in urban areas. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.
+Russia, or the Russian Federation, is a country in Eastern Europe and North Asia. It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries. With a population of over 140 million, Russia is the most populous country in Europe and the ninth-most populous in the world. It is a highly urbanised country, with three-quarters of its population living in urban areas. Moscow, the most populous metropolitan area in Europe, is the capital and largest city of Russia, while Saint Petersburg is its second-largest city and a major cultural centre.
 Human settlement on modern Russian territory dates back to the Lower Paleolithic. The emergence of the East Slavs as a prominent group in Europe between the 3rd and 8th centuries AD led to the establishment of Kievan Rus' in the 9th century, which adopted Orthodox Christianity from the Byzantine Empire in 988. Following the disintegration of Kievan Rus' in the 12th century, the Grand Principality of Moscow became the dominant Russian principality and led the unification of Russian lands during the late medieval period, culminating in the formation of the Tsardom of Russia in 1547. By the early 18th century, Russia had expanded vastly through conquest, annexation, and the efforts of Russian explorers. It was proclaimed as the Russian Empire in 1721, which became the third-largest empire in history. The Russian Revolution of 1917 led to the abolition of the Russian monarchy and the creation of the Russian SFSR, the first socialist state. Following the Russian Civil War, Russia became the largest and principal constituent of the newly established Soviet Union in 1922. Amidst rapid industrialisation in the 1930s, millions died under Joseph Stalin. The Soviet Union played a decisive role for the Allies in World War II by leading large-scale efforts on the Eastern Front. During the Cold War, it emerged as a superpower and competed with the United States for geopolitical dominance. The Soviet era saw some of the most significant Russian technological achievements, including the first human-made satellite and the first human expedition into outer space. 
 In 1991, the Russian SFSR emerged from the dissolution of the Soviet Union as the Russian Federation. Following a constitutional crisis in 1993, a new constitution was adopted, establishing a semi-presidential republic. Since the turn of the century, Russia's political system has been dominated by Vladimir Putin, under whose leadership it has experienced democratic backsliding, transforming into an authoritarian regime. Russia has been militarily involved in numerous conflicts, including its war with Georgia in 2008 and its war with Ukraine since 2014. The latter has involved the internationally unrecognised annexation of Crimea in 2014 and four additional regions following the Russian invasion of Ukraine in 2022, resulting in a full-scale war.
 Russia is generally considered a great power and a regional power, possessing the largest stockpile of nuclear weapons and having the third-highest military expenditure in the world. Its economy ranks among the largest in the world by both nominal and PPP-adjusted GDP, relying on its vast mineral and energy resources, mainly oil and natural gas. However, Russia ranks very low in measurements of democracy, human rights and media freedom, while having high levels of systemic corruption. As the successor state of the Soviet Union, it retains its seat as a permanent member of the United Nations Security Council and is a member state of several international organisations. Russia is also home to 32 UNESCO World Heritage Sites.
@@ -144,45 +144,45 @@ The Russia–China Investment Fund (Russian: Российско-Китайски
 
 ## 学术论文（OpenAlex）
 
-### Does One Belt One Road initiative promote Chinese overseas direct investment?（2017，China Economic Review，被引 661）
+### Does One Belt One Road initiative promote Chinese overseas direct investment?（2017，China Economic Review，被引 671）
 
 （无摘要）
 
 https://doi.org/10.1016/j.chieco.2017.05.010
-### Does the Connectivity of the Belt and Road Initiative Contribute to the Economic Growth of the Belt and Road Countries?（2019，Emerging Markets Finance and Trade，被引 58）
+### Does the Connectivity of the Belt and Road Initiative Contribute to the Economic Growth of the Belt and Road Countries?（2019，Emerging Markets Finance and Trade，被引 59）
 
 Since the Belt and Road Initiative (BRI) has been implemented for five years, it is time to ask whether the BRI contributes to Belt and Road (BR) countries’ economic growth, and how are the five elements of connectivity implemented between China and its partner countries since the BRI was proposed. This study focuses on the development of the five elements of connectivity between China and the BR countries from 2008 to 2017 using a comprehensive connectivity index extracted from principle component analysis, and then investigating if the connectivity has contributed to the economic growth of the BR countries with quantitative analysis of the fixed effect econometrical model. It is found that Russia, South Korea, and Singapore presented the top three levels of connectivity with China with regard to the overall connectivity index, varying from 1.4 to 2.4. Madagascar and Panama have the lowest level of connectivity with China, with values of −0.8 to −1.1. The result of the fixed effect model shows that the connectivity of the BR countries with China contributes to their economic growth. This provides quantitative evidence that the connectivity between BR countries and China has a significant influence on the economic growth of those countries.
 
 https://doi.org/10.1080/1540496x.2019.1643315
-### The structure and evolution of trade relations between countries along the Belt and Road（2018，Journal of Geographical Sciences，被引 84）
-
-（无摘要）
-
-https://doi.org/10.1007/s11442-018-1522-9
 ### Energy relations between China and the countries along the Belt and Road: An analysis of the distribution of energy resources and interdependence relationships（2019，Renewable and Sustainable Energy Reviews，被引 153）
 
 （无摘要）
 
 https://doi.org/10.1016/j.rser.2019.03.007
-### Virtual water trade of agricultural products: A new perspective to explore the Belt and Road（2017，The Science of The Total Environment，被引 117）
+### The structure and evolution of trade relations between countries along the Belt and Road（2018，Journal of Geographical Sciences，被引 84）
+
+（无摘要）
+
+https://doi.org/10.1007/s11442-018-1522-9
+### Virtual water trade of agricultural products: A new perspective to explore the Belt and Road（2017，The Science of The Total Environment，被引 120）
 
 （无摘要）
 
 https://doi.org/10.1016/j.scitotenv.2017.11.351
-### The Belt and Road Initiative and the Eurasian Economic Union: Exploring the “Greater Eurasian Partnership”（2020，Journal of Current Chinese Affairs，被引 67）
+### The Belt and Road Initiative and the Eurasian Economic Union: Exploring the “Greater Eurasian Partnership”（2020，Journal of Current Chinese Affairs，被引 70）
 
 The Russian-led Eurasian Economic Union (EAEU) is a key partner in China’s Belt, and Road Initiative (BRI), since it comprises the majority of territories which the BRI’s overland route, the Silk Road Economic Belt, needs to traverse as it crosses Central Asia on the way to Europe. The goal of this article is to explore the BRI in the context of BRI–EAEU coordination. The first part of the analysis focusses on the ways the Eurasian Economic Commission delineates the “Greater Eurasian Partnership” and counterposes it against China and the BRI. Then, the article compares two sets of interpretations of the BRI and “Greater Eurasian Partnership” obtained from interviews with elites in Kazakhstan and Russia. The interviews indicate that the BRI has had a much more forceful impact on local elites than Russia’s idea of “Greater Eurasian Partnership.”
 
 https://doi.org/10.1177/1868102620911666
-### Two Ways of Influence-building: The Eurasian Economic Union and the One Belt, One Road Initiative（2017，Europe Asia Studies，被引 78）
+### Two Ways of Influence-building: The Eurasian Economic Union and the One Belt, One Road Initiative（2017，Europe Asia Studies，被引 79）
 
 Russia and China have been pursuing the Eurasian Economic Union and the One Belt, One Road initiative since the early 2010s, employing two distinct sets of practices in their respective influence-building endeavours. Russia is interested in creating an exclusive sphere of influence in the post-Soviet space, in order to bolster its great power status and secure regional primacy. China, in turn, is expanding its economic influence over a vast geographical area disguising economic expansion behind multilateralism. These differences make Sino–Russian competition in Central Asia less plausible.
 
 https://doi.org/10.1080/09668136.2017.1373270
-### The Silk Road goes north: Russia’s role within China’s Belt and Road Initiative（2016，Area Development and Policy，被引 44）
+### The Silk Road goes north: Russia’s role within China’s Belt and Road Initiative（2016，Area Development and Policy，被引 47）
 
 Russia, the world’s largest country, forms a key part of China’s Belt and Road Initiative (BRI). Underfunded infrastructure and vast energy resources into which Western investment is now largely prohibited by US and European Union sanctions also make Russia a logical site for BRI projects. Two are currently under way: the Moscow–Kazan high-speed railway and the Yamal liquefied natural gas plant. These BRI endeavours build on recent Sino-Russia energy cooperation and a longer history of transportation infrastructure partnership in which China is now the investor. However, longstanding mutual suspicions that peaked during the Cold War may challenge implementation.
 
 https://doi.org/10.1080/23792949.2016.1239508
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

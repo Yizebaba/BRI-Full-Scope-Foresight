@@ -30,4 +30,3 @@
 - 2026-12-02 04:10 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580489&episodeid=1750125&eventtype=EQ 
 - 2026-12-02 02:58 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580480&episodeid=1750111&eventtype=EQ 
 - 2026-12-02 00:24 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580475&episodeid=1750121&eventtype=EQ 
-- 2026-12-01 12:52 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1580367&episodeid=1750011&eventtype=EQ 

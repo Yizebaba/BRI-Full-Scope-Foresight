@@ -171,7 +171,7 @@ The Middle Corridor Initiative (hereinafter referred to as “the Plan”) is al
 https://doi.org/10.4324/9781003286202-109
 ### Role of Azerbaijan in Implementation of the One Belt, One Road Initiative and the North-South Corridor（2026，，被引 0）
 
-Azerbaijan has historically played the role of an important transportation hub between Asia and Europe.Since gaining its independence, the government of Azerbaijan has implemented regional and global transportation projects, focusing on the development of the East-West transport corridor, along with other large-scale economic projects, and this process continues.The One Belt, One Road initiative offered by the Government of China has further diversified and accelerated this activity.
+Azerbaijan has historically played the role of an important transportation hub between Asia and Europe. Since gaining its independence, the government of Azerbaijan has implemented regional and global transportation projects, focusing on the development of the East-West transport corridor, along with other large-scale economic projects, and this process continues. The One Belt, One Road initiative offered by the Government of China has further diversified and accelerated this activity.
 
 https://doi.org/10.63596/azerb-2026-3
 ### Master Thesis: Implementations of Belt an Road Initiative in South Caucasus (Georgia, Armenia, Azerbaijan)（2020，，被引 0）
@@ -180,4 +180,4 @@ https://doi.org/10.63596/azerb-2026-3
 
 https://doi.org/10.13140/rg.2.2.26475.20000
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

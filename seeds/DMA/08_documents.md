@@ -69,4 +69,4 @@ Dominica is listed as a destination for Chinese citizens. In 2014, Dominica unil
 - 2025-10-08 · Brief · Prosperity Data360 Gender Country Snapshots : Dominica。http://documents.worldbank.org/curated/en/099933510102517108
   摘要：This Factsheet provides an overview of the gender sector according to key performance indicators.
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

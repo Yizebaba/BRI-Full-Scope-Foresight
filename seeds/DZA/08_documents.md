@@ -147,7 +147,7 @@ The proportion of the rural population who live within 2 km of an all-season roa
 https://doi.org/10.7717/peerj.8953
 ### The reality of the Sino- Algerian partnership within the framework of the Belt and Road initiative: Gains and challenges.（2025，Science Education and Innovations in the Context of Modern Problems，被引 0）
 
-The article discusses the impact of Algeria's accession to the Belt and Road Initiative on the Sino-Algerian partnership, after learning about the nature and level of relations between the two countries, as well as of this Chinese initiative, which expresses China's future strategic vision to enhance its international standing.We eventually learned through it that the Sino-Algerian partnership has entered a new stage of development since Algeria joined the Belt and Road Initiative in 2019, which will work to strengthen the bonds of partnership between them and open broad horizons for both parties China seeks through it to strengthen its influence in Algeria, and to benefit from its resources and all its geostrategic assets, while Algeria aims to achieve significant economic growth rates and breaks free from economic dependence on hydrocarbons and the West.Citation.Biriem F. (2025).The reality of the Sino-Algerian partnership within the framework of the Belt and Road initiative: Gains and challengesScience, Education and Innovations in the Context of Modern Problems, 8(11),
+The article discusses the impact of Algeria's accession to the Belt and Road Initiative on the Sino-Algerian partnership, after learning about the nature and level of relations between the two countries, as well as of this Chinese initiative, which expresses China's future strategic vision to enhance its international standing. We eventually learned through it that the Sino-Algerian partnership has entered a new stage of development since Algeria joined the Belt and Road Initiative in 2019, which will work to strengthen the bonds of partnership between them and open broad horizons for both parties China seeks through it to strengthen its influence in Algeria, and to benefit from its resources and all its geostrategic assets, while Algeria aims to achieve significant economic growth rates and breaks free from economic dependence on hydrocarbons and the West.Citation.Biriem F. (2025). The reality of the Sino-Algerian partnership within the framework of the Belt and Road initiative: Gains and challengesScience, Education and Innovations in the Context of Modern Problems, 8(11),
 
 https://doi.org/10.56334/sei/8.11.60
 ### Exploring the Prospects for Tourism Development in China and Arab Countries under the Belt and Road Initiative: Taking Algeria as an Example（2024，Modern Economics & Management Forum，被引 0）
@@ -176,4 +176,4 @@ https://doi.org/10.23977/jhrd.2025.070112
 
 https://doi.org/10.7287/peerj.8953v0.1/reviews/2
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-11-28 02:55 UTC：M4.6，26 km NNW of Cuya, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1k 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-01 01:31 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1580286&episodeid=1749891&eventtype=EQ 

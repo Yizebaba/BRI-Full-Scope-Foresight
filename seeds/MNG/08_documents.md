@@ -102,4 +102,4 @@ Vostok 2018
 。http://documents.worldbank.org/curated/en/099420106262610632
   摘要：Human capital - people’s knowledge, skills, and health - drives productivity and growth. The Human Capital Index Plus (HCI+) measures the human capital a child born today can expect to accumulate over their working life, extending the original HCI by incorporating tertiary education and work experience. This brief summarizes Mongolia's HCI+ score and its performance in building human capital.
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

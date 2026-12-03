@@ -63,16 +63,21 @@ Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (
 
 ## 学术论文（OpenAlex）
 
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 485）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 190）
+### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 191）
 
 （无摘要）
 
 https://doi.org/10.1016/j.chieco.2018.10.001
+### Epidemic situation of malaria and change trend in Belt and Road countries（2022，PubMed，被引 2）
+
+Objective: To understand the epidemic situation of malaria and its change trend in the Belt and Road countries. Methods: The 145 countries with which China has signed cooperation documents on the Belt and Road Initiative were selected for this study, and their malaria incidence data were collected from the Global Burden of Disease 2019. The age-standardized incidence rate (ASR) was used to describe the epidemic situation of malaria in 2019. The estimated annual percentage change (EAPC) of the ASR was calculated to assess the incidence trend of malaria from 2013 to 2019. Results: Among the 145 countries, 74 (51.03%) countries had malaria epidemics, mainly in Africa (60.81%, 45/74) and Asia (22.97%, 17/74). The countries with malaria incidence of ≥10 000 per 100 000 in 2019 were mainly distributed in Africa (96.15%, 25/26). From 2013 to 2019, the incidence rates of malaria showed decreasing trends in 32 countries (43.24%), and the incidence rates of malaria in 23 countries (31.08%) showed no significant change, while the incidence rates of malaria in 19 countries (25.68%) showed increasing trends. The obvious increasing trends were observed in Cape Verde (EAPC=151.46, 95%CI: 47.15-329.71), South Africa (EAPC=98.61, 95%CI: 32.11-198.58) and Namibia (EAPC=78.03, 95%CI: 54.30-105.42). Conclusion: About half of the Belt and Road countries had malaria epidemics in 2019, in which 1/4 had increased incidence of malaria. China should continue to strengthen the prevention and control of malaria, especially imported malaria, to maintain the achievements of malaria elimination.
+
+https://doi.org/10.3760/cma.j.cn112338-20220125-00074
 ### Building Bridges or Breaking Bonds? The Belt and Road Initiative and Foreign Aid Competition（2023，Foreign Policy Analysis，被引 75）
 
 China’s renewed prominence is the most important development in international relations in the 21st century. Despite longstanding rhetoric of its own “peaceful rise”, China is increasingly viewed as a long-term strategic competitor, especially in the United States. Foreign aid is one arena where this competition may be playing out. While Western foreign aid principles have emphasized coordination and harmonization, the rise of China as a development partner has raised the specter of a return to competitive foreign aid practices. Most notably, China's Belt and Road Initiative (BRI), has received a wary reception by those who view it primarily as a geostrategic effort, but our knowledge of responses to the BRI is often anecdotal and fragmentary. To remedy this, we test if the BRI is inducing a competitive foreign aid response by evaluating if countries involved in this initiative are more likely to receive US support for loan packages from the major, Western, multilateral development banks (MDBs). Using an instrumental variable approach, covering 7,850 project/loan packages in 10 MDBs from 162 countries during 2013–2018 period, we find that the United States was more likely to vote for MDB packages to countries that have signed on to the BRI, but predominantly when the actual amount of Chinese aid flowing to those countries is still low, suggesting the United States is competing for “hedging” countries.
@@ -83,7 +88,7 @@ https://doi.org/10.1093/fpa/orad015
 （无摘要）
 
 https://doi.org/10.1007/978-981-15-2564-3_14
-### National Culture and Financial Inclusion: Evidence from Belt and Road Economies（2022，Sustainability，被引 37）
+### National Culture and Financial Inclusion: Evidence from Belt and Road Economies（2022，Sustainability，被引 38）
 
 Financial Inclusion is a key factor in achieving the sustainable development goals of the United Nations. The research in the area of financial inclusion is becoming more critical for scholars and policymakers. In previous studies, effects of formal institutions on financial inclusion have been explored. However, influence of informal institutions (culture) on financial inclusion remained untapped. To fill this gap, we investigate how national culture affects the financial inclusion of 81 Belt and Road economies using 17 years of data from 2004 to 2020. The empirical findings of the two-stage least square (2SLS) show that Hofstede’s cultural dimensions are significantly associated with financial inclusion with different signs and levels of magnitude. We find that financial inclusion is lower in countries where uncertainty avoidance and power distance is high and that the opposite is true for individualism and masculinity. The overall results are reliable to a series of robustness checks and provide a useful basis for policymakers, regulatory agencies, and other stakeholders in achieving the sustainable development goal of financial inclusion in Belt and Road countries.
 
@@ -98,10 +103,5 @@ https://doi.org/10.1007/978-981-19-6700-9
 Chinese investment abroad has grown significantly in connection with the Belt and Road Initiative (BRI). This paper tries to answer two questions: First, what considerations gave birth to the BRI? And second, what are the project's economic effects in terms of capital flows and international trade? It is found that the project is above all a way to deal with large surplus capacity in China's capital-intensive industries, to increase growth in relatively poor regions of the country, and to secure a supply of energy and raw materials. For other countries involved in the project, BRI investments are a means to increase production and international trade. International trade and foreign direct investment have been positively affected, although to a limited extent. Finally, there are concerns that lack of transparency in Chinese lending may lead to increased corruption, and that some countries will face financial difficulties.
 
 https://doi.org/10.1162/asep_a_00861
-### Democracy and Human Rights in the Context of the Belt and Road Initiative（2022，Springer eBooks，被引 9）
 
-This chapter focuses on the political impact of the Belt and Road Initiative, in particular on different aspects of democracy, such as freedom, equality, and accountability, as well as on human rights. The effect of the BRI is analysed using data from the years before and after the inception of the BRI, from 2005 to 2019, applying a difference-in-differences approach, one of the most frequently used methods in impact evaluation studies. The results support the hypothesis that those countries involved in BRI projects are prone to the diminishment of certain democratic freedoms and labour rights.
-
-https://doi.org/10.1007/978-3-031-16659-4_24
-
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z

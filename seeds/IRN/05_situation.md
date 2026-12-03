@@ -17,7 +17,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-01 09:56 UTC：M4.9，45 km ESE of Īlām, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-01 09:56 UTC：Green 级 EQ，Earthquake in Iran。https://www.gdacs.org/report.aspx?eventid=1580358&episodeid=1749971&eventtype=EQ 

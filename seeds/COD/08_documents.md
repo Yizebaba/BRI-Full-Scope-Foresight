@@ -29,7 +29,7 @@ On 10 July 1898, China and the Congo Free State signed a "special chapter" in Pe
 
 In October 1960, the newly independent DRC, then called the Republic of the Congo, established diplomatic relations with the Republic of China (ROC).  On February 20, 1961, China recognized the government headed by Antoine Gizenga. In September 1961, Gizenga joined the Cyrille Adoula government, which recognized the ROC, and the PRC suspended relations in response. 
 Relations were again established between the DRC, then known as the Republic of Zaire, and the People's Republic of China in November 1972 and have remained intact since.
-During the time that the DRC/Zaire recognised Taiwan, between 1961 and 1971, the PRC supported and provided material support to anti-Zairian rebels. After Zaire's president, Joseph-Désiré Mobutu, reverted recognition back to the PRC, eight Chinese leaders visited Zaire between 1978 and 1995.  Mobutu himself visited the PRC five times, despite the fact that their relationship was not very close at the time.
+During the time that the DRC/Zaire recognized the ROC between 1961 and 1971, the PRC supported and provided material support to anti-Zairian rebels. After Zaire's president, Joseph-Désiré Mobutu, reverted recognition back to the PRC, eight Chinese leaders visited Zaire between 1978 and 1995. Mobutu himself visited the PRC five times, despite the fact that their relationship was not very close at the time.
 The Democratic Republic of the Congo follows the one China principle. It recognizes the People's Republic of China as the sole government of China and Taiwan as an integral part of China's territory, and supports all efforts by the PRC to "achieve national reunification". 
 The DR Congo considers Hong Kong, Tibet, and Xinjiang to be China's internal affairs.
 
@@ -47,6 +47,10 @@ China and the DRC have significant trade in cobalt, a metal for which China is t
 In April 2008, the Congolese government and a Chinese consortium consisting of Sinohydro and China Railway Engineering Corporation formed Sicomines, a joint venture exchanging mineral concessions in Katanga for infrastructure investments. Originally valued at US$9 billion, funded by China EXIM Bank, the deal allocated US$6 billion to infrastructure and US$3 billion to mining operations. Sicomines owns 68% of the project, while the Congolese state-owned mining company Gécamines holds the remaining 32%.
 The infrastructure investments initially included the construction or rehabilitation of 6,600 km of roads, two hospitals, and two universities. The mining concessions at Dikuluwe and Mashamba West offered access to confirmed deposits of 6.8 million tons of copper and 427,000 tons of cobalt.
 The deal faced scrutiny over debt sustainability, prompting a reduction of US$3 billion in May 2009 pending further feasibility studies. In 2023, negotiations led by President Félix Tshisekedi resulted in a revised agreement, increasing China's infrastructure investment commitment to US$7 billion. By January 2024, the Congolese government dedicated these revenues primarily to road improvements, including a major upgrade of National Road 1 between Mbuji-Mayi and Lualaba Province.
+
+
+=== COMMUS mine ===
+Zijin Mining operates a cooper mine in Kolwezi known as COMMUS. In 2026, villagers sued Zijin Mining and the DRC government for pollution.
 
 
 === Benefaction ===
@@ -67,11 +71,6 @@ Throughout 2015 and 2016, high-ranking officials of the DRC, including President
 
 
 == References ==
-
-
-== Further reading ==
-Sun, Jodie Yuzhou (2022). "Supplied Cash and Arms but Losing Anyway: Chinese Support of the Lumumbist Insurgencies in the Congo Crisis (1959–65)". Cold War History. 22 (4): 459–478. doi:10.1080/14682745.2022.2050699.
-Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (in Spanish). Barcelona: Crítica. pp. 84–88, 114–121. ISBN 9788498922578.
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Democratic_Republic_of_the_Congo_relations（CC BY-SA 4.0）
 
@@ -116,12 +115,12 @@ Mining includes large-scale industrial projects, semi-industrial ventures, and w
 For more than two decades, the Grand Lac region has been a theater of armed conflicts whose dramatic effects are concentrated in the east of the Democratic Republic of the Congo (DRC). The DRC is installed in a chaos programmed by predators of natural resources, intervening on ground veiled by the front agents in their services in particular: Rwanda, Burundi, and Uganda, which are themselves under the influence of geographical extremism, the latter struggling with the imperative of power and covetousness land, raw materials are eager to control the space within the borders of the DRC, benefiting from the alliance with the great powers to establish their strategies of mineral possessions. It is in this conflictual climate that this article undertakes to examine the challenges and impact of China’s Belt and Road initiative (BRI) for the establishment of peace and stability in the Great Lakes region with a particular focus on the conflict in the East of the DRC. Through an in-depth analysis of Chinese projects in the DRC and their influence on the security situation, we assess the specific challenges encountered in promoting peace. By highlighting the potential destabilizing factors associated with this initiative, we seek to understand how to reconcile Chinese economic interests with the imperatives of peace and regional stability. Drawing on empirical data and case studies, this article offers recommendations for strengthening regional and international cooperation for peace in the Great Lakes region. These contributions aim to inform policymakers and actors involved in conflict management on the crucial issues linked to the intersection between economic development and peacebuilding. From the above, regarding the conflict situation in the eastern Democratic Republic of the Congo, the involvement of the BRI could potentially address several underlying factors that influence the conflict, such as the development of infrastructure, job creation, economic stimulation, a
 
 https://doi.org/10.63596/oborjournal.1.2024.52-65
-### Understanding China’s Belt and Road Initiative（2024，Asia in transition，被引 70）
+### Understanding China’s Belt and Road Initiative（2024，Asia in transition，被引 71）
 
 This open access book provokes critical thinking regarding the most ambitious Chinese project since the founding of the People’s Republic of China
 
 https://doi.org/10.1007/978-981-99-9633-9
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 485）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -141,15 +140,15 @@ https://doi.org/10.58861/tae.grdier.2025.01
 （无摘要）
 
 https://doi.org/10.1007/978-3-031-08526-0_4
-### Use and Abuse of Chinese Workers Recruited for Belt and Road Projects Abroad（2026，Journal of Contemporary Asia，被引 0）
-
-China’s Belt and Road Initiative is the subject of considerable debate. However, relatively little attention has been devoted to the reasons why Chinese state-owned enterprises involved in the initiative so heavily recruit their own country’s manual workers to work overseas and why those workers sometimes experience mistreatment. This article seeks to answer these questions through a close analysis of documents collected by an advocacy group in Indonesia, Algeria, Serbia, and the Democratic Republic of Congo. It details workplace abuses in the sequence that workers encounter them, from their initial recruitment to their confinement within work-site compounds abroad. In addition, the article highlights several factors inherited from China’s early reform era that enable abuses and lead Chinese state-owned enterprises to use Chinese workers abroad: militaristic oversight of employees; barracks-style housing for them; surveillance of workers’ personal lives and communications; elaborate tiers of sub-contracting; and wage gaps resulting from regional and demographic distinctions between workers. Finally, it examines the characteristics of host countries, especially their political regime types, that render them less likely to enforce their own labour laws on behalf of foreign workers.
-
-https://doi.org/10.1080/00472336.2026.2686201
 ### The Belt and Road Initiative: Geopolitical Expansion and Institutional Instability in the DRC and Sri Lanka（2026，CUNY Academic Works (City University of New York)，被引 0）
 
 This study examines how large‑scale Chinese investment in resource‑rich and strategically located states, specifically the Democratic Republic of the Congo (DRC) and Sri Lanka, generates domestic and geopolitical instability. Despite their distinct regional and historical contexts, both countries exhibit structural vulnerabilities that allow external actors to reshape their political and economic trajectories. In the DRC, Chinese initiatives leverage abundant mineral resources and a highly centralized executive structure, reinforcing weak institutional oversight. In Sri Lanka, financial fragility and geopolitical ambition enabled China to acquire strategic territorial influence, illustrating how external financing can erode strategic autonomy and intensify great‑power competition. These dynamics reflect a broader shift in the future of International Political Economy, where a more Beijing‑centric distribution of power and deeper polarization of the international system are likely to intensify. As realist dynamics expand globally, states face increasing pressure from hard‑power competition, reshaping the constraints and possibilities of global governance.
 
 https://openalex.org/W7165995105
+### Use and Abuse of Chinese Workers Recruited for Belt and Road Projects Abroad（2026，Journal of Contemporary Asia，被引 0）
 
-抓取时间：2026-11-25T14:59:43Z
+China’s Belt and Road Initiative is the subject of considerable debate. However, relatively little attention has been devoted to the reasons why Chinese state-owned enterprises involved in the initiative so heavily recruit their own country’s manual workers to work overseas and why those workers sometimes experience mistreatment. This article seeks to answer these questions through a close analysis of documents collected by an advocacy group in Indonesia, Algeria, Serbia, and the Democratic Republic of Congo. It details workplace abuses in the sequence that workers encounter them, from their initial recruitment to their confinement within work-site compounds abroad. In addition, the article highlights several factors inherited from China’s early reform era that enable abuses and lead Chinese state-owned enterprises to use Chinese workers abroad: militaristic oversight of employees; barracks-style housing for them; surveillance of workers’ personal lives and communications; elaborate tiers of sub-contracting; and wage gaps resulting from regional and demographic distinctions between workers. Finally, it examines the characteristics of host countries, especially their political regime types, that render them less likely to enforce their own labour laws on behalf of foreign workers.
+
+https://doi.org/10.1080/00472336.2026.2686201
+
+抓取时间：2026-12-03T04:22:35Z

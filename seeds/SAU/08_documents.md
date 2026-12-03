@@ -124,7 +124,7 @@ Jeddah Islamic Port is a Saudi Arabian port, located in Jeddah on the Red Sea, a
 
 ## 学术论文（OpenAlex）
 
-### Situating Saudi Arabia in China's Belt and Road Initiative（2020，Asian Politics & Policy，被引 46）
+### Situating Saudi Arabia in China's Belt and Road Initiative（2020，Asian Politics & Policy，被引 48）
 
 Saudi Arabia's geostrategic location and role as a Middle East regional power, combined with its ambitious Saudi Vision 2030 development plan, make it an important Belt and Road Initiative (BRI) partner for China, which has become Saudi Arabia's largest trading partner. Despite mutual interests, the role of the United States as the dominant power in the Persian Gulf region means that the Sino‐Saudi Arabia relationship must be managed in such a way that it does not directly challenge Washington. This article argues that China has followed a strategic hedging approach in developing its relations with Saudi Arabia, focusing on the economic and developmental goals of the BRI and Saudi Vision 2030 to avoid antagonizing the United States (US) while taking advantage of US regional security commitments.
 
@@ -134,7 +134,7 @@ https://doi.org/10.1111/aspp.12549
 （无摘要）
 
 https://doi.org/10.1007/s11356-023-30048-z
-### Aligning China’s Belt and Road Initiative with Saudi Arabia’s 2030 Vision: Opportunities and Challenges（2018，China Quarterly of International Strategic Studies，被引 35）
+### Aligning China’s Belt and Road Initiative with Saudi Arabia’s 2030 Vision: Opportunities and Challenges（2018，China Quarterly of International Strategic Studies，被引 36）
 
 Based on an examination of mutual perceptions between China and Saudi Arabia toward each other’s development strategy, especially through the lens of government officials, journalists, and scholars, this article argues that great progress has been achieved in key areas of strategic alignment between China’s Belt and Road Initiative (BRI) and Saudi Arabia’s 2030 Vision, including policy coordination, infrastructure connectivity, unimpeded trade, financial integration, and people-to-people exchanges. Meanwhile, political, economic, security and social risks remain prominent in the process of China-Saudi strategic alignment which need to be managed by appropriate measures.
 
@@ -144,7 +144,7 @@ https://doi.org/10.1142/s2377740018500203
 On the side-lines of the G20 Leaders’ Summit, Leaders of India, European Union, France, Germany, Italy, Saudi Arabia, UAE and US announced an MOU on 9th September 2023 committing to work together to develop a new India-Middle East-Europe Economic Corridor (IMEC). The IMEC will comprise of two separate corridors, the east corridor connecting India to the Gulf and northern corridor connecting Gulf to Europe. The corridor will provide reliable and cost-effective cross-border ship to rail transit network to supplement existing maritime routes. It intends to increase efficiency, reduce costs, secure regional supply chains, increase trade accessibility, enhance economic cooperation, generate jobs and lower greenhouse gas emission, resulting in a transformative integration of Asia, Europe and the Middle East (West Asia). This project reflects emerging geopolitical trends as it offers an alternative to China’s Belt and Road Initiative (BRI). BRI is often perceived as a tool for exerting influence and creating debt traps in developing nations. The Indian government’s efforts to strengthen political and strategic ties with the UAE and Saudi Arabia can now be further solidified by creating enduring connectivity between India and the Arabian Peninsula. This initiative dispels the notion that India and the United States may collaborate in the Indo-Pacific but not in the Middle East. The project showcases how India and the U.S., along with Israel and the UAE, can partner in developing joint economic projects through forums like the I2U2. The mega connectivity project has the potential to reduce political tensions in the Arabian Peninsula and serve as “Infrastructure for Peace” by promoting intra-regional connectivity, according to the U.S. The corridor signifies Europe’s active involvement in infrastructure development in the region. The European Union’s support for this initiative positions it as a major stakeholder in integrating India with both the Arabian Peninsula and Europe
 
 https://doi.org/10.48001/veethika.2024.10.01.005
-### China’s “Belt and Road” Economic Diplomacy in the Persian Gulf: Strategic Hedging amidst Saudi–Iranian Regional Rivalry（2020，Journal of Current Chinese Affairs，被引 102）
+### China’s “Belt and Road” Economic Diplomacy in the Persian Gulf: Strategic Hedging amidst Saudi–Iranian Regional Rivalry（2020，Journal of Current Chinese Affairs，被引 103）
 
 Drawing on the literature on strategic hedging and adapting it to China’s use of economic diplomacy in the service of comprehensive national security goals within the regionalised foreign policy approach of the Belt and Road Initiative (BRI), we examine China’s approach to securing and expanding its interests in the Persian Gulf. To implement the trade and infrastructure connectivity goals of the BRI and to secure the continued flow of diversified energy supplies, China needs to boost relations with both regional powerhouses, Iran and Saudi Arabia, without alienating either of them or the regional hegemon, the United States. The resulting strategy of strategic hedging is based in the Chinese approach to economic diplomacy, which utilises Chinese commercial actors in the service of national strategic objectives. Relations require careful and ongoing management if China is to achieve outcomes which benefit all sides while avoiding becoming entangled in the region’s intractable geopolitical problems.
 
@@ -165,4 +165,4 @@ The People's Republic of China and the Kingdom of Saudi Arabia enjoy close and f
 
 https://doi.org/10.5430/jms.v11n1p1
 
-抓取时间：2026-11-25T14:59:43Z
+抓取时间：2026-12-03T04:22:35Z
