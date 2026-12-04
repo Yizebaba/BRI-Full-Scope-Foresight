@@ -12,4 +12,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-02 07:01 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1580508&episodeid=1750152&eventtype=EQ 
-- 2026-12-02 06:02 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1580500&episodeid=1750142&eventtype=EQ 

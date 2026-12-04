@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-03 18:44 UTC）
+# 老挝项目周边近期态势（截至 2026-12-04 09:54 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -20,19 +20,19 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-03 15:06 UTC：Lao minister: China-Laos Railway took country from landlocked to land-linked - CGTN
-- 2026-12-03 15:06 UTC：Lao minister: China-Laos Railway boosts transport and tourism - CGTN
-- 2026-12-03 14:51 UTC：China-Laos Railway brings immense benefits to Laos: Lao minister - Xinhua
-- 2026-12-03 14:29 UTC：Xinhua Headlines: High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods - India's News.Net
-- 2026-12-03 14:17 UTC：China-Laos Railway transforms cross-border connections, creates new opportunities - 巴士的報
-- 2026-12-03 14:01 UTC：Xinhua Headlines: High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods - Xinhua
-- 2026-12-03 14:00 UTC：Five Years on the China-Laos Railway: Across Mountains and Valleys, Transforming Countless Lives - PR Newswire
-- 2026-12-03 12:50 UTC：CHINA-LAOS RAILWAY-FIFTH ANNIVERSARY (CN) - Malaysia Sun
+- 2026-12-04 07:59 UTC：China-Laos Railway Slashes Durian Prices From RM130 Per Kilo To Just RM20 - BusinessToday Malaysia
+- 2026-12-04 01:54 UTC：China-Laos Railway marks fifth anniversary of operation - State Council Information Office
+- 2026-12-04 01:50 UTC：Lao minister: China-Laos Railway took country from landlocked to land-linked - Modern Ghana
+- 2026-12-04 01:50 UTC：Lao minister: China-Laos Railway boosts transport and tourism - Modern Ghana
+- 2026-12-04 01:18 UTC：China-Laos Railway handles over 82 million passenger trips in five years - CGTN Radio
+- 2026-12-04 00:36 UTC：China-Laos Railway reshapes travel and trade five years on - China Daily Global Edition
+- 2026-12-04 00:24 UTC：High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods-Xinhua - People's Daily Online
+- 2026-12-04 00:22 UTC：China-Laos Railway at five: What first-time riders say - CGTN
 
 ## 南欧江梯级水电站（一期）
 
 周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-11-28 01:17 UTC，USGS 地震目录：M5.1 earthquake · 73 km NNW of Phôngsali, Laos，距项目 112.2 km。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b
+- 2026-11-28 01:17 UTC，USGS 地震目录：M5.1 earthquake · 75 km NNW of Phôngsali, Laos，距项目 114.9 km。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

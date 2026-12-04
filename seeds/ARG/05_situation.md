@@ -10,3 +10,7 @@
 - 2026-12-01 08:03 UTC：M4.5，27 km NW of Albardón, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7 
 - 2026-11-30 15:16 UTC：M4.7，22 km NE of El Bolsón, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit 
 - 2026-11-28 02:25 UTC：M5.2，93 km W of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1h 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-11-26 01:00 UTC：Green 级 FL，Flood in Argentina。https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=2&eventtype=FL 
