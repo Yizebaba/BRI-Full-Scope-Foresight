@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-04 09:54 UTC）
+# 老挝项目周边近期态势（截至 2026-12-04 18:56 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -20,14 +20,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-04 15:03 UTC：China-Laos Railway offers the world a model for coexisting with wildlife - Xinhua
+- 2026-12-04 14:09 UTC：China-Laos Railway: 5 years in numbers - Xinhua
+- 2026-12-04 13:28 UTC：Technology underpins China-Laos Railway's five-year run - India's News.Net
+- 2026-12-04 08:32 UTC：China-Laos Railway brings home closer for Lao workers - China.org.cn
+- 2026-12-04 08:25 UTC：Economy | Five years on, China-Laos Railway proves an "iron bind" between nations and people - India's News.Net
 - 2026-12-04 07:59 UTC：China-Laos Railway Slashes Durian Prices From RM130 Per Kilo To Just RM20 - BusinessToday Malaysia
 - 2026-12-04 01:54 UTC：China-Laos Railway marks fifth anniversary of operation - State Council Information Office
 - 2026-12-04 01:50 UTC：Lao minister: China-Laos Railway took country from landlocked to land-linked - Modern Ghana
-- 2026-12-04 01:50 UTC：Lao minister: China-Laos Railway boosts transport and tourism - Modern Ghana
-- 2026-12-04 01:18 UTC：China-Laos Railway handles over 82 million passenger trips in five years - CGTN Radio
-- 2026-12-04 00:36 UTC：China-Laos Railway reshapes travel and trade five years on - China Daily Global Edition
-- 2026-12-04 00:24 UTC：High "Five" -- How China-Laos Railway rewires regional connectivity, livelihoods-Xinhua - People's Daily Online
-- 2026-12-04 00:22 UTC：China-Laos Railway at five: What first-time riders say - CGTN
 
 ## 南欧江梯级水电站（一期）
 

@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-02 06:02 UTC：M5.3，71 km N of Isangel, Vanuatu。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-02 07:01 UTC：Green 级 EQ，Earthquake in Vanuatu。https://www.gdacs.org/report.aspx?eventid=1580508&episodeid=1750152&eventtype=EQ 

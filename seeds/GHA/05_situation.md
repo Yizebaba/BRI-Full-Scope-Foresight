@@ -13,5 +13,5 @@
 
 - 2026-11-28 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034227&episodeid=1&eventtype=WF 
 - 2026-11-27 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034223&episodeid=1&eventtype=WF 
-- 2026-11-26 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034192&episodeid=5&eventtype=WF 
+- 2026-11-26 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034192&episodeid=7&eventtype=WF 
 - 2026-11-24 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034209&episodeid=3&eventtype=WF 
