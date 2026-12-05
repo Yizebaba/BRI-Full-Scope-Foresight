@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-04 18:56 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-05 01:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -26,7 +26,7 @@
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-04 06:36 UTC：Nepal makes first DNA matches of August flood victims - Arab News。https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDdlV1JZdFQyR2VzSGZoN09NN0w3R3M0TDZSVjdJeXd0ZjhPbEtJVm1KeVFtaHJBQ21lbXBEOEpUN0J6b0k0RTNQNFFaVm9WTU42VjhsVnYwcFAzZDRPUk9XS1p1VXdKSzJmRFloaERsTFcyUVUyUC1sOTM4dWtyek9qM3FqSDZmbnd5Y191MVd2dEV2QUtz?oc=5
 - 2026-12-03 13:52 UTC：APTOPIX Nepal Flood - dailyrecordnews.com。https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWdyNnAtY25MejVnT240SktVbDlxbU9icHZsNEx4YTRXRFhxdlgyUzZJcGFILVNxVjdTR2RFNVR3dFpjZ2MzSTdEdWhZR25yTGZKaEYzVEw3b3haSWhQTkFQQzdQOS1KOTNpLWdvZElHZUJtekU2V0pSbFBlVTBOVGpZYk9TVE15d2dJX1NRUFhJVGg4X1YwU3gtUHhHUVY3c1BRMTRCZU1OTUYzV2VsaWxvLVRIU1JyRF9OTjNR?oc=5
-- 2026-12-02 13:11 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
+- 2026-12-03 13:18 UTC：Nepal Flood - chronicleonline.com。https://news.google.com/rss/articles/CBMipAFBVV95cUxObjNzRUg2T0NERlRpeTluNGpDWWg4MG1lejNUMkxqZFVBanZ0VXlBYWp0aW1HU1ZLN2VnMzBEN3lFTk5lM0Q1MFBMRGVHQW9wbXVyQzkzOUNVSW5XQUZVa3BkeE1SZnlTY2dDLTg5Y1J1RU1SZEVldWM3d21JMVRSdFZlRHV3Smx4WThkYVVwZnNwNGJJYUtCR0M3NHRmMW16WVNLQw?oc=5
 - 2026-12-02 12:04 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-02 06:47 UTC：Locals Build Temporary Bridge After Flood Disrupts Northern Rasuwa - Ratopati。https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3FrcDVQSWdaUGpVOHFvaFdnNVJXOHRrWUVKWVYwampjT0ZPdDJLdmp2ZFkzQnJZZ0lYV2k2b1dqY21XNWZneEdDbEN2WFNqVEFjX19ZZERqLVE2SDFVLV9qMTJaOW81dTBsQ2ZjSGpFZm1xNy1UZUxFdHg5TUJoN29ROUQ5cldUaHhuYkJhSXk4OXFyM2hDLXpHd21wTFdTQlpxZVhtVXJyeXhTcFNKb1lHMG9Fc3hwNk1v?oc=5
 - 2026-12-01 06:01 UTC：Rasuwa Villages Affected by Flood Gain Access Via Locally Built Bridge - Ratopati。https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVNQQWFhQ2NZdWdKOExIcXBRTHAyYlB3bHI3SHgxLWFwVFZ2QzQ0M1FqWS1YeDMyRnJJdkhrdXltYnZCYmZDOC1CYW5UYTM4ZWRFcEJtbE1EQjByRnZ3NHpLU0tFeF9XLXQ5bkhHTlJDSjhhVGwwSnVmMWtZYUtuT0J0SFZDNzgzdHN4Y1NmTmVwbDJRc09TNEpuWjZlNDNSOEZ5TURtOUQ5em5NZFYwSm9zR2tfRUJOeHVoN1BkQkI?oc=5
@@ -34,8 +34,8 @@
 - 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-04 10:05 UTC：Proposal seeks Rs 3.08 billion dry port at Korala border point - myRepublica
 - 2026-12-03 17:52 UTC：The top photos of the day by AP's photojournalists - Bozeman Daily Chronicle
-- 2026-12-02 00:00 UTC：Bhote Koshi disaster and imperatives for climate justice - The Korea Times
 - 2026-11-29 07:15 UTC：Infrastructure at Korala checkpoint remains incomplete four years after DPR survey - OnlineKhabar English News
 
 ## 热索瓦加迪（Timure）口岸边检站
@@ -65,7 +65,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-04 06:29 UTC：Nepal to Channel Rs. 24,000 Crore Indian Assistance into Energy Sector; Reconstruction of Flood-Damaged Bhotekoshi Projects Among Priorities - Hindusthan Samachar English。https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGFNRjhmNUJRMVh5TDJlMDB2WXI5YjB2UFQ2cEpYSEo3QU45YTVDZWFQSk1EZmJTUzlrTlBuLXRqTzQ1YVBobld6VVdyM1pHajhnVW02TnRoSkJ6YVNsWjZYQllfTWRoUEpxRXVRV0Jab3dPTHFLVG9sdWhJQXJBbTRJa25aX0VHVzVIV1ZiYnk?oc=5
-- 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUNSLXVVQ2ZhRVpIc0JCNmpYOG5ZSUNwX1NQR2l0U2k5c0djLWhtTWpnRkxJUHlnX3lYRkVZaVZyZFBmY1hmNVd5Zy1XLWo5MjQzblgxa3p1UXozUEtFT1FzNVB2VkZxZFV6N3dBZUUtMUNfYXpFZFB3OUUwaXgwRUYwRU1DQjg0S0RieU16bnRqMXpZMVplV1NaVkJPeE9NSjBoTHlpeXk2NlJZb3c0cGhuYWg0Zng3N0daZUpyWHZReGFOZmtqb0NB?oc=5
+- 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDB5MkZKUTJaQUZ1YTlSQ2duU05NNGIyZmgyRU40Y0t4dklYNjNPY2FXRS1TRUl3bzVLVEkwenhIT01TLU1URHpoWG9EYWVRU2VoMFRMZHRWR0w1ZDEyOVI4T3ZYMUs2Z2g4eXlxTFNRbllqVXVJa0pPdzhJTUJ3ekExN2VxeGtGaXVZdnFTTGJuMVF4OV96RHF4TE9CMEY1S21hUEk4Ym1qLUJpLUlzRENRNzlGVGlmSW01MUJQSVBudU5sVHByQ0NYUnJydWM?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-29 06:54 UTC：Nepal earns Rs 20.48 billion from electricity exports in four months - OnlineKhabar English News

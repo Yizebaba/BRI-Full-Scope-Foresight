@@ -40,7 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-04 18:56 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-05 01:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -62,6 +62,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-04 21:15 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
 - 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
 - 2026-11-30 23:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
@@ -69,14 +70,13 @@
 - 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 - 2026-11-30 11:13 UTC：Gilgit-Baltistan and AJK to Get Two Major Motorways - Bloom Pakistan
 - 2026-11-30 01:04 UTC：Centre to launch two motorway projects soon for KP, AJK, GB, says minister - Dawn
-- 2026-11-28 13:17 UTC：Ahsan pushes major CPEC projects, Gwadar shipping revival in China talks - Pakistan Observer
 
 ## 卡洛特水电站（720 MW）
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-04 10:47 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
+- 2026-12-04 13:07 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-04 09:53 UTC：Chinese power firm faces Rs3.56 billion tax refund delays - Profit by Pakistan Today
 - 2026-12-04 09:50 UTC：Cabinet committee raises concerns over Rs3.56 billion in unpaid refunds to Chinese firm, takes notice of FBR officials’ absence - Investify
 - 2026-12-03 17:24 UTC：Check out latest news on The Patriot - Daily The Patriot
@@ -94,14 +94,14 @@
 - 2026-11-28 11:11 UTC：Six terrorists killed in operation in Balochistan's Basima: sources - The Express Tribune。https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzdtUEZ0c1NjUzJpWGYxSlFaTzAzN0JMOUo0X09LeHRuVk05N2VOaFROckMxTjA5ZzM4a0dqUTB3T1lxLTFQTjBUeEtEUnRFZU8xRU0zUmxIeWJpVktWdVVTVE9meGkxbl9XUnpTc0xvc1RxNk5iSEx3b1FCZ3RmTUpBaFhVaDFlV3diaDZ2MTVDTWZMZFRsV3k5NXZ5X2tGRTNlRtIBrAFBVV95cUxOUVpBWHZ6TmE0TjhnWUk4M0hSLTVjZE56ZGR1TnVTM3JHdDN2ekpNWEFMYzg3WHZRRlN1NU9UVERvRFN6dFJCMmtZUkNaa3NKc3JzanZ1REZ3ZFhMeHR5SGlPcGFCd3QtSVBpejNzNUlJWFdVSzkyZ0phWHh4OUROSTVKZFFjVWJxOGVrVEZ2ZHdNUE5qTjJQOFAyTlF2Y0Yya1NNdldFRVVMMi05?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-04 21:56 UTC：free-medical-camps - Balochistan Pulse
+- 2026-12-04 21:25 UTC：BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency - The Jamestown Foundation
 - 2026-12-04 17:58 UTC：Gwadar Seeks Greater Chinese Investment and Employment Opportunities for Local People - Daily Independent
 - 2026-12-04 11:36 UTC：Pakistan Army organizes free medical camps in Gwadar - Abb Takk News
-- 2026-12-04 10:00 UTC：Pakistan Pushes to Join North-South Transport Corridor - Wisevoter
+- 2026-12-04 09:55 UTC：Pakistan Pushes to Join North-South Transport Corridor - Wisevoter
 - 2026-12-04 09:29 UTC：Pakistan Army Organizes Free Medical Camps in Gwadar - The Daily CPEC
 - 2026-12-04 07:47 UTC：Free medical camps, ration drive held in Gwadar’s Kalag Area - Balochistan Pulse
 - 2026-12-04 07:14 UTC：Gwadar police seize 200 litres of illegal liquor, arrest three suspects - ARYnews.tv
-- 2026-12-03 15:33 UTC：Beyond Pasni and Gwadar: Pakistan’s Eurasian Connectivity Ambitions - The Diplomat – Asia-Pacific Current Affairs Magazine
-- 2026-12-03 02:24 UTC：Pakistan Offers Russia Gateway to Warm Waters as Sharif Pushes Trade Expansion - Politics Today
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

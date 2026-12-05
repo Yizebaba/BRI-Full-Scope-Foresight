@@ -9,7 +9,3 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-19 00:00 UTC：US State Dept China - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html 
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-11-28 01:17 UTC：M5.1，75 km NNW of Phôngsali, Laos。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue1b 

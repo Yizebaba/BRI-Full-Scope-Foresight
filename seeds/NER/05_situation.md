@@ -7,5 +7,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-11-30 00:00 UTC：Green 级 WF，Forest fires in Benin, Niger。https://www.gdacs.org/report.aspx?eventid=1034219&episodeid=2&eventtype=WF 
-- 2026-11-22 00:00 UTC：Green 级 WF，Forest fires in Benin, Niger, Burkina Faso。https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=15&eventtype=WF 
+- 2026-11-30 00:00 UTC：Green 级 WF，Forest fires in Benin, Niger。https://www.gdacs.org/report.aspx?eventid=1034219&episodeid=3&eventtype=WF 
+- 2026-11-22 00:00 UTC：Green 级 WF，Forest fires in Benin, Niger, Burkina Faso。https://www.gdacs.org/report.aspx?eventid=1034136&episodeid=16&eventtype=WF 
