@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-05 01:43 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-05 10:31 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,14 +24,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-04 18:50 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-04 06:36 UTC：Nepal makes first DNA matches of August flood victims - Arab News。https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDdlV1JZdFQyR2VzSGZoN09NN0w3R3M0TDZSVjdJeXd0ZjhPbEtJVm1KeVFtaHJBQ21lbXBEOEpUN0J6b0k0RTNQNFFaVm9WTU42VjhsVnYwcFAzZDRPUk9XS1p1VXdKSzJmRFloaERsTFcyUVUyUC1sOTM4dWtyek9qM3FqSDZmbnd5Y191MVd2dEV2QUtz?oc=5
 - 2026-12-03 13:52 UTC：APTOPIX Nepal Flood - dailyrecordnews.com。https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWdyNnAtY25MejVnT240SktVbDlxbU9icHZsNEx4YTRXRFhxdlgyUzZJcGFILVNxVjdTR2RFNVR3dFpjZ2MzSTdEdWhZR25yTGZKaEYzVEw3b3haSWhQTkFQQzdQOS1KOTNpLWdvZElHZUJtekU2V0pSbFBlVTBOVGpZYk9TVE15d2dJX1NRUFhJVGg4X1YwU3gtUHhHUVY3c1BRMTRCZU1OTUYzV2VsaWxvLVRIU1JyRF9OTjNR?oc=5
 - 2026-12-03 13:18 UTC：Nepal Flood - chronicleonline.com。https://news.google.com/rss/articles/CBMipAFBVV95cUxObjNzRUg2T0NERlRpeTluNGpDWWg4MG1lejNUMkxqZFVBanZ0VXlBYWp0aW1HU1ZLN2VnMzBEN3lFTk5lM0Q1MFBMRGVHQW9wbXVyQzkzOUNVSW5XQUZVa3BkeE1SZnlTY2dDLTg5Y1J1RU1SZEVldWM3d21JMVRSdFZlRHV3Smx4WThkYVVwZnNwNGJJYUtCR0M3NHRmMW16WVNLQw?oc=5
-- 2026-12-02 12:04 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-02 06:47 UTC：Locals Build Temporary Bridge After Flood Disrupts Northern Rasuwa - Ratopati。https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3FrcDVQSWdaUGpVOHFvaFdnNVJXOHRrWUVKWVYwampjT0ZPdDJLdmp2ZFkzQnJZZ0lYV2k2b1dqY21XNWZneEdDbEN2WFNqVEFjX19ZZERqLVE2SDFVLV9qMTJaOW81dTBsQ2ZjSGpFZm1xNy1UZUxFdHg5TUJoN29ROUQ5cldUaHhuYkJhSXk4OXFyM2hDLXpHd21wTFdTQlpxZVhtVXJyeXhTcFNKb1lHMG9Fc3hwNk1v?oc=5
 - 2026-12-01 06:01 UTC：Rasuwa Villages Affected by Flood Gain Access Via Locally Built Bridge - Ratopati。https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVNQQWFhQ2NZdWdKOExIcXBRTHAyYlB3bHI3SHgxLWFwVFZ2QzQ0M1FqWS1YeDMyRnJJdkhrdXltYnZCYmZDOC1CYW5UYTM4ZWRFcEJtbE1EQjByRnZ3NHpLU0tFeF9XLXQ5bkhHTlJDSjhhVGwwSnVmMWtZYUtuT0J0SFZDNzgzdHN4Y1NmTmVwbDJRc09TNEpuWjZlNDNSOEZ5TURtOUQ5em5NZFYwSm9zR2tfRUJOeHVoN1BkQkI?oc=5
 - 2026-11-30 11:54 UTC：Bhotekoshi flood victims still living in temporary shelters - Khabarhub。https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMkZLVXpfdjZrb2dKSVUtY080RDVRSVJ6Ym9GNGdPMWlydmVMNVNocy1GZE9EMjBlX1B5dC1US1hyVFIzSkgzUER0azFhdEMwZFpFZEd1dUM?oc=5
-- 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0ZFY4aFZJb0duOWZnamZpZ1VPQ0xLaXU3aVhnLWdrMzFPOEV0WHoyalZoNmhYaTRxRjZhUmUyYktuZzZPTkpBMDh2WFdNNXVuOW9jbk5R?oc=5
+- 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOTVJQXpqTG1JeUxoRzZXN25iWXVlVFhER2NucXZob29hQkhoOFp4aFFvaHNQeHBEU0wtZDZteFNpZk1sQlBXMDVoTnllTXdI?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-04 10:05 UTC：Proposal seeks Rs 3.08 billion dry port at Korala border point - myRepublica
@@ -43,21 +43,18 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-04 18:50 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - myRepublica。https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2xaaDh5MGtuTUlpODFmN1FpZ0lWRFVZYWtKdUhRN3ZHakpXcnZXTWxWRjJaNm5iajJTZDdCUFZlQ0VxaGFEbzg1LVhSU3MxbmNkX0xxVEtaQ3hWeWJrelNxVkFHbEFyMUFzS1NpUHJtb3liMUpfQnhSSjFsRjI4b1VCZjJXcGZqSEptRm50aUE3bHo4cXVFZzI5cF91YWFfa1c5bE0wWEpzT3QyUHNjNU0tZlVMR2I4OTJUbjBIbw?oc=5
-- 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - Hamro Patro。https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0k1WkpKWEVBek5GMFFjZ1VWcFpCVGxoWC05TUIwRjN0dFBvZ1RQSy1YaWg5NzFRQXZ3eVJlTVlaQzNBYlE0emtQeThSUWI2ZVQyUENrNGhrUFl5RWxQa19ZTmw2aWxaLUtaYjdHWGc5U1Mtc19KLVJVVDlJWTkycW8tWEp1MWJuZnF5QXp4M213SnVSWUZHUFprWmZjclUwS1JGUW1SQ2QzMkttY05qVHB1amlwNjFIUDAxUFRPVU91bzlteElpcw?oc=5
+- 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - Hamro Patro。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2V2Qkt1YUpmNzk5R0lYbUhCUlAtT0RpUUZud3o3TVJrcW1mZ3ZYM2tnS3ZlUXVfbnAzN3BZZWRuR3lSOXQtMzZKcG9DWFhuOWpEUmozTXBwd1EtdHdQLTNDMFBqdWVLdGw3VVh1YkNsV3Y3S3pSckVsa0JJWE5ybi1uOXBLWEpzZENXX0J5c2NMeDNtdTNuYlVORFk5M3hiMDZTUDBxM1FzNXFnSHF0ZVhnekxWMVZVZFNnZ08zT1ZtdW1fNk90UA?oc=5
 - 2026-12-03 08:09 UTC：Temporary shelters built for flood-displaced residents of Timure in Rasuwa - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1VOYkM4cGh6aDB2UXM2R2xkS25Vb3A0NmlPdHNnWnl1bkZqbGx0RENNY01QbmFkakJ3SUFzVVZETnM4QUs5YlpzbGQyUTBEX0NldDdEdkVmV05VTXJra19PSEhBZG5BWFRXRG5QSnhISzZiZjdSajBpQXB1Z0IxbzQtVGh2bkVCdUIzRkhUSU9FN1djOTNjNVlROGJ5Vkl6N3I4VDNHWkljTG82MDhxdjJmWW4?oc=5
 - 2026-12-03 06:59 UTC：38 temporary shelters built in Khadi for Timure flood victims - Deshsanchar。https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUFwZ2h3LTRVWm1EdGlwNUJlVW4zeWRDTURhcE1NZ05Zb0pmaFJ5cUlHRzdYbzhoam9pZjBQYnpZbk1PQzNaNWlVNi16d2UzN1FmMlptbDNFTTJuSnlmOUtqcWN0WjJjZGxIYWExR0V4NWM0WmZLNVRoZW1yVjY1M3BzaklVUWlGNFlMRERGa0taMmt2bU5tOV9n?oc=5
 - 2026-12-03 05:00 UTC：38 temporary shelters built for Timure flood victims - OnlineKhabar English News。https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNUxoRWg4NU53SUViOUoyb2UtbUJQdkVlQ0xOTHgyVmRqcHhiQVRYODdWTy1GOU5DQ0VKMzFfWjNaZXFlb0NJdmdZRkE3azVrWEFIbGEwUWs4S1BtOWVTNk9qUkJySXU0bzV4d3I0MWQ?oc=5
 - 2026-12-03 03:52 UTC：38 Temporary Shelters Built for Timure Flood Victims in Khaidi - Ratopati。https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmVzY1dVOFkySUpxZ3dvdmJRdWxUSUNSQnhaUHJ1S2xMVzg2ZXRqMGxzZzRXZkxRNzVDQ0Vob291UEhnMFgzaGh5SlVFQnkxakF1ZEhnQ1ZaNEVfUUllX1IyNzlsZmgyQk1vNEdVRnhhZnRuaElaTGp0WWo1b2tDSko0c1owYjgtaUk3UXdLdGM1UHNUa2t4T0l5MzNsSHFIeXc?oc=5
 - 2026-12-03 03:49 UTC：38 Temporary Shelters Built for Timure Flood Victims in Khaidi - Hamro Patro。https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDJmS1V0Ykp0eXNUX1VkOFBhY1hRNXV6UjFBb2FzMFRMdjlGZUxpVUVlSGlHeXpvemRlM2dSSHQxQXJqc0FmWS16Vk1vZ0d5aWhycGxyaGIzaWFWcldPX0xobDhMTjZEQUpBTlVnUEVHZXVhREs3V2dqcF8tY0xPeWpSZ2FCaFA1am1Jd2lWa1k3eU1GNlRKWGtCWVNscndYSDd5Wk1ONVgwcDN6QXBCTnlxMWVoQ1JPOFMyTG9uVm1wdw?oc=5
-- 2026-12-02 12:04 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 
 ## 上特里苏利 3A 水电站（60 MW）
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-04 10:48 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
@@ -65,7 +62,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-04 06:29 UTC：Nepal to Channel Rs. 24,000 Crore Indian Assistance into Energy Sector; Reconstruction of Flood-Damaged Bhotekoshi Projects Among Priorities - Hindusthan Samachar English。https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGFNRjhmNUJRMVh5TDJlMDB2WXI5YjB2UFQ2cEpYSEo3QU45YTVDZWFQSk1EZmJTUzlrTlBuLXRqTzQ1YVBobld6VVdyM1pHajhnVW02TnRoSkJ6YVNsWjZYQllfTWRoUEpxRXVRV0Jab3dPTHFLVG9sdWhJQXJBbTRJa25aX0VHVzVIV1ZiYnk?oc=5
-- 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMizwFBVV95cUxQdDB5MkZKUTJaQUZ1YTlSQ2duU05NNGIyZmgyRU40Y0t4dklYNjNPY2FXRS1TRUl3bzVLVEkwenhIT01TLU1URHpoWG9EYWVRU2VoMFRMZHRWR0w1ZDEyOVI4T3ZYMUs2Z2g4eXlxTFNRbllqVXVJa0pPdzhJTUJ3ekExN2VxeGtGaXVZdnFTTGJuMVF4OV96RHF4TE9CMEY1S21hUEk4Ym1qLUJpLUlzRENRNzlGVGlmSW01MUJQSVBudU5sVHByQ0NYUnJydWM?oc=5
+- 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUNSLXVVQ2ZhRVpIc0JCNmpYOG5ZSUNwX1NQR2l0U2k5c0djLWhtTWpnRkxJUHlnX3lYRkVZaVZyZFBmY1hmNVd5Zy1XLWo5MjQzblgxa3p1UXozUEtFT1FzNVB2VkZxZFV6N3dBZUUtMUNfYXpFZFB3OUUwaXgwRUYwRU1DQjg0S0RieU16bnRqMXpZMVplV1NaVkJPeE9NSjBoTHlpeXk2NlJZb3c0cGhuYWg0Zng3N0daZUpyWHZReGFOZmtqb0NB?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-29 06:54 UTC：Nepal earns Rs 20.48 billion from electricity exports in four months - OnlineKhabar English News
