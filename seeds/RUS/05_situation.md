@@ -19,11 +19,13 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-05 15:45 UTC：M4.5，83 km SSE of Mil’kovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr 
 - 2026-12-02 00:24 UTC：M4.7，20 km WNW of Tyrma, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4 
 - 2026-11-29 17:04 UTC：M4.5，61 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7 
-- 2026-11-28 13:15 UTC：M6.7，62 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-05 15:45 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1581209&episodeid=1750934&eventtype=EQ 
+- 2026-12-05 13:56 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1581190&episodeid=1750924&eventtype=EQ 
 - 2026-12-05 07:12 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1581143&episodeid=1750853&eventtype=EQ 
 - 2026-12-05 02:36 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1581115&episodeid=1750820&eventtype=EQ 

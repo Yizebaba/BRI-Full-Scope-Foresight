@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-05 10:31 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-05 18:54 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,19 +24,12 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-05 12:57 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Idaho State Journal。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSjFkYVM0RHZ6WEQ2c3poRHh4aDd1OU5PRlBvTEwwdnJLUGhTQ1gxX2I4NU9Kc3VHUUgycXY2UjZQSTVTYkJoNUVKekt3d2l3d19hMUZFd3Q0NTV4dTVHNi1fakpRZ2otQkdFblpiTzVFZndsbVh2aDl6clItbkNtRWFnRmNZeVJFNmVtcmFZNXpGclR2dl9ud2N1Z1YtenNTU3Y5RXNwQVg3c1RpSGVzNFRMeTgxZ2UyamVKLXdiSnQyd0E3dEEyaXhLMGlTRkNkQzF2aUlkcG81Uk5ZcXV2dUFscXJpak9aQ2xjTHVKc1VDbDA?oc=5
+- 2026-12-05 12:38 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Oskaloosa Herald。https://news.google.com/rss/articles/CBMi-wFBVV95cUxOel9CZDhPamItUTBXR1BCU0FZbUI5RGlHUVFjQk4xQmdpLUh2dHJDNE9MbVZsWEpZWVBiNnlfMzg3ZkpCc2F1UlMtQ1JTVi1qRkxwNjBFSGZDbU1Cb3Z3ZjFhcklJdEZ3ckxtREozZldjWnlGaVdWMDhiRFc0Qzk1a2k2N3QtYkFGU29LT1dPVnJhdHZLZE5QNWtnSnp6a1FUeW1CbWpieHktT05hMWc1S0FMalBmT0lIQXlPMVpNVHlPTUNFd3FOUGt2SkpJcXU5VWdMcWdLS1NJQk54NVA1M0pqcXd6RUkyS1lTamVzTE9JRTllVTdHZnJWMA?oc=5
+- 2026-12-05 09:00 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Temple Daily Telegram。https://news.google.com/rss/articles/CBMilgFBVV95cUxORHBXX29zU3dsaUk2XzFjT043bUFHc1RMdGFWMGlWY2FMcHFKOHFJWnJNd0tyMVJTVXFnZlJ0czBqWERvNlNZUEROWVRremMyeFd0dzMxWFdBcHJ1bDBmY0VQU2ZqdEVkY2Y4WEhmXzNDZV9aazJadzR2Vi1BdGh5OGJZbTBmWWJhQ2tYT0U5ZWo4Uk41akE?oc=5
 - 2026-12-04 18:50 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
-- 2026-12-04 06:36 UTC：Nepal makes first DNA matches of August flood victims - Arab News。https://news.google.com/rss/articles/CBMilwFBVV95cUxPeDdlV1JZdFQyR2VzSGZoN09NN0w3R3M0TDZSVjdJeXd0ZjhPbEtJVm1KeVFtaHJBQ21lbXBEOEpUN0J6b0k0RTNQNFFaVm9WTU42VjhsVnYwcFAzZDRPUk9XS1p1VXdKSzJmRFloaERsTFcyUVUyUC1sOTM4dWtyek9qM3FqSDZmbnd5Y191MVd2dEV2QUtz?oc=5
-- 2026-12-03 13:52 UTC：APTOPIX Nepal Flood - dailyrecordnews.com。https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWdyNnAtY25MejVnT240SktVbDlxbU9icHZsNEx4YTRXRFhxdlgyUzZJcGFILVNxVjdTR2RFNVR3dFpjZ2MzSTdEdWhZR25yTGZKaEYzVEw3b3haSWhQTkFQQzdQOS1KOTNpLWdvZElHZUJtekU2V0pSbFBlVTBOVGpZYk9TVE15d2dJX1NRUFhJVGg4X1YwU3gtUHhHUVY3c1BRMTRCZU1OTUYzV2VsaWxvLVRIU1JyRF9OTjNR?oc=5
-- 2026-12-03 13:18 UTC：Nepal Flood - chronicleonline.com。https://news.google.com/rss/articles/CBMipAFBVV95cUxObjNzRUg2T0NERlRpeTluNGpDWWg4MG1lejNUMkxqZFVBanZ0VXlBYWp0aW1HU1ZLN2VnMzBEN3lFTk5lM0Q1MFBMRGVHQW9wbXVyQzkzOUNVSW5XQUZVa3BkeE1SZnlTY2dDLTg5Y1J1RU1SZEVldWM3d21JMVRSdFZlRHV3Smx4WThkYVVwZnNwNGJJYUtCR0M3NHRmMW16WVNLQw?oc=5
-- 2026-12-02 06:47 UTC：Locals Build Temporary Bridge After Flood Disrupts Northern Rasuwa - Ratopati。https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR3FrcDVQSWdaUGpVOHFvaFdnNVJXOHRrWUVKWVYwampjT0ZPdDJLdmp2ZFkzQnJZZ0lYV2k2b1dqY21XNWZneEdDbEN2WFNqVEFjX19ZZERqLVE2SDFVLV9qMTJaOW81dTBsQ2ZjSGpFZm1xNy1UZUxFdHg5TUJoN29ROUQ5cldUaHhuYkJhSXk4OXFyM2hDLXpHd21wTFdTQlpxZVhtVXJyeXhTcFNKb1lHMG9Fc3hwNk1v?oc=5
-- 2026-12-01 06:01 UTC：Rasuwa Villages Affected by Flood Gain Access Via Locally Built Bridge - Ratopati。https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcVNQQWFhQ2NZdWdKOExIcXBRTHAyYlB3bHI3SHgxLWFwVFZ2QzQ0M1FqWS1YeDMyRnJJdkhrdXltYnZCYmZDOC1CYW5UYTM4ZWRFcEJtbE1EQjByRnZ3NHpLU0tFeF9XLXQ5bkhHTlJDSjhhVGwwSnVmMWtZYUtuT0J0SFZDNzgzdHN4Y1NmTmVwbDJRc09TNEpuWjZlNDNSOEZ5TURtOUQ5em5NZFYwSm9zR2tfRUJOeHVoN1BkQkI?oc=5
 - 2026-11-30 11:54 UTC：Bhotekoshi flood victims still living in temporary shelters - Khabarhub。https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMkZLVXpfdjZrb2dKSVUtY080RDVRSVJ6Ym9GNGdPMWlydmVMNVNocy1GZE9EMjBlX1B5dC1US1hyVFIzSkgzUER0azFhdEMwZFpFZEd1dUM?oc=5
 - 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOTVJQXpqTG1JeUxoRzZXN25iWXVlVFhER2NucXZob29hQkhoOFp4aFFvaHNQeHBEU0wtZDZteFNpZk1sQlBXMDVoTnllTXdI?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-04 10:05 UTC：Proposal seeks Rs 3.08 billion dry port at Korala border point - myRepublica
-- 2026-12-03 17:52 UTC：The top photos of the day by AP's photojournalists - Bozeman Daily Chronicle
-- 2026-11-29 07:15 UTC：Infrastructure at Korala checkpoint remains incomplete four years after DPR survey - OnlineKhabar English News
 
 ## 热索瓦加迪（Timure）口岸边检站
 
