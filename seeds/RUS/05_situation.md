@@ -21,7 +21,6 @@
 
 - 2026-12-05 15:45 UTC：M4.5，83 km SSE of Mil’kovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr 
 - 2026-12-02 00:24 UTC：M4.7，20 km WNW of Tyrma, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uey4 
-- 2026-11-29 17:04 UTC：M4.5，61 km NNW of Yelizovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7 
 
 ## 灾害警报（GDACS，近 14 天）
 

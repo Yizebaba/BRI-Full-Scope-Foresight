@@ -40,7 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-06 08:44 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-06 17:47 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -81,9 +81,9 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
-- 2026-12-05 03:15 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-04 09:53 UTC：Chinese power firm faces Rs3.56 billion tax refund delays - Profit by Pakistan Today
 - 2026-12-04 09:50 UTC：Cabinet committee raises concerns over Rs3.56 billion in unpaid refunds to Chinese firm, takes notice of FBR officials’ absence - Investify
+- 2026-12-03 21:19 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-03 17:24 UTC：Check out latest news on The Patriot - Daily The Patriot
 
 ## 瓜达尔港
@@ -92,6 +92,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-05 22:03 UTC：Australian, South African citizens among 8 killed in Pakistan's Barrick's gold mine attack - GMA Network。https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbGlpN2VSTkhwX3QtdzRzNVRzTG5mTUxHWlVrdjN0emczdm1HenA2SURaa0ZlMHJZQXdiRWR4bFVoa1hVazdZYXEyOWx1WFdsa1dEMElKaTVkWk1KeVg3azZfSUhoWHc4akR4azMzNnp4MU9SN3R1d0ozNGJHN2VhOWFtUlpoUVN6cmZTUWNrQVdiMzg0a3JsZHJTNG03VTc4RG55T2dRSklYdHVBdzBIVWhVa3VobUFUWDNGNDExa3hkWjJ4cVZ5ang5YWhkM0UzOG9YWHBiZHJFampma0hQaS1VZkZUcHBUZHI4c1Zn0gHuAUFVX3lxTFBsaWk3ZVJOSHBfdC13NHM1VHNMbmZNTEdaVWt2M3R6ZzN2bUd6cDZJRFprRmUwcllBd2JFZHhsVWhrWFVrN1lhcTI5bHVYV2xrV0QwSUppNWRaTUp5WDdrNl9JSGhYdzhqRHhrMzM2engxT1I3dHV3SjM0Ykc3ZWE5YW1SWmhRU3pyZlNRY2tBV2IzODRrcmxkclM0bTdVNzhEbnlPZ1FKSVh0dUF3MEhVaFVrdWhtQVRYM0Y0MTFreGRaMnhxVnlqeDlhaGQzRTM4b1hYcGJkckVqamZrSFBpLVVmRlRwcFRkcjhzVmc?oc=5
+- 2026-12-05 08:42 UTC：One Australian, two South Africans among eight killed in Pakistan gold mine attack - The Straits Times。https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZFJFVEVfb0hjM2JscHZ1VzVOdVQwVHJiT1hYQjRRbS1pZUgxZGJ4N2czZEUzVC1OdTdmM3lBSWpieDhmSU9MaVpOdGNBUjlmb1o5S1hxNU9IeGI3eDFhM3FXM2ZZeUtZUHowbFJKdDJJYV92eWItSUxkY0lhOG1SZjhBOG52ZGt5dHFGbGtCZ3dVdlhRVTNoNmJjUnFsYWJuRnVlZHlBLUVzcUNCVmhfUXI0VGVrdXhZVGZNZEcwS0NsNjhTdENmZlZQTnFLNXR2MVV4YmRR?oc=5
 - 2026-12-04 08:08 UTC：At least 15 dead in India's Odisha from suspected fake liquor - ARYnews.tv。https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEpERloxb2hlN0NTU0h6RXZyUF9YZUlYWHRBS2RrMHEweWZLdnJnREtSck9kV2xmWlAxM3h0Vjl3ZTFJMDJrLThUbWwtNmZFTU0zWlU3MG40emJXX0pNeU5MYVVBX3c5T01mMGtHeTg4QVJmQTVHbjl6WnQ1Y2ZtNWJvXzYxYjg?oc=5
 - 2026-12-03 13:04 UTC：Chinese companies suspend direct operations at Pakistan's Gwadar Port amid Baloch attacks, operations... - Moneycontrol.com。https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGFlTzJGN3YyV21rSV9DenlIQUF3cVVmNkM5VzNIZmdGZHpXVEd2dlhETmpZWlRiVi1Cb2dsc2V2TVpaeE9FeDhoM2FsTVpYeGNpN1hKd1NJaDAxX2t4QXdXRmdQbFJra0JXYVV3eWFKcDJmeTNxMXRRakdIdGNseExPVXZfSGl0ZTlQTldWVDhVZm1PRDhyZ3BDOWhNTUk1WDd0Z1EyTnVveTYtZzBTNFhHOWtoOHlZUmFGekNBMlk4bTJRMVZCb3piWUpUTFFnMzVKa2ZuV3hBZzVrUGJycHI0d1NkMVV3RFMxZDFQWWI5cmpzR1NVZDExeDlQVDZoUHNJRNIBigJBVV95cUxObERLWnprR3dmcXpYWDBMOVdheC1MQWVMQkJlTVBvNlRQa2hreDA2NzRrTjJmek9pZXFSQk1zWkJKcnI4bTZWNWdLcFRLbUV5TmE3b25sOE0xSENhQTlGaGhMTjE2NU9ZSndUZDg1T3NfZkdWN2RpVHpEOThqbWxiSVZweEd3a2NPZE9wSDFjb2pzekV2ZW1QOGxZM3lFakQ4WS1YdElVNmtjZEc0TVR5T1lwbjNLUXFlWkMyTzgza2g4Nm5lVmJlWUtFWFR0T2k5RWNMZWJsUXo1My1SNWlxMW81UllmNGlzRmE3RzBnM1JIN1F6S1UwY0s0UkE5TDktMDFYOGY0RlJvUQ?oc=5
 - 2026-12-03 09:10 UTC：BLA-BLF attacks deal fresh blow to CPEC, force China to shift Gwadar operations to Karachi - IANS LIVE。https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWZUZ1MyekE3UjFfY0M3VXduR0JjczluWnJ6QloxMnVDbTR3cHF3RDZOZWJiWE5sc3ExdjBzRTB4VzNWOGRnaTh4anFJMjV6bXdidVQ3VjZGZDg5cFhrOHRhZ0JRdG85Yjd5V3ZRZ0VaeHlDWWhWOGdWZ1lhWFNIUXFCTmd6bzdBeE5mSFNDVVFCdXh2cW85d0VhVU5rVE1qV0YtZThZczFMZE42T0RheEdpVnBMb2xyaTZqeA?oc=5
@@ -102,12 +103,12 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
+- 2026-12-05 21:45 UTC：Minister seeks investment in blue economy - The Express Tribune
 - 2026-12-05 09:58 UTC：Nearly 1,000 People Rescued After Hostage Situation in Pakistan - blue News
+- 2026-12-05 01:19 UTC：CPEC to usher in new era of Pakistan's development: minister - Xinhua
 - 2026-12-04 21:56 UTC：free-medical-camps - Balochistan Pulse
-- 2026-12-04 21:25 UTC：BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency - The Jamestown Foundation
 - 2026-12-04 11:36 UTC：Pakistan Army organizes free medical camps in Gwadar - Abb Takk News
 - 2026-12-04 10:25 UTC：China Reaffirms CPEC 2.0 Commitment to Pakistan - Wisevoter
-- 2026-12-04 09:55 UTC：Pakistan Pushes to Join North-South Transport Corridor - Wisevoter
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

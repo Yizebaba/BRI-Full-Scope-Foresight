@@ -7,4 +7,6 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-11-20 00:00 UTC：Green 级 WF，Forest fires in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1034146&episodeid=11&eventtype=WF 
+- 2026-12-06 12:21 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581321&episodeid=1751056&eventtype=EQ 
+- 2026-12-06 12:17 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581323&episodeid=1751060&eventtype=EQ 
+- 2026-12-06 11:40 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581315&episodeid=1751049&eventtype=EQ 
