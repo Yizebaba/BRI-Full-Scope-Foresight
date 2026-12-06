@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-05 18:54 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-06 00:53 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -25,11 +25,11 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-05 12:57 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Idaho State Journal。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSjFkYVM0RHZ6WEQ2c3poRHh4aDd1OU5PRlBvTEwwdnJLUGhTQ1gxX2I4NU9Kc3VHUUgycXY2UjZQSTVTYkJoNUVKekt3d2l3d19hMUZFd3Q0NTV4dTVHNi1fakpRZ2otQkdFblpiTzVFZndsbVh2aDl6clItbkNtRWFnRmNZeVJFNmVtcmFZNXpGclR2dl9ud2N1Z1YtenNTU3Y5RXNwQVg3c1RpSGVzNFRMeTgxZ2UyamVKLXdiSnQyd0E3dEEyaXhLMGlTRkNkQzF2aUlkcG81Uk5ZcXV2dUFscXJpak9aQ2xjTHVKc1VDbDA?oc=5
-- 2026-12-05 12:38 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Oskaloosa Herald。https://news.google.com/rss/articles/CBMi-wFBVV95cUxOel9CZDhPamItUTBXR1BCU0FZbUI5RGlHUVFjQk4xQmdpLUh2dHJDNE9MbVZsWEpZWVBiNnlfMzg3ZkpCc2F1UlMtQ1JTVi1qRkxwNjBFSGZDbU1Cb3Z3ZjFhcklJdEZ3ckxtREozZldjWnlGaVdWMDhiRFc0Qzk1a2k2N3QtYkFGU29LT1dPVnJhdHZLZE5QNWtnSnp6a1FUeW1CbWpieHktT05hMWc1S0FMalBmT0lIQXlPMVpNVHlPTUNFd3FOUGt2SkpJcXU5VWdMcWdLS1NJQk54NVA1M0pqcXd6RUkyS1lTamVzTE9JRTllVTdHZnJWMA?oc=5
+- 2026-12-05 12:57 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Ottumwa Courier。https://news.google.com/rss/articles/CBMiggJBVV95cUxNc3VhMHY3b3Y1VHlkX1JwbV9CZ0p4SnZkY2Z3UlloMVJmajZhT091YzJ6NVhYX3JPZkFjVVZONWY2X3VXYm9Oc1M4SXN6c1FxY0hieDZZZzYxNVdNTTJJd0EzaG1SRWNWQlJaUVVWdXpTS1A3R0MtYlNLSl9rOUhubG9fWFlBV0dYVzB2bGtrblF4Rk1MMGZRWGJOX042RDV2b2ctRVBwbjJOb29GVWpIYnU4ZkxqWHhzVTJnWXNvdmt3UDZfQkx5bU81aWVKX29NTm9Mbndnb3JPRE03LVFXZWpPaDFYSHJma2dFWTdZV3BGNFlVdjdxaTR2MUNLUTlzcUE?oc=5
 - 2026-12-05 09:00 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Temple Daily Telegram。https://news.google.com/rss/articles/CBMilgFBVV95cUxORHBXX29zU3dsaUk2XzFjT043bUFHc1RMdGFWMGlWY2FMcHFKOHFJWnJNd0tyMVJTVXFnZlJ0czBqWERvNlNZUEROWVRremMyeFd0dzMxWFdBcHJ1bDBmY0VQU2ZqdEVkY2Y4WEhmXzNDZV9aazJadzR2Vi1BdGh5OGJZbTBmWWJhQ2tYT0U5ZWo4Uk41akE?oc=5
 - 2026-12-04 18:50 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
+- 2026-11-30 12:48 UTC：Bhote Koshi flood-affected people still staying in riverbank and temporary shelters - Nepalnews.com。https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEthWWlIRVlMSU85WlAwZ3NyY1RyRlRHWVFZZmE1bFVtTkptY3dlWGFhMEJMRW90Q2tPTHZlNlpYbkliZ3hlVjJBamxocFVRdnVqSjZyLTR3S0NNSEpfSGhzQTBQQWZPQjVxV3dsR2pOZER5c3FTMHFDRTMtck9wUXkxQVRvWUJVVk90QldRRm14V1hyQjBzTzFUMHpkTFlzTFhndUdDVy15bHlJaDVaVUxRVUs3OXdfMUdPMUhLaHo5Zw?oc=5
 - 2026-11-30 11:54 UTC：Bhotekoshi flood victims still living in temporary shelters - Khabarhub。https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMkZLVXpfdjZrb2dKSVUtY080RDVRSVJ6Ym9GNGdPMWlydmVMNVNocy1GZE9EMjBlX1B5dC1US1hyVFIzSkgzUER0azFhdEMwZFpFZEd1dUM?oc=5
-- 2026-11-30 11:21 UTC：Bhotekoshi flood-affected people still staying in riverbank and temporary shelters - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZOTVJQXpqTG1JeUxoRzZXN25iWXVlVFhER2NucXZob29hQkhoOFp4aFFvaHNQeHBEU0wtZDZteFNpZk1sQlBXMDVoTnllTXdI?oc=5
 
 ## 热索瓦加迪（Timure）口岸边检站
 
@@ -55,7 +55,6 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-04 06:29 UTC：Nepal to Channel Rs. 24,000 Crore Indian Assistance into Energy Sector; Reconstruction of Flood-Damaged Bhotekoshi Projects Among Priorities - Hindusthan Samachar English。https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGFNRjhmNUJRMVh5TDJlMDB2WXI5YjB2UFQ2cEpYSEo3QU45YTVDZWFQSk1EZmJTUzlrTlBuLXRqTzQ1YVBobld6VVdyM1pHajhnVW02TnRoSkJ6YVNsWjZYQllfTWRoUEpxRXVRV0Jab3dPTHFLVG9sdWhJQXJBbTRJa25aX0VHVzVIV1ZiYnk?oc=5
-- 2026-11-30 13:29 UTC：Bhotekoshi floods hit Suryakunda Hydro Electric resumes operations of 11 MW project - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUNSLXVVQ2ZhRVpIc0JCNmpYOG5ZSUNwX1NQR2l0U2k5c0djLWhtTWpnRkxJUHlnX3lYRkVZaVZyZFBmY1hmNVd5Zy1XLWo5MjQzblgxa3p1UXozUEtFT1FzNVB2VkZxZFV6N3dBZUUtMUNfYXpFZFB3OUUwaXgwRUYwRU1DQjg0S0RieU16bnRqMXpZMVplV1NaVkJPeE9NSjBoTHlpeXk2NlJZb3c0cGhuYWg0Zng3N0daZUpyWHZReGFOZmtqb0NB?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-11-29 06:54 UTC：Nepal earns Rs 20.48 billion from electricity exports in four months - OnlineKhabar English News
