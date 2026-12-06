@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-05 18:54 UTC）
+# 老挝项目周边近期态势（截至 2026-12-06 08:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -20,12 +20,12 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-06 06:54 UTC：China-Laos Railway brings immense benefits to Laos: Lao minister - Xinhua
 - 2026-12-05 14:30 UTC：Hop aboard! Exploring the China-Laos Railway at 5 - Modern Ghana
 - 2026-12-05 09:48 UTC：Hop aboard! Exploring the China-Laos Railway at five - CGTN
 - 2026-12-05 08:29 UTC：China-Laos Railway: When elephants meet trains, people keep the peace - CGTN
 - 2026-12-05 05:01 UTC：Laos-China Railway carries more than 82 million passengers and 96 million tonnes of freight in five years - The Star
 - 2026-12-05 01:11 UTC：China-Laos Railway reshapes travel and trade five years on - China Daily
-- 2026-12-04 18:47 UTC：Technology underpins China-Laos Railway's five-year run - India's News.Net
 - 2026-12-04 15:03 UTC：China-Laos Railway offers the world a model for coexisting with wildlife - Xinhua
 - 2026-12-04 14:10 UTC：China-Laos Railway: 5 years in numbers - Newswav
 

@@ -40,7 +40,7 @@
 
 - 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-06 00:53 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-06 08:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -65,13 +65,13 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-05 15:47 UTC：Pakistan Seeks $1.1 Billion Chinese Loan for Karakoram Highway Project - TechJuice
+- 2026-12-05 21:47 UTC：Pakistan Seeks $1.1 Billion Chinese Loan for Karakoram Highway Project - TechJuice
 - 2026-12-05 13:29 UTC：Pakistan likely to secure $1.1b Chinese financing for highway project this month - Pakistan Observer
 - 2026-12-05 11:46 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Upgrade - The Daily CPEC
 - 2026-12-05 09:00 UTC：Pakistan Seeks $1.1 Billion Chinese Financing Deal for Karakoram Highway - https://newsalert.com.pk/
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
 - 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Profit by Pakistan Today
-- 2026-11-30 23:12 UTC：Pakistan Plans Two New Motorways in Northern Regions - TechJuice
+- 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
 - 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 
 ## 卡洛特水电站（720 MW）
@@ -79,6 +79,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
 - 2026-12-05 03:15 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-04 09:53 UTC：Chinese power firm faces Rs3.56 billion tax refund delays - Profit by Pakistan Today
@@ -97,9 +98,9 @@
 - 2026-12-03 08:54 UTC：Chinese Firms Halt On-Ground Operations At Pakistan's Gwadar Port, Shift Control To Karachi Amid Baloch Threats - Swarajya。https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjM4WHBNVUJ1Wk9JTzkyOUVpQXRVeGFSUzhpUmlNdzZWWGFyeEptWEdKX1o4andrVndVUEIyYmN3aFpwM2lEcjNHdnk2SUtVYTBBdHVOa01xTnE2bV9PNTY5TnJvb1FldkRGRVV6dlNkcmJtYldBa2ExdDgzU3hVXzJyVElNTVp3bnRZYjZhVzVoUjNPSFNlbkZTWFJtSDQtdm9LRGRHdG04Qllnak5SV3RVeXg5TEFCOGcxOEZQREZpcnRRWUNUSXZDMUs3RExvU29COWxfUzhoNkky0gHsAUFVX3lxTFBFWFhXZlFhTTd4X0l0enhlbmhNUHloeURDcFF5VmlQSEQ1ZXllMFJzS3QxZXg1TzZDNXZCQVZnbDJYQnNoUTBiekxpZGZUR0FkZm9VcUFlS3BmbGhnT2RXY0dtanBieVEzRlZ4MUJ6OEFoTFZzZGFob3hkLUVGUUQzUTFoalJQendxelBlbllmRF9hQkhFWEJ0dGJJUFZQTlJfOTVpbWpBeElidG9PcERPQmpzMzFqNnlHYzJEZ1ZYbDlweEtScFNFMnFiT2FHS2NSY2pHVkdIUldBREtveUR5X2s2WVljOU9kSVJY?oc=5
 - 2026-12-03 01:48 UTC：Search for missing Gwadar official yields no clue - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYcE5xNThibXRjVXp5UDhPQnd1dlJhVFlUX25WWnlVSlFScWlRVlZjNkh0YVRKUC10U0RVX0dhbFVGZDRmcFVkcw?oc=5
 - 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
-- 2026-11-29 01:56 UTC：Six terrorists killed in Balochistan operation - The Express Tribune。https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOVFQX1pQU1hGeDJVNE1FTkJsbTlNSUNRQ2N2NWs2Njk5bUVqTjgxdlVQMTZJemk4ZW9iNVRKXzE3TVpwUWlFc0VOWFRyUjhERVFWZjB4SjAycU1ZNWJuMXV3czZUd3ExbjNDU3UzNy1hQm9nam1PVnRJQS1HeXoxdWtjZFBIaGxhbWp30gGTAUFVX3lxTE9weTVQQ1ZrVFU4U0x0eEo1NE5oajlOdzVIcGNfckdqWHpEQU5RMEphWWpSYWN4UGZlQlp0Rml3MFlsR1EzWkUyek5aUU1DQ3ZjV0ZtZXV6eklMSUZ1WXZyaVU5cWdiR3R6N2NrRVAyQTNXdmhveFNybFVkSjY2bl9fdVZ6X2NhdDNKVnRmNnZqYm1mQQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
 - 2026-12-05 09:58 UTC：Nearly 1,000 People Rescued After Hostage Situation in Pakistan - blue News
 - 2026-12-04 21:56 UTC：free-medical-camps - Balochistan Pulse
@@ -107,7 +108,6 @@
 - 2026-12-04 11:36 UTC：Pakistan Army organizes free medical camps in Gwadar - Abb Takk News
 - 2026-12-04 10:25 UTC：China Reaffirms CPEC 2.0 Commitment to Pakistan - Wisevoter
 - 2026-12-04 09:55 UTC：Pakistan Pushes to Join North-South Transport Corridor - Wisevoter
-- 2026-12-04 09:29 UTC：Pakistan Army Organizes Free Medical Camps in Gwadar - The Daily CPEC
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
