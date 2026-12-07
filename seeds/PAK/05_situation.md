@@ -36,11 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-11-30 02:48 UTC：M5.1，78 km NNW of Thang, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1 
-
-# 巴基斯坦项目周边近期态势（截至 2026-12-06 17:47 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-07 07:54 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -71,8 +67,8 @@
 - 2026-12-05 09:00 UTC：Pakistan Seeks $1.1 Billion Chinese Financing Deal for Karakoram Highway - https://newsalert.com.pk/
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
 - 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Profit by Pakistan Today
+- 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
 - 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
-- 2026-11-30 13:18 UTC：Pakistan to Get 2 New Motorways - ProPakistani
 
 ## 卡洛特水电站（720 MW）
 
@@ -101,14 +97,14 @@
 - 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-07 05:38 UTC：Pakistan Upgrades Airports With New Runways and Modern Facilities - Bloom Pakistan
+- 2026-12-07 03:23 UTC：A new economic corridor - The News Pakistan
+- 2026-12-07 00:21 UTC：Five bodies found in Kech, Nasirabad - Dawn
+- 2026-12-06 18:17 UTC：Pakistan Map Change | Karachi and Gwadar | Federal Control Rumours | Dus with Imran Sultan - Aaj English TV
 - 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
 - 2026-12-05 21:45 UTC：Minister seeks investment in blue economy - The Express Tribune
-- 2026-12-05 09:58 UTC：Nearly 1,000 People Rescued After Hostage Situation in Pakistan - blue News
-- 2026-12-05 01:19 UTC：CPEC to usher in new era of Pakistan's development: minister - Xinhua
-- 2026-12-04 21:56 UTC：free-medical-camps - Balochistan Pulse
-- 2026-12-04 11:36 UTC：Pakistan Army organizes free medical camps in Gwadar - Abb Takk News
-- 2026-12-04 10:25 UTC：China Reaffirms CPEC 2.0 Commitment to Pakistan - Wisevoter
+- 2026-12-05 13:26 UTC：Ishaq Dar meets Qatari, Egyptian counterparts on sidelines of Doha Forum - Aaj English TV
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
