@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-02 03:18 UTC：M4.6，40 km WNW of Kirakira, Solomon Islands。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-03 12:00 UTC：Green 级 TC，Tropical Cyclone XAVIER-26。https://www.gdacs.org/report.aspx?eventid=1001354&episodeid=4&eventtype=TC 

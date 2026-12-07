@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-06 17:47 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-07 00:05 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -31,6 +31,9 @@
 - 2026-11-30 12:48 UTC：Bhote Koshi flood-affected people still staying in riverbank and temporary shelters - Nepalnews.com。https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEthWWlIRVlMSU85WlAwZ3NyY1RyRlRHWVFZZmE1bFVtTkptY3dlWGFhMEJMRW90Q2tPTHZlNlpYbkliZ3hlVjJBamxocFVRdnVqSjZyLTR3S0NNSEpfSGhzQTBQQWZPQjVxV3dsR2pOZER5c3FTMHFDRTMtck9wUXkxQVRvWUJVVk90QldRRm14V1hyQjBzTzFUMHpkTFlzTFhndUdDVy15bHlJaDVaVUxRVUs3OXdfMUdPMUhLaHo5Zw?oc=5
 - 2026-11-30 11:54 UTC：Bhotekoshi flood victims still living in temporary shelters - Khabarhub。https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pMkZLVXpfdjZrb2dKSVUtY080RDVRSVJ6Ym9GNGdPMWlydmVMNVNocy1GZE9EMjBlX1B5dC1US1hyVFIzSkgzUER0azFhdEMwZFpFZEd1dUM?oc=5
 
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-06 16:05 UTC：China commits to reopening Tatopani border point soon - myRepublica
+
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
@@ -39,11 +42,13 @@
 - 2026-12-04 18:50 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - myRepublica。https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2xaaDh5MGtuTUlpODFmN1FpZ0lWRFVZYWtKdUhRN3ZHakpXcnZXTWxWRjJaNm5iajJTZDdCUFZlQ0VxaGFEbzg1LVhSU3MxbmNkX0xxVEtaQ3hWeWJrelNxVkFHbEFyMUFzS1NpUHJtb3liMUpfQnhSSjFsRjI4b1VCZjJXcGZqSEptRm50aUE3bHo4cXVFZzI5cF91YWFfa1c5bE0wWEpzT3QyUHNjNU0tZlVMR2I4OTJUbjBIbw?oc=5
 - 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - Hamro Patro。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2V2Qkt1YUpmNzk5R0lYbUhCUlAtT0RpUUZud3o3TVJrcW1mZ3ZYM2tnS3ZlUXVfbnAzN3BZZWRuR3lSOXQtMzZKcG9DWFhuOWpEUmozTXBwd1EtdHdQLTNDMFBqdWVLdGw3VVh1YkNsV3Y3S3pSckVsa0JJWE5ybi1uOXBLWEpzZENXX0J5c2NMeDNtdTNuYlVORFk5M3hiMDZTUDBxM1FzNXFnSHF0ZVhnekxWMVZVZFNnZ08zT1ZtdW1fNk90UA?oc=5
-- 2026-12-03 08:09 UTC：Temporary shelters built for flood-displaced residents of Timure in Rasuwa - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1VOYkM4cGh6aDB2UXM2R2xkS25Vb3A0NmlPdHNnWnl1bkZqbGx0RENNY01QbmFkakJ3SUFzVVZETnM4QUs5YlpzbGQyUTBEX0NldDdEdkVmV05VTXJra19PSEhBZG5BWFRXRG5QSnhISzZiZjdSajBpQXB1Z0IxbzQtVGh2bkVCdUIzRkhUSU9FN1djOTNjNVlROGJ5Vkl6N3I4VDNHWkljTG82MDhxdjJmWW4?oc=5
+- 2026-12-03 10:46 UTC：Flash flood in mountainous region of Rasuwa, Nepal, washes away villages and infrastructure, kills 8 - The Straits Times。https://news.google.com/rss/articles/CBMiXkFVX3lxTE1oenNCWFFMSlZhNThDX1ZYN1hxcU93MGVTUE9ESUlxcHY1Z3pwMkxhNmhJb1ZrLXRYNHZKYkZBNGo2aS1PbWpzSTVKWkJFalRZaXk0VkV6YTlvUjhvaXc?oc=5
 - 2026-12-03 06:59 UTC：38 temporary shelters built in Khadi for Timure flood victims - Deshsanchar。https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUFwZ2h3LTRVWm1EdGlwNUJlVW4zeWRDTURhcE1NZ05Zb0pmaFJ5cUlHRzdYbzhoam9pZjBQYnpZbk1PQzNaNWlVNi16d2UzN1FmMlptbDNFTTJuSnlmOUtqcWN0WjJjZGxIYWExR0V4NWM0WmZLNVRoZW1yVjY1M3BzaklVUWlGNFlMRERGa0taMmt2bU5tOV9n?oc=5
 - 2026-12-03 05:00 UTC：38 temporary shelters built for Timure flood victims - OnlineKhabar English News。https://news.google.com/rss/articles/CBMicEFVX3lxTFBwNUxoRWg4NU53SUViOUoyb2UtbUJQdkVlQ0xOTHgyVmRqcHhiQVRYODdWTy1GOU5DQ0VKMzFfWjNaZXFlb0NJdmdZRkE3azVrWEFIbGEwUWs4S1BtOWVTNk9qUkJySXU0bzV4d3I0MWQ?oc=5
-- 2026-12-03 03:52 UTC：38 Temporary Shelters Built for Timure Flood Victims in Khaidi - Ratopati。https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmVzY1dVOFkySUpxZ3dvdmJRdWxUSUNSQnhaUHJ1S2xMVzg2ZXRqMGxzZzRXZkxRNzVDQ0Vob291UEhnMFgzaGh5SlVFQnkxakF1ZEhnQ1ZaNEVfUUllX1IyNzlsZmgyQk1vNEdVRnhhZnRuaElaTGp0WWo1b2tDSko0c1owYjgtaUk3UXdLdGM1UHNUa2t4T0l5MzNsSHFIeXc?oc=5
 - 2026-12-03 03:49 UTC：38 Temporary Shelters Built for Timure Flood Victims in Khaidi - Hamro Patro。https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbDJmS1V0Ykp0eXNUX1VkOFBhY1hRNXV6UjFBb2FzMFRMdjlGZUxpVUVlSGlHeXpvemRlM2dSSHQxQXJqc0FmWS16Vk1vZ0d5aWhycGxyaGIzaWFWcldPX0xobDhMTjZEQUpBTlVnUEVHZXVhREs3V2dqcF8tY0xPeWpSZ2FCaFA1am1Jd2lWa1k3eU1GNlRKWGtCWVNscndYSDd5Wk1ONVgwcDN6QXBCTnlxMWVoQ1JPOFMyTG9uVm1wdw?oc=5
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-06 16:05 UTC：China commits to reopening Tatopani border point soon - myRepublica
 
 ## 上特里苏利 3A 水电站（60 MW）
 

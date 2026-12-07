@@ -9,3 +9,11 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-19 00:00 UTC：US State Dept China - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.chn.html 
+
+## 地震（USGS，M4.5+，近 7 天）
+
+- 2026-12-06 19:26 UTC：M4.9，123 km ENE of Turpan, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-06 19:26 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1581360&episodeid=1751110&eventtype=EQ 

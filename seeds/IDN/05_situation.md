@@ -17,6 +17,8 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-07 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL 
+- 2026-12-06 17:33 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581346&episodeid=1751133&eventtype=EQ 
 - 2026-12-06 13:50 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581333&episodeid=1751074&eventtype=EQ 
 - 2026-12-06 07:15 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581299&episodeid=1751032&eventtype=EQ 
 - 2026-12-06 06:03 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581286&episodeid=1751018&eventtype=EQ 
