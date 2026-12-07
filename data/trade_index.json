@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-30T14:21:16Z",
+"generated": "2026-12-07T14:33:48Z",
 "source": "UN Comtrade 公共预览接口",
 "countries": {
 "NPL": {
@@ -24,18 +24,18 @@
 "china_year": null
 },
 "LAO": {
-"year": 2023,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "NZL": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "ALB": {
 "year": 2024,
@@ -367,137 +367,137 @@
 "china_year": 2025
 },
 "ERI": {
-"year": null,
-"basis": null,
+"year": 2025,
+"basis": "镜像：各国对它的申报",
 "n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"n_partners": 25,
+"china_year": 2025
 },
 "ETH": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2023,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "GAB": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2023,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "GMB": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2024,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "GHA": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "GIN": {
-"year": null,
-"basis": null,
+"year": 2025,
+"basis": "镜像：各国对它的申报",
 "n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"n_partners": 25,
+"china_year": 2025
 },
 "GNB": {
-"year": null,
-"basis": null,
+"year": 2025,
+"basis": "镜像：各国对它的申报",
 "n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"n_partners": 25,
+"china_year": 2025
 },
 "KEN": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "LSO": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2024,
+"basis": "本国申报",
+"n_ind": 97,
+"n_partners": 25,
+"china_year": 2025
 },
 "LBR": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 95,
+"n_partners": 25,
+"china_year": 2025
 },
 "MDG": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "MWI": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "MLI": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2024,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "MRT": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 94,
+"n_partners": 25,
+"china_year": 2025
 },
 "MOZ": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "NAM": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 97,
+"n_partners": 25,
+"china_year": 2025
 },
 "NER": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "NGA": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "RWA": {
-"year": null,
-"basis": null,
+"year": 2025,
+"basis": "本国申报",
 "n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"n_partners": 25,
+"china_year": 2024
 },
 "SEN": {
 "year": null,
@@ -927,130 +927,130 @@
 "china_year": null
 },
 "IDN": {
-"year": 2023,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "KIR": {
-"year": 2025,
-"basis": "镜像：各国对它的申报",
+"year": null,
+"basis": null,
 "n_ind": 0,
-"n_partners": 25,
-"china_year": 2025
+"n_partners": 0,
+"china_year": null
 },
 "KOR": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "MYS": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "FSM": {
-"year": 2025,
-"basis": "镜像：各国对它的申报",
+"year": null,
+"basis": null,
 "n_ind": 0,
-"n_partners": 25,
-"china_year": 2025
+"n_partners": 0,
+"china_year": null
 },
 "MNG": {
-"year": 2023,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "MMR": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 95,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "NIU": {
-"year": 2025,
-"basis": "镜像：各国对它的申报",
+"year": null,
+"basis": null,
 "n_ind": 0,
-"n_partners": 25,
-"china_year": 2025
+"n_partners": 0,
+"china_year": null
 },
 "PNG": {
-"year": 2024,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "PHL": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "WSM": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "SGP": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "SLB": {
-"year": 2025,
-"basis": "镜像：各国对它的申报",
+"year": null,
+"basis": null,
 "n_ind": 0,
-"n_partners": 25,
-"china_year": 2025
+"n_partners": 0,
+"china_year": null
 },
 "THA": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "TLS": {
-"year": 2023,
-"basis": "本国申报",
-"n_ind": 96,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "TON": {
-"year": 2025,
-"basis": "本国申报",
-"n_ind": 94,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 },
 "VUT": {
-"year": 2025,
-"basis": "镜像：各国对它的申报",
+"year": null,
+"basis": null,
 "n_ind": 0,
-"n_partners": 25,
-"china_year": 2025
+"n_partners": 0,
+"china_year": null
 },
 "VNM": {
-"year": 2023,
-"basis": "本国申报",
-"n_ind": 97,
-"n_partners": 25,
-"china_year": 2025
+"year": null,
+"basis": null,
+"n_ind": 0,
+"n_partners": 0,
+"china_year": null
 }
 },
 "hs_names": {
