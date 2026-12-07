@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：8,971（2024 年）
 - 高技术出口占制成品出口（%）：8.71（2024 年）
 - 高技术出口（现价美元）：104.07 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 762,430 篇（OpenAlex），主要学科：Social Sciences（260,358）、Business, Management and Accounting（143,806）、Medicine（68,398）、Computer Science（42,891）、Arts and Humanities（40,851）、Agricultural and Biological Sciences（40,125）、Engineering（32,088）、Psychology（31,247）
+- 2025 年有本国作者参与的论文约 790,569 篇（OpenAlex），主要学科：Social Sciences（270,089）、Business, Management and Accounting（148,506）、Medicine（70,489）、Computer Science（44,063）、Arts and Humanities（42,681）、Agricultural and Biological Sciences（42,533）、Engineering（32,986）、Psychology（32,596）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/IDN ；Wikidata https://www.wikidata.org/ （CC0）。

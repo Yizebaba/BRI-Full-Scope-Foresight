@@ -68,7 +68,7 @@
 - 科技期刊论文（篇）：1,547（2023 年）
 - 高技术出口占制成品出口（%）：2.10（2023 年）
 - 高技术出口（现价美元）：624 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 7,236 篇（OpenAlex），主要学科：Medicine（1,638）、Agricultural and Biological Sciences（1,027）、Social Sciences（952）、Environmental Science（622）、Engineering（466）、Economics, Econometrics and Finance（335）、Physics and Astronomy（258）、Computer Science（208）
+- 2025 年有本国作者参与的论文约 7,259 篇（OpenAlex），主要学科：Medicine（1,639）、Agricultural and Biological Sciences（1,032）、Social Sciences（957）、Environmental Science（625）、Engineering（466）、Economics, Econometrics and Finance（337）、Physics and Astronomy（260）、Computer Science（208）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/CMR ；Wikidata https://www.wikidata.org/ （CC0）。

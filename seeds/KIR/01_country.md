@@ -8,7 +8,7 @@
 - 政府首脑：塔内希·马茂（Taneti Maamau）；职位：基里巴斯总统（President of Kiribati）
 - 立法机构：议会（House of Assembly of Kiribati）
 - 中央银行：Bank of Kiribati
-- 首都：南塔拉瓦（South Tarawa）；货币：澳大利亚元（Australian dollar）、基里巴斯元（Kiribati dollar）；官方语言：英语（English）、吉里巴斯語（Gilbertese）
+- 首都：南塔拉瓦（South Tarawa）；货币：澳大利亚元（Australian dollar）、基里巴斯元（Kiribati dollar）；官方语言：英语（English）、吉里巴斯语（Gilbertese）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 

@@ -31,21 +31,6 @@
 - Chinese Ministry：在越南出现在 1 个项目中。例：2006 年 Chinese Ministry donates computers to Vietnamese Ministry
 - Chinese Ministry of Public Security：在越南出现在 1 个项目中。例：2020 年 Chinese Ministry of Public Security provides anti-epidemic supplies to the Ministry of Public Security of Viet
 
-## 主要贸易伙伴（UN Comtrade，2023 年，本国申报）
-
-- 中国：越南对其出口 605.74 亿美元，自其进口 1106.55 亿美元
-- 美国：越南对其出口 970.72 亿美元，自其进口 138.27 亿美元
-- 韩国：越南对其出口 234.48 亿美元，自其进口 523.86 亿美元
-- 日本：越南对其出口 233.14 亿美元，自其进口 216.13 亿美元
-- 中国台湾地区（Comtrade 记作 Other Asia, nes）：越南对其出口 47.09 亿美元，自其进口 184.19 亿美元
-- 泰国：越南对其出口 69.31 亿美元，自其进口 117.92 亿美元
-- 印度：越南对其出口 84.97 亿美元，自其进口 58.60 亿美元
-- 澳大利亚：越南对其出口 52.68 亿美元，自其进口 85.59 亿美元
-- 印度尼西亚：越南对其出口 50.76 亿美元，自其进口 87.31 亿美元
-- 未列明地区：越南对其出口 57.67 亿美元，自其进口 69.97 亿美元
-- 马来西亚：越南对其出口 48.63 亿美元，自其进口 78.06 亿美元
-- 中国香港：越南对其出口 96.00 亿美元，自其进口 16.14 亿美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Vietnam - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vnm.html

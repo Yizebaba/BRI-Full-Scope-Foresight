@@ -8,7 +8,7 @@
 - 政府首脑：阿扎利·阿苏马尼（Azali Assoumani）；职位：科摩罗总统（President of Comoros）
 - 立法机构：科摩罗联盟议会（Assembly of the Union of the Comoros）
 - 中央银行：科摩罗中央银行（Central Bank of the Comoros）
-- 首都：莫洛尼（Moroni）；货币：科摩罗法郎（Comorian franc）；官方语言：法语（French）、科摩罗语（Comorian）、阿拉伯语（Arabic）
+- 首都：莫洛尼（Moroni）；货币：科摩罗法郎（Comorian franc）；官方语言：法语（French）、阿拉伯语（Arabic）、科摩罗语（Comorian）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 

@@ -74,7 +74,7 @@
 - 非居民专利申请（件）：3.00（2022 年）
 - 高技术出口占制成品出口（%）：15.21（2023 年）
 - 高技术出口（现价美元）：3414 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 743 篇（OpenAlex），主要学科：Medicine（148）、Social Sciences（85）、Engineering（73）、Agricultural and Biological Sciences（65）、Earth and Planetary Sciences（51）、Environmental Science（49）、Materials Science（48）、Arts and Humanities（41）
+- 2025 年有本国作者参与的论文约 746 篇（OpenAlex），主要学科：Medicine（148）、Social Sciences（85）、Engineering（74）、Agricultural and Biological Sciences（65）、Earth and Planetary Sciences（51）、Environmental Science（50）、Materials Science（49）、Arts and Humanities（40）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/TJK ；Wikidata https://www.wikidata.org/ （CC0）。

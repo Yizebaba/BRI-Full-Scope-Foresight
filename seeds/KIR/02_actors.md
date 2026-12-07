@@ -16,21 +16,6 @@
 - Chinese Government gives agrciultural：在基里巴斯出现在 1 个项目中，涉及金额约 280 万美元。例：2021 年 Chinese Government gives agrciultural grant worth AUD 2.8 million to Kiribati Ministry of Environment, Lands a
 - 中国驻当地使领馆：在基里巴斯出现在 2 个项目中。例：2021 年 Chinese Embassy to Kiribati donates fitness equipments and Chinese books to Kiribati's Parliament；2021 年 Chinese Embassy to Kiribati donates books and sports equipment to University of South Pacific Kiribati
 
-## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
-
-- 中国：基里巴斯对其出口 165 美元，自其进口 1.59 亿美元
-- 泰国：基里巴斯对其出口 6172 万美元，自其进口 555 万美元
-- 斐济：基里巴斯对其出口 226 万美元，自其进口 2361 万美元
-- 澳大利亚：基里巴斯对其出口 6 万美元，自其进口 2447 万美元
-- 日本：基里巴斯对其出口 891 万美元，自其进口 1499 万美元
-- 新西兰：基里巴斯对其出口 17 万美元，自其进口 1227 万美元
-- 韩国：基里巴斯对其出口 197 万美元，自其进口 756 万美元
-- 哥伦比亚：基里巴斯对其出口 849 万美元，自其进口 无数据
-- 菲律宾：基里巴斯对其出口 518 万美元，自其进口 126 万美元
-- 新加坡：基里巴斯对其出口 6 万美元，自其进口 517 万美元
-- 印度尼西亚：基里巴斯对其出口 99 美元，自其进口 458 万美元
-- 马来西亚：基里巴斯对其出口 123 万美元，自其进口 257 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Kiribati - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kir.html

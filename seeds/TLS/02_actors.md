@@ -15,8 +15,8 @@
 - 中国政府：在东帝汶出现在 38 个项目中，涉及金额约 8504 万美元。例：2003 年 Chinese Government provides $9.3 million grant for Ministry of Foreign Affairs Office Building Construction Pr；2007 年 Chinese Government provides $6.8 million grant for Presidential Palace Construction Project (Linked to Project；2012 年 Chinese Government provides $8 million grant for Customs Inspection Equipment Project
 - 中国驻当地使领馆：在东帝汶出现在 12 个项目中，涉及金额约 8 万美元。例：2021 年 Chinese embassy donates $20,000 to Centro Quesadhip Ruak Foundation；2021 年 Chinese Embassy donates USD 20,000 to Asosiasaun Café Timor；2020 年 Chinese Embassy in Timor-Leste provides 40,000 face masks to the Timor-Leste Ministry of the Interior in Augus
 - China Harbor Engineering：在东帝汶出现在 1 个项目中，涉及金额约 2 万美元。例：2021 年 China Harbor Engineering donates anti-epidemic supplies to SAMES Timor-Leste in March 2021
-- 中国机械设备工程（CMEC）：在东帝汶出现在 1 个项目中。例：2006 年 China's CMEC donates 4500 tons of rice and 50 tons of oil to Timor-Leste
 - China's CMEC：在东帝汶出现在 1 个项目中。例：2006 年 China's CMEC donates 4500 tons of rice and 50 tons of oil to Timor-Leste
+- 中国机械设备工程（CMEC）：在东帝汶出现在 1 个项目中。例：2006 年 China's CMEC donates 4500 tons of rice and 50 tons of oil to Timor-Leste
 - 2014: China：在东帝汶出现在 1 个项目中。例：2014 年 2014: China donates medical supplies to National Hospital of Timor Leste (Linked with #38110)
 - 2012: China：在东帝汶出现在 1 个项目中。例：2012 年 2012: China donates medical supplies to National Hospital of Timor Leste (Linked with #38110)
 - LongPing High-Tech Agricultural Co Ltd：在东帝汶出现在 1 个项目中。例：2011 年 LongPing High-Tech Agricultural Co Ltd donates agricultural equipment to Timor-Leste for Phase II of the Hybri
@@ -30,21 +30,6 @@
 - 汉办 / 孔子学院总部（Hanban）：在东帝汶出现在 1 个项目中。例：2019 年 Hanban establishes Confucius Classroom in Timor-Leste with Shanxi University in 2019
 - Hunan Province：在东帝汶出现在 1 个项目中。例：2020 年 Hunan Province provides Covid supplies to the Timor-Leste Ministry of Agriculture and Fisheries in June 2020
 - Chinese Ministry of National Defense：在东帝汶出现在 1 个项目中。例：2020 年 Chinese Ministry of National Defense donates Covid supplies to the Ministry of National Defense of Timor-Leste
-
-## 主要贸易伙伴（UN Comtrade，2023 年，本国申报）
-
-- 印度尼西亚：东帝汶对其出口 1176 万美元，自其进口 3.00 亿美元
-- 中国：东帝汶对其出口 7621 万美元，自其进口 1.29 亿美元
-- 新加坡：东帝汶对其出口 3124 万美元，自其进口 9424 万美元
-- 澳大利亚：东帝汶对其出口 2756 万美元，自其进口 6047 万美元
-- 中国台湾地区（Comtrade 记作 Other Asia, nes）：东帝汶对其出口 66 万美元，自其进口 8193 万美元
-- 印度：东帝汶对其出口 18 美元，自其进口 5215 万美元
-- 马来西亚：东帝汶对其出口 4 万美元，自其进口 3022 万美元
-- 美国：东帝汶对其出口 262 万美元，自其进口 2129 万美元
-- 中国香港：东帝汶对其出口 2 万美元，自其进口 2088 万美元
-- 越南：东帝汶对其出口 无数据，自其进口 1999 万美元
-- 日本：东帝汶对其出口 484 万美元，自其进口 1325 万美元
-- 巴西：东帝汶对其出口 1503 美元，自其进口 1399 万美元
 
 ## 发布旅行建议的外国政府
 

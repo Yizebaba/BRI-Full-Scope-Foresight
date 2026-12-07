@@ -33,21 +33,6 @@
 - 中国银行（Bank of China）：在缅甸出现在 1 个项目中，涉及金额约 16 万美元。例：2020 年 Bank of China and China Foundation for Poverty Alleviation provide 100 scholarships to students at Yangon Univ
 - Chinese company：在缅甸出现在 1 个项目中，涉及金额约 15 万美元。例：2008 年 Chinese company donates $100,000 to Myanmar for cyclone relief (linked to #35871 and #35872)
 
-## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
-
-- 中国：缅甸对其出口 43.12 亿美元，自其进口 59.52 亿美元
-- 泰国：缅甸对其出口 26.55 亿美元，自其进口 16.01 亿美元
-- 新加坡：缅甸对其出口 7060 万美元，自其进口 26.54 亿美元
-- 马来西亚：缅甸对其出口 1.75 亿美元，自其进口 14.16 亿美元
-- 印度：缅甸对其出口 9.24 亿美元，自其进口 4.09 亿美元
-- 日本：缅甸对其出口 11.64 亿美元，自其进口 1.29 亿美元
-- 印度尼西亚：缅甸对其出口 1.31 亿美元，自其进口 9.02 亿美元
-- 德国：缅甸对其出口 6.79 亿美元，自其进口 6273 万美元
-- 美国：缅甸对其出口 6.16 亿美元，自其进口 9408 万美元
-- 韩国：缅甸对其出口 4.38 亿美元，自其进口 1.70 亿美元
-- 越南：缅甸对其出口 1.88 亿美元，自其进口 2.83 亿美元
-- 波兰：缅甸对其出口 4.53 亿美元，自其进口 65 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Burma - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mmr.html

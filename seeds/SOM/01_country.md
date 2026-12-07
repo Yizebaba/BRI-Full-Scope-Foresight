@@ -63,7 +63,7 @@
 - 科技期刊论文（篇）：152（2023 年）
 - 本国居民专利申请（件）：1.00（1984 年）
 - 非居民专利申请（件）：7.00（1985 年）
-- 2025 年有本国作者参与的论文约 1,187 篇（OpenAlex），主要学科：Medicine（415）、Social Sciences（218）、Economics, Econometrics and Finance（77）、Agricultural and Biological Sciences（67）、Business, Management and Accounting（66）、Computer Science（43）、Environmental Science（40）、Health Professions（37）
+- 2025 年有本国作者参与的论文约 1,194 篇（OpenAlex），主要学科：Medicine（416）、Social Sciences（222）、Economics, Econometrics and Finance（77）、Agricultural and Biological Sciences（68）、Business, Management and Accounting（66）、Computer Science（44）、Environmental Science（40）、Health Professions（37）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SOM ；Wikidata https://www.wikidata.org/ （CC0）。

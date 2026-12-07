@@ -7,8 +7,11 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-07 13:12 UTC：M5，133 km ENE of Diego de Almagro, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m 
+- 2026-12-07 11:01 UTC：M4.5，52 km NE of Calama, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99 
 - 2026-12-05 12:46 UTC：M4.6，55 km NNE of Tocopilla, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5 
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-05 12:46 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1581177&episodeid=1750892&eventtype=EQ 
+- 2026-12-07 13:12 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1581459&episodeid=1751220&eventtype=EQ 
+- 2026-12-07 11:01 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1581449&episodeid=1751205&eventtype=EQ 

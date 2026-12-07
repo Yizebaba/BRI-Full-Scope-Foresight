@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-01 08:03 UTC：M4.5，27 km NW of Albardón, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7 
-- 2026-11-30 15:16 UTC：M4.7，22 km NE of El Bolsón, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueit 

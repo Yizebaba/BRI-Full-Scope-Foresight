@@ -73,7 +73,7 @@
 - 非居民专利申请（件）：6.00（2023 年）
 - 高技术出口占制成品出口（%）：4.83（2015 年）
 - 高技术出口（现价美元）：303 万美元（2015 年）
-- 2025 年有本国作者参与的论文约 4,215 篇（OpenAlex），主要学科：Medicine（734）、Social Sciences（531）、Arts and Humanities（408）、Business, Management and Accounting（334）、Computer Science（303）、Engineering（273）、Mathematics（236）、Dentistry（195）
+- 2025 年有本国作者参与的论文约 4,233 篇（OpenAlex），主要学科：Medicine（736）、Social Sciences（533）、Arts and Humanities（411）、Business, Management and Accounting（338）、Computer Science（304）、Engineering（273）、Mathematics（237）、Dentistry（195）
 - 塔瓦库·卡曼（Tawakkol Karman）：诺贝尔和平奖，2011 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

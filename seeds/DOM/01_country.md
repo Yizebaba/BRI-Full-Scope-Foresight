@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：202（2024 年）
 - 高技术出口占制成品出口（%）：7.69（2024 年）
 - 高技术出口（现价美元）：5.76 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,207 篇（OpenAlex），主要学科：Social Sciences（381）、Medicine（298）、Agricultural and Biological Sciences（81）、Psychology（66）、Computer Science（47）、Engineering（47）、Environmental Science（44）、Arts and Humanities（39）
+- 2025 年有本国作者参与的论文约 1,228 篇（OpenAlex），主要学科：Social Sciences（392）、Medicine（299）、Agricultural and Biological Sciences（82）、Psychology（68）、Computer Science（47）、Engineering（47）、Environmental Science（44）、Arts and Humanities（41）
 - 马里奥·巴尔加斯·略萨（Mario Vargas Llosa）：诺贝尔文学奖，2010 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

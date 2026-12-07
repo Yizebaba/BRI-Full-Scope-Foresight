@@ -79,7 +79,7 @@
 - 非居民专利申请（件）：1,590（2024 年）
 - 高技术出口占制成品出口（%）：6.37（2024 年）
 - 高技术出口（现价美元）：8.10 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 116,968 篇（OpenAlex），主要学科：Social Sciences（30,073）、Engineering（13,357）、Business, Management and Accounting（10,641）、Arts and Humanities（10,293）、Medicine（9,113）、Economics, Econometrics and Finance（7,943）、Computer Science（7,469）、Agricultural and Biological Sciences（5,135）
+- 2025 年有本国作者参与的论文约 120,112 篇（OpenAlex），主要学科：Social Sciences（30,577）、Engineering（13,948）、Business, Management and Accounting（11,121）、Arts and Humanities（10,407）、Medicine（9,356）、Economics, Econometrics and Finance（8,133）、Computer Science（7,854）、Agricultural and Biological Sciences（5,217）
 - 马林娜·维亚佐夫斯卡（Maryna Viazovska）：菲尔兹奖，2022 年
 - 弗拉基米尔·德林费尔德（Vladimir Drinfeld）：菲尔兹奖，1990 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

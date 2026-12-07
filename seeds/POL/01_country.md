@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：90.00（2024 年）
 - 高技术出口占制成品出口（%）：13.51（2024 年）
 - 高技术出口（现价美元）：401.10 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 97,920 篇（OpenAlex），主要学科：Medicine（17,757）、Social Sciences（14,833）、Engineering（9,912）、Arts and Humanities（9,335）、Agricultural and Biological Sciences（5,369）、Computer Science（4,251）、Environmental Science（4,176）、Physics and Astronomy（4,108）
+- 2025 年有本国作者参与的论文约 98,778 篇（OpenAlex），主要学科：Medicine（17,865）、Social Sciences（14,962）、Engineering（10,028）、Arts and Humanities（9,385）、Agricultural and Biological Sciences（5,415）、Computer Science（4,300）、Environmental Science（4,224）、Physics and Astronomy（4,139）
 - 维克托·安博斯（Victor Ambros）：诺贝尔生理学或医学奖，2024 年
 - 奥尔加·托卡尔丘克（Olga Tokarczuk）：诺贝尔文学奖，2018 年
 - 维斯瓦娃·辛波斯卡（Wisława Szymborska）：诺贝尔文学奖，1996 年
@@ -84,8 +84,8 @@
 - 乔治·夏帕克（Georges Charpak）：诺贝尔物理学奖，1992 年
 - 莱赫·瓦文萨（Lech Wałęsa）：诺贝尔和平奖，1983 年
 - 切斯瓦夫·米沃什（Czesław Miłosz）：诺贝尔文学奖，1980 年
-- 梅纳赫姆·贝京（Menachem Begin）：诺贝尔和平奖，1978 年
 - 艾薩克·巴甚維斯·辛格（Isaac Bashevis Singer）：诺贝尔文学奖，1978 年
+- 梅纳赫姆·贝京（Menachem Begin）：诺贝尔和平奖，1978 年
 - 朱利叶斯·阿克塞尔罗德（Julius Axelrod）：诺贝尔生理学或医学奖，1970 年
 - 塔德乌什·赖希施泰因（Tadeusz Reichstein）：诺贝尔生理学或医学奖，1950 年
 - 亨利克·亞當·亞歷山大·皮烏斯·显克微支（Henryk Sienkiewicz）：诺贝尔文学奖，1905 年

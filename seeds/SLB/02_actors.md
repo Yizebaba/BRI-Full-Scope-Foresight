@@ -19,21 +19,6 @@
 - 中国港湾工程（CHEC）：在所罗门群岛出现在 1 个项目中。例：2020 年 China Harbour Engineering Company donates New Year's gifts to Honiara Central Police Station (Linked to Projec
 - Jiangmen City Government：在所罗门群岛出现在 1 个项目中。例：2021 年 Jiangmen City Government donates 3 garbage trucks and 200 garbage bins to Honiara City Council
 
-## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
-
-- 中国：所罗门群岛对其出口 3.17 亿美元，自其进口 2.62 亿美元
-- 澳大利亚：所罗门群岛对其出口 2.22 亿美元，自其进口 8708 万美元
-- 新加坡：所罗门群岛对其出口 76 万美元，自其进口 1.07 亿美元
-- 马来西亚：所罗门群岛对其出口 4638 万美元，自其进口 2624 万美元
-- Italy：所罗门群岛对其出口 4650 万美元，自其进口 4 万美元
-- 印度尼西亚：所罗门群岛对其出口 1402 万美元，自其进口 2678 万美元
-- 荷兰：所罗门群岛对其出口 2788 万美元，自其进口 682 万美元
-- 泰国：所罗门群岛对其出口 1247 万美元，自其进口 1713 万美元
-- 西班牙：所罗门群岛对其出口 2640 万美元，自其进口 93 万美元
-- 新西兰：所罗门群岛对其出口 654 万美元，自其进口 2033 万美元
-- 日本：所罗门群岛对其出口 70 万美元，自其进口 2171 万美元
-- 中国香港：所罗门群岛对其出口 570 万美元，自其进口 1670 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Solomon Islands - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.slb.html

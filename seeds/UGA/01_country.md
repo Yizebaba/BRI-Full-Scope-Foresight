@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：1.00（2024 年）
 - 高技术出口占制成品出口（%）：1.92（2024 年）
 - 高技术出口（现价美元）：2200 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 9,470 篇（OpenAlex），主要学科：Medicine（3,289）、Social Sciences（1,617）、Agricultural and Biological Sciences（943）、Environmental Science（499）、Business, Management and Accounting（469）、Engineering（336）、Economics, Econometrics and Finance（285）、Computer Science（259）
+- 2025 年有本国作者参与的论文约 9,814 篇（OpenAlex），主要学科：Medicine（3,338）、Social Sciences（1,751）、Agricultural and Biological Sciences（955）、Business, Management and Accounting（524）、Environmental Science（507）、Engineering（340）、Economics, Econometrics and Finance（297）、Computer Science（265）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/UGA ；Wikidata https://www.wikidata.org/ （CC0）。

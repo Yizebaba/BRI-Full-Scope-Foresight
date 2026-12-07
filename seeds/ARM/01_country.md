@@ -25,7 +25,7 @@
 - 外国直接投资净流入：7.08 亿美元（2025 年）
 - 外债总额：187.33 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：21.0（2025 年）
-- 中央政府债务占 GDP（%）：63.4（2020 年）
+- 中央政府债务占 GDP（%）：47.9（2024 年）
 - 货物和服务出口占 GDP（%）：48.1（2025 年）
 - 货物和服务进口占 GDP（%）：53.6（2025 年）
 - 经常账户余额占 GDP（%）：-8.7（2025 年）
@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：6.00（2024 年）
 - 高技术出口占制成品出口（%）：23.64（2024 年）
 - 高技术出口（现价美元）：8.93 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 4,882 篇（OpenAlex），主要学科：Social Sciences（914）、Physics and Astronomy（513）、Medicine（479）、Arts and Humanities（471）、Agricultural and Biological Sciences（426）、Engineering（315）、Economics, Econometrics and Finance（213）、Business, Management and Accounting（193）
+- 2025 年有本国作者参与的论文约 4,890 篇（OpenAlex），主要学科：Social Sciences（915）、Physics and Astronomy（514）、Medicine（479）、Arts and Humanities（471）、Agricultural and Biological Sciences（427）、Engineering（316）、Economics, Econometrics and Finance（213）、Business, Management and Accounting（193）
 - 阿德姆·帕塔普蒂安（Ardem Patapoutian）：诺贝尔生理学或医学奖，2021 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

@@ -18,21 +18,6 @@
 - Chinese naval hospital ship Ark Peace arrived at Tonga to：在汤加出现在 1 个项目中。例：2018 年  Chinese naval hospital ship Ark Peace arrived at Tonga to provide medical service (linked to project #37762)
 - Dongguan City：在汤加出现在 1 个项目中。例：2021 年 Dongguan City donates 500 water tanks to Tonga
 
-## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
-
-- 新西兰：汤加对其出口 2503 万美元，自其进口 8556 万美元
-- 新加坡：汤加对其出口 1257 美元，自其进口 5606 万美元
-- 中国：汤加对其出口 834 美元，自其进口 4084 万美元
-- 斐济：汤加对其出口 147 万美元，自其进口 2692 万美元
-- 澳大利亚：汤加对其出口 76 万美元，自其进口 2606 万美元
-- 日本：汤加对其出口 2 万美元，自其进口 1796 万美元
-- 美国：汤加对其出口 95 万美元，自其进口 1496 万美元
-- 巴西：汤加对其出口 无数据，自其进口 982 万美元
-- 印度尼西亚：汤加对其出口 无数据，自其进口 592 万美元
-- 中国香港：汤加对其出口 2479 美元，自其进口 509 万美元
-- 马来西亚：汤加对其出口 2 万美元，自其进口 412 万美元
-- 泰国：汤加对其出口 410 美元，自其进口 346 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Tonga - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/tonga-travel-advisory.html

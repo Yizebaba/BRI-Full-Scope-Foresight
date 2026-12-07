@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：5,684（2024 年）
 - 高技术出口占制成品出口（%）：12.97（2024 年）
 - 高技术出口（现价美元）：8.40 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 23,780 篇（OpenAlex），主要学科：Medicine（4,867）、Social Sciences（3,605）、Engineering（1,894）、Agricultural and Biological Sciences（1,727）、Environmental Science（1,641）、Computer Science（1,541）、Earth and Planetary Sciences（926）、Business, Management and Accounting（921）
+- 2025 年有本国作者参与的论文约 24,798 篇（OpenAlex），主要学科：Medicine（4,996）、Social Sciences（3,816）、Engineering（2,017）、Agricultural and Biological Sciences（1,777）、Environmental Science（1,690）、Computer Science（1,589）、Earth and Planetary Sciences（963）、Business, Management and Accounting（949）
 - 艾伦·麦克德尔米德（Alan MacDiarmid）：诺贝尔化学奖，2000 年
 - 沃恩·弗雷德里克·蘭德爾·瓊斯（Vaughan Jones）：菲尔兹奖，1990 年
 - 莫里斯·威尔金斯（Maurice Wilkins）：诺贝尔生理学或医学奖，1962 年

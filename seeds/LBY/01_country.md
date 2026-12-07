@@ -71,7 +71,7 @@
 - 非居民专利申请（件）：23.00（1996 年）
 - 高技术出口占制成品出口（%）：0.60（2019 年）
 - 高技术出口（现价美元）：113 万美元（2019 年）
-- 2025 年有本国作者参与的论文约 8,194 篇（OpenAlex），主要学科：Medicine（1,454）、Social Sciences（1,454）、Arts and Humanities（820）、Engineering（641）、Agricultural and Biological Sciences（514）、Business, Management and Accounting（499）、Environmental Science（429）、Computer Science（367）
+- 2025 年有本国作者参与的论文约 8,228 篇（OpenAlex），主要学科：Social Sciences（1,464）、Medicine（1,457）、Arts and Humanities（826）、Engineering（645）、Agricultural and Biological Sciences（515）、Business, Management and Accounting（500）、Environmental Science（430）、Computer Science（366）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/LBY ；Wikidata https://www.wikidata.org/ （CC0）。

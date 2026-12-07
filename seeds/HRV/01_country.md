@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：6.00（2024 年）
 - 高技术出口占制成品出口（%）：11.67（2024 年）
 - 高技术出口（现价美元）：19.20 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 14,614 篇（OpenAlex），主要学科：Medicine（3,196）、Social Sciences（2,096）、Arts and Humanities（1,386）、Engineering（1,241）、Agricultural and Biological Sciences（803）、Environmental Science（700）、Computer Science（651）、Business, Management and Accounting（624）
+- 2025 年有本国作者参与的论文约 14,783 篇（OpenAlex），主要学科：Medicine（3,228）、Social Sciences（2,131）、Arts and Humanities（1,387）、Engineering（1,253）、Agricultural and Biological Sciences（807）、Environmental Science（713）、Computer Science（658）、Business, Management and Accounting（639）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/HRV ；Wikidata https://www.wikidata.org/ （CC0）。

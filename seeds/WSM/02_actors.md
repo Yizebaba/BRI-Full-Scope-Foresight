@@ -4,8 +4,8 @@
 
 ## 本国政府与机构
 
-- 瓦莱托阿·苏阿劳维二世（Va'aletoa Sualauvi II）：萨摩亚现任国家元首。来源：Wikidata
 - 图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）：萨摩亚现任国家元首。来源：Wikidata
+- 瓦莱托阿·苏阿劳维二世（Va'aletoa Sualauvi II）：萨摩亚现任国家元首。来源：Wikidata
 - 菲婭梅·內奧米·馬塔阿法（Fiamē Naomi Mataʻafa）：萨摩亚现任政府首脑。来源：Wikidata
 - 图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）：萨摩亚现任政府首脑。来源：Wikidata
 - 萨摩亚立法大会（Legislative Assembly of Samoa）：萨摩亚的立法机构。来源：Wikidata
@@ -23,21 +23,6 @@
 - Huizhou Municipal Government provided：在萨摩亚出现在 1 个项目中。例：2015 年 Huizhou Municipal Government provided grant for Samoa Culture and Arts Center Construction Project (Linked to 
 - All-China Womens' Federation：在萨摩亚出现在 1 个项目中。例：2020 年 All-China Womens' Federation provides aid to Samoa Ministry of Women, Community, and Social Development
 - Ministry of Agriculture：在萨摩亚出现在 1 个项目中。例：2021 年 Ministry of Agriculture and Rural Affairs of China provides the Juncao Technical Training Course at the China-
-
-## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
-
-- 新西兰：萨摩亚对其出口 699 万美元，自其进口 1.09 亿美元
-- 新加坡：萨摩亚对其出口 401 万美元，自其进口 9566 万美元
-- 中国：萨摩亚对其出口 49 万美元，自其进口 7311 万美元
-- 澳大利亚：萨摩亚对其出口 247 万美元，自其进口 4634 万美元
-- 美国：萨摩亚对其出口 462 万美元，自其进口 4081 万美元
-- 斐济：萨摩亚对其出口 100 万美元，自其进口 3692 万美元
-- 日本：萨摩亚对其出口 11 万美元，自其进口 1774 万美元
-- 中国香港：萨摩亚对其出口 1389 美元，自其进口 1602 万美元
-- 泰国：萨摩亚对其出口 3 万美元，自其进口 887 万美元
-- 印度尼西亚：萨摩亚对其出口 2175 美元，自其进口 788 万美元
-- 越南：萨摩亚对其出口 无数据，自其进口 488 万美元
-- 马来西亚：萨摩亚对其出口 4 万美元，自其进口 462 万美元
 
 ## 发布旅行建议的外国政府
 

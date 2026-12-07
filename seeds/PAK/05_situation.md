@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-07 07:54 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-07 21:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -53,9 +53,6 @@
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-05 14:55 UTC：Hunza Valley hosts Taleno fire festival on 21 December - AD HOC NEWS。https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEZnYzVVcUdVV1NBczJSZ0pZSElnWFZ3Q3luQ2lKU1cycUowandYNE8zTGR0MThhVkhkODVkWGhaZk1xMTVkczYwRHd1UWlwVFBCWFFnZjNIVTFqcWw2QTlnWF9aUUR4bVBVa3EySGRBd1VETnJranhTYm1ZdS1tSkFSVjFiRzFuenpUeERPcGlhT1RKcVVYX1hWODhtN0NZcWJoNFVoQldWU3FFSTE0?oc=5
 
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-11-30 13:21 UTC：What is the best month to visit Hunza? - UrduPoint
-
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
@@ -66,9 +63,9 @@
 - 2026-12-05 11:46 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Upgrade - The Daily CPEC
 - 2026-12-05 09:00 UTC：Pakistan Seeks $1.1 Billion Chinese Financing Deal for Karakoram Highway - https://newsalert.com.pk/
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
-- 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Profit by Pakistan Today
+- 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Investify
+- 2026-12-04 21:14 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
-- 2026-12-01 09:49 UTC：Two New Motorways to Boost Northern Pakistan Connectivity - NewzTodays
 
 ## 卡洛特水电站（720 MW）
 
@@ -77,7 +74,6 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
-- 2026-12-04 09:53 UTC：Chinese power firm faces Rs3.56 billion tax refund delays - Profit by Pakistan Today
 - 2026-12-04 09:50 UTC：Cabinet committee raises concerns over Rs3.56 billion in unpaid refunds to Chinese firm, takes notice of FBR officials’ absence - Investify
 - 2026-12-03 21:19 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-03 17:24 UTC：Check out latest news on The Patriot - Daily The Patriot
@@ -87,24 +83,23 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-07 15:55 UTC：Islamabad ceremony honours foreign experts and Pakistanis killed in Reko Diq tragedy - UrduPoint。https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFRUQmlyUUdoa3NDUE5WYTd3UFNjR0duYkZCNGdISnByRzQ0Zm5NN1h0SUd1SjVSUko3endhaGNqQ2FrT2VPN2JIRTBtWUlYZlJZMEJnS05XTHl1OFE0ZWpFRi1IN1czV3UxMVQzX1dLeGNWSHcxRTR6aG9BTEVZenRJeWJTZWdXRS1XRzFkNzZBN2JyRVlBZ0ZnYw?oc=5
+- 2026-12-07 12:48 UTC：India Rejects Pakistan’s Claims Over Reko Diq Mine Attack - Utkarsh Classes。https://news.google.com/rss/articles/CBMivgFBVV95cUxQems2N3VhREVTS05QR0tGak52QnVSNEZMR1V2SUJIUTQ4U0xkMDFDaWlQeG5tM00tY1J5T3lWQnRVVXBNc3VqZkpGX0xNYlU5Z0RmX2JGWkcwOEczcGRIWGZCZmpJVGkzLTdGT1I2c2FDSUZBSk1uUXVIaU1hR3BFb1JzZ2pKUTE2NVRRcTZRcmhxWUV1OFZINmQwc2cyUEczcjQ4ekxDOWg3TUs1d2hzYzdma2JuUDdjd3QzLUhR?oc=5
 - 2026-12-05 22:03 UTC：Australian, South African citizens among 8 killed in Pakistan's Barrick's gold mine attack - GMA Network。https://news.google.com/rss/articles/CBMi7gFBVV95cUxQbGlpN2VSTkhwX3QtdzRzNVRzTG5mTUxHWlVrdjN0emczdm1HenA2SURaa0ZlMHJZQXdiRWR4bFVoa1hVazdZYXEyOWx1WFdsa1dEMElKaTVkWk1KeVg3azZfSUhoWHc4akR4azMzNnp4MU9SN3R1d0ozNGJHN2VhOWFtUlpoUVN6cmZTUWNrQVdiMzg0a3JsZHJTNG03VTc4RG55T2dRSklYdHVBdzBIVWhVa3VobUFUWDNGNDExa3hkWjJ4cVZ5ang5YWhkM0UzOG9YWHBiZHJFampma0hQaS1VZkZUcHBUZHI4c1Zn0gHuAUFVX3lxTFBsaWk3ZVJOSHBfdC13NHM1VHNMbmZNTEdaVWt2M3R6ZzN2bUd6cDZJRFprRmUwcllBd2JFZHhsVWhrWFVrN1lhcTI5bHVYV2xrV0QwSUppNWRaTUp5WDdrNl9JSGhYdzhqRHhrMzM2engxT1I3dHV3SjM0Ykc3ZWE5YW1SWmhRU3pyZlNRY2tBV2IzODRrcmxkclM0bTdVNzhEbnlPZ1FKSVh0dUF3MEhVaFVrdWhtQVRYM0Y0MTFreGRaMnhxVnlqeDlhaGQzRTM4b1hYcGJkckVqamZrSFBpLVVmRlRwcFRkcjhzVmc?oc=5
-- 2026-12-05 08:42 UTC：One Australian, two South Africans among eight killed in Pakistan gold mine attack - The Straits Times。https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZFJFVEVfb0hjM2JscHZ1VzVOdVQwVHJiT1hYQjRRbS1pZUgxZGJ4N2czZEUzVC1OdTdmM3lBSWpieDhmSU9MaVpOdGNBUjlmb1o5S1hxNU9IeGI3eDFhM3FXM2ZZeUtZUHowbFJKdDJJYV92eWItSUxkY0lhOG1SZjhBOG52ZGt5dHFGbGtCZ3dVdlhRVTNoNmJjUnFsYWJuRnVlZHlBLUVzcUNCVmhfUXI0VGVrdXhZVGZNZEcwS0NsNjhTdENmZlZQTnFLNXR2MVV4YmRR?oc=5
-- 2026-12-04 08:08 UTC：At least 15 dead in India's Odisha from suspected fake liquor - ARYnews.tv。https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEpERloxb2hlN0NTU0h6RXZyUF9YZUlYWHRBS2RrMHEweWZLdnJnREtSck9kV2xmWlAxM3h0Vjl3ZTFJMDJrLThUbWwtNmZFTU0zWlU3MG40emJXX0pNeU5MYVVBX3c5T01mMGtHeTg4QVJmQTVHbjl6WnQ1Y2ZtNWJvXzYxYjg?oc=5
-- 2026-12-03 13:04 UTC：Chinese companies suspend direct operations at Pakistan's Gwadar Port amid Baloch attacks, operations... - Moneycontrol.com。https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGFlTzJGN3YyV21rSV9DenlIQUF3cVVmNkM5VzNIZmdGZHpXVEd2dlhETmpZWlRiVi1Cb2dsc2V2TVpaeE9FeDhoM2FsTVpYeGNpN1hKd1NJaDAxX2t4QXdXRmdQbFJra0JXYVV3eWFKcDJmeTNxMXRRakdIdGNseExPVXZfSGl0ZTlQTldWVDhVZm1PRDhyZ3BDOWhNTUk1WDd0Z1EyTnVveTYtZzBTNFhHOWtoOHlZUmFGekNBMlk4bTJRMVZCb3piWUpUTFFnMzVKa2ZuV3hBZzVrUGJycHI0d1NkMVV3RFMxZDFQWWI5cmpzR1NVZDExeDlQVDZoUHNJRNIBigJBVV95cUxObERLWnprR3dmcXpYWDBMOVdheC1MQWVMQkJlTVBvNlRQa2hreDA2NzRrTjJmek9pZXFSQk1zWkJKcnI4bTZWNWdLcFRLbUV5TmE3b25sOE0xSENhQTlGaGhMTjE2NU9ZSndUZDg1T3NfZkdWN2RpVHpEOThqbWxiSVZweEd3a2NPZE9wSDFjb2pzekV2ZW1QOGxZM3lFakQ4WS1YdElVNmtjZEc0TVR5T1lwbjNLUXFlWkMyTzgza2g4Nm5lVmJlWUtFWFR0T2k5RWNMZWJsUXo1My1SNWlxMW81UllmNGlzRmE3RzBnM1JIN1F6S1UwY0s0UkE5TDktMDFYOGY0RlJvUQ?oc=5
+- 2026-12-03 13:04 UTC：Chinese companies suspend direct operations at Pakistan's Gwadar Port amid Baloch attacks, operations shift to Karachi - Moneycontrol.com。https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGFlTzJGN3YyV21rSV9DenlIQUF3cVVmNkM5VzNIZmdGZHpXVEd2dlhETmpZWlRiVi1Cb2dsc2V2TVpaeE9FeDhoM2FsTVpYeGNpN1hKd1NJaDAxX2t4QXdXRmdQbFJra0JXYVV3eWFKcDJmeTNxMXRRakdIdGNseExPVXZfSGl0ZTlQTldWVDhVZm1PRDhyZ3BDOWhNTUk1WDd0Z1EyTnVveTYtZzBTNFhHOWtoOHlZUmFGekNBMlk4bTJRMVZCb3piWUpUTFFnMzVKa2ZuV3hBZzVrUGJycHI0d1NkMVV3RFMxZDFQWWI5cmpzR1NVZDExeDlQVDZoUHNJRA?oc=5
 - 2026-12-03 09:10 UTC：BLA-BLF attacks deal fresh blow to CPEC, force China to shift Gwadar operations to Karachi - IANS LIVE。https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWZUZ1MyekE3UjFfY0M3VXduR0JjczluWnJ6QloxMnVDbTR3cHF3RDZOZWJiWE5sc3ExdjBzRTB4VzNWOGRnaTh4anFJMjV6bXdidVQ3VjZGZDg5cFhrOHRhZ0JRdG85Yjd5V3ZRZ0VaeHlDWWhWOGdWZ1lhWFNIUXFCTmd6bzdBeE5mSFNDVVFCdXh2cW85d0VhVU5rVE1qV0YtZThZczFMZE42T0RheEdpVnBMb2xyaTZqeA?oc=5
 - 2026-12-03 08:54 UTC：Chinese Firms Halt On-Ground Operations At Pakistan's Gwadar Port, Shift Control To Karachi Amid Baloch Threats - Swarajya。https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjM4WHBNVUJ1Wk9JTzkyOUVpQXRVeGFSUzhpUmlNdzZWWGFyeEptWEdKX1o4andrVndVUEIyYmN3aFpwM2lEcjNHdnk2SUtVYTBBdHVOa01xTnE2bV9PNTY5TnJvb1FldkRGRVV6dlNkcmJtYldBa2ExdDgzU3hVXzJyVElNTVp3bnRZYjZhVzVoUjNPSFNlbkZTWFJtSDQtdm9LRGRHdG04Qllnak5SV3RVeXg5TEFCOGcxOEZQREZpcnRRWUNUSXZDMUs3RExvU29COWxfUzhoNkky0gHsAUFVX3lxTFBFWFhXZlFhTTd4X0l0enhlbmhNUHloeURDcFF5VmlQSEQ1ZXllMFJzS3QxZXg1TzZDNXZCQVZnbDJYQnNoUTBiekxpZGZUR0FkZm9VcUFlS3BmbGhnT2RXY0dtanBieVEzRlZ4MUJ6OEFoTFZzZGFob3hkLUVGUUQzUTFoalJQendxelBlbllmRF9hQkhFWEJ0dGJJUFZQTlJfOTVpbWpBeElidG9PcERPQmpzMzFqNnlHYzJEZ1ZYbDlweEtScFNFMnFiT2FHS2NSY2pHVkdIUldBREtveUR5X2s2WVljOU9kSVJY?oc=5
 - 2026-12-03 01:48 UTC：Search for missing Gwadar official yields no clue - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYcE5xNThibXRjVXp5UDhPQnd1dlJhVFlUX25WWnlVSlFScWlRVlZjNkh0YVRKUC10U0RVX0dhbFVGZDRmcFVkcw?oc=5
-- 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-07 05:38 UTC：Pakistan Upgrades Airports With New Runways and Modern Facilities - Bloom Pakistan
-- 2026-12-07 03:23 UTC：A new economic corridor - The News Pakistan
-- 2026-12-07 00:21 UTC：Five bodies found in Kech, Nasirabad - Dawn
-- 2026-12-06 18:17 UTC：Pakistan Map Change | Karachi and Gwadar | Federal Control Rumours | Dus with Imran Sultan - Aaj English TV
-- 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
-- 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
-- 2026-12-05 21:45 UTC：Minister seeks investment in blue economy - The Express Tribune
-- 2026-12-05 13:26 UTC：Ishaq Dar meets Qatari, Egyptian counterparts on sidelines of Doha Forum - Aaj English TV
+- 2026-12-07 19:05 UTC：No Negligence in Patient Care Will Be Tolerated: Hidayat - www.dailyindependent.com.pk
+- 2026-12-07 18:30 UTC：Local Fishermen Have First Right to Coastal Resources: Hidayat - Daily Independent
+- 2026-12-07 15:33 UTC：Asad Umar Questions Fawad Chaudhry’s Proposal to Put Gwadar Under Federal Control - UrduPoint
+- 2026-12-07 15:24 UTC：Gwadar Was Never Part of Balochistan Inherited from the British; Federal Government Bought It: Fawad Chaudhry - UrduPoint
+- 2026-12-07 10:00 UTC：Iran Is Not Afraid of Talks, Ready to Defend Itself if War Breaks Out: Esmaeil Baqaei - UrduPoint
+- 2026-12-07 10:00 UTC：Azerbaijani, Tajik Journalists Visit Pakistan Army Museum in Rawalpindi - UrduPoint
+- 2026-12-07 09:55 UTC：University of Haripur Vice Chancellor Sajid Rashid Ahmad Receives PAS Gold Medal - UrduPoint
+- 2026-12-07 09:55 UTC：Report: More Than 500 Kanals of Cemetery Land Encroached Upon in KP - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

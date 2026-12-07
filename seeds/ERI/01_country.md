@@ -8,7 +8,7 @@
 - 政府首脑：萨巴·海尔（Isaias Afwerki）；职位：厄利垂亞總統（President of Eritrea）
 - 立法机构：国民议会（National Assembly）
 - 中央银行：厄立特里亚银行（Bank of Eritrea）
-- 首都：阿斯马拉（Asmara）；货币：厄立特里亚纳克法（nakfa）；官方语言：英语（English）、阿拉伯语（Arabic）、提格雷尼亚语（Tigrinya）
+- 首都：阿斯马拉（Asmara）；货币：厄立特里亚纳克法（nakfa）；官方语言：提格雷尼亚语（Tigrinya）、英语（English）、阿拉伯语（Arabic）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 

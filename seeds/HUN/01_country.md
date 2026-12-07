@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：113（2024 年）
 - 高技术出口占制成品出口（%）：22.57（2024 年）
 - 高技术出口（现价美元）：287.85 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 28,438 篇（OpenAlex），主要学科：Social Sciences（4,967）、Medicine（4,425）、Engineering（2,593）、Agricultural and Biological Sciences（2,009）、Arts and Humanities（1,962）、Computer Science（1,507）、Environmental Science（1,310）、Physics and Astronomy（1,310）
+- 2025 年有本国作者参与的论文约 29,017 篇（OpenAlex），主要学科：Social Sciences（5,057）、Medicine（4,546）、Engineering（2,634）、Agricultural and Biological Sciences（2,053）、Arts and Humanities（2,011）、Computer Science（1,534）、Environmental Science（1,337）、Business, Management and Accounting（1,327）
 - 克拉斯诺霍尔卡伊·拉斯洛（László Krasznahorkai）：诺贝尔文学奖，2025 年
 - 克拉斯诺霍尔卡伊·拉斯洛（László Krasznahorkai）：诺贝尔奖，2025 年
 - 费伦茨·克劳斯（Ferenc Krausz）：诺贝尔物理学奖，2023 年

@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：瓦莱托阿·苏阿劳维二世（Va'aletoa Sualauvi II）、图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）；职位：萨摩亚国家元首（O le Ao o le Malo）
+- 国家元首：图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）、瓦莱托阿·苏阿劳维二世（Va'aletoa Sualauvi II）；职位：萨摩亚国家元首（O le Ao o le Malo）
 - 政府首脑：菲婭梅·內奧米·馬塔阿法（Fiamē Naomi Mataʻafa）、图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）；职位：萨摩亚总理（Prime Minister of Samoa）
 - 立法机构：萨摩亚立法大会（Legislative Assembly of Samoa）
 - 中央银行：萨摩亚中央银行（Central Bank of Samoa）

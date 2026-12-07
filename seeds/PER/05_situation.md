@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-05 21:55 UTC：M4.7，88 km NW of Campo Verde, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-05 21:55 UTC：Green 级 EQ，Earthquake in Peru。https://www.gdacs.org/report.aspx?eventid=1581252&episodeid=1750980&eventtype=EQ 

@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：5.00（2024 年）
 - 高技术出口占制成品出口（%）：17.32（2024 年）
 - 高技术出口（现价美元）：41.81 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 9,201 篇（OpenAlex），主要学科：Medicine（1,755）、Social Sciences（1,495）、Engineering（839）、Agricultural and Biological Sciences（588）、Arts and Humanities（528）、Business, Management and Accounting（512）、Environmental Science（428）、Computer Science（366）
+- 2025 年有本国作者参与的论文约 9,776 篇（OpenAlex），主要学科：Medicine（1,878）、Social Sciences（1,592）、Engineering（916）、Agricultural and Biological Sciences（620）、Business, Management and Accounting（551）、Arts and Humanities（542）、Environmental Science（435）、Computer Science（379）
 - 切斯瓦夫·米沃什（Czesław Miłosz）：诺贝尔文学奖，1980 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

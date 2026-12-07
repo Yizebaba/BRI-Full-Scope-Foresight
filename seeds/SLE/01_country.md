@@ -69,7 +69,7 @@
 - 非居民专利申请（件）：4.00（2020 年）
 - 高技术出口占制成品出口（%）：0.74（2018 年）
 - 高技术出口（现价美元）：38 万美元（2018 年）
-- 2025 年有本国作者参与的论文约 737 篇（OpenAlex），主要学科：Medicine（229）、Social Sciences（149）、Agricultural and Biological Sciences（91）、Environmental Science（48）、Business, Management and Accounting（42）、Economics, Econometrics and Finance（31）、Immunology and Microbiology（19）、Nursing（18）
+- 2025 年有本国作者参与的论文约 736 篇（OpenAlex），主要学科：Medicine（229）、Social Sciences（148）、Agricultural and Biological Sciences（91）、Environmental Science（48）、Business, Management and Accounting（42）、Economics, Econometrics and Finance（31）、Immunology and Microbiology（19）、Nursing（18）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SLE ；Wikidata https://www.wikidata.org/ （CC0）。

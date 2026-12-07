@@ -33,21 +33,6 @@
 - All-China Women's Federation：在老挝出现在 2 个项目中，涉及金额约 8 万美元。例：2004 年 All-China Women's Federation donates 36,144 USD worth of items to Lao Women Union；2018 年 All-China Women's Federation donates materials to the Lao Women's Union
 - People's Liberation Army：在老挝出现在 4 个项目中，涉及金额约 8 万美元。例：2019 年 People's Liberation Army donates medications and medical equipment worth RMB 500,000 (Linked to Project ID#886；2018 年 People's Liberation Army provides free medical services in Vientiane and aid to flood victims in the Sanamxay ；2019 年 People's Liberation Army provides medical assistance under the Peace Train-2019 (Linked to Project ID#88757 an
 
-## 主要贸易伙伴（UN Comtrade，2023 年，本国申报）
-
-- 中国：老挝对其出口 23.10 亿美元，自其进口 21.09 亿美元
-- 泰国：老挝对其出口 7.92 亿美元，自其进口 29.48 亿美元
-- 越南：老挝对其出口 12.04 亿美元，自其进口 3.17 亿美元
-- 未列明地区：老挝对其出口 4.71 亿美元，自其进口 6.95 亿美元
-- 澳大利亚：老挝对其出口 3.47 亿美元，自其进口 8070 万美元
-- 美国：老挝对其出口 9919 万美元，自其进口 2.04 亿美元
-- 日本：老挝对其出口 9764 万美元，自其进口 1.49 亿美元
-- 新加坡：老挝对其出口 8557 万美元，自其进口 7788 万美元
-- 德国：老挝对其出口 9506 万美元，自其进口 2759 万美元
-- 印度：老挝对其出口 8293 万美元，自其进口 2526 万美元
-- 瑞士：老挝对其出口 5892 万美元，自其进口 4756 万美元
-- 中国香港：老挝对其出口 7340 万美元，自其进口 1646 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Laos - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html

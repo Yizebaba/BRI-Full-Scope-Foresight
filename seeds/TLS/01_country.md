@@ -67,7 +67,7 @@
 - 科技期刊论文（篇）：20.70（2023 年）
 - 高技术出口占制成品出口（%）：1.53（2023 年）
 - 高技术出口（现价美元）：55 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 670 篇（OpenAlex），主要学科：Social Sciences（274）、Business, Management and Accounting（99）、Medicine（72）、Agricultural and Biological Sciences（45）、Arts and Humanities（36）、Environmental Science（20）、Economics, Econometrics and Finance（19）、Engineering（19）
+- 2025 年有本国作者参与的论文约 673 篇（OpenAlex），主要学科：Social Sciences（275）、Business, Management and Accounting（99）、Medicine（72）、Agricultural and Biological Sciences（46）、Arts and Humanities（35）、Environmental Science（21）、Economics, Econometrics and Finance（19）、Engineering（19）
 - 卡洛斯·菲利普·西门内斯·贝洛（Carlos Filipe Ximenes Belo）：诺贝尔和平奖，1996 年
 - 若泽·拉莫斯·奥尔塔（José Ramos-Horta）：诺贝尔和平奖，1996 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

@@ -8,7 +8,7 @@
 - 政府首脑：馬克·布朗（Mark Brown）；职位：库克群岛总理（Prime Minister of the Cook Islands）
 - 立法机构：库克群岛议会（Parliament of the Cook Islands）
 - 中央银行：无数据
-- 首都：阿瓦鲁阿（Avarua）；货币：庫克群島元（Cook Islands dollar）、新西兰元（New Zealand dollar）；官方语言：英语（English）、庫克群島毛利語（Cook Islands Maori）
+- 首都：阿瓦鲁阿（Avarua）；货币：庫克群島元（Cook Islands dollar）、新西兰元（New Zealand dollar）；官方语言：英语（English）、库克群岛毛利语（Cook Islands Maori）
 
 ## 科研、创新与获奖
 

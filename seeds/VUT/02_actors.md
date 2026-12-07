@@ -22,21 +22,6 @@
 - Standing Committee of the National People's Congress of China：在瓦努阿图出现在 1 个项目中。例：2006 年 Standing Committee of the National People's Congress of China donates 10 laptops to the Vanuatu Parliament
 - China Civil Engineering Construction Corporation：在瓦努阿图出现在 1 个项目中。例：2020 年 China Civil Engineering Construction Corporation donates refurbished containers to Vanuatu Government for COVI
 
-## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
-
-- 中国：瓦努阿图对其出口 9804 万美元，自其进口 3.21 亿美元
-- 泰国：瓦努阿图对其出口 1.08 亿美元，自其进口 1571 万美元
-- 澳大利亚：瓦努阿图对其出口 581 万美元，自其进口 8053 万美元
-- 美国：瓦努阿图对其出口 1759 万美元，自其进口 3432 万美元
-- 马来西亚：瓦努阿图对其出口 1030 万美元，自其进口 3614 万美元
-- 斐济：瓦努阿图对其出口 1114 万美元，自其进口 3330 万美元
-- 日本：瓦努阿图对其出口 3222 万美元，自其进口 1016 万美元
-- 韩国：瓦努阿图对其出口 3355 万美元，自其进口 852 万美元
-- 新西兰：瓦努阿图对其出口 146 万美元，自其进口 4000 万美元
-- 新加坡：瓦努阿图对其出口 70 万美元，自其进口 3595 万美元
-- 法国：瓦努阿图对其出口 58 万美元，自其进口 1619 万美元
-- 菲律宾：瓦努阿图对其出口 1477 万美元，自其进口 116 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Vanuatu - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vut.html
