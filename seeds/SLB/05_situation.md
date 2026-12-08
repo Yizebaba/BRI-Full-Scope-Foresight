@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-02 03:18 UTC：M4.6，40 km WNW of Kirakira, Solomon Islands。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-07 04:09 UTC：Green 级 EQ，Earthquake in Solomon Islands。https://www.gdacs.org/report.aspx?eventid=1581422&episodeid=1751174&eventtype=EQ 

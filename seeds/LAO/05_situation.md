@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-07 21:43 UTC）
+# 老挝项目周边近期态势（截至 2026-12-08 07:34 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -18,6 +18,9 @@
 ## 中老铁路
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-08 04:20 UTC：China-Laos Railway coexists with wild elephants, achieving zero accidents in 5 years of operation = Chinese media - Record China。https://news.google.com/rss/articles/CBMibEFVX3lxTE1uc1hkVTBmWnN4ZVp1bVF2c19WTzN6TDhmNHBJNHN0aHpPN3NIMHFHdkFXeHJsdEhPcHhZeEtpSm5JQXh2OTR6MEFpbGtWTzdSb29HOTF6ZXZTcFlWa3hTaUtiVUJYcVRteXY3Xw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-07 10:44 UTC：Charity supplies depart Chengdu for Laos via China-Laos Railway - China Daily Global Edition
