@@ -8,3 +8,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-05 09:12 UTC：M4.5，23 km W of Palora, Ecuador。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-09-15 01:00 UTC：Green 级 FL，Flood in Ecuador。https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL 

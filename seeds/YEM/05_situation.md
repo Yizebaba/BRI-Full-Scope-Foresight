@@ -23,3 +23,7 @@
 
 - 2026-10-10 00:00 UTC：US State Dept Yemen - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.yem.html 
 - 2026-08-26 04:00 UTC：CDC Travel Notices Level 1 - Paratyphoid Fever in Yemen。https://wwwnc.cdc.gov/travel/notices/level1/paratyphoid-fever-yemen 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-07 14:34 UTC：Green 级 EQ，Earthquake in Yemen。https://www.gdacs.org/report.aspx?eventid=1581485&episodeid=1751250&eventtype=EQ 

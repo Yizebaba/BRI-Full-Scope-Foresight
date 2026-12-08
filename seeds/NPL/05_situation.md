@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-08 07:34 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-08 19:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -37,7 +37,8 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-06 12:39 UTC：Bhotekoshi Flood: Five Bodies Exhumed and Handed Over to Families - Ekantipur。https://news.google.com/rss/articles/CBMiswFBVV95cUxNSG9SUFQ0MVhaWW1oTTNQU3hXYTdIRjZnMzVEYXh6TlROelk3N1VaRk45Y2ZFempGZDNMa3FZZDBUTGwtVVRualpVcUNDRkg2SlI0a1JacmdtRm0tQndPc3F0WWhnMURnYTg5VmNXQURidVJoMUNsVTVZby0tRUt1dllmeWZlVVVJRlJadk5DVzZkeVZVQzlUa25MdTZwUmdBZjZyNzJVdmgtVHNtbTlySXVycw?oc=5
+- 2026-12-08 05:39 UTC：Imports halted at Korala border point amid cold weather - OnlineKhabar English News。https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTFMVWtISFpQeXhhdzRJa0N3R205ME5ZX0lOMUl2OXROY1hic3QyVTdHYkhIZEM2MDJaZS1ZUW5SMTZPNjRnS25qdTNyNXZUWEVTT2FSWlJldU9wOGl4LUhSWnd4UkdPU3lsVDRuNlkxbWowamM0UkN4OVhMMkdJX2Y3OTdmUFg0dVZSTWxqcEROYl81MWZiSw?oc=5
+- 2026-12-06 14:01 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - myRepublica。https://news.google.com/rss/articles/CBMivwFBVV95cUxNM2xaaDh5MGtuTUlpODFmN1FpZ0lWRFVZYWtKdUhRN3ZHakpXcnZXTWxWRjJaNm5iajJTZDdCUFZlQ0VxaGFEbzg1LVhSU3MxbmNkX0xxVEtaQ3hWeWJrelNxVkFHbEFyMUFzS1NpUHJtb3liMUpfQnhSSjFsRjI4b1VCZjJXcGZqSEptRm50aUE3bHo4cXVFZzI5cF91YWFfa1c5bE0wWEpzT3QyUHNjNU0tZlVMR2I4OTJUbjBIbw?oc=5
 - 2026-12-03 12:31 UTC：38 temporary shelters built for flood-displaced residents in Timure - Hamro Patro。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR2V2Qkt1YUpmNzk5R0lYbUhCUlAtT0RpUUZud3o3TVJrcW1mZ3ZYM2tnS3ZlUXVfbnAzN3BZZWRuR3lSOXQtMzZKcG9DWFhuOWpEUmozTXBwd1EtdHdQLTNDMFBqdWVLdGw3VVh1YkNsV3Y3S3pSckVsa0JJWE5ybi1uOXBLWEpzZENXX0J5c2NMeDNtdTNuYlVORFk5M3hiMDZTUDBxM1FzNXFnSHF0ZVhnekxWMVZVZFNnZ08zT1ZtdW1fNk90UA?oc=5
 - 2026-12-03 06:59 UTC：38 temporary shelters built in Khadi for Timure flood victims - Deshsanchar。https://news.google.com/rss/articles/CBMimgFBVV95cUxQYUFwZ2h3LTRVWm1EdGlwNUJlVW4zeWRDTURhcE1NZ05Zb0pmaFJ5cUlHRzdYbzhoam9pZjBQYnpZbk1PQzNaNWlVNi16d2UzN1FmMlptbDNFTTJuSnlmOUtqcWN0WjJjZGxIYWExR0V4NWM0WmZLNVRoZW1yVjY1M3BzaklVUWlGNFlMRERGa0taMmt2bU5tOV9n?oc=5
@@ -47,7 +48,12 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-06 16:05 UTC：China commits to reopening Tatopani border point soon - myRepublica
+- 2026-12-05 06:32 UTC：Nepal pleads with wary China to reopen a Himalayan passageway - Asia Times
 - 2026-12-02 18:22 UTC：Flags Mark Sites of Tragedy Along Trishuli River - Ratopati
+- 2026-12-02 08:15 UTC：11th National Sports Competition to be held in Madesh Province in 2085 - Deshsanchar
+- 2026-12-02 07:03 UTC：Warren Buffett, legendary investor and philanthropist, dies at 96 - Deshsanchar
+- 2026-12-02 07:03 UTC：Prime Minister Shah inaugurates 10th National Sports Competition in Surkhet - Deshsanchar
+- 2026-12-02 00:00 UTC：Bhote Koshi disaster and imperatives for climate justice - The Korea Times
 
 ## 上特里苏利 3A 水电站（60 MW）
 

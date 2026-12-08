@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-08 07:34 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-08 19:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -57,6 +57,9 @@
 
 周边自然事件：扫描期间没有记录。
 
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-08 05:45 UTC：9 dead, 6 injured as vehicle carrying wedding party plunges into ravine in KP's Lower Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSODU3MVJ4VlA5U2ZUMEhqWGFPaDlwTnpISldobUJURjhtY2tQbTlLUHJQSTJXOURieno1QkVfaVp5WVBjYmEzRg?oc=5
+
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-05 21:47 UTC：Pakistan Seeks $1.1 Billion Chinese Loan for Karakoram Highway Project - TechJuice
 - 2026-12-05 13:29 UTC：Pakistan likely to secure $1.1b Chinese financing for highway project this month - Pakistan Observer
@@ -65,7 +68,6 @@
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
 - 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Investify
 - 2026-12-04 21:14 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
-- 2026-12-01 12:05 UTC：Pakistan Plans Two New Motorways to Connect Northern Regions - Al Sadat Marketing
 
 ## 卡洛特水电站（720 MW）
 
@@ -74,7 +76,6 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-06 07:23 UTC：Iranian traders seek access to Gwadar Port - Minute Mirror
 - 2026-12-06 00:33 UTC：Iranians keen to tap Gwadar Port's potential - The Express Tribune
-- 2026-12-04 09:50 UTC：Cabinet committee raises concerns over Rs3.56 billion in unpaid refunds to Chinese firm, takes notice of FBR officials’ absence - Investify
 - 2026-12-03 21:19 UTC：FBR officials avoid briefing on tax refunds - The Express Tribune
 - 2026-12-03 17:24 UTC：Check out latest news on The Patriot - Daily The Patriot
 
@@ -93,14 +94,14 @@
 - 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-08 18:52 UTC：Balochistan Moves to Digitise Property Tax System, Computerised Challans and Notices Planned - Daily Independent
+- 2026-12-08 18:49 UTC：Gwadar Water Supply Restored After Repair of Main Transmission Line, Normal Supply Expected Within Three Days - Daily Independent
+- 2026-12-08 16:30 UTC：BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency - Substack
+- 2026-12-08 15:13 UTC：How the Balochistan insurgency reached a Canadian-backed mine - The Conversation
+- 2026-12-08 08:41 UTC：Balochistan: Banned BLA Suspected of Destroying Government Model School in Dasht, Police Say - Balochistan Pulse
 - 2026-12-07 19:05 UTC：No Negligence in Patient Care Will Be Tolerated: Hidayat - Daily Independent
 - 2026-12-07 18:30 UTC：Local Fishermen Have First Right to Coastal Resources: Hidayat - Daily Independent
 - 2026-12-07 17:34 UTC：'Ambushtan': Mapping the Militant Gauntlet Around America's Pakistan Mineral Bet - India Today
-- 2026-12-07 15:33 UTC：Asad Umar Questions Fawad Chaudhry’s Proposal to Put Gwadar Under Federal Control - UrduPoint
-- 2026-12-07 15:24 UTC：Gwadar Was Never Part of Balochistan Inherited from the British; Federal Government Bought It: Fawad Chaudhry - UrduPoint
-- 2026-12-07 13:56 UTC：What Is The Balochistan Liberation Army (BLA) And Why Is It Fighting Pakistan? - Brut
-- 2026-12-07 05:38 UTC：Pakistan Upgrades Airports With New Runways and Modern Facilities - Bloom Pakistan
-- 2026-12-07 03:23 UTC：A new economic corridor - The News Pakistan
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

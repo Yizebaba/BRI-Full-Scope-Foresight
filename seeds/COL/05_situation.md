@@ -26,6 +26,6 @@ cucuta metropolitan police
 - 2026-09-03 22:09 UTC：US Embassy Colombia Security Alert: Elevated Risk of Attacks in Cesar Department, Colombia (September 3, 2026)。https://co.usembassy.gov/security-alert-elevated-risk-of-attacks-in-cesar-department-colombia-september-3-2026/ 
 - 2026-08-14 22:21 UTC：US Embassy Colombia Natural Disaster Alert: Colombia Earthquake Update 4 – August 14, 2026。https://co.usembassy.gov/natural-disaster-alert-colombia-earthquake-update-4-august-14-2026/ 
 
-## 地震（USGS，M4.5+，近 7 天）
+## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-01 15:27 UTC：M4.6，13 km ESE of Bagadó, Colombia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0 
+- 2026-11-18 01:00 UTC：Green 级 FL，Flood in Colombia。https://www.gdacs.org/report.aspx?eventid=1104294&episodeid=4&eventtype=FL 
