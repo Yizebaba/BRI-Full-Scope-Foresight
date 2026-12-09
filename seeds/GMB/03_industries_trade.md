@@ -185,9 +185,9 @@
 | 船舶及浮动结构体（HS 89，Ships, boats and floating structures） | 59 美元 | 无数据 |
 | 饮料、酒、醋（HS 22，Beverages, spirits and vinegar） | 25 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 13 次（前 30 天 17 次），进口约 62088 公吨，出口约 811 公吨。
-- Banjul港：靠港 13 次，进口约 62088 公吨，出口约 811 公吨
+全国靠港 11 次（前 30 天 15 次），进口约 41490 公吨，出口约 650 公吨。
+- Banjul港：靠港 11 次，进口约 41490 公吨，出口约 650 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

@@ -201,10 +201,10 @@
 | 锡及其制品（HS 80，Tin; articles thereof） | 3 万美元 | 无数据 |
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 1152 美元 | 1663 美元 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 180 次（前 30 天 159 次），进口约 635227 公吨，出口约 811056 公吨。
-- Burgas港：靠港 127 次，进口约 608347 公吨，出口约 502938 公吨
-- Varna港：靠港 53 次，进口约 26880 公吨，出口约 308118 公吨
+全国靠港 166 次（前 30 天 164 次），进口约 465895 公吨，出口约 906354 公吨。
+- Burgas港：靠港 116 次，进口约 434149 公吨，出口约 508112 公吨
+- Varna港：靠港 50 次，进口约 31746 公吨，出口约 398242 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

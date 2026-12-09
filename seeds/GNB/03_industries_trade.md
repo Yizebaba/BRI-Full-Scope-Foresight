@@ -72,9 +72,9 @@
 | 锌及其制品（HS 79，Zinc and articles thereof） | 56 美元 | 无数据 |
 | 锡及其制品（HS 80，Tin; articles thereof） | 43 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 5 次（前 30 天 10 次），进口约 22185 公吨，出口约 3087 公吨。
-- Bissau港：靠港 5 次，进口约 22185 公吨，出口约 3087 公吨
+全国靠港 4 次（前 30 天 9 次），进口约 60060 公吨，出口约 0 公吨。
+- Bissau港：靠港 4 次，进口约 60060 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

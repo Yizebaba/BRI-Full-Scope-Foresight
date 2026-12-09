@@ -201,9 +201,9 @@
 | 制粉工业产品（HS 11，Products of the milling industry; malt, starches, inulin, wheat gluten） | 2240 美元 | 无数据 |
 | 木浆（HS 47，Pulp of wood or other fibrous cellulosic material; recovered (waste an） | 972 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 186 次（前 30 天 194 次），进口约 410372 公吨，出口约 57658 公吨。
-- Baku Port港：靠港 186 次，进口约 410372 公吨，出口约 57658 公吨
+全国靠港 182 次（前 30 天 213 次），进口约 413586 公吨，出口约 52567 公吨。
+- Baku Port港：靠港 182 次，进口约 413586 公吨，出口约 52567 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

@@ -203,14 +203,14 @@
 | 铅及其制品（HS 78，Lead and articles thereof） | 1719 美元 | 2664 美元 |
 | 木浆（HS 47，Pulp of wood or other fibrous cellulosic material; recovered (waste an） | 832 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 322 次（前 30 天 318 次），进口约 1074118 公吨，出口约 2076862 公吨。
-- Constantza港：靠港 264 次，进口约 992813 公吨，出口约 1989876 公吨
-- Midia港：靠港 38 次，进口约 55620 公吨，出口约 67716 公吨
+全国靠港 302 次（前 30 天 291 次），进口约 992117 公吨，出口约 2140810 公吨。
+- Constantza港：靠港 245 次，进口约 929283 公吨，出口约 2034628 公吨
+- Midia港：靠港 34 次，进口约 35401 公吨，出口约 79059 公吨
 - Braila港：靠港 8 次，进口约 6018 公吨，出口约 11032 公吨
 - Mangalia港：靠港 7 次，进口约 17694 公吨，出口约 2040 公吨
-- Romportmet港：靠港 3 次，进口约 1072 公吨，出口约 4372 公吨
-- Tulcea港：靠港 1 次，进口约 532 公吨，出口约 107 公吨
+- Romportmet港：靠港 5 次，进口约 2144 公吨，出口约 7157 公吨
+- Galati港：靠港 2 次，进口约 1045 公吨，出口约 6787 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

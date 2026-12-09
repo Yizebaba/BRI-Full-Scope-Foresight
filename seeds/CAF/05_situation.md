@@ -7,14 +7,17 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=4&eventtype=WF 
-- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034279&episodeid=5&eventtype=WF 
-- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034271&episodeid=7&eventtype=WF 
-- 2026-12-03 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034272&episodeid=3&eventtype=WF 
-- 2026-12-02 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034273&episodeid=4&eventtype=WF 
-- 2026-12-02 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034253&episodeid=8&eventtype=WF 
-- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034274&episodeid=6&eventtype=WF 
-- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034257&episodeid=7&eventtype=WF 
-- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034240&episodeid=9&eventtype=WF 
+- 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034322&episodeid=1&eventtype=WF 
+- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034292&episodeid=5&eventtype=WF 
+- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034279&episodeid=7&eventtype=WF 
+- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034271&episodeid=8&eventtype=WF 
+- 2026-12-03 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034272&episodeid=4&eventtype=WF 
+- 2026-12-02 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034327&episodeid=1&eventtype=WF 
+- 2026-12-02 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034273&episodeid=5&eventtype=WF 
+- 2026-12-02 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034253&episodeid=9&eventtype=WF 
+- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034274&episodeid=7&eventtype=WF 
+- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034257&episodeid=8&eventtype=WF 
+- 2026-12-01 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034240&episodeid=10&eventtype=WF 
+- 2026-11-30 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034328&episodeid=1&eventtype=WF 
 - 2026-11-29 00:00 UTC：Green 级 WF，Forest fires in Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034300&episodeid=2&eventtype=WF 
-- 2026-11-29 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034243&episodeid=9&eventtype=WF 
+- 2026-11-29 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034243&episodeid=10&eventtype=WF 

@@ -198,12 +198,12 @@
 | 软木（HS 45，Cork and articles of cork） | 134 美元 | 无数据 |
 | 镍及其制品（HS 75，Nickel and articles thereof） | 95 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 126 次（前 30 天 121 次），进口约 808301 公吨，出口约 455643 公吨。
-- Douala港：靠港 82 次，进口约 485502 公吨，出口约 71454 公吨
-- Port De Kribi港：靠港 38 次，进口约 305678 公吨，出口约 90775 公吨
-- Limboh港：靠港 4 次，进口约 17121 公吨，出口约 20319 公吨
-- Cameroon - Offshore Oil Terminal 1港：靠港 2 次，进口约 0 公吨，出口约 273095 公吨
+全国靠港 120 次（前 30 天 120 次），进口约 753113 公吨，出口约 344652 公吨。
+- Douala港：靠港 76 次，进口约 484651 公吨，出口约 81668 公吨
+- Port De Kribi港：靠港 36 次，进口约 217967 公吨，出口约 106503 公吨
+- Limboh港：靠港 7 次，进口约 50495 公吨，出口约 17410 公吨
+- Cameroon - Offshore Oil Terminal 1港：靠港 1 次，进口约 0 公吨，出口约 139071 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

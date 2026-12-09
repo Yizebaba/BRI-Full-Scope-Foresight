@@ -9,3 +9,7 @@
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
 - 2026-08-31：XXX101 与 Civilians，死亡 1 人。UCDP 引用来源：Últimas Noticias
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-09 04:04 UTC：Green 级 EQ，Earthquake in Venezuela。https://www.gdacs.org/report.aspx?eventid=1581765&episodeid=1751549&eventtype=EQ 

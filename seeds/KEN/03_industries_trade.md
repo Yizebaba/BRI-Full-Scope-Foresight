@@ -203,10 +203,10 @@
 | 毛皮及制品（HS 43，Furskins and artificial fur; manufactures thereof） | 3027 美元 | 无数据 |
 | 镍及其制品（HS 75，Nickel and articles thereof） | 217 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 170 次（前 30 天 160 次），进口约 2586718 公吨，出口约 84655 公吨。
-- Mombasa港：靠港 149 次，进口约 2479862 公吨，出口约 45901 公吨
-- Lamu港：靠港 21 次，进口约 106856 公吨，出口约 38754 公吨
+全国靠港 159 次（前 30 天 159 次），进口约 2522026 公吨，出口约 86475 公吨。
+- Mombasa港：靠港 139 次，进口约 2437131 公吨，出口约 41750 公吨
+- Lamu港：靠港 20 次，进口约 84895 公吨，出口约 44725 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

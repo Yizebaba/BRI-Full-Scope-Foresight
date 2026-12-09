@@ -176,10 +176,10 @@
 | 制粉工业产品（HS 11，Products of the milling industry; malt, starches, inulin, wheat gluten） | 139 美元 | 无数据 |
 | 稻草编结品（HS 46，Manufactures of straw, esparto or other plaiting materials; basketware） | 31 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-11-27 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 17 次（前 30 天 17 次），进口约 83878 公吨，出口约 6391 公吨。
-- Mutsamudu港：靠港 9 次，进口约 37430 公吨，出口约 6285 公吨
-- Moroni港：靠港 8 次，进口约 46448 公吨，出口约 106 公吨
+全国靠港 19 次（前 30 天 12 次），进口约 69491 公吨，出口约 6463 公吨。
+- Moroni港：靠港 11 次，进口约 50921 公吨，出口约 546 公吨
+- Mutsamudu港：靠港 8 次，进口约 18570 公吨，出口约 5917 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。
