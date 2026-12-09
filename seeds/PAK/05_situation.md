@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-09 04:41 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-09 18:49 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -48,7 +48,8 @@
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
-周边自然事件：扫描期间没有记录。
+周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
+- 2026-12-09 11:10 UTC，GDACS：Green 级 · Earthquake in China，距项目 174.6 km。https://www.gdacs.org/report.aspx?eventid=1581803&episodeid=1751593&eventtype=EQ
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-05 14:55 UTC：Hunza Valley hosts Taleno fire festival on 21 December - AD HOC NEWS。https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEZnYzVVcUdVV1NBczJSZ0pZSElnWFZ3Q3luQ2lKU1cycUowandYNE8zTGR0MThhVkhkODVkWGhaZk1xMTVkczYwRHd1UWlwVFBCWFFnZjNIVTFqcWw2QTlnWF9aUUR4bVBVa3EySGRBd1VETnJranhTYm1ZdS1tSkFSVjFiRzFuenpUeERPcGlhT1RKcVVYX1hWODhtN0NZcWJoNFVoQldWU3FFSTE0?oc=5
@@ -63,7 +64,6 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-05 21:47 UTC：Pakistan Seeks $1.1 Billion Chinese Loan for Karakoram Highway Project - TechJuice
 - 2026-12-05 13:29 UTC：Pakistan likely to secure $1.1b Chinese financing for highway project this month - Pakistan Observer
-- 2026-12-05 11:46 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Upgrade - The Daily CPEC
 - 2026-12-05 09:00 UTC：Pakistan Seeks $1.1 Billion Chinese Financing Deal for Karakoram Highway - https://newsalert.com.pk/
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
 - 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Investify
@@ -84,24 +84,18 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-09 01:00 UTC：Reko Diq: A mine attack threatens Munir’s Middle East ambitions - Lowy Institute。https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxqVW5qS1RrRUMteWxLVGVIODhiMzFwcEl6NmY3ZzJ3Wnk5Z2VRRXFNV0h4bHB0Mkg1VVJMQjF6N0phN1UtLW1jUTI1dEh1YUdBenJ0WnU4a2xETlhsbFpvMk5rMTRDbjMzaUUyZE82ZDNfWWlEQ3JJYm1sdUg1WHQzNVprcmFRWVJmcXd2RHIxa25NOUU5Y2dGRE5lYXQtXzkyNkhSaHpNMkw4?oc=5
+- 2026-12-09 03:20 UTC：Newly donated Chinese firefighting vehicles to strengthen Islamabad’s emergency response - Gwadar Pro。https://news.google.com/rss/articles/CBMizAFBVV95cUxPNkxXS2VicGZiU3lILU5iUGVXU2V6Z25aTy1KSUw4YU1HV1U0cEpRV0pZaDBlWi1UVDRROXhISVBqbmxtaHBwX3REUi1hc2I5ZXdXRWk4c0dqcUtpdUwtYVEtSWN6WTExTV9IRHcxclNGSWdVc0VwTFNHcUtod1dCNExlYnZrb1BnRXZkLXpzOTh0SkFENU5OdUpJMFY4NlBYdjhKUFVjcWhWbk8zQjhJdXh6SzVNTGVrYWlBQjZXOFNOT3VCUFNjN3hPU0w?oc=5
 - 2026-12-06 08:00 UTC：India Rejects Pakistan’s Claims Over Reko Diq Mine Attack - Utkarsh Classes。https://news.google.com/rss/articles/CBMivgFBVV95cUxQems2N3VhREVTS05QR0tGak52QnVSNEZMR1V2SUJIUTQ4U0xkMDFDaWlQeG5tM00tY1J5T3lWQnRVVXBNc3VqZkpGX0xNYlU5Z0RmX2JGWkcwOEczcGRIWGZCZmpJVGkzLTdGT1I2c2FDSUZBSk1uUXVIaU1hR3BFb1JzZ2pKUTE2NVRRcTZRcmhxWUV1OFZINmQwc2cyUEczcjQ4ekxDOWg3TUs1d2hzYzdma2JuUDdjd3QzLUhR?oc=5
-- 2026-12-05 08:42 UTC：One Australian, two South Africans among eight killed in Pakistan gold mine attack - The Straits Times。https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZFJFVEVfb0hjM2JscHZ1VzVOdVQwVHJiT1hYQjRRbS1pZUgxZGJ4N2czZEUzVC1OdTdmM3lBSWpieDhmSU9MaVpOdGNBUjlmb1o5S1hxNU9IeGI3eDFhM3FXM2ZZeUtZUHowbFJKdDJJYV92eWItSUxkY0lhOG1SZjhBOG52ZGt5dHFGbGtCZ3dVdlhRVTNoNmJjUnFsYWJuRnVlZHlBLUVzcUNCVmhfUXI0VGVrdXhZVGZNZEcwS0NsNjhTdENmZlZQTnFLNXR2MVV4YmRR?oc=5
-- 2026-12-03 13:04 UTC：Chinese companies suspend direct operations at Pakistan's Gwadar Port amid Baloch attacks, operations shift to Karachi - Moneycontrol.com。https://news.google.com/rss/articles/CBMihAJBVV95cUxNSGFlTzJGN3YyV21rSV9DenlIQUF3cVVmNkM5VzNIZmdGZHpXVEd2dlhETmpZWlRiVi1Cb2dsc2V2TVpaeE9FeDhoM2FsTVpYeGNpN1hKd1NJaDAxX2t4QXdXRmdQbFJra0JXYVV3eWFKcDJmeTNxMXRRakdIdGNseExPVXZfSGl0ZTlQTldWVDhVZm1PRDhyZ3BDOWhNTUk1WDd0Z1EyTnVveTYtZzBTNFhHOWtoOHlZUmFGekNBMlk4bTJRMVZCb3piWUpUTFFnMzVKa2ZuV3hBZzVrUGJycHI0d1NkMVV3RFMxZDFQWWI5cmpzR1NVZDExeDlQVDZoUHNJRA?oc=5
-- 2026-12-03 09:10 UTC：BLA-BLF attacks deal fresh blow to CPEC, force China to shift Gwadar operations to Karachi - IANS LIVE。https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWZUZ1MyekE3UjFfY0M3VXduR0JjczluWnJ6QloxMnVDbTR3cHF3RDZOZWJiWE5sc3ExdjBzRTB4VzNWOGRnaTh4anFJMjV6bXdidVQ3VjZGZDg5cFhrOHRhZ0JRdG85Yjd5V3ZRZ0VaeHlDWWhWOGdWZ1lhWFNIUXFCTmd6bzdBeE5mSFNDVVFCdXh2cW85d0VhVU5rVE1qV0YtZThZczFMZE42T0RheEdpVnBMb2xyaTZqeA?oc=5
-- 2026-12-03 08:54 UTC：Chinese Firms Halt On-Ground Operations At Pakistan's Gwadar Port, Shift Control To Karachi Amid Baloch Threats - Swarajya。https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdjM4WHBNVUJ1Wk9JTzkyOUVpQXRVeGFSUzhpUmlNdzZWWGFyeEptWEdKX1o4andrVndVUEIyYmN3aFpwM2lEcjNHdnk2SUtVYTBBdHVOa01xTnE2bV9PNTY5TnJvb1FldkRGRVV6dlNkcmJtYldBa2ExdDgzU3hVXzJyVElNTVp3bnRZYjZhVzVoUjNPSFNlbkZTWFJtSDQtdm9LRGRHdG04Qllnak5SV3RVeXg5TEFCOGcxOEZQREZpcnRRWUNUSXZDMUs3RExvU29COWxfUzhoNkky0gHsAUFVX3lxTFBFWFhXZlFhTTd4X0l0enhlbmhNUHloeURDcFF5VmlQSEQ1ZXllMFJzS3QxZXg1TzZDNXZCQVZnbDJYQnNoUTBiekxpZGZUR0FkZm9VcUFlS3BmbGhnT2RXY0dtanBieVEzRlZ4MUJ6OEFoTFZzZGFob3hkLUVGUUQzUTFoalJQendxelBlbllmRF9hQkhFWEJ0dGJJUFZQTlJfOTVpbWpBeElidG9PcERPQmpzMzFqNnlHYzJEZ1ZYbDlweEtScFNFMnFiT2FHS2NSY2pHVkdIUldBREtveUR5X2s2WVljOU9kSVJY?oc=5
-- 2026-12-03 01:48 UTC：Search for missing Gwadar official yields no clue - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYcE5xNThibXRjVXp5UDhPQnd1dlJhVFlUX25WWnlVSlFScWlRVlZjNkh0YVRKUC10U0RVX0dhbFVGZDRmcFVkcw?oc=5
-- 2026-12-02 22:28 UTC：Chinese Operators Suspend Direct Activities At Pakistan's Gwadar Port Amid Escalating Security Threats | Ex - News18。https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOGN5Qng0UVNncjdEZkt3OVRPbzYyYXpvQTctaTBTX1pVbndVNUdEM1lZVmxqc3R3ZzZDUWgxNHN4Z2lGRnp0V0FLaTVJMGlOQkR6a0NIQnh4bEdIdXZFdlVNT3cwV04weUFDeVZGVDdDYy1VeThFU1BJU1FvX0dDZTRLbzVFcFFQMmlfOG1FNXlobzdfZ1dNVHlyM3I4WnZ3YWgyRktfTWxBVlRkTm14d1l0eUNDSGZETThJVVQ3OG9tY1BSb01pdjdsZmNCU1ZfYXRwb01vUEFxRUw4TVI1bENzd1l5T0p0MS10b0tPSTN3dmPSAfgBQVVfeXFMUGJjUkZ4RmpDYlczb09fS1lHTEtSTmR0SGhjd0NEVDU3dUFXZUtCck1LaXd3ZVMyTGRsUXA5Q3BsQzlJVkpmVXpDN29QTjNDc0xWTjR2VjBULUd0Z0NaS2pzX01HU2RwU3BDN04tejY4Rk9hdkRyaGtvRXRrZFJsdTN4QjJpZ1VmeEs2dTN4Z1FqZGhSOFN5MnFzR21pelpHbVdnUW1LR1RXVjU3dUljV1AzM1ZoWkhDTi1YTmhxYkRPc0FZQVhwQk5OTzBJNVBTcVVDSXg0VVBMamJxNGpqMzJjWm9MTGhSSDVqc281WGRzbTNMUjJMZ20?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-08 22:44 UTC：Ship-to-ship fuel transfer locations reviewed - The Express Tribune
-- 2026-12-08 20:37 UTC：Shared menace - The Express Tribune
-- 2026-12-08 18:56 UTC：Turtle's nesting journey takes a muddy detour at Karachi's Hawke’s Bay - The Express Tribune
-- 2026-12-08 16:30 UTC：BLA’s Naval Wing: Potential Turning Point in the Balochistan Insurgency - Substack
-- 2026-12-08 15:13 UTC：How the Balochistan insurgency reached a Canadian-backed mine - The Conversation
-- 2026-12-08 11:16 UTC：28 Pakistani Government Officials Participate in Training Seminar on Business Cooperation under CPEC - Gwadar Pro
-- 2026-12-08 08:41 UTC：Balochistan: Banned BLA Suspected of Destroying Government Model School in Dasht, Police Say - Balochistan Pulse
-- 2026-12-08 00:53 UTC：Balochistan Moves to Digitise Property Tax System, Computerised Challans and Notices Planned - Daily Independent
+- 2026-12-09 13:35 UTC：Pakistan Girl Guides present charter calling for safer digital spaces for girls - UrduPoint
+- 2026-12-09 13:35 UTC：Mirpur rally expresses support for Pakistan Armed Forces - UrduPoint
+- 2026-12-09 13:35 UTC：Shikarpur DC Reviews Road Works, Park Upkeep - UrduPoint
+- 2026-12-09 13:35 UTC：Punjab Opens Mobile Hospital to Provide Free Care to Workers in Kasur - UrduPoint
+- 2026-12-09 13:35 UTC：Shehbaz, US official discuss security ahead of Pakistan-US talks on Dec 10 - UrduPoint
+- 2026-12-09 13:33 UTC：US Navy: 14 Deaths by Suicide on Carrier Fleets Since Iran War Began - UrduPoint
+- 2026-12-09 13:24 UTC：Salman Safdar Says PM Was No King and Cabinet Was No Rubber Stamp in £190 Million Case - UrduPoint
+- 2026-12-09 13:20 UTC：Punjab opens fifth Green Tractor Programme phase for 9,500 farmers - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

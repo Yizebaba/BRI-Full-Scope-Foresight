@@ -4,7 +4,3 @@
 
 - 美国国务院旅行建议：Vanuatu - Level 1: Exercise Normal Precautions（Thu, 22 May 2025）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.vut.html 
 - World Monitor 汇总的旅行建议级别：normal
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-12-02 06:02 UTC：M5.3，71 km N of Isangel, Vanuatu。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw 
