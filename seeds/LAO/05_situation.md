@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-09 18:49 UTC）
+# 老挝项目周边近期态势（截至 2026-12-10 08:12 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -23,14 +23,14 @@
 - 2026-12-08 04:20 UTC：China-Laos Railway coexists with wild elephants, achieving zero accidents in 5 years of operation = Chinese media - Record China。https://news.google.com/rss/articles/CBMibEFVX3lxTE1uc1hkVTBmWnN4ZVp1bVF2c19WTzN6TDhmNHBJNHN0aHpPN3NIMHFHdkFXeHJsdEhPcHhZeEtpSm5JQXh2OTR6MEFpbGtWTzdSb29HOTF6ZXZTcFlWa3hTaUtiVUJYcVRteXY3Xw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-10 07:05 UTC：China-Laos Railway at five: from transit route to economic corridor - Belt and Road Portal
 - 2026-12-09 06:06 UTC：Five years on: The China-Laos Railway boosts regional connectivity and shared prosperity - People's Daily Online
 - 2026-12-09 03:46 UTC：Lao Students Ride the China-Laos Railway Toward New Futures - iChongqing
+- 2026-12-07 16:36 UTC：China is a 'ladder builder' for industrialization in the Global South - Global Times
 - 2026-12-07 10:44 UTC：Charity supplies depart Chengdu for Laos via China-Laos Railway - China Daily Global Edition
 - 2026-12-07 09:00 UTC：China–Laos Railway carries 22 million tonnes of cross-border freight in five years - RAILMARKET.com
 - 2026-12-06 06:55 UTC：China-Laos Railway brings immense benefits to Laos: Lao minister - Newswav
 - 2026-12-05 09:48 UTC：Hop aboard! Exploring the China-Laos Railway at five - CGTN
-- 2026-12-05 05:01 UTC：Laos-China Railway carries more than 82 million passengers and 96 million tonnes of freight in five years - The Star
-- 2026-12-04 15:03 UTC：China-Laos Railway offers the world a model for coexisting with wildlife - Xinhua
 
 ## 南欧江梯级水电站（一期）
 

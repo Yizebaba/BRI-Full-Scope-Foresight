@@ -117,4 +117,4 @@ Chilean Embassy in Beijing, China (in Spanish)
 - 2026-04-16 · Brief · Macro Poverty Outlook for Chile : April 2026。http://documents.worldbank.org/curated/en/099718508052613253
   摘要：GDP growth slowed to 2.5 percent in 2025, as supply-side constraints in mining mitigated the impulse from rising investment. Inflation eased into the tolerance band, but the fiscal deficit overshot its target. Growth is expected to edge down in 2026, and poverty is projected to continue its steady decline.
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

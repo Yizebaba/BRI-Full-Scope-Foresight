@@ -56,6 +56,16 @@ Foreign relations of China
 
 来源：https://en.wikipedia.org/wiki/Austria%E2%80%93China_relations（CC BY-SA 4.0）
 
+## 与“一带一路”相关的条目（维基百科导言）
+
+### China–Italy relations
+
+Bilateral relations between China and Italy date back to Imperial China and Ancient Rome but the ties between Italy and modern China only formally began on 27 November 1928 (began in 1913) and recognized the People's Republic on 6 November 1970. News of Italy's recognition of the People's Republic of China and consequent breaking of formal relations with the Republic of China (Taiwan) spurred other European countries such as Austria and Belgium to consider similar moves. 
+Italian Foreign Minister Pietro Nenni presented the proposal for the recognition of China in January 1969. The Italian Communist Party had invited Chinese Communist Party (CCP) representatives to attend their 1969 party congress; however, the Chinese side declined the invitation. The two countries exchanged ambassadors in February of the following year.
+Currently, China and Italy participate in high-level political exchanges. Chinese people in Italy, comprising both recent immigrants as well as persons of Chinese descent born in Italy, form a significant minority especially in Lazio, Lombardy, and Tuscany. With Prato being home to one of the largest overseas Chinese communities in Europe.
+
+来源：https://en.wikipedia.org/wiki/China%E2%80%93Italy_relations
+
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-04-30 · Brief · Austria Human Capital Country Brief
@@ -113,7 +123,7 @@ https://doi.org/10.2478/vjeas-2018-0002
 Speaking at the 17th Annual Conference of the Chinese Institute of Food Science and Technology in Xian in October 2020, China’s top oenologist pronounced that natural wine is the future of the wine industry. While natural wine became “trendy” in the past decade, it is how wine was made in ancient times. What is natural wine, then? This tradition will be revisited, and we will explore the differences between natural, organic, and conventional wines in the vineyard and wine-making process. Perhaps, as a grape-variety-driven new world wine country, China should best look at some of its Belt and Road partners, which are old world wine countries and terroir-driven. This case study explores three countries along the Belt and Road to see how China can relate to their developments. Austria is the center of natural wine for Central Europe with a strong industry support. Its leadership in organic viticulture dates back to the Austrian philosopher, Rudolf Steiner (1861–1925), who is the founder of the biodynamic approach to agriculture. Another approach to natural wine is its neighboring Croatia with its old vines and traditional wine-making techniques but adopts a new form of marketing. Contrary to these two countries, with natural winemakers on the rise, is Slovakia, where the government has been trying to ban “unfiltered” wines along the way. In each case study, we will focus on the development of grape varietals, farming, terroir, marketing strategies, government and industry support, and challenges going forward. These countries are starting to import into China and have been well received. We will compare and contrast these elements with the China market and see how China can learn from them.
 
 https://doi.org/10.1201/9781003198147-8
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 219）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 224）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
@@ -123,15 +133,15 @@ https://doi.org/10.1080/24761028.2016.11869094
 （无摘要）
 
 https://doi.org/10.1007/978-3-030-43399-4_5
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 129）
+### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 131）
 
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
 https://doi.org/10.1596/1813-9450-8814
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

@@ -142,7 +142,7 @@ https://doi.org/10.15804/ajepss.2022.1.12
 This research paper scrutinizes the One Belt, One Road (OBOR) of China, and its associated initiatives that affect the geopolitics with regards to the Horn of Africa. China's OBOR initiative connect countries like Somali, Ethiopia, Eritrea, and Djibouti through Maritime Silk Road that promotes political ties between Africa and China and enhancing the geopolitical interests of Beijing. The statistical data analysis on the Geopolitics of China's Maritime Silk Road Initiative as well as the reintegration of the Middle East and Africa into China's System of Accumulation has led to GBM (government business media) complex. This allows for regional and transactional relations between the governments of countries within the Horn of Africa and the Chinese government. China's One Belt, One Road studies show that those above five central countries located in the Horn of Africa have been impacted as they have infrastructural developments such as railways, Maritimes, and pipelines that connect them to Chinese ports clusters in countries such as Sudan. This has also left military connections and foreign debts between the countries.
 
 https://doi.org/10.5281/zenodo.3836886
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -152,17 +152,17 @@ https://doi.org/10.24294/jipd.v3i1.1123
 The African country of Somalia has been designated a ‘failed state’ because of its persistent warfare, the presence of terrorist groups and the collapse of the central government. There is no effective rule of law and little protection of the private sector. The only real forms of income for the country are international assistance and remittances received from overseas Somalis. One possible means of increasing economic activity is to build a special economic zone in connection with Berbera Port, which has historically been an important trading centre linking East Africa and West Asia. Dubai’s DP World signed a contract to provide just such a development, but that agreement has subsequently been repudiated as a result of diplomatic issues. Meanwhile, China is seeking to extend its engagement in the region. Investment from either of these two sources would be problematic but it seems there are no other options available. Is it possible for Somalia to pursue a policy of economic development under current conditions without ceding sovereignty of its territory and its economic activities? Would it matter if this did happen? This case would be useful for students taking courses in international business or the political economy of international business.
 
 https://doi.org/10.1177/2277977919881398
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 219）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 224）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 100）
+### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 99）
 
 The impact that the Belt and Road Initiative (BRI) has had on carbon emissions is a hotly debated issue. Using a panel dataset of 178 countries from 2002 to 2017, and applying the quantile difference‐in‐difference method in different industries, this study finds that, first, the BRI overall tends to reduce the carbon emission intensity of BRI countries. Second, the impact of BRI on reducing the carbon emission intensity is significant for BRI countries at higher (0.8 and 0.9) and lower (0.2 and 0.3) carbon emission intensity quantiles but it is insignificant for those at medium levels. Third, the BRI has significant impacts on reducing carbon emission intensity in the energy‐intensive industries, and this effect is the highest at the quantile level of 0.9 for all three industries considered here: transportation, electric and heating, and manufacturing and construction. These results indicate that establishing BRI cooperation with China will improve the environment and enhance the sustainable development ability of BRI countries.
 
@@ -173,4 +173,4 @@ The Silk Road Economic Belt and the 21st Century Maritime Silk Road initiatives 
 
 https://doi.org/10.1515/cirr-2017-0010
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

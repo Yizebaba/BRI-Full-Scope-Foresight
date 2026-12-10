@@ -136,7 +136,7 @@ https://openalex.org/W3108149204
 China created special envoys for the Middle East, Syria, and Africa to address what it perceives as hot spots and challenges to peace and security in these regions. When it was initially established, China's special envoy for Middle East issues focused on the Palestinian-Israeli conflict. In a post-Arab awakening environment, the envoy's scope expanded to include Syria, Iran, Yemen, Libya, and the Belt and Road Initiative. Eventually China set up a separate envoy to address issues in Syria. In Africa, China's envoy initially focused on Darfur, but in recent years it has shifted attention to South Sudan and Sudan, Mali, Africa’s Great Lakes region, economic engagement with Africa, a shared colonial history with the continent, and the spread of Ebola. The special envoy for Middle East issues is competitive and norm divergent.
 
 https://doi.org/10.11126/stanford/9781503630093.003.0005
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 226）
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 225）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
@@ -146,15 +146,15 @@ https://doi.org/10.1002/app5.265
 （无摘要）
 
 https://doi.org/10.1177/0975087814411105
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### Risks of Biological Invasion on the Belt and Road（2019，Current Biology，被引 124）
+### Risks of Biological Invasion on the Belt and Road（2019，Current Biology，被引 122）
 
 （无摘要）
 
 https://doi.org/10.1016/j.cub.2018.12.036
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

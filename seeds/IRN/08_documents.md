@@ -141,7 +141,7 @@ The Hydropower Plant project was undertaken by the Chinese Gezhouba Group as its
 
 ## 学术论文（OpenAlex）
 
-### China’s Belt and Road Initiative: Implications for the Middle East（2018，Cambridge Review of International Affairs，被引 99）
+### China’s Belt and Road Initiative: Implications for the Middle East（2018，Cambridge Review of International Affairs，被引 101）
 
 This article examines the geopolitical and economic implications of the Belt and Road Initiative for the Middle East. It locates the BRI within the region’s politics and examines the opportunities that the initiative offers for the region, as well as its inherent risks and challenges. It argues that the BRI is not merely an economic project as framed by Beijing, but that it represents a new stage in China’s engagement with the region, and—if fully implemented—could have wide geopolitical implications. The Middle East has the potential to contribute immensely to China’s sustained growth by addressing its energy security, supporting China’s role as a ‘megatrader’, and, more importantly, driving China’s efforts to become a global maritime power and monetary power by internationalizing the Renminbi (RMB). Thus, the BRI could have wide implications for the Middle East. Far from being a win-win project for all, the BRI will likely benefit some countries in the region more than others. Iran stands ready to benefit most. The BRI will likely increase the strategic importance of the Suez Canal and could potentially undermine the importance of some logistic hubs in the Middle East in favour of other trade hubs in Central Asia.
 
@@ -161,7 +161,7 @@ https://doi.org/10.4324/9780367854645-12
 While the name ‘Silk Road’ connotes significant Chinese influence, in fact since the eighth century the old land route ran mostly through Islamic countries and areas, from present-day Xinjiang to Istanbul, and the old sea route passed through Islamic trading principalities for centuries. Modern Islamic economies, and concepts of Islamic economics, will exert considerable impact on the Belt and Road Initiative (BRI, also known as OBOR) development programmes. Although a non-Muslim majority country, China has a longer, deeper and more influential history of cultural interaction with Islam than any other large country or major culture, save perhaps India and Indian culture. The new ‘West’ for China consists of countries with great variety of Islamic economies, and so I argue that China has certain unique advantages to engage with Islamic economies and utilise Islamic banking and finance. Using Kazakhstan, Pakistan and Iran as examples, this paper argues that variation across modern views of ‘Islamic economics’ not only results in challenges but also holds promise for BRI development strategies in countries with Muslim majorities.
 
 https://doi.org/10.1080/20954816.2018.1498989
-### China in the Middle East: Iran's "Belt and Road" Role（2021，Middle East Quarterly，被引 8）
+### China in the Middle East: Iran's "Belt and Road" Role（2021，Middle East Quarterly，被引 9）
 
 （无摘要）
 
@@ -171,15 +171,15 @@ https://openalex.org/W3134784831
 This study seeks to examine the new dynamic of the growing comprehensive strategic partnership between Iran and China in order to understand the impact and the extent of the reimposition of U.S. secondary sanctions on Iran’s engagement and integration in the implementation of the Belt and Road Initiative. Tehran has a special geographical and communication status in West Asia which makes it one of the important centerpieces of the new Silk Road trade route. However, Washington’s decision to withdraw from the Iran nuclear agreement and to reimpose sanctions has created barriers in the new dynamic in Sino‐Iranian trade and obstacles to integrating Iran into the realization of the Belt and Road Initiative.
 
 https://doi.org/10.1111/dome.12215
-### Iran and the Belt and Road Initiative: Amid Hope and Fear（2020，Routledge eBooks，被引 4）
+### Iran and the Belt and Road Initiative: Amid Hope and Fear（2020，Routledge eBooks，被引 5）
 
 （无摘要）
 
 https://doi.org/10.4324/9781003029397-13
-### 12 Geographic Agency: Iran as a ‘Civilizational Crossroads’ in the Belt and Road Geography（2021，Amsterdam University Press eBooks，被引 10）
+### 12 Geographic Agency: Iran as a ‘Civilizational Crossroads’ in the Belt and Road Geography（2021，Amsterdam University Press eBooks，被引 11）
 
 Chapter 12 focuses on Iran and tackles two issues. First, it seeks to demarcate the conceptual boundaries of 'geographic agency'.Second, it attempts to apply this concept to the case of Iran. Adopting a critical geography approach, the chapter unpacks how Iran is reinventing itself geographically through certain 'space-making processes' and 'space-framing assumptions'.The chapter argues that Iran is showing agency at three geographical levels: 1) as a nation state, it is systematically representing the 'idea of Iran' as a 'civilizational crossroads'; it does so 2) in a region that the Iranian government chooses to call 'West Asia' (and not 'the Middle East'), and 3) in an emergent world whose organizing trope is a 'New Silk Roads' imaginary and which has a geoeconomic rather than geopolitical logic.
 
 https://doi.org/10.1515/9789048553952-013
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

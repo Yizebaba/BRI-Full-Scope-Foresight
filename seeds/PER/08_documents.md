@@ -139,4 +139,4 @@ The opening of the port of Chancay decongests the Port of Callao, but it has bee
 - 2026-10-28 · Project Information Document · Concept Project Information Document (PID)（项目：PE-Program for Resilient, Inclusive, and Sustainable Forestry in Peru -- P510895）。http://documents.worldbank.org/curated/en/099102826191516983
 - 2026-10-27 · Project Information Document · Concept Project Information Document (PID)（项目：PE-Digital Agriculture and Information Project -- P515272）。http://documents.worldbank.org/curated/en/099102726224039560
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

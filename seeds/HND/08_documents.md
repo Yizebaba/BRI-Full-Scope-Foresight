@@ -71,4 +71,4 @@ Foreign relations of Taiwan
 - 2026-10-26 · Implementation Completion Report Review · Honduras - Honduras Second Cat DDO（项目：HN-Honduras Second Disaster Risk Management Development Policy Credit with a Catastrophe Deferred Drawdown Option (Cat DDO) -- P177001）。http://documents.worldbank.org/curated/en/099102626161540549
 - 2026-09-22 · Agreement · Official Documents- Second Amendment to the Financing Agreement for Credit 6917-HN.pdf（项目：HN-Innovation for Rural Competitiveness Project - COMRURAL III -- P174328）。http://documents.worldbank.org/curated/en/099092426161024095
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

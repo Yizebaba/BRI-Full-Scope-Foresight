@@ -21,26 +21,34 @@ Cameroon and China established bilateral relations on March 26, 1971. Cameroon a
 
 == Political relations ==
 
-The establishment of informal political contact began shortly before Cameroonian independence; between 1958-60, several Cameroonian delegations visited China. In April 1961, Chinese and Cameroonian delegates met at the Second Afro-Asian People's Solidarity Conference.  
-China was an early supporter of armed struggle by the Union des Populations du Cameroon (UPC). In 1958, UPC vice-president Ernest Ouandié visited China, followed by UPC president Félix Moumié in 1959. After Cameroonian independence, China initially withheld recognition, supporting the UPC, and the Cameroonian government chose to recognize Taiwan. China continued support for UPC against the government of President Ahmadou Ahidjo until at least 1965. The Ahidjo government defeated the UPC in 1970. In 1971, Cameroon established formal diplomatic relations with China.  
-In the 1970s, China provided limited military support to Cameroon, sending arms and equipment worth a total of $5 million by 1976, and training 125 Cameroonian personnel by 1979.  
-Cameroonian Presidents made a series of state visits to China through the 80s and 90s, with visits from Ahidjo in 1973 and 1977, and visits from President Paul Biya in 1987 and 1993. Although Premier Li Peng visited Cameroon in 1997, Beijing did not consistently reciprocate Cameroonian diplomacy with top officials until the 2000s. 
-In the 2000s, leading politicians paid state visits to and from each country; these included Biya's visit for a conference in 2006 and Hu Jintao's visit to Cameroon in 2007.
-In the 2000s, some in Cameroon considered the economic relationship to be a form of neo-colonialism; this was mainly due to a perception that Chinese traders flooded the Cameroonian market with cheap but extremely fragile manufactured goods, which stymied the development of local industries.
+The establishment of informal political contact began shortly before Cameroonian independence; between 1958-60, several Cameroonian delegations visited China. In October 1959 and November 1960, the Union démocratique des femmes camerounaises (UDEFEC), the women's wing of the Cameroonian nationalist movement, sent delegations of high-ranking members. In April 1961, Chinese and Cameroonian delegates met at the Second Afro-Asian People's Solidarity Conference.  
+China was an early supporter of armed struggle by the Union des Populations du Cameroon (UPC). In 1958, UPC vice-president Ernest Ouandié visited China, followed by UPC president Félix Moumié in 1959. After Cameroonian independence, China initially withheld recognition to the government of President Ahmadou Ahidjo, supporting the UPC instead, and the Ahidjo government chose to recognize Taiwan. China continued support for UPC against the Ahidjo government until at least 1965. The Ahidjo government defeated the UPC in 1970. In 1971, Cameroon established formal diplomatic relations with China.  
+In the 1970s, China provided limited military support to Cameroon, sending arms and equipment worth a total of $5 million by 1976, and training 125 Cameroonian personnel by 1979. Since 2000, military cooperation has intensified, with an increase in Cameroonian military officers sent to China for training and arms sales. The two countries conducted a joint naval anti-piracy military drill for the first time in May 2014.  
+Cameroonian Presidents made a series of state visits to China through the 80s and 90s, with visits from Ahidjo in 1973 and 1977, and visits from President Paul Biya in 1987 and 1993. During Ahidjo's 1973 visit, he met with Chairman of the Chinese Communist Party Mao Zedong. Although Premier Li Peng visited Cameroon in 1997, Beijing did not consistently reciprocate Cameroonian diplomacy with top officials until the 2000s.In the 2000s, leading politicians paid state visits to and from each country; these included Biya's visit for a conference in 2006 and Hu Jintao's visit to Cameroon in 2007.
 Chinese Foreign Minister, Wang Yi visited Cameroon on 12 January 2014.
 Cameroon was one of 53 countries, that in June 2020, backed the Hong Kong national security law at the United Nations. Cameroon follows the one China principle. It recognizes the People's Republic of China as the sole government of China and Taiwan as an integral part of China's territory, and supports all efforts by the PRC to "achieve national reunification". It also considers Hong Kong, Xinjiang and Tibet to be China's internal affairs.
+There are an estimated 10,000-50,000 Chinese people in Cameroon, mostly located in Douala and Yaoundé.
 
 
 == Economic relations ==
-Chinese economic relations with Cameroon began rapidly after mutual recognition in 1971. 1973 saw the start of Chinese investment in Cameroonian infrastructure as China extended a $75 million loan to finance the building of Lagdo Dam.
-Since the first Forum on China Africa Cooperation in 2000, Beijing has successfully delivered $2.4 billion in development finance to Cameroon. $87 million of that total falls under the OECD-DAC criteria for Official Development Assistance. Major projects executed by the Chinese government in Cameroon include:
+Chinese economic relations with Cameroon began rapidly after mutual recognition in 1971. The first Sino-Cameroonian trade agreement was signed in 1972. 1973 saw the start of Chinese investment in Cameroonian infrastructure as China extended a $75 million loan to finance the building of Lagdo Dam.
+In 1975, Beijing began a medical assistance program focused on fighting malaria, building and staffing two hospitals in the  Mbalmayo and Guider regions. Until the first Forum on China-Africa Cooperation in 2000, this represented the primary Chinese economic commitment in Cameroon.
+Bilateral trade and economic involvement expanded rapidly post-2000, accompanied by the creation of the China Trade Promotion Center in Douala. In 2002, China signaled formal economic support for Cameroon when Premier Zhu Rongji signed an agreement of willingness to provide grants and loans as well as favorable trade conditions during a state visit. China also encouraged the influx of Chinese capital to Cameroon through tourism by giving the country Approved Destination Status in 2006, without which a country cannot receive Chinese tour groups.
+In 2007, China committed a total of $129 million to economic cooperation and infrastructure projects in Cameroon, in exchange for entry into the oil sector. An additional grant of $6.4 million and interest-free loan of $6.4 million was extended in 2010.
+Since 2000, Beijing has successfully delivered $2.4 billion in development finance to Cameroon. $87 million of that total falls under the OECD-DAC criteria for Official Development Assistance. 
+China is heavily invested in Cameroonian infrastructure, with involvement in 70% of large-scale, regionally-transformative projects, and 90% of road development projects. Chinese project bids have been particularly successful because of their ability to propose significantly lower prices compared to western counterparts. Most Chinese infrastructure projects are funded by the Exim Bank of China, which typically offers 5-year loans at a 2% interest rate. As of 2013, Chinese loans to Cameroon totaled more than $2.9 billion.
+Chinese foreign direct investment, estimated at $80 million in 2012, focuses on oil, forestry, and agriculture, and remains significantly smaller than that of many Western countries. Chinese involvement in the Cameroonian oil industry expanded in 2011, when Sinopec subsidiary Addax Petroleum purchased an 80% share of the Pecten Cameroon Corporation and became Cameroon's second largest producer of crude oil. 
 
-Construction of the Kribi Deep Seaport funded by a FCFA 207,270 billion loan from the Exim Bank of China
-A FCFA 243 billion loan from China Exim bank for construction of the Memve'ele hydroelectric Dam in Nyabizan
-
-Construction of a malaria research center at Yaounde's Hospital of Gynecology, Obstetrics, and Pediatrics
-Yearly trade topped 854 million US dollars in 2008, before dropping to 813 million US dollars in 2009 due to the global recession.
+Major projects executed by the Chinese government in Cameroon include:
+Construction of the Kribi Deep Seaport funded by a CFA 207,270 billion ($342.775 million) loan.
+Construction of the Memve'ele hydroelectric Dam in Nyabizan funded by a CFA 243 billion ($402 million) loan.
+Construction of the Yaoundé–Douala Highway, funded by a $482.8 million loan.
+Construction of the Yaounde Hospital of Gynecology, Obstetrics, and Pediatrics in 2009
+Lom Pangar Dam
+Mekin hydroelectric power plant
+China is Cameroon's largest trading partner outside the EU, with most Cameroonian exports being oil and raw materials, and most imports being Chinese manufactured goods including apparel, electronics, and light vehicles. Yearly trade topped 854 million US dollars in 2008, before dropping to 813 million US dollars in 2009 due to the global recession.
 Cameroon joined the Belt and Road Initiative (BRI) in 2015.
+China does not consider its economic relationship with Cameroon contingent on internal affairs or the country's human rights record.
 
 
 == See also ==
@@ -100,7 +108,7 @@ Weng, Lingfei; Sayer, Jeffrey A.; Xue, Lan (2017). "Will China redefine developm
 
 ## 学术论文（OpenAlex）
 
-### How China’s Debt-Trap Diplomacy Works in African Countries: Evidence from Zimbabwe, Cameroon, and Djibouti（2022，Journal of Asian and African Studies，被引 56）
+### How China’s Debt-Trap Diplomacy Works in African Countries: Evidence from Zimbabwe, Cameroon, and Djibouti（2022，Journal of Asian and African Studies，被引 54）
 
 Since the Belt and Road Initiative (BRI) was initiated in 2013, China under Xi Jinping has continued to expand its capital to various countries. This expansion is part of China’s strategy to shore up its position as a major global economic and political power vis-à-vis the United States. As nearly 70 countries have joined the BRI network, this economic cooperation scheme contributes to economic growth and helps close the infrastructure gap. Nevertheless, the case of China’s capital expansion in Africa has shown mixed results, where some economies are becoming more dependent and even facing a debt trap. This article addresses why such economic cooperation has turned into a debt trap for countries in the African region. Applying the concept of Structural Power in examining China’s investment in Zimbabwe, Cameroon, and Djibouti, this article argues that the debt trap has been caused by the structural disparity between China as an investor and African countries as investment recipients. China, in this case, has a more dominant “good” aspect, while African countries are more in “need.” This article also contends that the debt trap is a strategy carried out by the Chinese government to dominate the African economies in the long run. The three case studies are valuable as they represented different geographical locations in the region and portray a border of lower middle-income countries in general.
 
@@ -135,10 +143,10 @@ https://doi.org/10.56377/jsas.v4n1.1430
 （无摘要）
 
 https://doi.org/10.2139/ssrn.3676357
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

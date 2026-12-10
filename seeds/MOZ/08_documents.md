@@ -72,13 +72,13 @@ Ethnic Chinese in Mozambique once numbered around five thousand individuals, but
   摘要：After contracting 0.2 percent in 2025, Mozambique’s economy is projected to grow 0.6 percent in 2026 as liquefied natural gas (LNG)-related construction resumes. Recovery will remain modest due to fiscal pressures, foreign exchange shortages, and flood-related damage. With growth concentrated in capital-intensive sectors, jobs and poverty reduction will remain limited. Risks include climate shocks, insecurity, fiscal slippages, and trade disruptions.
 - 2026-10-01 · Brief · Macro Poverty Outlook for Mozambique : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099717310162648532
   摘要：After contracting 0.2 percent in 2025, Mozambique’s economy is projected to grow 0.6 percent in 2026 as liquefied natural gas (LNG)-related construction resumes. Recovery will remain modest due to fiscal pressures, foreign exchange shortages, and flood-related damage. With growth concentrated in capital-intensive sectors, jobs and poverty reduction will remain limited. Risks include climate shocks, insecurity, fiscal slippages, and trade disruptions.
+- 2026-12-09 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - District and Community Health Services Revitalization Operation - P179913（项目：MZ-District and Community Health Services Revitalization Operation -- P179913）。http://documents.worldbank.org/curated/en/099120826195021778
+- 2026-12-08 · Final Addendum to Environmental and Social Systems Assessment (ESSA) · Final Addendum to Environmental and Social Systems Assessment (ESSA) - English version - District and Community Health Services Revitalization Operation - P179913（项目：MZ-District and Community Health Services Revitalization Operation -- P179913）。http://documents.worldbank.org/curated/en/099120826183025379
+- 2026-12-08 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Mozambique Program for Strengthening Governance and Citizen Service Delivery - P514896（项目：MZ-Mozambique Program for Strengthening Governance and Citizen Service Delivery -- P514896）。http://documents.worldbank.org/curated/en/099120826190034845
 - 2026-11-13 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Mozambique Program for Strengthening Governance and Citizen Service Delivery - P514896（项目：MZ-Mozambique Program for Strengthening Governance and Citizen Service Delivery -- P514896）。http://documents.worldbank.org/curated/en/099111326143511516
 - 2026-11-06 · Climate Co-Benefits Assessment · Climate Finance Assessment (P513560)（项目：MZ-Agribusiness Value Chains Development Program -- P513560）。http://documents.worldbank.org/curated/en/099110626132019002
 - 2026-10-27 · Project Information Document · Project Information Document - Mozambique: Cyclone Idai & Kenneth Emergency Recovery and Resilience Project - P171040（项目：MZ-Mozambique: Cyclone Idai & Kenneth Emergency Recovery and Resilience Project -- P171040）。http://documents.worldbank.org/curated/en/099102726075530349
 - 2026-10-27 · Project Information Document · Project Information Document - Mozambique: Cyclone Idai & Kenneth Emergency Recovery and Resilience Project - P171040（项目：MZ-Mozambique: Cyclone Idai & Kenneth Emergency Recovery and Resilience Project -- P171040）。http://documents.worldbank.org/curated/en/099102726075519932
-- 2026-10-21 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Mozambique Power for Jobs Growth and Regional Integration (Moz Power) - Phase 2 - P519331（项目：MZ-Mozambique Power for Jobs, Growth, and Regional Integration (Moz Power) - Phase 2 -- P519331）。http://documents.worldbank.org/curated/en/099102126120531426
-- 2026-10-21 · Project Information Document · Initial Project Information Document (PID) - Mozambique Power for Jobs Growth and Regional Integration (Moz Power) - Phase 2 - P519331（项目：MZ-Mozambique Power for Jobs, Growth, and Regional Integration (Moz Power) - Phase 2 -- P519331）。http://documents.worldbank.org/curated/en/099102126120032828
-- 2026-10-15 · Climate Co-Benefits Assessment · Climate Finance Assessment (P516379)（项目：MZ-Mozambique Resilient Recovery and Urbanization for Jobs Project -- P516379）。http://documents.worldbank.org/curated/en/099101526174014816
 
 ## 学术论文（OpenAlex）
 
@@ -102,7 +102,7 @@ https://doi.org/10.4324/9781003009269-7
 The current study’s aim is to analysis the cooperation between China-Mozambique and the megaproject’s role in the territorial development plan of Mozambique in 2000-2020. The paper supports the analysis of China’s strategic role under the perspective of the Mozambican infrastructure improvement, considering the hypothesis that political focus on megaprojects can cooperate to promote regional development. The research seeks to answer the question: Is it possible to assume that Chinese investments in megaproject’s constructions can increase economic growth and result in productive and social development in Mozambique? In order to answer this question, it was adopted an applied and descriptive methodology, literature review and data’s collection and analysis.
 
 https://openalex.org/W7120391231
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -117,10 +117,10 @@ https://doi.org/10.3390/environments6060072
 （无摘要）
 
 https://openalex.org/W4412338038
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 219）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 224）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

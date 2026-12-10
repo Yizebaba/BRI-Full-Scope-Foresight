@@ -124,7 +124,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 55）
+### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 56）
 
 Central and Eastern European countries, like Hungary and Slovakia, are located along the Western section of the Belt and Road Initiative (BRI) and serve as a gateway to the European Union. Thus, the participation of the CEE region is inevitable in the BRI, and the attitude of national governments and the public opinion may have an impact on the future of EU-China relations in the framework of the new “Silk Road” connecting the East to the West. The following paper offers an introduction to the so-called 16 + 1 cooperation of China and its 16 partners in the CEE region, and analyzes the political environment, public support, and media discourse of the BRI in two selected countries of Central and Eastern Europe.
 
@@ -144,16 +144,16 @@ https://openalex.org/W7198594339
 This essay argues that modes of conceptualizing global-local entanglements provide a useful lens for looking at the different ways Belt and Road Initiative (BRI) projects localize in BRI-host countries. The essay draws on recent work on George Ritzer to examine examples of BRI projects where global norms and practices are locally conceived and controlled, in contrast to other cases where the projects barely reflect local culture. Examples of Serbia and Hungary are provided to illuminate these points.
 
 https://doi.org/10.1017/s1557466023028449
+### Member States’ Influence in Shaping the EU as a Global Actor: Hungary, Italy, and the Netherlands in China’s Belt and Road Engagement（2025，Global Europe，被引 5）
+
+In an era defined by escalating global challenges and increasing geopolitical tensions, the imperative for international cooperation has become more complex, particularly in the context of the EU’s interactions with China. This analysis delves into the dynamics of developing a unified EU foreign policy towards China, focusing on the engagement of Hungary, Italy, and the Netherlands with the Belt and Road Initiative (BRI). These countries exemplify the diverse responses within the EU to China’s expansive strategy, reflecting the broader EU struggle to balance economic interests with values and norms. This chapter aims to explore China’s motivations for engaging with selected EU Member States and these countries’ expectations from the BRI, analysing the implications for the EU’s collective position on China’s global ambitions. Through detailed case studies, the analysis will uncover the factors influencing each Member State’s approach to the BRI and China, contributing to the discourse on the EU’s geopolitical role and coherence in global politics.
+
+https://doi.org/10.1007/978-94-6265-666-6_3
 ### China’s Belt and Road Initiative: an analysis of the European policy response（2018，，被引 0）
 
 This master’s thesis analyses the extent to which EU member states and EU bodies have responded coherently towards China’s Belt and Road Initiative. The master’s thesis uses a mixed method approach: it begins with a comparative study of the Dutch, German, Czech and Hungarian policy responses towards the BRI. These are: an analysis of the national policy stance, the foreign policy stance and an analysis of whether tangible Chinese-backed infrastructure projects are taking place in the respective country. The thesis then analyses the EU policy response by analysing the EU-China Connectivity Platform and a new proposed strategy on China that was proposed by the HR/VP and the European Commission. The thesis is theoretically supported by the concept of coherence in EU actorness, in which I build on the insights of Bretherton & Vogler and Harmut Mayer. This master’s thesis ultimately concludes that EU member states have engaged very differently to China’s BRI, with the Czech and Hungarian governments much more receptive to Chinese finance than the Netherlands and Germany. Moreover, the EU policy response to the BRI is very limited at the time of writing. Therefore, insufficient sorts of coherence diminish the extent to which the EU can act effectively with the BRI. This is problematic, should the EU want to address issues of unfair public procurement, lack of transparency rules and the safeguarding of environmental regulations that are applicable to the BRI. (Less)
 
 https://openalex.org/W2895484000
-### Member States’ Influence in Shaping the EU as a Global Actor: Hungary, Italy, and the Netherlands in China’s Belt and Road Engagement（2025，Global Europe，被引 4）
-
-In an era defined by escalating global challenges and increasing geopolitical tensions, the imperative for international cooperation has become more complex, particularly in the context of the EU’s interactions with China. This analysis delves into the dynamics of developing a unified EU foreign policy towards China, focusing on the engagement of Hungary, Italy, and the Netherlands with the Belt and Road Initiative (BRI). These countries exemplify the diverse responses within the EU to China’s expansive strategy, reflecting the broader EU struggle to balance economic interests with values and norms. This chapter aims to explore China’s motivations for engaging with selected EU Member States and these countries’ expectations from the BRI, analysing the implications for the EU’s collective position on China’s global ambitions. Through detailed case studies, the analysis will uncover the factors influencing each Member State’s approach to the BRI and China, contributing to the discourse on the EU’s geopolitical role and coherence in global politics.
-
-https://doi.org/10.1007/978-94-6265-666-6_3
 ### The importance of Chinese investments in the One Belt, One Road Initiative（2017，，被引 2）
 
 The 16+1 cooperation initiative, involving the People’s Republic
@@ -186,4 +186,4 @@ https://openalex.org/W3154958098
 
 https://doi.org/10.1007/978-3-030-86122-3_10
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

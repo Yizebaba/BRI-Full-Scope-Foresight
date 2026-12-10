@@ -56,19 +56,18 @@ Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (
   摘要：Growth remained robust in 2025, supported by tourism and public investment. Inflation edged up but remains well anchored. Privatization receipts improved the fiscal position markedly. Consolidation should continue, although the 2026 electoral cycle brings uncertainty. Growth is set to soften in 2026, reflecting headwinds from the conflict in the Middle East. Increased price pressures could slow down poverty reduction, though remittances should provide some cushioning.
 - 2026-04-16 · Brief · Macro Poverty Outlook for Cabo Verde : April 2026。http://documents.worldbank.org/curated/en/099758008072618771
   摘要：Growth remained robust in 2025, supported by tourism and public investment. Inflation edged up but remains well anchored. Privatization receipts improved the fiscal position markedly. Consolidation should continue, although the 2026 electoral cycle brings uncertainty. Growth is set to soften in 2026, reflecting headwinds from the conflict in the Middle East. Increased price pressures could slow down poverty reduction, though remittances should provide some cushioning.
-- 2026-04-02 · Brief · Cabo Verde Gender Landscape。http://documents.worldbank.org/curated/en/099920506302228673
-  摘要：This briefing showcases the gender landscape in Cabo Verde on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 - 2026-10-29 · Social Assessment; Environmental and Social Assessment; Environmental Assessment · Environmental and Social Impact Assessment  Renewable Energy and Improved Utility Performance Project (P170236)（项目：CV-Renewable Energy and Improved Utility Performance Project -- P170236）。http://documents.worldbank.org/curated/en/099102926134033329
 - 2026-10-29 · Environmental Assessment; Social Assessment; Environmental and Social Assessment · Environmental and Social Impact Assessment  Renewable Energy and Improved Utility Performance Project (P170236)（项目：CV-Renewable Energy and Improved Utility Performance Project -- P170236）。http://documents.worldbank.org/curated/en/099102926134518336
+- 2026-10-29 · Social Assessment; Environmental Assessment; Environmental and Social Assessment · Environmental and Social Impact Assessment  Renewable Energy and Improved Utility Performance Project (P170236)（项目：CV-Renewable Energy and Improved Utility Performance Project -- P170236）。http://documents.worldbank.org/curated/en/099102926133035532
 
 ## 学术论文（OpenAlex）
 
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 191）
+### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 192）
 
 （无摘要）
 
@@ -78,12 +77,12 @@ https://doi.org/10.1016/j.chieco.2018.10.001
 Objective: To understand the epidemic situation of malaria and its change trend in the Belt and Road countries. Methods: The 145 countries with which China has signed cooperation documents on the Belt and Road Initiative were selected for this study, and their malaria incidence data were collected from the Global Burden of Disease 2019. The age-standardized incidence rate (ASR) was used to describe the epidemic situation of malaria in 2019. The estimated annual percentage change (EAPC) of the ASR was calculated to assess the incidence trend of malaria from 2013 to 2019. Results: Among the 145 countries, 74 (51.03%) countries had malaria epidemics, mainly in Africa (60.81%, 45/74) and Asia (22.97%, 17/74). The countries with malaria incidence of ≥10 000 per 100 000 in 2019 were mainly distributed in Africa (96.15%, 25/26). From 2013 to 2019, the incidence rates of malaria showed decreasing trends in 32 countries (43.24%), and the incidence rates of malaria in 23 countries (31.08%) showed no significant change, while the incidence rates of malaria in 19 countries (25.68%) showed increasing trends. The obvious increasing trends were observed in Cape Verde (EAPC=151.46, 95%CI: 47.15-329.71), South Africa (EAPC=98.61, 95%CI: 32.11-198.58) and Namibia (EAPC=78.03, 95%CI: 54.30-105.42). Conclusion: About half of the Belt and Road countries had malaria epidemics in 2019, in which 1/4 had increased incidence of malaria. China should continue to strengthen the prevention and control of malaria, especially imported malaria, to maintain the achievements of malaria elimination.
 
 https://doi.org/10.3760/cma.j.cn112338-20220125-00074
-### Building Bridges or Breaking Bonds? The Belt and Road Initiative and Foreign Aid Competition（2023，Foreign Policy Analysis，被引 75）
+### Building Bridges or Breaking Bonds? The Belt and Road Initiative and Foreign Aid Competition（2023，Foreign Policy Analysis，被引 63）
 
 China’s renewed prominence is the most important development in international relations in the 21st century. Despite longstanding rhetoric of its own “peaceful rise”, China is increasingly viewed as a long-term strategic competitor, especially in the United States. Foreign aid is one arena where this competition may be playing out. While Western foreign aid principles have emphasized coordination and harmonization, the rise of China as a development partner has raised the specter of a return to competitive foreign aid practices. Most notably, China's Belt and Road Initiative (BRI), has received a wary reception by those who view it primarily as a geostrategic effort, but our knowledge of responses to the BRI is often anecdotal and fragmentary. To remedy this, we test if the BRI is inducing a competitive foreign aid response by evaluating if countries involved in this initiative are more likely to receive US support for loan packages from the major, Western, multilateral development banks (MDBs). Using an instrumental variable approach, covering 7,850 project/loan packages in 10 MDBs from 162 countries during 2013–2018 period, we find that the United States was more likely to vote for MDB packages to countries that have signed on to the BRI, but predominantly when the actual amount of Chinese aid flowing to those countries is still low, suggesting the United States is competing for “hedging” countries.
 
 https://doi.org/10.1093/fpa/orad015
-### China and the Great Urban Projects in Cabo Verde（2020，Springer eBooks，被引 6）
+### China and the Great Urban Projects in Cabo Verde（2020，Springer eBooks，被引 7）
 
 （无摘要）
 
@@ -104,4 +103,4 @@ Chinese investment abroad has grown significantly in connection with the Belt an
 
 https://doi.org/10.1162/asep_a_00861
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

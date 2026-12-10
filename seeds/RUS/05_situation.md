@@ -20,7 +20,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-05 15:45 UTC：M4.5，83 km SSE of Mil’kovo, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-08 14:06 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1581665&episodeid=1751445&eventtype=EQ 

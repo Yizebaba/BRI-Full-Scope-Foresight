@@ -123,14 +123,6 @@ Chinese embassy in Buenos Aires (in Spanish only)
 
 来源：https://en.wikipedia.org/wiki/Argentina%E2%80%93China_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### Sabino Vaca Narvaja
-
-Gustavo Sabino Vaca Narvaja (born 8 April 1975) is an Argentine political scientist and diplomat, and the former ambassador of Argentina to the People's Republic of China from 2021 to 2023.
-
-来源：https://en.wikipedia.org/wiki/Sabino_Vaca_Narvaja
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-10-09 · Brief · Argentina Poverty and Equity Brief : October 2026
@@ -151,14 +143,10 @@ Gustavo Sabino Vaca Narvaja (born 8 April 1975) is an Argentine political scient
   摘要：Con la asunción de la administración de Javier Milei en diciembre de 2023, la alfabetización pasó a ocupar un lugar prioritario en la política educativa argentina. Evidencia acumulada en evaluaciones nacionales e internacionales señalaba dificultades persistentes en la comprensión lectora de los estudiantes de nivel primario, con brechas significativas según nivel socioeconómico, tipo de gestion escolar y jurisdicción de pertenencia. Abordar este diagnóstico en el contexto de un sistema educativo federal, donde la Nación define orientaciones estratégicas y las veinticuatro jurisdicciones gestionan la provisión del servicio educativo, exigió algo más que un acuerdo político amplio: exigía construir una estructura de implementación capaz de traducir objetivos comunes en prácticas concretas de gestion educativa, respetando contextos institucionales heterogéneos. El informe se organiza en cuatro capítulos. El primero presenta el contexto, los antecedents y los fundamentos de la Política Nacional de Alfabetización. El segundo analiza el diseño y la configuración institucional de la Red. El tercero reconstruye su implementación y desarrollo operativo. El cuarto ofrece un balance de la experiencia, con foco en sus resultados intermedios observables, las condiciones y tensiones que enmarcaron la implementación y las perspectivas de sostenibilidad y proyección.
 - 2026-08-10 · Announcement · Announcement of Patrick Avato Appointed IFC Country Manager for Argentina on August 10, 2026。http://documents.worldbank.org/curated/en/099349211262623165
   摘要：This press release announces the appointment of Patrick Avato as IFC Country Manager for Argentina. In this role, he will lead IFC’s strategy and operations in Argentina, focusing on expanding private sector investment, promoting sustainable economic growth, and supporting job creation.
-- 2026-07-14 · Announcement · Anuncio del IFC Apoya a GDM en Argentina para Fortalecer la Innovación Agrícola y la Agenda de Seguridad Alimentaria el 14 de Julio de 2026
-。http://documents.worldbank.org/curated/en/099658008142618919
-  摘要：Este comunicado de prensa anuncia el 14 de julio de 2026 que la Corporación Financiera Internacional (IFC) ha otorgado un préstamo de hasta 50 millones de dólares estadounidenses a GDM Argentina para apoyar las inversiones de la empresa en innovación agrícola, productividad y seguridad alimentaria enfocadas en el cultivo de maíz. El financiamiento contribuirá a ampliar las capacidades de investigación y desarrollo de la compañía y al desarrollo de híbridos de maíz de alto rendimiento. Estas innovaciones ayudarán a mejorar la productividad de los agricultores, aumentar la resiliencia de los cultivos frente a los impactos del cambio climático y fortalecer la seguridad.
-- 2026-07-14 · Announcement · Announcement of IFC Supports for GDM in Argentina to Strengthen Agricultural Innovation and Food Security Agenda on July 14, 2026
-。http://documents.worldbank.org/curated/en/099654208142686598
-  摘要：This press release announces on July 14, 2026, that the International Finance Corporation (IFC) has approved a loan of up to 50 million US dollars to GDM Argentina to support investments in corn-focused agricultural innovation, productivity, and food security. The financing will help expand the company's research and development capabilities for corn and support the development of high-performance corn hybrids. These efforts are expected to enhance farmers' productivity, strengthen crop resilience to climate shocks, and contribute to sustainable agricultural growth and food security in Argentina.
+- 2026-12-08 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Supporting the Federal Policy for Enhancing Foundational Literacy - P505179（项目：AR-Supporting the Federal Policy for Enhancing Foundational Literacy -- P505179）。http://documents.worldbank.org/curated/en/099120826191153647
 - 2026-11-24 · Project Information Document · Appraisal Project Information Document (PID)（项目：AR-Resilient Infrastructure for Regional Economic Development and Job Creation –  Province of Jujuy Project -- P507640）。http://documents.worldbank.org/curated/en/099112426184018551
 - 2026-11-24 · Project Information Document · Appraisal Project Information Document (PID)（项目：AR-Resilient Infrastructure for Regional Economic Development and Job Creation –  Province of Jujuy Project -- P507640）。http://documents.worldbank.org/curated/en/099112426184099570
+- 2026-11-24 · Project Information Document · Appraisal Project Information Document (PID)（项目：AR-Resilient Infrastructure for Regional Economic Development and Job Creation –  Province of Jujuy Project -- P507640）。http://documents.worldbank.org/curated/en/099112426184027954
 
 ## 学术论文（OpenAlex）
 
@@ -192,7 +180,7 @@ https://doi.org/10.82589/muir-1139
 China is already a global builder of infrastructure. Under President Xi Jinping’s signature foreign policy, the Belt and Road Initiative, China intends to take this activity to another level with a $1 trillion global strategy to finance, build, and connect new transport infrastructure, industrial corridors, and trade routes from China to Central Asia, the Middle East, Africa, and Europe. But China’s grand plan requires political acceptance from foreign governments and societies over the long run. Before the Belt and Road, Latin America was one of the main destinations for Chinese infrastructure loans overseas. Argentina is an early story of the Belt and Road facing local pushback. It is a microcosm for how China, a one-party authoritarian state, is reacting to democratic political change and democracy endangering its interests overseas. The one-sided economic conditions of China’s loans held important political, social, and environmental consequences for host countries that over time swing back against Chinese interests.
 
 https://doi.org/10.1093/oso/9780190061081.003.0004
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -203,4 +191,4 @@ https://doi.org/10.24294/jipd.v3i1.1123
 
 https://doi.org/10.1007/978-3-031-80400-7_12
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

@@ -127,7 +127,7 @@ Ho, Conal Guan-Yow (February 2008a), "Living Transitions: A Primer to Chinese Pr
 
 ## 学术论文（OpenAlex）
 
-### From Chinese dam building in Africa to the Belt and Road Initiative: Assembling infrastructure projects and their linkages（2019，Political Geography，被引 139）
+### From Chinese dam building in Africa to the Belt and Road Initiative: Assembling infrastructure projects and their linkages（2019，Political Geography，被引 132）
 
 （无摘要）
 
@@ -147,7 +147,7 @@ https://doi.org/10.54660/anfo.2022.3.2.11
 （无摘要）
 
 https://doi.org/10.1007/978-3-031-80400-7_6
-### Political Economy of China-Africa Engagement: From Tiananmen to Belt and Road Initiative（2025，International journal of research and scientific innovation，被引 0）
+### Political Economy of China-Africa Engagement: From Tiananmen to Belt and Road Initiative（2025，International journal of research and scientific innovation，被引 1）
 
 While the fact that China-Africa relations date back roughly to the Tang Dynasty of 7th-10th Centuries, is itself an important critique to the established view that China’s presence in Africa is a reaction to the claims of “America decline”, three key events are central in the political economy discussion of this subject; Tiananmen Square experience of 1989, the entry of China into the World Trade Organization in 2001 and the New Belt and Road Initiative. This paper critiques and contributes to the burgeoning scholarship on Sino-Africa engagement. It problematizes the scholarship in this area as adopting a reductionist conventional approach to studying Sino-African relations, namely, within Sino-American competition, and as though Sino-African relations are characteristically binary; China gains, Africa loses. Set against this critique, the study to critically examine the interplay of African agency and China’s evolving geopolitical strategy, particularly under the Belt and Road Initiative (BRI). Employing a qualitative comparative case study methodology, the research explores the motivations influencing China’s deeper ties with African nations, while highlighting the significant constraints posed by asymmetrical economic relations. The analysis traces the leadership transitions from Jiang Zemin to Xi Jinping, revealing how each regime has articulated differing but continuingly interlinked narratives surrounding China’s global ambitions. It is established that since China’s accession to the WTO her relations with Africa have been reconfigured, from both sides, as strategic and mutual than ideological and asymmetrical. Notable in this reconceptualization is how Xi’s vision marks a departure toward a more assertive developmental agenda in Africa. By situating case studies from Ethiopia, Egypt, Ghana, South Sudan, and Kenya, the paper elucidates both the opportunities afforded by Chinese investments and the risks of entrenched dependency. The findings underscore the du
 
@@ -168,4 +168,4 @@ How much and which AI does Ghana need when its challenges remain largely infrast
 
 https://doi.org/10.60690/sdwyd559
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

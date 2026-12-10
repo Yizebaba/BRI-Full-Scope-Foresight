@@ -67,6 +67,10 @@ Immigration to China
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-03 · Announcement · Announcement of World Bank Group and BBVA Spark Partner to Expand Financing for Innovative Companies in Colombia on December 3, 2026。http://documents.worldbank.org/curated/en/099702012072653238
+  摘要：This press release announces a financing deal worth up to 100 million dollar to support BBVA Spark in expanding access to credit for innovative and technology-based companies. The initiative aims to foster innovation, promote economic development, and create quality jobs in the country.
+- 2026-12-03 · Announcement · Anuncio de que el Grupo Banco Mundial y BBVA Spark se Asocian para Ampliar el Financiamiento a Empresas Innovadoras en Colombia, 3 de Diciembre de 2026。http://documents.worldbank.org/curated/en/099705512072615450
+  摘要：Este comunicado de prensa anuncia un acuerdo de financiación por valor de hasta 100 millones de dólares para apoyar a BBVA Spark en la ampliación del acceso al crédito para empresas innovadoras y basadas en tecnología. La iniciativa tiene como objetivo fomentar la innovación, fomentar el desarrollo económico y crear empleos de calidad en el país.
 - 2026-10-27 · Policy Research Working Paper · Public Externalities of Universal Health Care Access : Covering the Excluded Saves the Lives of Those Already Insured。http://documents.worldbank.org/curated/en/099955110272640957
   摘要：In January 2022, Colombia moved nearly two million Venezuelan migrants from emergency care alone to full health coverage. Mortality fell among Colombians, who were already insured.
 - 2026-10-27 · Policy Research Working Paper · Externalidades públicas do acesso universal à saúde : Cobrir os excluídos salva vidas de quem já tinha cobertura。http://documents.worldbank.org/curated/en/099029210272612056
@@ -88,9 +92,5 @@ Immigration to China
 - 2026-10-09 · Brief · Colombia Poverty and Equity Brief : October 2026
 。http://documents.worldbank.org/curated/en/099548304212535449
   摘要：Monetary poverty in Colombia has maintained a significant downward trajectory. Official national monetary poverty declined from 31.8 percent in 2024 to 28.0 percent in 2025, lifting 1.8 million people out of poverty. Extreme poverty fell from 11.7 to 9.6 percent (down 2.1 percentage points). Progress was broad-based across geographic domains: urban monetary poverty fell by 4.0 percentage points (from 28.6 to 24.6 percent), while rural poverty dropped by 3.0 percentage points (from 42.5 to 39.5 percent). Rural extreme poverty also declined (2.7 percentage points) to 19.1 percent.
-- 2026-10-01 · Brief · Macro Poverty Outlook for Colombia : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099019010212611485
-  摘要：Growth is projected at 2.3 percent in 2026, down from 2.6 percent in 2025, as the Chocó earthquake compounds pre-existing fiscal fragility. Growth is expected to recover to 2.6 percent in 2027, supported by reconstruction spending, gradual monetary easing, and a rebound in private investment, with poverty declining to 32.7 percent. Risks, including larger-than-expected reconstruction costs, fiscal slippage, persistent inflation, and geopolitical uncertainty, remain tilted to the downside.
-- 2026-10-01 · Brief · Macro Poverty Outlook for Colombia : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099745310152619880
-  摘要：Growth is projected at 2.3 percent in 2026, down from 2.6 percent in 2025, as the Chocó earthquake compounds pre-existing fiscal fragility. Growth is expected to recover to 2.6 percent in 2027, supported by reconstruction spending, gradual monetary easing, and a rebound in private investment, with poverty declining to 32.7 percent. Risks, including larger-than-expected reconstruction costs, fiscal slippage, persistent inflation, and geopolitical uncertainty, remain tilted to the downside.
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

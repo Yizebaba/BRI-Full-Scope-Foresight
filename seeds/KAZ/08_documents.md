@@ -64,12 +64,13 @@ Kazakhs were recognised as one of China's national minorities after Mao Zedong p
 Kazakhstan is China's key partner in the Central Asian region due to its location, size, and substantial energy resources. Kazakh political elites portray cooperation with China in a positive light, which has also helped increase favorable public sentiment in Kazakhstan.
 The People's Republic of China and Kazakhstan formed diplomatic relations on January 3, 1992, on the same day that the Kazakh government expressed support for the one-China policy and opposition to the East Turkestan independence movement. The two nations inherited a border dispute from the relations of China and the USSR, which they addressed with their first boundary agreement in April 1994, a supplementary agreement in September, 1997, and their second supplementary boundary agreement in July 1998 to mark their 1,700 kilometres (1,100 mi) shared border.
 In 1993, the First President of Kazakhstan Nursultan Nazarbayev made an official visit to Beijing at the invitation of the then-Chinese President and CCP General Secretary Jiang Zemin. Since then, the leaders of China and Kazakhstan have frequently exchanged high-level official visits. In 1996, both nations became co-founders of the Shanghai Cooperation Organisation. New Kazakh President Kassym-Jomart Tokayev was educated in China. In 2005, both countries declared a strategic partnership.
-On October 16, 2013, the Kazakhstan Majilis and China's Standing Committee of the National People's Congress (NPCSC) signed a memorandum of understanding. The agreement is the most important legislations signed between the two nations that further bilateral relations. The legislation helps both parliaments meet together to discuss bilateral issues amongst one another.
+On October 16, 2013, the Kazakhstan Majilis and China's Standing Committee of the National People's Congress (NPCSC) signed a memorandum of understanding. The agreement is the most important legislation signed between the two nations that further bilateral relations. The legislation helps both parliaments meet together to discuss bilateral issues amongst one another.
 On 9 July 2020, the Chinese embassy in Kazakhstan issued a warning which stated that an unidentified strain of pneumonia with a death rate which was "much higher" than the one which is caused by COVID-19 was spreading in several Kazakh cities. It said that the provinces of Atyrau and Aktobe and the city of Shymkent had been effected and nearly 500 cases reported. However, the next day, the Kazakh Health Ministry dismissed the claim by China's embassy and media as "fake news" but did note that those pneumonia cases had exhibited clinical symptoms of abnormalities. Michael Ryan, a top official for the World Health Organization's Health Emergencies Program, says that the outbreak in Kazakhstan is likely to be COVID-19 cases that "just have not been diagnosed correctly." In 2024, the two countries declared a "permanent comprehensive strategic partnership."
 Kazakhstan follows the one China principle, considering that government of the People's Republic of China is the sole legal government representing the whole of China and Taiwan is "an inalienable part" of China. Kazakhstan also supports all efforts by the PRC to "achieve national reunification" and opposes Taiwan independence.
 
 
 == Economic relations ==
+China views Kazakhstan as a key partner in Central Asia because of its role in the Railway Middle Corridor and Chinese investment in Kazakhstan's oil and gas industry.
 
 
 === 1990s ===
@@ -96,7 +97,7 @@ China's uranium procurement approach includes investment in foreign mining opera
 China-Kazakhstan economic relations saw a significant development with the launch of a new freight rail transit route on 4 March 2025, bypassing Russia. This new Middle Corridor route, which carries Chinese goods to Europe, departs from Chengdu, China, and travels through Kazakhstan, Turkmenistan, Iran, and Turkey, reaching the European Union's border. The first train, carrying electronics, is expected to complete the journey in 40 days. This move reduces transport costs and transit times while undermining Russia’s geopolitical leverage. Additionally, Kazakhstan and China were developing two other westbound freight routes across the Caspian Sea, further bypassing Russia.
 On 20 March 2025, Kazakhstan's National Nuclear Center signed a memorandum with China Energy Overseas Investment Co., Ltd. and Shanghai Jiao Tong University to establish a Hydrogen Innovation Center in Kurchatov. This initiative aligned with Kazakhstan's hydrogen energy strategy, approved in September 2024, to achieve carbon neutrality by 2060.
 At the inaugural Kazakhstan–China Transport Forum in Astana on 15 May 2025, officials from both countries announced a series of major infrastructure initiatives aimed at enhancing Kazakhstan's function as a critical logistics hub for Chinese exports to Russia and Europe. These include a new multimodal transit corridor via the Irtysh and Ili rivers, a cross-border bridge at Maykapshagay–Zimunay, expanded road and air links, and rail upgrades such as the Dostyk–Moiynty second track and an Almaty bypass, scheduled for completion by the end of 2025. Additionally, a container hub at the Caspian port of Aktau, built with Chinese cooperation, is set to boost Kazakhstan's maritime freight capacity. Trade volumes reflect this momentum, with road freight between the countries increasing by 82% and rail freight by 13% in early 2025. Parallel to these transport developments, Kazakhstan has attracted $1 billion in private investment in its geological sector and recently uncovered a major rare earth deposit, potentially positioning the country among the global leaders in critical minerals; resources vital to China's high-tech industries. Kazakhstan also participated in six-party talks in Tehran on 12 May 2025 to accelerate container traffic along the China–Europe rail corridor via Central Asia and Iran, with agreements reached on unified tariffs and delivery schedules. Longstanding environmental concerns remain, particularly regarding China's use of the Irtysh and Ili, which are essential to both countries’ agriculture and water supply systems.
-On 16 July 2026, during Kazakh President Kassym-Jomart Tokayev's working visit to Shanghai, more than 70 commercial agreements worth over $15 billion were signed with Chinese companies. Also the Ministry of Transport, the Akimat of Mangystau Region, and Kazakhstan Guoyou Investment concluded an investment agreement for the construction of the first-phase multifunctional terminal at Kuryk Port.
+On 16 July 2026, during Kazakh President Kassym-Jomart Tokayev's working visit to Shanghai, more than 70 commercial agreements worth over $15 billion were signed with Chinese companies. Also, the Ministry of Transport, the Akimat of Mangystau Region, and Kazakhstan Guoyou Investment concluded an investment agreement for the construction of the first-phase multifunctional terminal at Kuryk Port.
 In the energy sector, China provides Kazakhstan with technology and investment for Kazakhstan's energy transition, with Kazakhstan in turn providing nuclear fuel assembles for reactors in China.
 
 
@@ -106,6 +107,7 @@ In developing ties with China, Kazakhstan aims to balance the geopolitical and e
 
 === Cultural agreements ===
 In August 1992, the Chinese and Kazakh governments signed the "Agreement on Cultural Cooperation between the Government of the People's Republic of China and the Government of the Republic of Kazakhstan."
+In 2003, the Ministries of Education from each country signed an agreement on educational cooperation.
 
 
 === Migration ===
@@ -182,6 +184,8 @@ The corridor is a part of the Belt and Road Initiative and among the corridors a
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-11-03 · Announcement · Announcement of IFC Supports Modern Agricultural Service Centers in Kazakhstan and the Kyrgyz Republic, Boosting Farm Productivity and Creating Jobs on November 3, 2026。http://documents.worldbank.org/curated/en/099229512082625708
+  摘要：This press release announces on November 3, 2026, Eurasia Group secured to $33 million in financing from IFC, a member of the World Bank Group, to expand modern agricultural machinery distribution, maintenance, and farmer training networks across Kazakhstan and the Kyrgyz Republic. The investment aims to boost agricultural productivity, strengthen food security, and support an estimated 1,600 jobs, across both economies.
 - 2026-10-09 · Brief · Kazakhstan Poverty and Equity Brief : October 2026
 。http://documents.worldbank.org/curated/en/099644504212516788
   摘要：Kazakhstan has achieved large reductions in poverty over the past two decades. The national poverty rate fell from 18.2 to 4.9 percent between 2006 and 2025. The internationally comparable poverty rate, defined as the share of the country's population living on less than $8.3 per day at the 2021 Purchasing Power Parity (PPP), fell from 55.7 to 13.8 percent between 2006 and 2024, driven primarily by rising incomes from wage employment. Poverty fell significantly in all regions, with an annualized rate of reduction of approximately 7.5 percent per year.
@@ -205,22 +209,20 @@ The corridor is a part of the Belt and Road Initiative and among the corridors a
   摘要：Эта Рамочная рамка партнёрства страны (CPF) представляет рамки результатов: логику вмешательства и краткосрочное бизнес-планирование.
 - 2026-05-15 · Country Partnership Framework · Комплексный социально-экономический анализ по Казахстану: переход к статусу страны с высоким уровнем дохода и низкоуглеродной экономикой （项目：KZ-Kazakhstan Country Partnership Framework FY26-31 -- P505543）。http://documents.worldbank.org/curated/en/099038006122626838
   摘要：Эта упрощённая диагностика представляет шесть приоритетов для перехода Казахстана к экономике с высоким уровнем дохода и низким уровнем углерода, обновляя анализ первого поколения Streamlined Country Diagnostic (SCD), подготовленного в 2018 году. Шесть приоритетов организованы в два столпа. Столп 1 — «Более конкурентоспособная и основанная на знаниях экономика для поддержки процветания людей», который имеет следующие приоритеты: (i) развитие более конкурентоспособных рынков, (ii) укрепление макрофискального управления и институциональной среды, и (iii) усиление человеческого капитала. Столп 2 — Усиление физического капитала для устойчивого низкоуглеродного перехода, которое имеет следующие приоритеты: (i) ускорение перехода к зеленой энергетике, (ii) укрепление связности и (iii) развитие климатически разумного управления природными ресурсами. Приоритеты должны быть инклюзивными для людей и мест, а изменение климата — пересекающимся. Определённые приоритетные направления должны выполняться одновременно и с неотложностью для повышения производительности и продвижения более справедливого пути роста.
-- 2026-05-15 · Country Partnership Framework · Kazakhstan - Country Partnership Framework for the Period FY2026-FY2031 : Annex 1 - Results Framework : Intervention Logic and Short-Term Business Planning（项目：KZ-Kazakhstan Country Partnership Framework FY26-31 -- P505543）。http://documents.worldbank.org/curated/en/099733505152629606
-  摘要：This Country Partnership Framework (CPF) presents results framework: intervention logic and short-term business planning.
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 226）
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 225）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
 https://doi.org/10.1002/app5.265
-### Kazakhstan: A Centrepiece in China’s Belt and Road（2019，CSS Analyses in Security Policy，被引 25）
+### Kazakhstan: A Centrepiece in China’s Belt and Road（2019，CSS Analyses in Security Policy，被引 20）
 
 Kazakhstan is a linchpin for trade and transport links on the Eurasian continent – for China’s “Belt and Road Initiative” (BRI) and beyond – due to its location, vast landmass and energy reserves. It is both the object and the subject of Chinese, Russian and Western geopolitical interests. The Kazakhstani case shows that the shape and success of the BRI largely depend on internal, not external, factors.
 
 https://doi.org/10.3929/ethz-b-000362184
-### Role of Kazakhstan in a Belt and Road Initiative project（2021，Russian Journal of Water Transport，被引 24）
+### Role of Kazakhstan in a Belt and Road Initiative project（2021，Russian Journal of Water Transport，被引 22）
 
 The idea of the New Silk Road project (also Belt and Road Initiative – BRI) was first pitched in 2013 by the President of the People's Republic of China (PRC) Xi Jinping. This project contains the Silk Road Economic Belt as well as the 21st Century Maritime Silk Road. The main goal of this project is the creation a modern transport infrastructure in Eurasia, in order to optimize shipping of goods between Asia and Europe. Since then, this project was in an active development that involves building and optimization of the transport infrastructure, integration of the project into the economy of the involved countries, signing agreements and deals between the countries and also improving the relationship between PRC and countries-participants of this project. Because this project is considered global and international for Eurasia, Kazakhstan views it as an important for the political and economical state of the country. The geographic position of the country makes it one of the most important participants of the project. This factor makes it important to identify other reasons behind this idea of Kazakhstan being an important destination of economical investment of PRC. Other important objectives are role and involvement of Kazakhstan in the development of the BRI project. This article reviews the Belt and Road Initiative project, how Kazakhstan is involved in this project and its role in it in the economical, political and logistical areas. The results of the implementation of the project is also present in this article.
 
@@ -235,11 +237,6 @@ https://doi.org/10.37178/ca-c.20.1.07
 （无摘要）
 
 https://doi.org/10.1007/978-3-030-37389-4_7
-### Belt and Road Initiative for Kazakhstan: Opportunities and Risks（2018，Springer eBooks，被引 10）
-
-（无摘要）
-
-https://doi.org/10.1007/978-981-13-2998-2_17
 ### The impact of the Belt and Road Initiative on Kazakhstan（2023，MAP Social Sciences，被引 4）
 
 In 2013, the Belt and Road Initiative (BRI) was announced in Astana. It was expected to connect as the New Silk Road the producing East and consuming West. In line with this, Kazakhstan introduced a major infrastructure program called “NurlyZhol” to improve the logistic corridor. Now, after almost 10 years after its announcement it is worth seeing whether the country benefited from the programs and whether the expectations set up 10 years ago came true. Besides the literature, the experience of 10 experts in the region was used. Strong involvement of China, politically and economically, supports the development of the logistics corridor. Not only the logistics sector showed growth, potential also for the future, but the agriculture and renewable energy sectorsas well might light for the country’s economy as to the international experts. Negative impacts, due to hindrances on the land corridor, which goes partially through Russia to Europe, hinders the projects to use their full potential.
@@ -250,5 +247,10 @@ https://doi.org/10.53880/2744-2454.2023.3.1.33
 （无摘要）
 
 https://doi.org/10.1142/9789811203275_0005
+### Belt and Road Initiative for Kazakhstan: Opportunities and Risks（2018，Springer eBooks，被引 9）
 
-抓取时间：2026-12-03T04:22:35Z
+（无摘要）
+
+https://doi.org/10.1007/978-981-13-2998-2_17
+
+抓取时间：2026-12-09T18:29:37Z

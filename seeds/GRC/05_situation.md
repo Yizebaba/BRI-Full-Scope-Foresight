@@ -7,8 +7,9 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-10 00:17 UTC：M4.5，12 km SE of Kíssamos, Greece。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn 
 - 2026-12-08 11:07 UTC：M4.6，17 km S of Neochórion, Greece。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu 
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-08 11:07 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1581642&episodeid=1751423&eventtype=EQ 
+- 2026-12-10 00:17 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1581895&episodeid=1751694&eventtype=EQ 

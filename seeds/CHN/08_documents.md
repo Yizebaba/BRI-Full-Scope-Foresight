@@ -155,4 +155,4 @@ Green finance is officially promoted as an important feature of the Belt and Roa
 - 2026-09-28 · Policy Research Working Paper · Can the Flying Geese Fly Again? Automation and the Pattern of Industrialization（项目：4E-Trade and Development in East Asia and Pacific -- P516079）。http://documents.worldbank.org/curated/en/099410209282647426
   摘要：Three key developments, protectionism, aging, and automation, are affecting the global pattern of industrial production and trade. While these trends affect many countries, they are especially consequential for China, which currently dominates global manufacturing. Using a multi-country model fitted with global trade and robotization data, this paper shows that automation can mitigate the adverse effects of protection and aging on competitiveness, particularly in sectors with a high share of automatable tasks. The impact of a 10 percent decline in labor force in China would be offset by doubling of robot productivity in vehicles, but robot productivity would need to more than triple in computers.
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

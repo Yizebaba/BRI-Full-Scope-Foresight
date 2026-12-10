@@ -51,6 +51,13 @@ Foreign relations of the People's Republic of China
 
 ## 与“一带一路”相关的条目（维基百科导言）
 
+### Andre Vltchek
+
+André Vltchek (Russian: Андре Влчек, [ɐnˈdrɛ ˈvɫ̩t͡ɕɛk], December 29, 1963 – September 22, 2020) was a Soviet-born American political analyst, journalist, and a filmmaker. Vltchek was born in Leningrad but later became a naturalized U.S. citizen after being granted asylum there in his 20s. He lived in the United States, Chile, Peru, Mexico, Vietnam, Samoa, and Indonesia.
+Vltchek covered armed conflicts in Peru, Kashmir, Mexico, Bosnia, Sri Lanka, Congo, India, South Africa, East Timor, Indonesia, Turkey, and the Middle East. He traveled to more than 140 countries, and wrote articles for Der Spiegel, Japanese newspaper The Asahi Shimbun, The Guardian, ABC News and the Czech Republic daily Lidové noviny. From 2004, Vltchek served as a senior fellow at the Oakland Institute.
+Commenting on Vltchek's book Oceania, published in 2010, American linguist Noam Chomsky said that it evoked "the reality of the contemporary world" and that "He has also not failed to trace the painful — and particularly for the West, shameful realities to their historical roots".
+
+来源：https://en.wikipedia.org/wiki/Andre_Vltchek
 ### Kerry Brown (historian)
 
 Kerry Brown (born 1967) is a British historian, author and sinologist specialising in Chinese history, international relations and politics. Brown is a current Professor of Chinese Studies and Director of the Lau China Institute at King's College, London, President of the Kent Archeological Society, and Associate Fellow on the Asia Pacific programme at Chatham House. 
@@ -86,4 +93,4 @@ From 2012 to 2015, he was a Professor of Chinese Politics and Director of the Ch
 - 2026-04-02 · Brief · Timor-Leste Gender Landscape。http://documents.worldbank.org/curated/en/099002207042214152
   摘要：This briefing showcases the gender landscape in Timor-Leste on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

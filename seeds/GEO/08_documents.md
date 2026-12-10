@@ -37,6 +37,11 @@ On 13 May 2017, China and Georgia signed a free trade agreement.
 In June 2023, Georgia passed a bill to allow Chinese citizens to travel to Georgia without a visa, further improving relations and diplomatic ties between two nations. Xi Jinping, the General Secretary of the Chinese Communist Party met with the Georgian Prime Minister, Irakli Garibashvili, discussing improvements in economic ties and marking "new stage" in relations between the two countries.
 
 
+== Resident diplomatic missions ==
+China has an embassy in Tbilisi.
+Georgia has an embassy in Beijing.
+
+
 == See also ==
 
 Foreign relations of China
@@ -67,16 +72,15 @@ Georgia–Hong Kong relations
 - 2026-06-26 · Board Report · Record of Approval on an Absence of Objection Basis on June 26, 2026
 。http://documents.worldbank.org/curated/en/099062926181522707
   摘要：The Board of Directors approved on June 26, 2026 an investment in Georgia – JSC TBC Leasing for the MFP SME TBC Lsng Project (IFC/R2026-0238, dated June 22, 2026) consisting of a senior loan of up to US$40 million in JSC TBC Leasing.
-- 2026-06-23 · Report · A Practical Guide to Domestic & International Pension Fund Investments: Aligning Fiduciary Duty with Public Goals through the Investible Window。http://documents.worldbank.org/curated/en/099950006222622945
-  摘要：This practical guide to domestic and international pension fund investments draws on the World Bank Group Treasury’s decades of engagement with public asset managers, pension regulators, and policymakers across the globe. Grounded in real-world case studies from Georgia, Seychelles, Grenada, and Curaçao, and informed by empirical analysis of portfolio outcomes, it offers a structured, evidence-based framework “the investible window” to help pension funds move beyond opinion-driven debates about home bias and toward disciplined, liability-aware decision-making. The guide also provides actionable diagnostic tools for boards, investment professionals, and regulators at every stage of institutional development.
 - 2026-11-18 · Implementation Completion Report Review · Georgia - EWHCIP（项目：GE-East-West Highway Corridor Improvement Project -- P149952）。http://documents.worldbank.org/curated/en/099111826173589575
 - 2026-11-09 · Environmental and Social Assessment; Social Assessment; Environmental Assessment · Environmental and Social Impact Assessment  Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project (P513957)（项目：GE-Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project -- P513957）。http://documents.worldbank.org/curated/en/099110926081016558
 - 2026-10-29 · Project Information Document · Initial Project Information Document (PID) - Rail Access and Intermodal Linkages - P519919（项目：GE-Rail Access and Intermodal Linkages -- P519919）。http://documents.worldbank.org/curated/en/099102926110070260
 - 2026-10-29 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Rail Access and Intermodal Linkages - P519919（项目：GE-Rail Access and Intermodal Linkages -- P519919）。http://documents.worldbank.org/curated/en/099102926110081550
+- 2026-09-30 · Project Agreement · Official Documents- Implementation Agreement with United Water Supply Company of Georgia Limited Liability Company for GFPP Grant TF0D3233.pdf（项目：GE-Georgia Water Supply, Sanitation, Wastewater, and Hazardous Waste GFPP -- P518850）。http://documents.worldbank.org/curated/en/099093026101530689
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 14）
+### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 13）
 
 （无摘要）
 
@@ -91,17 +95,17 @@ https://doi.org/10.26886/2524-101x.7.2.2021.4
 The new global projects put forward by China such as the Silk Road Economic Belt and the 21st Century Maritime Silk Road, which combined make up the One Belt - One Road (OBOR) initiative, create new opportunities for developing of Georgia's economy. Georgia finds its place in one of the corridors, the Central Asia-West Asia Economic Corridor of the project which creates principally new ways for the development of its economy. Georgia can play the role of an economic hub in the OBOR project as it already has free trade agreements in place with both the EU as well as China.
 
 https://doi.org/10.13140/rg.2.2.29950.48964
-### Economic Expectations of the Belt and Road Initiative for the South Caucasus, with Emphasis on Georgia（2019，Business and Economic Research，被引 13）
-
-Georgia, a post-soviet country, located in the South Caucasus at a crossroads of Europe and Asia, presents Europe’s natural gateway towards Asia. The Belt and Road Initiative, also known as the One Belt One Road, is 21st century Silk Road encompassing transportation and communication systems connecting China to Europe. Since the Initiative is at its beginning stage, it is essential to study its economic influence on the South Caucasus region it traverses, and particularly, upon Georgia. In this respect, to facilitate sustainable growth in the region, advanced technology, industrial and infrastructural modernization is crucial. Under the Initiative, Baku-Tbilisi-Kars railway is completed, which can significantly shorten the time of shipment from China to Europe, and Georgia's Anaklia Deep Sea Port on the Black Sea with a huge capacity of cargo transportation is under construction. The infrastructure investments under the Initiative can encourage economic development and hence, reduce poverty.
-
-https://doi.org/10.5296/ber.v9i1.14438
-### China’s "Belt and Road” Initiative and the South Caucasus（2019，Repository for Publications and Research Data (ETH Zurich)，被引 14）
+### China’s "Belt and Road” Initiative and the South Caucasus（2019，Repository for Publications and Research Data (ETH Zurich)，被引 13）
 
 Almost two years after the Belt and Road Forum held in Tbilisi in November 2017, this article provides an overview of the development of transit infrastructure in Georgia and its relevance to the entire region. To challenge mainstream accounts of the Belt and Road Initiative, which are characterised by a bird#s eye view of logistical connectivity and geopolitical arrangements, the author focuses closely on the construction of one infrastructure project: the Georgian section of the Baku-Tbilisi-Kars railway. This project preceded the inception of the BRI, but has nevertheless come to be described as one of the key components of the middle corridor passing through Georgia. By mapping some of the conflicts and frictions that have appeared in and around the infrastructure’s development, what emerges is a much more complex picture of the making of global connections, one characterised by the intertwining of past histories and shaped by the interaction between local events and transnational relations.
 
 https://doi.org/10.3929/ethz-b-000368298
-### CAUCASIAN TANDEM AND THE BELT AND ROAD INITIATIVE（2018，Central Asia and the Caucasus，被引 10）
+### Economic Expectations of the Belt and Road Initiative for the South Caucasus, with Emphasis on Georgia（2019，Business and Economic Research，被引 12）
+
+Georgia, a post-soviet country, located in the South Caucasus at a crossroads of Europe and Asia, presents Europe’s natural gateway towards Asia. The Belt and Road Initiative, also known as the One Belt One Road, is 21st century Silk Road encompassing transportation and communication systems connecting China to Europe. Since the Initiative is at its beginning stage, it is essential to study its economic influence on the South Caucasus region it traverses, and particularly, upon Georgia. In this respect, to facilitate sustainable growth in the region, advanced technology, industrial and infrastructural modernization is crucial. Under the Initiative, Baku-Tbilisi-Kars railway is completed, which can significantly shorten the time of shipment from China to Europe, and Georgia's Anaklia Deep Sea Port on the Black Sea with a huge capacity of cargo transportation is under construction. The infrastructure investments under the Initiative can encourage economic development and hence, reduce poverty.
+
+https://doi.org/10.5296/ber.v9i1.14438
+### CAUCASIAN TANDEM AND THE BELT AND ROAD INITIATIVE（2018，Central Asia and the Caucasus，被引 8）
 
 The paper discusses the issues of the joint role of Azerbaijan and Georgia, or the “Caucasian Tandem,” in Beijing’s Belt and Road Initiative global project. Proceeding from the Caucasian Tandem’s experience in establishing and operating the Silk Road Transport Corridor, the chief challenges of the Silk Road Economic Belt implementation are examined. In the context of the Russian geopolitical theory of Eurasianism and the historical experience of overcoming the Moscow-driven challenges in establishing the Silk Road Transport Corridor, the article analyzes potential hindrances in implementing the segment of the Silk Road Economic Belt that should traverse the Central Caucasus. Special emphasis is placed on the Russian project of the Greater Eurasian Partnership or Community, as a more broad-scale reinterpretation of the Eurasian Economic Union, which Moscow considers an alternative to Beijing’s Belt and Road Initiative project. A comparison of the major characteristics of Russia’s and China’s economic models allowed to determine that the Eurasian Economic Union, and all the more so the Greater Eurasian Partnership or Community, is unable to compete with the Belt and Road Initiative, although it can create certain geopolitical obstacles to its implementation. The paper substantiates that in order to increase the efficiency of functioning of the Central Caucasian segment of the Silk Road Economic Belt, it is essential to transit from the alternative economic corridor paradigm (which is of a confrontational nature) to a paradigm of their mutual complementarity (which is of a healthy competitive nature). The mutual complementarity paradigm aims to harmonize the development of the corridors under consideration. Such an approach to economic corridors was once proposed to weaken the confrontational character of the transport and energy corridors traversing Russia and the Central Caucasus. The Caucasian Tandem successfully plays the role of a transport and energy hub in the S
 
@@ -117,4 +121,4 @@ https://doi.org/10.1596/34122
 
 https://openalex.org/W2997395323
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

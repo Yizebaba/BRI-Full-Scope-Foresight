@@ -173,25 +173,25 @@ https://openalex.org/W7132171435
 （无摘要）
 
 https://openalex.org/W3114699569
-### Exploring the structure and influence factors of trade competitive advantage network along the Belt and Road（2020，Physica A Statistical Mechanics and its Applications，被引 46）
-
-（无摘要）
-
-https://doi.org/10.1016/j.physa.2020.125057
 ### Belt and Road Project and Turkey’s Central Asian goals（2019，Cappadocia Journal of Area Studies (CJAS) Cappadocia University，被引 0）
 
 （无摘要）
 
 https://openalex.org/W7128456743
-### Kanal Istanbul, Turkey's Middle Corridor, and the Belt and Road Initiative（2021，TED University - AVESIS，被引 0）
+### Exploring the structure and influence factors of trade competitive advantage network along the Belt and Road（2020，Physica A Statistical Mechanics and its Applications，被引 45）
 
 （无摘要）
 
-https://openalex.org/W7238646893
+https://doi.org/10.1016/j.physa.2020.125057
 ### Middle Corridor Initiative with the Belt and Road Initiative（2019，Routledge eBooks，被引 2）
 
 The Middle Corridor Initiative is also called the Middle Corridor Project, and it is a development plan proposed by the Turkish government to build a transportation network connecting Turkey and China: from Turkey, by way of Georgia, Azerbaijan, the Caspian Sea, Turkmenistan, Kazakhstan, Uzbekistan, Afghanistan and Pakistan, and finally to China. A stable and strong support from governments is necessary for the success of large-scale infrastructure construction, especially for cooperation projects in a developing country, e.g. the Middle Corridor; and China–Central Asia–West Asian Economic Corridor. At present, the political situation is stable in Turkey, which is favourable for the construction of these corridors. In May 2017, at the Belt and Road Forum for International Cooperation, President Erdogan clearly expressed to include this plan as an important component of the Belt and Road Initiative.
 
 https://doi.org/10.4324/9780429203039-88
+### Kanal Istanbul, Turkey's Middle Corridor, and the Belt and Road Initiative（2021，TED University - AVESIS，被引 0）
 
-抓取时间：2026-12-03T04:22:35Z
+（无摘要）
+
+https://openalex.org/W7238646893
+
+抓取时间：2026-12-09T18:29:37Z

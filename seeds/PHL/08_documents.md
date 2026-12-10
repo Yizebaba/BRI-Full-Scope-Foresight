@@ -150,15 +150,6 @@ On June 7, 2025, a Chinese maritime militia vessel with hull number 16838 deploy
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Philippines_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### KJC King Dome
-
-The KJC King Dome, also known as KOJC King Dome or simply Kingdome, is a multipurpose indoor arena and cathedral in Davao City, Philippines. With a stadium-like seating capacity of 75,000, it is the largest indoor arena in the world, surpassing the 55,000-capacity Philippine Arena owned by the Iglesia ni Cristo in Bocaue, Bulacan.
-The structure is owned by the Kingdom of Jesus Christ and situated beside the Francisco Bangoy International Airport. Construction began in September 2012; and it opened on September 1, 2026 in commemoration of the religious group's 41st founding anniversary. The KJC itself has billed the arena as "the world's largest indoor cathedral".
-
-来源：https://en.wikipedia.org/wiki/KJC_King_Dome
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-12-01 · Report · Philippines Economic Update : Strengthening the Foundations for Firm Growth（项目：PH-PEU December 2026 -- P520514）。http://documents.worldbank.org/curated/en/099120126125038394
@@ -179,4 +170,4 @@ The structure is owned by the Kingdom of Jesus Christ and situated beside the Fr
 - 2026-10-02 · Project Information Document · Appraisal Project Information Document (PID)（项目：PH-Boosting Employability in Strategic TVET Sectors (BEST) Project -- P508080）。http://documents.worldbank.org/curated/en/099100226001542756
 - 2026-09-13 · Climate Co-Benefits Assessment · Climate Finance Assessment (P510184)（项目：PH-Philippines Second Energy Transition and Climate Resilience DPL -- P510184）。http://documents.worldbank.org/curated/en/099091326180036974
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

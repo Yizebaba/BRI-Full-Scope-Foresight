@@ -161,7 +161,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 503）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 504）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
@@ -171,22 +171,27 @@ https://doi.org/10.1596/978-1-4648-1392-4
 （无摘要）
 
 https://doi.org/10.1007/978-981-10-7116-4_15
-### Monetary and Financial Cooperation Between China and the One Belt One Road Countries（2018，Emerging Markets Finance and Trade，被引 56）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
+
+China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
+
+https://doi.org/10.24294/jipd.v3i1.1123
+### Monetary and Financial Cooperation Between China and the One Belt One Road Countries（2018，Emerging Markets Finance and Trade，被引 57）
 
 Based on the theory of optimal currency area (OCA), we calculate the OCA index between China and the OBOR partners with the expressed objective of identifying which partners exhibit monetary and financial compatibilities, and hence present the best potential in terms of cost and benefits. Our findings suggest that among South East Asia region, Malaysia exhibits the highest compatibility and profit potential, followed by Thailand and Vietnam. For the East European area, Poland and Croatia show the best potential in terms of monetary and financial cooperation; with the Czech Republic as close third. Based on our computation, currently Central Asia and the Middle East do not possess the condition or potential for beneficial financial and monetary collaboration.
 
 https://doi.org/10.1080/1540496x.2018.1540976
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 129）
+### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 131）
 
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
 https://doi.org/10.1596/1813-9450-8814
-### A comparative study of the Belt and Road Initiative and the Marshall plan（2018，Humanities and Social Sciences Communications，被引 114）
+### A comparative study of the Belt and Road Initiative and the Marshall plan（2018，Humanities and Social Sciences Communications，被引 116）
 
 Since the introduction of the Belt and Road Initiative (BRI) in 2013, both the mainstream media and professional analysts began to name the Initiative “China’s Marshall Plan”. While the rhetoric may simply be an eye-catching term constructed in journalist and consultancy circles, this paper examines the background and purposes behind these two grand projects in order to shed light on the similarities and the differences of their effects on the world order. By comparing the projects under five different aspects—boosting exports, exporting currency, countering a rival, fostering strategic divisions, and siphoning away diplomatic support—this paper argues that while the two projects may have similarities and aim to respond to the malfunctioning world order through macro political-economic investments and developmental aid, their outcomes (given the relative differences of the global position of rivalries—USSR in Marshall Plan; US in BRI) and the changing economic structures, could be very different. As a result, this paper concludes that it may be too early to suggest that the BRI could bring similar outcomes as the Marshall Plan, especially in competing for the global leadership in the 21st century.
 
@@ -196,10 +201,5 @@ https://doi.org/10.1057/s41599-018-0077-9
 China’s commercial ties with the outside world have long been symbolized by the ancient Silk Road, which began as a tortuous trading network of mountain paths and sea routes that provided a lifeline for the Chinese economy. Now the leadership in Beijing is reviving the concept with an ambitious plan to build and upgrade highways, railways, ports, and other infrastructure throughout Asia and Europe designed to enrich the economies of China and some 60 of its nearby trading partners. The so-called Belt and Road Initiative has generated enthusiasm and high hopes but also skepticism and wariness. And as big as China’s ambitions are, many obstacles stand in the way. In this volume of essays edited by Sean Miner and Simeon Djankov, PIIE experts analyze the initiative’s opportunities for China and the world, along with the logistical problems and political, economic, and security implications that have generated concerns.
 
 https://openalex.org/W2514923130
-### The Belt and Road Initiative and China–US strategic competition（2021，China International Strategy Review，被引 102）
 
-（无摘要）
-
-https://doi.org/10.1007/s42533-021-00087-7
-
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

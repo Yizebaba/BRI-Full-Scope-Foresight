@@ -5,7 +5,7 @@
 ## 国家概况（维基百科）
 
 Guinea, officially the Republic of Guinea, is a coastal country located in West Africa. It borders the Atlantic Ocean to the west, Guinea-Bissau to the northwest, Senegal to the north, Mali to the northeast, Ivory Coast to the southeast, and Sierra Leone and Liberia to the south. It is sometimes referred to as Guinea-Conakry, after its capital Conakry, to distinguish it from other territories in the eponymous region, such as Guinea-Bissau and Equatorial Guinea. At the census held on 1 July 2025, Guinea had a population of over 17.5 million and an area of 245,857 square kilometres (94,926 sq mi).
-Formerly French Guinea, it achieved independence in October 2, 1958. Guinea has a history of military coups d'état. After decades of authoritarian rule, it held its first democratic election in 2010. As it continued to hold multi-party elections, the country still faces ethnic conflicts, corruption, and abuses by the military and police. In 2011, the United States government claimed that torture by security forces and abuse of women and children (including female genital mutilation) were ongoing human rights issues. In 2021, a military faction overthrew president Alpha Condé and suspended the constitution.
+Formerly French Guinea, it achieved independence in 2 October 1958. Guinea has a history of military coups d'état. After decades of authoritarian rule, it held its first democratic election in 2010. As it continued to hold multi-party elections, the country still faces ethnic conflicts, corruption, and abuses by the military and police. In 2011, the United States government claimed that torture by security forces and abuse of women and children (including female genital mutilation) were ongoing human rights issues. In 2021, a military faction overthrew president Alpha Condé and suspended the constitution.
 Guinea is a member of United Nations, ECOWAS, South Atlantic Peace and Cooperation Zone, Organisation of Islamic Cooperation, La Francophonie, and African Union. Its membership in the African Union was suspended in 2021 because of the 2021 coup, but it was reinstated in January 2026. Muslims represent 90% of the population. The country is divided into four geographic regions: Maritime Guinea on the Atlantic coast, the Fouta Djallon or Middle Guinea highlands, the Upper Guinea savannah region in the northeast, and the Guinée forestière region of tropical forests. More than 24 indigenous languages are spoken, and the largest are Susu, Pular, and Maninka, which dominate respectively in Maritime Guinea, Fouta Djallon, and Upper Guinea, while Forest Guinea is ethnolinguistically diverse. Despite that, French only is the language of communication in schools, government administration, and the media. Guinea's economy is mostly dependent on agriculture and mineral production. It is the world's second-largest producer of bauxite and has deposits of diamonds and gold. As of the most recent survey in 2018, 66.2% of the population is affected by multidimensional poverty, and an additional 16.4% are vulnerable to it.
 
 来源：https://en.wikipedia.org/wiki/Guinea（CC BY-SA 4.0）
@@ -81,7 +81,7 @@ The Independent State of Papua New Guinea and the People's Republic of China (PR
 
 ## 学术论文（OpenAlex）
 
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 489）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -91,12 +91,12 @@ https://doi.org/10.24294/jipd.v3i1.1123
 （无摘要）
 
 https://doi.org/10.2307/j.ctv1h45mkn.17
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 129）
+### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 131）
 
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
@@ -106,20 +106,20 @@ https://doi.org/10.1596/1813-9450-8814
 Considered ‘peripheral’ in Chinese foreign policy, Melanesia has nevertheless experienced a steady growth in Chinese interests this century, particularly leading up to APEC 2018. This interest brought with it the Belt and Road Initiative – China’s economic quest for global influence, and the public face of China’s grand strategy. Drawing on research from 2017 and 2019, this article examines what changed after PNG joined the BRI in June 2018. It consults a range of well-informed Chinese and PNG perspectives to discern what the BRI means for Melanesia and how Melanesians are responding to it. Is this economic development, geoeconomic influence or both?
 
 https://openalex.org/W3193975942
-### Common transport infrastructure: A quantitative model and estimates from the Belt and Road Initiative（2019，Journal of Development Economics，被引 168）
+### Common transport infrastructure: A quantitative model and estimates from the Belt and Road Initiative（2019，Journal of Development Economics，被引 172）
 
 （无摘要）
 
 https://doi.org/10.1016/j.jdeveco.2019.102415
-### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 115）
+### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 114）
 
 This paper uses the Belt and Road Initiative (B&R), an exogenous innovative model of economic integration proposed by China, to examine the growth effects of economic integration on local economies. From 2013 to 2019, more than 120 countries successively participated in the B&R, which intensified the regional integration and interdependence of B&R countries. Employing a difference-in-differences estimation methodology that exploits the cross-country, cross-time variation in the timing of participation in the Belt and Road Initiative, the author finds that the Belt and Road Initiative materially improved the economic performance of local economies, with particularly strong effects for lower-income countries. This paper also provides suggestive evidence that the growth effects can be interpreted in terms of foreign trade and foreign direct investment inwards.
 
 https://doi.org/10.1016/j.eap.2022.01.004
-### Policy, institutional fragility, and Chinese outward foreign direct investment: An empirical examination of the Belt and Road Initiative（2020，Journal of International Business Policy，被引 175）
+### Policy, institutional fragility, and Chinese outward foreign direct investment: An empirical examination of the Belt and Road Initiative（2020，Journal of International Business Policy，被引 176）
 
 （无摘要）
 
 https://doi.org/10.1057/s42214-020-00056-8
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

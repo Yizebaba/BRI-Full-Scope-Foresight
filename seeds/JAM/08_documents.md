@@ -74,4 +74,4 @@ The permanent headquarters of the CDB is located in Wildey, St. Michael, Barbado
 。http://documents.worldbank.org/curated/en/099443310152542095
   摘要：This Factsheet provides an overview of the tourism sector according to key performance indicators.
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

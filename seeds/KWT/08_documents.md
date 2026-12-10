@@ -129,12 +129,12 @@ https://doi.org/10.25236/ijfs.2024.060608
 Traditional socio-legal works showed that authoritarian regimes benefit from embracing international arbitration, obviating any foreign investor’s distrust of non-independent and non-democratic courts. This article explores judicial cooperation by analysing the methods of dispute settlement adopted between China and the Arab Middle Eastern States involved in the BRI. After reviewing the background of China’s legal involvement in the Middle East, China’s involvement with various transnational dispute resolution institutions in the Middle East is discussed, and special consideration is given to legal disputes in Kuwait, UAE, and Egypt. Finally, this article argues that rule of law legitimacy, social and cultural inertia, and governance cost-effectiveness all influence the resulting transnational dispute settlement scheme.
 
 https://doi.org/10.1163/15700615-02103005
-### Balancing power and prosperity: China’s geo-economic engagement with the Gulf Cooperation Council（2024，Asian Review of Political Economy，被引 23）
+### Balancing power and prosperity: China’s geo-economic engagement with the Gulf Cooperation Council（2024，Asian Review of Political Economy，被引 22）
 
 Since the 1990s, China’s engagement beyond its geographical periphery, especially with Asian regions, has grown exceptionally, which is best evident in the Gulf sub-region and Western Asian nations. Indeed, energy-based interactions were the first to be established with Gulf Arab countries, and today, more than two decades after the Cold War, such relationships have evolved into tighter partnerships and engagement networks. Thus, in the last decade, China has increased its economic and political footprint in the Gulf region, as it has become one of the region’s largest external investors and trade partners. In its relations with the Gulf Cooperation Council (GCC) states, China faces varying challenges as each country pursues its interests, making the Chinese strategy in the region more complex. The Gulf countries have had to balance their relationship between the US as a security guarantor and China as an important economic partner. They strive to maximize their political and economic interests in the process. The main contention of this paper is that the GCC should not be viewed as a homogenous entity and that the Belt and Road Initiative (BRI) is a flexible approach designed to bolster China’s economic objectives in each Gulf country. Our research scrutinizes China’s geo-economic strategy and geopolitical aims about the Gulf States’ aspirations to maximize their economic ties with China. Against this background, this paper discusses the political and economic relationships between the People’s Republic of China and the Gulf Arab states: Bahrain, Kuwait, Qatar, Oman, the Kingdom of Saudi Arabia (KSA), and the United Arab Emirates (UAE).
 
 https://doi.org/10.1007/s44216-024-00040-6
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 503）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 504）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
@@ -145,4 +145,4 @@ During the transition period, economic interests came to play a role, insignific
 
 https://doi.org/10.4324/9781315142678-7
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

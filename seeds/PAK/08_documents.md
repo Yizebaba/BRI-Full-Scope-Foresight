@@ -140,6 +140,13 @@ The China–Kyrgyzstan–Uzbekistan International Highway (CKU) is a transport c
 The corridor is a part of the Belt and Road Initiative and among the corridors and projects listed in a joint communiqué of state leaders attending the 2nd Belt and Road Initiative Forum in April 2019.
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Kyrgyzstan%E2%80%93Uzbekistan_International_Highway
+### Gwadar Eastbay Expressway
+
+The Gwadar Eastbay Expressway (Urdu: مشرقی خلیج بزرگرہ, Balochi: دیمی زر بزرگرہ) is a municipal expressway in Gwadar, Balochistan, Pakistan, that connects the southwestern Gwadar Port to Pakistan's largest city, Karachi, via the Makran Coastal Highway. 
+Construction began on 22 November 2017, and the six-lane 19.5 km expressway was inaugurated by Pakistani Prime Minister Shehbaz Sharif on 3 June 2022. The expressway was built at a cost of Rs. 32 billion ($162 million). The Ministry of Maritime Affairs supervised the project. The project is developed as part of the "Early Harvest" scheme of China–Pakistan Economic Corridor (CPEC), and is part of a wider Rs. 170.667 billion (US$610 million) development package for the city and Port of Gwadar.
+On 10 August 2025, the construction of the Gwadar Eastbay Expressway Phase-II, which will run from the New Gwadar International Airport (NGIA) to the Gwadar Port, was approved by the 8th Joint Working Group (JWG) under CPEC, with the federal government allocating Rs. 200 million for its construction.
+
+来源：https://en.wikipedia.org/wiki/Gwadar_Eastbay_Expressway
 ### Gwadar Port
 
 Gwadar Port (Urdu: گوادر بندرگاہ [ˈɡwaːdəɾ ˈbəndəɾɡaː]) is a deep-sea port situated on the Arabian Sea at Gwadar in Pakistan's Balochistan province. The port is under the administrative control of the Maritime Secretary of Pakistan and the operational control of the China Overseas Port Holding Company. The port features prominently in the China–Pakistan Economic Corridor (CPEC) and is considered to be a link between the Belt and Road Initiative and the Maritime Silk Road projects. It is about 120 kilometres (75 mi) southwest of Turbat, and 170 kilometres (110 mi) to the east of Chabahar Port (Sistan and Balochistan Province in Iran).
@@ -148,12 +155,6 @@ In 2015, it was announced that the city and port would be further developed unde
 Gwadar Port became formally operational on 14 November 2016, when it was inaugurated by Pakistan's Prime Minister Muhammad Nawaz Sharif; the first convoy was seen off by the then Pakistan's Chief of Army Staff, General Raheel Sharif. On 14 January 2020, Pakistan operationalized Gwadar Port for Afghan transit trade. On 31 May 2021, Gwadar Port became fully operational, along with the availability of online booking for the delivery of goods.
 
 来源：https://en.wikipedia.org/wiki/Gwadar_Port
-### M-14 motorway (Pakistan)
-
-The M-14 Motorway, or the Islamabad–Dera Ismail Khan Motorway (اسلام آباد – ڈیره اسماعیل خان موٹروے), also known as Hakla–Yarik Motorway, is a four-lane north–south motorway in Pakistan. The 285-kilometre-long (177 mi) motorway is a part of the Western Alignment of the China–Pakistan Economic Corridor, and offers high speed road connections between the Islamabad-Rawalpindi metropolitan area, and the southern parts of Khyber Pakhtunkhwa province around Dera Ismail Khan.
-The motorway was originally planned to open at the end of 2018, but due to delays, was inaugurated on 5 January 2022.
-
-来源：https://en.wikipedia.org/wiki/M-14_motorway_%28Pakistan%29
 ### M-5 motorway (Pakistan)
 
 The M-5 Motorway (Urdu: ایم ٥ موٹروے), or the Multan–Sukkur Motorway (Urdu: ملتان سکھر موٹروے), is a north–south motorway in Pakistan, which connects Multan and Sukkur. The M-5 is a 392 km long, high-speed (120 km/h), controlled-access, six-lane motorway that forms part of the China-Pakistan Economic Corridor. It is currently the longest motorway in Pakistan. It is one of the longest parts of the Lahore-Karachi Motorway (LKR).
@@ -169,15 +170,15 @@ The M-5 Motorway (Urdu: ایم ٥ موٹروے), or the Multan–Sukkur Motorway
 - 2026-11-02 · Access to Information Committee Decision on Appeal · Access to Information Committee Decision on Appeal Case Number AI10428 : Procurement information related to the Punjab Rural Sustainable Water Supply &
 Sanitation Project（项目：PK-Punjab Rural Sustainable Water Supply and Sanitation Project -- P169071）。http://documents.worldbank.org/curated/en/099815411032619480
   摘要：The Access to Information Committee (“AIC”) received an appeal challenging the decision of the International Bank for Reconstruction and Development and of the International Development Association (collectively, “Bank”) to deny public access to certain information related to procurement under a Bank financed project. The appeal asserts both a “violation of policy” and “public interest” grounds. As part of its due diligence on appeals, the AIC sought the responsible business unit’s views on the requested information. In this case, after consultations with such business unit, the AIC decided to partially dismiss the portion of the appeal referring to three pieces of information of the request for appealing a matter that the AIC does not have authority to consider because these pieces of information are not in the Bank’s possession.
+- 2026-12-09 · Program-for-Results Fiduciary Systems Assessment · Fiduciary Systems Assessment - Sindh Property Revenues Enhancement Program - P517498（项目：PK-Sindh Property Revenues Enhancement Program -- P517498）。http://documents.worldbank.org/curated/en/099120826195119189
+- 2026-12-09 · Implementation Completion Report Review · Pakistan - Punjab Tourism for Economic Growth（项目：PK-PK: Punjab Tourism for Economic Growth Project -- P158099）。http://documents.worldbank.org/curated/en/099120926081034366
+- 2026-12-09 · Financing Agreement · Official Documents- Financing Agreement for Credit 81780-PK (Portion A of the Financing) and for Credit 81790-PK (Portion B of the Financing).pdf（项目：PK-Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa -- P515269）。http://documents.worldbank.org/curated/en/099120926100025109
+- 2026-12-09 · Final Technical Assessment · Technical Assessment - Sindh Property Revenues Enhancement Program - P517498（项目：PK-Sindh Property Revenues Enhancement Program -- P517498）。http://documents.worldbank.org/curated/en/099120826194520310
+- 2026-12-08 · Final Addendum to Environmental and Social Systems Assessment (ESSA) · Final Addendum to Environmental and Social Systems Assessment (ESSA) - English version - Actions to Strengthen Performance for Inclusive and Responsive Education Program - P173399（项目：PK-Actions to Strengthen Performance for Inclusive and Responsive Education Program -- P173399）。http://documents.worldbank.org/curated/en/099120826183526990
+- 2026-12-08 · Agreement · Official Documents- Implementing Entity Agreement for Credit 81780-PK (Portion A of the Financing) and for Credit 81790-PK (Portion B of the Financing).pdf（项目：PK-Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa -- P515269）。http://documents.worldbank.org/curated/en/099120926101513768
+- 2026-12-08 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Punjab Family Planning Program - P178410（项目：PK-Punjab Family Planning Program -- P178410）。http://documents.worldbank.org/curated/en/099120826200033817
 - 2026-11-18 · Climate Co-Benefits Assessment · Climate Finance Assessment (P517498)（项目：PK-Sindh Property Revenues Enhancement Program -- P517498）。http://documents.worldbank.org/curated/en/099111826160579801
 - 2026-11-18 · Climate Co-Benefits Assessment · Climate Finance Assessment (P515269)（项目：PK-Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa -- P515269）。http://documents.worldbank.org/curated/en/099111826161022384
-- 2026-11-06 · Climate Co-Benefits Assessment · Climate Finance Assessment (P504536)（项目：PK-BEST-PAK MPA Program Phase 1: Grid Stability Enhancement Project -- P504536）。http://documents.worldbank.org/curated/en/099101526173011793
-- 2026-10-29 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa - P515269（项目：PK-Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa -- P515269）。http://documents.worldbank.org/curated/en/099102926123524597
-- 2026-10-29 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa - P515269（项目：PK-Pakistan Public Resources for Inclusive Development Multiphase Programmatic Approach: Khyber Pakhtunkhwa -- P515269）。http://documents.worldbank.org/curated/en/099102926123529549
-- 2026-10-27 ·  · Draft Addendum to Environmental and Social Systems Assessment (ESSA) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511（项目：PK-Pakistan Bold Reforms for Investment-Driven Growth and Employment Program -- P517511）。http://documents.worldbank.org/curated/en/099102726030022794
-- 2026-10-27 · Program Information Document · Updated Project Information Document (PID) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511（项目：PK-Pakistan Bold Reforms for Investment-Driven Growth and Employment Program -- P517511）。http://documents.worldbank.org/curated/en/099102726030037827
-- 2026-10-27 ·  · Draft Addendum to Environmental and Social Systems Assessment (ESSA) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511（项目：PK-Pakistan Bold Reforms for Investment-Driven Growth and Employment Program -- P517511）。http://documents.worldbank.org/curated/en/099102726030068340
-- 2026-10-27 · Program Information Document · Updated Project Information Document (PID) - Pakistan Bold Reforms for Investment-Driven Growth and Employment Program - P517511（项目：PK-Pakistan Bold Reforms for Investment-Driven Growth and Employment Program -- P517511）。http://documents.worldbank.org/curated/en/099102726030036254
 
 ## 学术论文（OpenAlex）
 
@@ -222,4 +223,4 @@ This study investigates the macroeconomic impact of the Belt and Road Initiative
 
 https://doi.org/10.1080/20954816.2023.2289235
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

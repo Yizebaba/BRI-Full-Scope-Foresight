@@ -117,13 +117,13 @@ The Trans-Himalayan Multi-dimensional Connectivity Network (abbreviated as THMCN
   摘要：Nepal is subject to repeated shocks, including the September 2025 unrest, rising global fuel prices, and devastating floods in August 2026. Consequently, growth has slowed and is expected to remain subdued, while fiscal pressures intensify. The pace of poverty reduction may slow or even revert as many households remain vulnerable to falling into poverty. The external position remains comfortable, driven by robust remittance inflows
 - 2026-09-01 · Report · Global Rapid Post-Disaster Damage Estimation (GRADE) Report : Rasuwa Flash Flood, Nepal 。http://documents.worldbank.org/curated/en/099217209292624461
   摘要：This report presents a GRADE assessment estimating direct economic damage to buildings and infrastructure caused by the Rasuwa Flash Flood in Nepal on August 26, 2026, which left 1,252 dead and over 4,200 missing along the Bhote Koshi-Trishuli corridor, making it the most damaging flood in Nepal since 1993. Using a combination of flood damage modelling, satellite imagery, local data, and reports from government and humanitarian agencies, the assessment completed as of September 1, 2026 - aims to support response, recovery planning, and risk reduction discussions, while noting that it covers only physical asset damage and estimates replacement rather than reconstruction costs, which are expected to be considerably higher given the scale of ground-level destruction and required resilience measures.
+- 2026-12-08 · Final Addendum to Environmental and Social Systems Assessment (ESSA) · Final Addendum to Environmental and Social Systems Assessment (ESSA) - English version - School Sector Transformation Program Operation - P177647（项目：NP-School Sector Transformation Program Operation -- P177647）。http://documents.worldbank.org/curated/en/099120826183012868
 - 2026-11-25 · Implementation Completion Report Review · Nepal - Finance for Growth (F4G)（项目：NP-Finance for Growth Development Policy Financing -- P173044）。http://documents.worldbank.org/curated/en/099112526135515730
 - 2026-11-23 · Implementation Completion Report Review · Nepal - Nepal 3R DPC（项目：NP-Nepal Programmatic Fiscal Policy for Growth, Recovery and Resilience DPC -- P173982）。http://documents.worldbank.org/curated/en/099112326101518862
 - 2026-10-28 · Environmental and Social Management Plan; Resettlement Plan · Resettlement Plan Provincial and Local Roads Improvement Program - Phase 1 (P171836)（项目：NP-Provincial and Local Roads Improvement Program - Phase 1 -- P171836）。http://documents.worldbank.org/curated/en/099102826121054413
 - 2026-10-28 · Environmental Assessment; Social Assessment; Environmental and Social Assessment · Environmental and Social Impact Assessment  NP  Modernization of Rani Jamara Kulariya Irrigation Project - Phase 3 (P507433)（项目：NP-Modernization of Rani Jamara Kulariya Irrigation Project - Phase 3 -- P507433）。http://documents.worldbank.org/curated/en/099102826121033535
 - 2026-10-20 · Procedure and Checklist · Labor Management Procedures   Modernization of Rani Jamara Kulariya Irrigation Project - Phase 3 (P507433)（项目：NP-Modernization of Rani Jamara Kulariya Irrigation Project - Phase 3 -- P507433）。http://documents.worldbank.org/curated/en/099102026113017547
 - 2026-10-14 · Environmental and Social Management Plan · Environmental and Social Management Plan (ESMP) Sustainable and Inclusive Finance (P508961)（项目：NP-Sustainable and Inclusive Finance -- P508961）。http://documents.worldbank.org/curated/en/099101426014532574
-- 2026-10-12 · Project Information Document · Updated Project Information Document (PID) - Nepal Safer Schools Project  - P517087（项目：NP-Nepal Safer Schools Project -- P517087）。http://documents.worldbank.org/curated/en/099101226030575315
 
 ## 学术论文（OpenAlex）
 
@@ -168,4 +168,4 @@ In just the same manner as it is contested, debated, and controversial globally,
 
 https://doi.org/10.3126/unityj.v6i1.75637
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z

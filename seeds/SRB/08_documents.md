@@ -139,7 +139,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 In 2013, President of the People's Republic of China, Xi Jinping, launched the One Belt One Road Initiative, later abbreviated as the Belt and Road Initiative. Surprisingly or not, the initiative became widely accepted. The Republic of Serbia was among the countries that warmly welcomed it and decided to join. This article gives an insight into the results that Serbia has achieved participating in this initiative so far. Besides, the author tried to determine if this political decision had influenced the Republic of Serbia's position in international relations and if it did to what extent. Although the BRI was launched in 2013, the time context of this paper starts earlier in order not to neglect Serbia and China's bilateral relations that have been ascending for decades. The quality of their relations was never conditioned by undeniable disproportion in population, territory or economic strength. Their linkage was based on mutual understanding and respect for the international law norms and principles.
 
 https://doi.org/10.18485/iipe_balkans_rssc.2020.ch17
-### Beyond the spatial fix: towards a finance-sensitive reading of the Belt and Road in Serbia（2023，Area Development and Policy，被引 30）
+### Beyond the spatial fix: towards a finance-sensitive reading of the Belt and Road in Serbia（2023，Area Development and Policy，被引 26）
 
 The Belt and Road Initiative (BRI) has been theorised as a spatial fix to China's overaccumulation problem, and as such, an implicitly productivist endeavour. This article opens up conceptual space to consider how historically and geographically mediated forms of financialisation have tempered the unfolding of the BRI in peripheral economies. Drawing on the Serbian post-socialist transition context, financialisation has been characterised by underinvestment and a persistent dependency on foreign, market-based capital inflows which have (1) precipitated state transformations to mobilise Chinese financing for BRI projects, strengthening the role of the state in industrial rejuvenation; and (2) created an institutional palimpsest conducive to non-productive forms of surplus value appropriation that demonstrates the hybridity of accumulation imperatives underlying the BRI.
 
@@ -196,4 +196,4 @@ a stronghold in those countries in which they were absent until now.
 
 https://openalex.org/W3154958098
 
-抓取时间：2026-12-03T04:22:35Z
+抓取时间：2026-12-09T18:29:37Z
