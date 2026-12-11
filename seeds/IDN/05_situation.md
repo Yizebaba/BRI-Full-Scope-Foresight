@@ -17,9 +17,9 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-11 16:24 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582219&episodeid=1752046&eventtype=EQ 
 - 2026-12-10 16:22 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581993&episodeid=1751801&eventtype=EQ 
-- 2026-12-09 18:01 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581845&episodeid=1751638&eventtype=EQ 
-- 2026-12-09 12:03 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581796&episodeid=1751588&eventtype=EQ 
-- 2026-12-09 09:54 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581783&episodeid=1751571&eventtype=EQ 
-- 2026-12-07 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104310&episodeid=1&eventtype=FL 
-- 2026-03-21 00:00 UTC：Green 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=22&eventtype=DR 
+
+## 自然事件（NASA EONET，近 30 天）
+
+- 2026-12-08 00:00 UTC：Volcanoes，Karangtang Volcano, Indonesia。https://volcano.si.edu/volcano.cfm?vn=267020 

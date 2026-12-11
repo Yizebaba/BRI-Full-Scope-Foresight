@@ -21,8 +21,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-09 17:32 UTC：M4.6，79 km SE of Phek, India。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-09 17:32 UTC：Green 级 EQ，Earthquake in Myanmar。https://www.gdacs.org/report.aspx?eventid=1581843&episodeid=1751646&eventtype=EQ 
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=4&eventtype=DR 

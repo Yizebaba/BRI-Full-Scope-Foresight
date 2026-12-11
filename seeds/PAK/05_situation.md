@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-11 01:56 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-11 17:58 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -48,10 +48,12 @@
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-09 11:10 UTC，GDACS：Green 级 · Earthquake in China，距项目 174.6 km。https://www.gdacs.org/report.aspx?eventid=1581803&episodeid=1751593&eventtype=EQ
+周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-11 09:58 UTC：Karakoram Highway Landslides Strand Hundreds of Travellers - Auto Power。https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ldVJJY2FYQ1dZVWlzdFZOMHRjaVF0N0FUZEt0NktjVG5RdGtaQW1GOFFqdTF3MHE1clZ1NnZpSXRaSkNFdG1HdkdqV0lNeG5HcUpsbkY4XzJEYmc1dmhRN1hBV1U?oc=5
+- 2026-12-11 05:13 UTC：Hundreds Stranded as Landslides Block Major Highway - ProPakistani。https://news.google.com/rss/articles/CBMikAFBVV95cUxNeTNTMUZXX1dOX0JwR0lYenk3bnZoWVhtV0JJc3Z4aDY1cE92ZzFwWTA1V3o0QWExbkdoZHhBZVhfTmwzVXN6UWxMZW1peFB4Q0hpS0NESjdDanJ4bTJzZHp3WDA5Ry1nTFdVbTBQTHA1TVVQa1lXbVRYN2lubF80ZXNGcjRvc1BTNGpMd3lPaHfSAZYBQVVfeXFMUFozSkVvZWZ1eHZjRlRTYnNmeVEzX3FTcFBWWlFEOE8tY1ZOUm14VG1fOVZOQ3Z6SDROMjRRbGtWQ3M5M0xUdEduOHB4N19Gbkl5SDZobW1sRVo1N1ZYU2htMjhWMkZmUy1RSXZXN3VJZ3ltODd3ODVmd1VCY2JKYUQzVURlQ2ZCRi1JdXhPemswQ1k5Mmdn?oc=5
+- 2026-12-11 00:50 UTC：Landslides block Karakoram Highway amid rain, snow - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sajBhSlhEUHAwekZqa3ZRMEJkdWc4ZUdkdURWT2NKeHp2WGpFOFNwYkhHNlpxVENCZEtyWWlxT2N4ajl5NGJRNg?oc=5
 - 2026-12-10 12:43 UTC：G-B EPA orders immediate halt to unauthorised gold mining over environmental violations - The Express Tribune。https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbVRGa0czSS16M0RhMl95QUdZQkpXTXRKakVaS1ZkOFBkQUhrQ3dNVnBGMmRYQVFKNFF1bVFoWEpOS1JtZWJCQUxqOWlaNXBhb010VVRCdXF6R3ZVTE5NNmlQc0RIZUwwZEdlX3FXY0E1QWF6c1BIaEpvbmlyZENmdTZySTZJN21fTU9ZOE5mOUtncnhVOEZoRHBDVThuMXJHUnVVZ3V1ZzBkVkQzc2pKeExjSlBVMU91bUU5azcyWFVjQdIBygFBVV95cUxOcDg1QUEyaEQwYjJJX2ZVNzFBU1FXR0tlVXN3MUtKWUdpRFRPNHhPNUNlMXlxbmFsakNGVW1zTGNTM09yc0lKZHppV0h6MUl4cjhhMk9sdnpTMEQ5bWdoZzZMUDNZZkhZeXE0M1EteGhsakVfbXJjZXFIRE1ObmZxUTVsY0xFRm8zWjdpXzduVFhmY2RkUkdxbFYtaGxLbWRfNEJBT0lvMm91dE9mRzBMb0FwVTdrSnpSZmFnUURCQlJpZHc5YWpHT09n?oc=5
 - 2026-12-05 14:55 UTC：Hunza Valley hosts Taleno fire festival on 21 December - AD HOC NEWS。https://news.google.com/rss/articles/CBMirwFBVV95cUxOOEZnYzVVcUdVV1NBczJSZ0pZSElnWFZ3Q3luQ2lKU1cycUowandYNE8zTGR0MThhVkhkODVkWGhaZk1xMTVkczYwRHd1UWlwVFBCWFFnZjNIVTFqcWw2QTlnWF9aUUR4bVBVa3EySGRBd1VETnJranhTYm1ZdS1tSkFSVjFiRzFuenpUeERPcGlhT1RKcVVYX1hWODhtN0NZcWJoNFVoQldWU3FFSTE0?oc=5
 
@@ -67,6 +69,7 @@
 - 2026-12-05 13:29 UTC：Pakistan likely to secure $1.1b Chinese financing for highway project this month - Pakistan Observer
 - 2026-12-05 09:00 UTC：Pakistan Seeks $1.1 Billion Chinese Financing Deal for Karakoram Highway - https://newsalert.com.pk/
 - 2026-12-05 06:24 UTC：Pakistan Seeks $1.1 Billion for Karakoram Highway Project - Pakwheels
+- 2026-12-05 06:18 UTC：Pakistan Eyes $1.1 Billion Chinese Financing for Karakoram Highway - Bloom Pakistan
 - 2026-12-05 05:51 UTC：Pakistan eyes $1.1 billion Chinese financing for Karakoram Highway at upcoming CPEC meeting - Investify
 - 2026-12-04 21:14 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 
@@ -83,25 +86,25 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-11 06:16 UTC：Attacks On Pakistan's Roads, Energy Are Threat To Its Investment Goal - NDTV。https://news.google.com/rss/articles/CBMirAFBVV95cUxNdjhxNlhUNXk1MXAtOVhzX1AzU0QzY0lLMzZyejhVdUZfbFJHcS1MUDIyQzR4RHlwSTNEdmc2NDd0NGxNRjVINThCNk90endsZXVBNnpFaHhUTTdQSGlpV1p1ZmV2R3ZmVDd2NGZ1cmpUNXRRZHZZc3VCb25BMDdudlRpQy1WTkJFTlF1dVNGdHg1QzFhNG5PVExpOThRNVFoaUV1OHhRT0xCM0800gG0AUFVX3lxTE50eTA3UkREd1lycXJMZzNFVW42anFNcDh6aDFaWFRpajJoODlXTkpCOVRHQW92M0JkakkxTGJId3JoR3FnLXNjcTRIMzBzUDVrckVjTnEzUzQxVEUxXzROSWdId0NnRU9vRHE1NHlUa3ppTGV1bTdOdTZ3cDVGNHQ0VkJlN3JBb0RtemlnUUpxT2loUUh1TDhXVTRpNzkyQnkwNGRoLS1BelZXVlNHOGdaZDFBUQ?oc=5
 - 2026-12-10 13:00 UTC：Pakistan: Reko Diq attack highlights longstanding distrust fuelling conflict in Balochistan - Social News XYZ。https://news.google.com/rss/articles/CBMi-wJBVV95cUxPdzZTeEM5UkhWc2szX2pOaVA0SVpwbGRpMHpRSUp0TS1tOFJXTUJTby1oWUJnTTZOY0cxcUlPV1hxTnFGQ1puM3paMzI0RDJ4M0QxeGxRVjA2WHdleDFyWkQ5dFlQc0VTTl81MVUtNXR6cVB2c3R4ZEc5WmxzMUhXRm9DUGk5ZTlkYjZOOVpHWklnN0lWeXhQRXlYU3VHbzhPQ3VHM1JiRHZteVRQa2hnYnpNOFpsVkRWTXRabktLVm1KOVlnRXV6NnZSa1FDc19sT3NwRHVLRkh3T3IzY0hOR211ZTNmX3JnMVVTSUxrdFh0MlI2aWhROWpCeUhTSTQ5ZzVERHZlbjdKOS0wV3d3azVCa1BQZXptaHN4MWJWeS10MlRxa3lJd3llZklSRVJaR1NWSmRtUjEwQkJFZmhHT1BNWTE5ZWZzaHhyT0JBSTRlQ1JrbkxNSHVTMnBiSzRzeXAwLUJNNTBpRWJEbDQ1VXFHNldqQ2xYWklr0gH7AkFVX3lxTE93NlN4QzlSSFZzazNfak5pUDRJWnBsZGkwelFJSnRNLW04UldNQlNvLWhZQmdNNk5jRzFxSU9XWHFOcUZDWm4zelozMjREMngzRDF4bFFWMDZYd2V4MXJaRDl0WVBzRVNOXzUxVS01dHpxUHZzdHhkRzlabHMxSFdGb0NQaTllOWRiNk45WkdaSWc3SVZ5eFBFeVhTdUdvOE9DdUczUmJEdm15VFBraGdiek04WmxWRFZNdFpuS0tWbUo5WWdFdXo2dlJrUUNzX2xPc3BEdUtGSHdPcjNjSE5HbXVlM2ZfcmcxVVNJTGt0WHQyUjZpaFE5akJ5SFNJNDlnNUREdmVuN0o5LTBXd3drNUJrUFBlem1oc3gxYlZ5LXQyVHFreUl3eWVmSVJFUlpHU1ZKZG1SMTBCQkVmaEdPUE1ZMTllZnNoeHJPQkFJNGVDUmtuTE1IdVMycGJLNHN5cDAtQk01MGlFYkRsNDVVcUc2V2pDbFhaSWs?oc=5
-- 2026-12-10 07:29 UTC：Balochistan water crisis worsens as women block roads and residents protest in Gwadar - Lokmat Times。https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY2x6cU5mNWpkZ3lDNkxQd1p2cHZRNnFIVnMwUHZ4d3plM3VUS01VMjRIalBDNlIya1JfQTY3eWs3bllxcUp0TkhWckRMVXlzRnJXVklobk03Q2plT2lYYlZtLUxXaHFzaDRrRnI4UzU1TGU3VHkwZFlTUXFITi1MLW1wa1l2aXhjYjNiMGZsWHhiMGJqVF92SU52MnlEU3U5WEhSYzdFRnY0UTU3VndxX0t3dV9nRVNVRmNKdm9qeHQ2NXlLYXRtSGNsY3NpS3BPV0tr0gHYAUFVX3lxTE9wOGpiS1J6X2ZwRFQ5VGpGRTc2Yy1rd3g0YTZKRFd0U3NBc2NXU2gwQWJ1aFdfOHlxRXlYZlA4bERubUtOaks1ejdOdlJmcGVPUTJWZmNySjVXT041Z0FjaFJ0a2VraGFieTZWQUdJTXRrZ00xUDZQZnZiWmQ2eGdCc1FKcER6dTEzUFpVcDRMaE1wMU9nTEFNeU5lUFRPMnl4SDBTSUdPNFZueW1GTlVLVG5aLU5PNVUyMlZXSFNEek1fR095R3Z1bWdOWFJ3Um53UFJvUTJuZg?oc=5
-- 2026-12-10 07:02 UTC：Balochistan’s water scarcity worsens as women block roads, residents protest - The Tribune。https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1J3WHBWUDJmVVJ4eDNIY18wcDVTSXp0czhlX2RJdlVnYU04eDR6cFlGUXYwdlg0eVJfREZDUXV0cDVxYlQ2NGhBZi1FLXlyeEdVOWVmWkFfbE42aTFMYkF2dk1WQkdVX3ZheGtfQ3FybWJGbFFPZENjWF8yR1VnRnJKeU5fMzNDRUVHRGlsSkk3cW5sT0lfQl9VSG10M0lhOF91UkJhWFZycEVNd0JpdGdyYVljUkRFenfSAboBQVVfeXFMT09Sd1hwVlAyZlVSeHgzSGNfMHA1U0l6dHM4ZV9kSXZVZ2FNOHg0enBZRlF2MHZYNHlSX0RGQ1F1dHA1cWJUNjRoQWYtRS15cnhHVTllZlpBX2xONmkxTGJBdnZNVkJHVV92YXhrX0Nxcm1iRmxRT2RDY1hfMkdVZ0ZySnlOXzMzQ0VFR0RpbEpJN3FubE9JX0JfVUhtdDNJYThfdVJCYVhWcnBFTXdCaXRncmFZY1JERXp3?oc=5
+- 2026-12-10 08:54 UTC：Years Of Water Crisis, Broken Promises: Women Block Road In Pakistan's Balochistan, Residents Stage Protest - Republic World。https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHhIWWF3NTZWT2dyZ3ZBVWoyc2c4cTZ4cVBqejNrZ2JrUDc3RVYyMkZnRDNUR2hQUWtoVmtTSmFNY3BTZFBQMEFBVnFZWUhuT1BoRWxoVUoyVExTYm1kaWxKenpyaHYwX1dxQnljazEtU01Fd09kYTB1dExyaTlSRm5seUlBcHhzQlRydWw4Zm13UUtFWXNmRHdGWEFmZ3lKbk9wSXd5U19ZNXY0TVIyUUdDVnd2U2d0by0tQng4NEpiQnY2dnJiNXN3OFZpOUZqeHRjQXlpUlfSAd4BQVVfeXFMTlNsN1pETVM3QzNxa2VOdjNPTW1JdXhtbmRXa2dCNW1KaC1lSVhDZHRxT21YRDNLaHlQaFJBbGlSTGQ5eE1yRjlMU2RwQmEyREJKN1pJY1lmRjRZUHNLNTlJQ0pwX2hZTWkxcWQ0V3h6VGt3SFU5RzNUQzdacENSdkpjN3prYmhHSDdWR3FRR0lkZFc2RUtxSFllZk9ZLTNzYks3VnVhTERPRnI5MzZvb3dCSERic3hBZDZkZ0IxMHRmS2s1UEo5SkFIYWxWeVp2TTdsZXZPMlBPNjBUWC1B?oc=5
+- 2026-12-10 07:33 UTC：Balochistan water crisis worsens as women block roads and residents protest in Gwadar - Lokmat Times。https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDhqYktSel9mcERUOVRqRkU3NmMta3d4NGE2SkRXdFNzQXNjV1NoMEFidWhXXzh5cUV5WGZQOGxEbm1LTmpLNXo3TnZSZnBlT1EyVmZjcko1V09ONWdBY2hSdGtla2hhYnk2VkFHSU10a2dNMVA2UGZ2YlpkNnhnQnNRSnBEenUxM1BaVXA0TGhNcDFPZ0xBTXlOZVBUTzJ5eEgwU0lHTzRWbnltRk5VS1RuWi1OTzVVMjJWV0hTRHpNX0dPeUd2dW1nTlhSd1Jud1BSb1EybmbSAdgBQVVfeXFMT3A4amJLUnpfZnBEVDlUakZFNzZjLWt3eDRhNkpEV3RTc0FzY1dTaDBBYnVoV184eXFFeVhmUDhsRG5tS05qSzV6N052UmZwZU9RMlZmY3JKNVdPTjVnQWNoUnRrZWtoYWJ5NlZBR0lNdGtnTTFQNlBmdmJaZDZ4Z0JzUUpwRHp1MTNQWlVwNExoTXAxT2dMQU15TmVQVE8yeXhIMFNJR080Vm55bUZOVUtUblotTk81VTIyVldIU0R6TV9HT3lHdnVtZ05YUndSbndQUm9RMm5m?oc=5
 - 2026-12-10 07:00 UTC：DW News. . A deadly attack on one of the world's largest undeveloped gold and copper projects has put Pakistan's troubled Balochistan province back in the spotlight. Why has a billion-dollar mine beco。https://news.google.com/rss/articles/CBMi4gFBVV95cUxPXzlLZ1YyQlV5ZWR0TjdoWU1tR0RsVFo0dXVEa1dZcFRid052a1hiLW1ucEt2N3owZXBWZG83d3BPWmJkcWN1M3JlNEc0eTVKZldXZGp5SFNyclpuSEY4TEdlSHQtRzV3VnhTZjhlTlpwV3NodHhQMEJEUDM1S2Uzb3ZReXF1c05LaWhfaHUxMHFjdDBlZ0JZNnM3TWRsWXBqRHB6UG1ZMW1oNmkxNnN3Z1RXeWU3MEFqZFAxaXhYNlZXbjRJNGJFaFV3bW9rdklqb01tVXk0MTVEb0FwXzVBUkd3?oc=5
 - 2026-12-10 04:50 UTC：Pakistan strikes Afghanistan, says it killed mine attack leader - Qatar Tribune。https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0NJZ1lJc1hpUDlGQ0FWNWxVYnduUlhodkExck4tNW00VkZ1RWowaWlHM2JWSjhHNklnQ1BCczcwVXVWTG5DdVFsSHc4eVpwSzdIUXBfbmdBT01ObkZaZjQ0akdmTnhJZW9uRzNnY0dzOW5mRkpEN2djOFRfT0w0MHRCWldjdHdHOW5LVGUySVJYUlp0bkhuZUpJWVBuSHlmN2VFdnZMZ2llZGk0emxhVlBOUQ?oc=5
 - 2026-12-09 01:00 UTC：Reko Diq: A mine attack threatens Munir’s Middle East ambitions - Lowy Institute。https://news.google.com/rss/articles/CBMirAFBVV95cUxOckxqVW5qS1RrRUMteWxLVGVIODhiMzFwcEl6NmY3ZzJ3Wnk5Z2VRRXFNV0h4bHB0Mkg1VVJMQjF6N0phN1UtLW1jUTI1dEh1YUdBenJ0WnU4a2xETlhsbFpvMk5rMTRDbjMzaUUyZE82ZDNfWWlEQ3JJYm1sdUg1WHQzNVprcmFRWVJmcXd2RHIxa25NOUU5Y2dGRE5lYXQtXzkyNkhSaHpNMkw4?oc=5
 - 2026-12-06 08:00 UTC：India Rejects Pakistan’s Claims Over Reko Diq Mine Attack - Utkarsh Classes。https://news.google.com/rss/articles/CBMivgFBVV95cUxQems2N3VhREVTS05QR0tGak52QnVSNEZMR1V2SUJIUTQ4U0xkMDFDaWlQeG5tM00tY1J5T3lWQnRVVXBNc3VqZkpGX0xNYlU5Z0RmX2JGWkcwOEczcGRIWGZCZmpJVGkzLTdGT1I2c2FDSUZBSk1uUXVIaU1hR3BFb1JzZ2pKUTE2NVRRcTZRcmhxWUV1OFZINmQwc2cyUEczcjQ4ekxDOWg3TUs1d2hzYzdma2JuUDdjd3QzLUhR?oc=5
-- 2026-12-05 20:00 UTC：Army Ends Hostage Situation in Pakistan: Eight Workers Killed - blue News。https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1k4Tk03SXJPME1NRWI4X2djOHZtVTcxRl85TkVGbjE5MXM5RTJhSGREeEJ0SXBYVVRPYkFXQ05zaGxyclE4VkhZSzB6dkVnNWV6dFQ1aDQ4ZERNNGV5TGN2R3V1bHkyaVQ4MDdsYkNJMkQwWmZYX3JnR28wY25QZWVTbTc1ck95QWR6RXhfSElhNlN1WkFGcGg0b2x5enlwSXlVaQ?oc=5
-- 2026-12-05 08:42 UTC：One Australian, two South Africans among eight killed in Pakistan gold mine attack - The Straits Times。https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZFJFVEVfb0hjM2JscHZ1VzVOdVQwVHJiT1hYQjRRbS1pZUgxZGJ4N2czZEUzVC1OdTdmM3lBSWpieDhmSU9MaVpOdGNBUjlmb1o5S1hxNU9IeGI3eDFhM3FXM2ZZeUtZUHowbFJKdDJJYV92eWItSUxkY0lhOG1SZjhBOG52ZGt5dHFGbGtCZ3dVdlhRVTNoNmJjUnFsYWJuRnVlZHlBLUVzcUNCVmhfUXI0VGVrdXhZVGZNZEcwS0NsNjhTdENmZlZQTnFLNXR2MVV4YmRR?oc=5
+- 2026-12-05 18:28 UTC：Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials - CBC。https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0ZxMFRnMV9Ub2EwVm5GbjdLQ1lITFRSYWM4ay01QXhIbUpWczFCRkJjeENZdzB5YmdXQXFlUE9vdThEcGlERGpIZ2hkaGZWdHphVHotTEx2T3JMRk1oZmdXMGdlUDFpb2ZQNWJOWFFPeEtOeGZLQ3pJTDlCUmdIOUJhNm9CdG8?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-11 17:52 UTC：University of Turbat announces first merit list for Spring 2027 admissions - www.dailyindependent.com.pk
+- 2026-12-11 12:26 UTC：Pakistan-China cooperation expands technical training opportunities for youth - Daily Independent
+- 2026-12-11 12:23 UTC：PEC launches China Desk to facilitate Chinese businesses in Pakistan - www.dailyindependent.com.pk
+- 2026-12-11 05:53 UTC：GDA, ABAD agree to strengthen cooperation to promote investment in Gwadar - www.dailyindependent.com.pk
 - 2026-12-10 20:22 UTC：HEC Backing Essential for Expanding Higher Education in Balochistan: Sabir - Daily Independent
 - 2026-12-10 20:15 UTC：Merit-Based Recruitment to Strengthen Education System in Gwadar: Hidayat - Daily Independent
 - 2026-12-10 10:26 UTC：CPEC 2.0, CAREC And Pakistan’s Lost-In-Transit Dilemma - The Friday Times
 - 2026-12-10 06:05 UTC：Gwadar’s warning: Why Chinese investors are rethinking CPEC - Mathrubhumi English
-- 2026-12-09 21:11 UTC：Minister seeks stronger Kazakhstan trade ties - The Express Tribune
-- 2026-12-09 19:15 UTC：Pakistan’s Military Fails The CPEC Security Test Despite Dedicated Force – OpEd - Eurasia Review
-- 2026-12-09 19:13 UTC：Gwadar Water Crisis Likely to Ease Within Two Days: Hidayat - Daily Independent
-- 2026-12-09 13:20 UTC：Gwadar’s 24-hour water supply restored after pipeline repairs, minister says - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

@@ -23,7 +23,7 @@
 
 ## 发布旅行建议的外国政府
 
-- 美国国务院：Barbados - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html
+- 美国国务院：Barbados - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html
 
 ## 国际与多边机构
 

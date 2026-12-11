@@ -9,11 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=4&eventtype=DR 
-
-# 尼泊尔项目周边近期态势（截至 2026-12-11 01:56 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-11 17:58 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -36,14 +32,12 @@
 - 2026-12-05 12:57 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Ottumwa Courier。https://news.google.com/rss/articles/CBMiggJBVV95cUxNc3VhMHY3b3Y1VHlkX1JwbV9CZ0p4SnZkY2Z3UlloMVJmajZhT091YzJ6NVhYX3JPZkFjVVZONWY2X3VXYm9Oc1M4SXN6c1FxY0hieDZZZzYxNVdNTTJJd0EzaG1SRWNWQlJaUVVWdXpTS1A3R0MtYlNLSl9rOUhubG9fWFlBV0dYVzB2bGtrblF4Rk1MMGZRWGJOX042RDV2b2ctRVBwbjJOb29GVWpIYnU4ZkxqWHhzVTJnWXNvdmt3UDZfQkx5bU81aWVKX29NTm9Mbndnb3JPRE03LVFXZWpPaDFYSHJma2dFWTdZV3BGNFlVdjdxaTR2MUNLUTlzcUE?oc=5
 - 2026-12-05 09:00 UTC：Nepal flood survivors seethe as aid lags 100 days after thousands killed - Temple Daily Telegram。https://news.google.com/rss/articles/CBMilgFBVV95cUxORHBXX29zU3dsaUk2XzFjT043bUFHc1RMdGFWMGlWY2FMcHFKOHFJWnJNd0tyMVJTVXFnZlJ0czBqWERvNlNZUEROWVRremMyeFd0dzMxWFdBcHJ1bDBmY0VQU2ZqdEVkY2Y4WEhmXzNDZV9aazJadzR2Vi1BdGh5OGJZbTBmWWJhQ2tYT0U5ZWo4Uk41akE?oc=5
 
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-06 16:05 UTC：China commits to reopening Tatopani border point soon - myRepublica
-
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-11 04:51 UTC：Families Await News of Flood Victims, Prepare Rituals with Effigies - Ratopati。https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzQzN3ZTaWVzZnpBUm96bHUxSXdRZ0pDdFBXZGxQTWs4NHV5ZXJSQlJjMFF3VUV6WGFLaEc0NlhVcGptcW80dExPbXNvZWNIbjdpZEg2WTRHZEpZNS12ZUpkc3JOdi1DTlhXaDZFc0ZiQ00xM3lvTUJ3bThYQWhFM2d0elNJYUI5X1ZKS3dMeHo4dw?oc=5
 - 2026-12-10 10:12 UTC：Flood survivors in Rasuwa await rehabilitation and reconstruction - myRepublica。https://news.google.com/rss/articles/CBMivAFBVV95cUxNNnFiM1l6MFlKWVhGVlN6SDBiWjVkdDdyRW5OMWRzVlJSZ0s0R3hNZ1VLOGVFLUkwdXdjQ0hGUmVsOHRSOUtFa2xiX1kyUkY3N0VhakhJTmZoWV9hdjJ1anZIa0xFWllac2VuVU8weXFSVVhwS29Gem9yQzdibElRLXJzQWFoNEVpOHQ2Tk80cWU0N2lBelZENTU0YXdVbU53VXpFNlpNSGRmTzBZWTVCTU5pOUFCTFhOOTQyaw?oc=5
 - 2026-12-10 09:46 UTC：Nepal flash floods: Why the region draws thousands of trekkers, pilgrims this season - DD News。https://news.google.com/rss/articles/CBMirAFBVV95cUxONlJqY2pUcEYydW81RkN1YnZ3emoxZkNuSzVGc0Y2TnhIalFReFZWUmdJMkZkY0F5cDA4UktydEdJLTRXYkl5dDhjNGZXS1FnbkVROFo5T1Jsb3lxcEtTOU4yRTRxRlZyYjFhbWJvZ1BtOFdXajBhRUg0SzBYNkVybmswN2JpLU5aOXVvSjZEaHVUTmJSaUlCUEFjdXZ3RmRORUpfU29hTHpqMXpn?oc=5
 - 2026-12-10 06:30 UTC：Families of Rasuwagadhi Hydropower employees stage protest demanding insurance and compensation - OnlineKhabar English News。https://news.google.com/rss/articles/CBMizgFBVV95cUxPeklIQnNfTGc0OTNNS0xNSHpWQUhRUGpsaWE5d0h4ekFaRXdOanNZekpGN1hCUENzUmdvQkQ3Nk9vcjhxRmx1TnJQRTNNajN1Ymhhb0J3Q1Awd3paYW9mdzU1emhlWHRNMjJYcFJNRFpXZ2E4RFFleHJxWUpZRlJIdU1uSm5rN21qWVdmd3RZdkYtcXRIU0xBTjUwT0dqMHBzSUxsZkVkMHlmTjczWWlyajdUUWJqZkpvMzZoc0lsS0N2UWlKZVdVUUNJckNqZw?oc=5
@@ -54,9 +48,10 @@
 - 2026-12-08 05:39 UTC：Imports halted at Korala border point amid cold weather - OnlineKhabar English News。https://news.google.com/rss/articles/CBMimAFBVV95cUxNbTFMVWtISFpQeXhhdzRJa0N3R205ME5ZX0lOMUl2OXROY1hic3QyVTdHYkhIZEM2MDJaZS1ZUW5SMTZPNjRnS25qdTNyNXZUWEVTT2FSWlJldU9wOGl4LUhSWnd4UkdPU3lsVDRuNlkxbWowamM0UkN4OVhMMkdJX2Y3OTdmUFg0dVZSTWxqcEROYl81MWZiSw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-11 12:01 UTC：Northern Korala Border Sees Reduced Activity Due to Increased Chinese Export Tax - Nepali Patro
+- 2026-12-11 10:58 UTC：Northern Korala Border Sees Reduced Activity Due to Increased Chinese Export Tax - Hamro Patro
 - 2026-12-10 12:12 UTC：Nipah Virus Death Toll Rises In India’s Telangana – Himalaya Times - Nepali Patro
 - 2026-12-10 06:12 UTC：Hydropower projects could become public debt burden without higher domestic consumption: Dhakal - OnlineKhabar English News
-- 2026-12-06 16:05 UTC：China commits to reopening Tatopani border point soon - myRepublica
 - 2026-12-05 06:32 UTC：Nepal pleads with wary China to reopen a Himalayan passageway - Asia Times
 
 ## 上特里苏利 3A 水电站（60 MW）
@@ -70,9 +65,6 @@
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-04 06:29 UTC：Nepal to Channel Rs. 24,000 Crore Indian Assistance into Energy Sector; Reconstruction of Flood-Damaged Bhotekoshi Projects Among Priorities - Hindusthan Samachar English。https://news.google.com/rss/articles/CBMikAFBVV95cUxNWGFNRjhmNUJRMVh5TDJlMDB2WXI5YjB2UFQ2cEpYSEo3QU45YTVDZWFQSk1EZmJTUzlrTlBuLXRqTzQ1YVBobld6VVdyM1pHajhnVW02TnRoSkJ6YVNsWjZYQllfTWRoUEpxRXVRV0Jab3dPTHFLVG9sdWhJQXJBbTRJa25aX0VHVzVIV1ZiYnk?oc=5
 
 ## 吉隆—加德满都跨境铁路（规划）
 

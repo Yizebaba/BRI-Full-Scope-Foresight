@@ -11,9 +11,3 @@
 - 2026-12-09 09:08 UTC：M5.1，25 km SSW of Lae, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v 
 - 2026-12-08 05:12 UTC：M5，120 km SSW of Kokopo, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt 
 - 2026-12-07 12:14 UTC：M4.8，100 km ESE of Madang, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-09 21:41 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581875&episodeid=1751699&eventtype=EQ 
-- 2026-12-09 09:08 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581781&episodeid=1751568&eventtype=EQ 
-- 2026-03-21 00:00 UTC：Green 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=22&eventtype=DR 

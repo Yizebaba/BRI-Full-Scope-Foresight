@@ -19,6 +19,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-10 18:01 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1582008&episodeid=1751819&eventtype=EQ 
-- 2026-12-09 11:10 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1581803&episodeid=1751593&eventtype=EQ 
-- 2026-06-21 00:00 UTC：Green 级 DR，Drought in China, Kazakhstan, Mongolia。https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=14&eventtype=DR 
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=4&eventtype=DR 
