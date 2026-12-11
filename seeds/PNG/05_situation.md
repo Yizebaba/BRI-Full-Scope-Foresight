@@ -16,3 +16,4 @@
 
 - 2026-12-09 21:41 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581875&episodeid=1751699&eventtype=EQ 
 - 2026-12-09 09:08 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1581781&episodeid=1751568&eventtype=EQ 
+- 2026-03-21 00:00 UTC：Green 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=22&eventtype=DR 

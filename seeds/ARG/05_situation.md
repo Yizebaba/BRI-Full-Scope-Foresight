@@ -7,8 +7,10 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-10 16:56 UTC：M4.7，44 km WNW of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs 
 - 2026-12-09 16:07 UTC：M4.5，22 km ENE of Calingasta, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-10 16:56 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1581995&episodeid=1751806&eventtype=EQ 
 - 2026-12-09 16:07 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1581833&episodeid=1751625&eventtype=EQ 

@@ -9,3 +9,7 @@
 
 - 2026-12-08 05:06 UTC：M4.7，87 km SSE of Hihifo, Tonga。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs 
 - 2026-12-07 03:00 UTC：M4.9，249 km E of Levuka, Fiji。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-10 11:04 UTC：Green 级 EQ，Earthquake in Fiji。https://www.gdacs.org/report.aspx?eventid=1581964&episodeid=1751771&eventtype=EQ 

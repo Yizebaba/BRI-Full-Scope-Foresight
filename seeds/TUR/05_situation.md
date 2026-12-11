@@ -9,7 +9,3 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-19 15:55 UTC：UK FCDO Turkey。https://www.gov.uk/foreign-travel-advice/turkey 
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-12-03 12:01 UTC：M5.4，21 km ESE of Tosya, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap 

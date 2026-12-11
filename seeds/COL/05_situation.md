@@ -29,3 +29,4 @@ cucuta metropolitan police
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-09 22:28 UTC：Green 级 EQ，Earthquake in Colombia。https://www.gdacs.org/report.aspx?eventid=1581899&episodeid=1751701&eventtype=EQ 
+- 2022-09-21 00:00 UTC：Orange 级 DR，Drought in Aruba, Brazil, Colombia, , French Guiana, Guyana, Panama, Suriname, Venezuela。https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=16&eventtype=DR 
