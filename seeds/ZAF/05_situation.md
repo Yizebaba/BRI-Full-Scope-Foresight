@@ -7,4 +7,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-09 00:00 UTC：Green 级 WF，Forest fires in South Africa。https://www.gdacs.org/report.aspx?eventid=1034411&episodeid=1&eventtype=WF 
 - 2026-12-06 00:00 UTC：Green 级 WF，Forest fires in South Africa。https://www.gdacs.org/report.aspx?eventid=1034368&episodeid=1&eventtype=WF 

@@ -2,4 +2,7 @@
 
 每条注明来源和时间，内容是来源原文的转述。
 
-近期各来源都没有记录。
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034396&episodeid=2&eventtype=WF 

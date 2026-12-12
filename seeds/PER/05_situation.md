@@ -9,7 +9,3 @@
 
 - 2026-12-10 13:16 UTC：M4.9，110 km E of Gualaquiza, Ecuador。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr 
 - 2026-12-05 21:55 UTC：M4.7，88 km NW of Campo Verde, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-10 13:16 UTC：Green 级 EQ，Earthquake in Peru。https://www.gdacs.org/report.aspx?eventid=1581973&episodeid=1751787&eventtype=EQ 

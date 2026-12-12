@@ -13,12 +13,12 @@
 
 - 2026-12-08 01:03 UTC：M5，18 km NNE of Labuan Lombok, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww 
 - 2026-12-06 07:15 UTC：M4.5，101 km N of Baukau, Timor Leste。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p 
-- 2026-12-04 21:37 UTC：M4.5，28 km S of Pandeglang, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-12 03:25 UTC：Green 级 EQ，Earthquake in South Of Java, Indonesia。https://www.gdacs.org/report.aspx?eventid=1582282&episodeid=1752113&eventtype=EQ 
+- 2026-12-12 01:20 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582258&episodeid=1752088&eventtype=EQ 
 - 2026-12-11 16:24 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582219&episodeid=1752046&eventtype=EQ 
-- 2026-12-10 16:22 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1581993&episodeid=1751801&eventtype=EQ 
 
 ## 自然事件（NASA EONET，近 30 天）
 

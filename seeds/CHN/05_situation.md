@@ -15,7 +15,3 @@
 - 2026-12-10 18:01 UTC：M4.7，296 km S of Aqqan, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2 
 - 2026-12-09 11:10 UTC：M4.5，121 km ENE of Murghob, Tajikistan。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78 
 - 2026-12-06 19:26 UTC：M4.9，123 km ENE of Turpan, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-10 18:01 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1582008&episodeid=1751819&eventtype=EQ 
