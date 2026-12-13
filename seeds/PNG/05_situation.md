@@ -7,6 +7,7 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-13 01:51 UTC：M4.9，28 km SSW of Mendi, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn 
 - 2026-12-12 20:37 UTC：M4.9，41 km WSW of Panguna, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj 
 - 2026-12-09 21:41 UTC：M5.1，30 km S of Kimbe, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct 
 - 2026-12-09 09:08 UTC：M5.1，25 km SSW of Lae, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v 
@@ -15,4 +16,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-13 01:51 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1582425&episodeid=1752279&eventtype=EQ 
 - 2026-12-12 20:37 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1582383&episodeid=1752228&eventtype=EQ 
