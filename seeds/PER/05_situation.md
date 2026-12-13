@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-10 13:16 UTC：M4.9，110 km E of Gualaquiza, Ecuador。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr 
-- 2026-12-05 21:55 UTC：M4.7，88 km NW of Campo Verde, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04 
