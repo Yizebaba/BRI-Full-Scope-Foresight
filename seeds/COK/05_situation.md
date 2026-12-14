@@ -5,4 +5,4 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-11 18:00 UTC：Green 级 TC，Tropical Cyclone YANI-26。https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=5&eventtype=TC 
+- 2026-12-11 18:00 UTC：Green 级 TC，Tropical Cyclone YANI-26。https://www.gdacs.org/report.aspx?eventid=1001356&episodeid=7&eventtype=TC 

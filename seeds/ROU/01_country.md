@@ -5,7 +5,7 @@
 ## 国家机构与领导人（Wikidata，现任）
 
 - 国家元首：尼库绍尔·达恩（Nicușor Dan）；职位：罗马尼亚总统（president of Romania）
-- 政府首脑：Luca Niculescu；职位：罗马尼亚总理（Prime Minister of Romania）
+- 政府首脑：卢卡·尼古列斯库（Luca Niculescu）；职位：罗马尼亚总理（Prime Minister of Romania）
 - 立法机构：罗马尼亚议会（Parliament of Romania）
 - 中央银行：羅馬尼亞國家銀行（National Bank of Romania）
 - 首都：布加勒斯特（Bucharest）；货币：罗马尼亚列伊（Romanian leu）；官方语言：罗马尼亚语（Romanian）
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：63.00（2024 年）
 - 高技术出口占制成品出口（%）：13.45（2024 年）
 - 高技术出口（现价美元）：107.10 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 35,743 篇（OpenAlex），主要学科：Medicine（6,823）、Social Sciences（4,813）、Engineering（3,888）、Arts and Humanities（2,572）、Computer Science（2,196）、Agricultural and Biological Sciences（1,883）、Business, Management and Accounting（1,846）、Environmental Science（1,520）
+- 2025 年有本国作者参与的论文约 37,167 篇（OpenAlex），主要学科：Medicine（7,151）、Social Sciences（5,103）、Engineering（3,951）、Arts and Humanities（2,712）、Computer Science（2,263）、Agricultural and Biological Sciences（1,981）、Business, Management and Accounting（1,948）、Environmental Science（1,532）
 - 斯特凡·W·赫尔：诺贝尔化学奖，2014 年
 - 赫塔·米勒（Herta Müller）：诺贝尔文学奖，2009 年
 - 乔治·埃米尔·帕拉德（George Emil Palade）：诺贝尔生理学或医学奖，1974 年

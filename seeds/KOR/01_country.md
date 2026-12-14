@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：50,459（2024 年）
 - 高技术出口占制成品出口（%）：36.26（2024 年）
 - 高技术出口（现价美元）：2162.03 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 162,659 篇（OpenAlex），主要学科：Medicine（29,708）、Engineering（28,589）、Computer Science（16,004）、Social Sciences（12,908）、Materials Science（8,951）、Agricultural and Biological Sciences（6,809）、Biochemistry, Genetics and Molecular Biology（6,764）、Environmental Science（6,160）
+- 2025 年有本国作者参与的论文约 191,837 篇（OpenAlex），主要学科：Engineering（31,668）、Medicine（31,608）、Social Sciences（21,020）、Computer Science（17,945）、Arts and Humanities（10,710）、Materials Science（9,287）、Agricultural and Biological Sciences（7,712）、Business, Management and Accounting（7,419）
 - 韩江（Han Kang）：诺贝尔文学奖，2024 年
 - 金大中（Kim Dae-jung）：诺贝尔和平奖，2000 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

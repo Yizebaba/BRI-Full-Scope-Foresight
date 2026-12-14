@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-14 05:34 UTC）
+# 老挝项目周边近期态势（截至 2026-12-14 23:18 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,13 +24,13 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-14 01:15 UTC：LAOS-VIENTIANE-LAOS-CHINA RAILWAY-FIFTH ANNIVERSARY-PRESS CONFERENCE - Big News Network.com
-- 2026-12-13 20:45 UTC：LAOS-VIENTIANE-LAOS-CHINA RAILWAY-FIFTH ANNIVERSARY-PRESS CONFERENCE - Malaysia Sun
 - 2026-12-13 13:56 UTC：Laos-China Railway opens new chapter in Lao history: president - Xinhua
 - 2026-12-13 08:21 UTC：Laos President urges railway-led economic growth, stronger regional links - The Star
-- 2026-12-13 07:58 UTC：Bangkok-Beijing rail trip: A journey across cultures - Sin Chew
+- 2026-12-13 07:58 UTC：Bangkok-Beijing rail trip: A journey across cultures - MySinchew
 - 2026-12-11 14:59 UTC：Laos–China Railway Marks Five Years of Operations, Sets New Priorities for Self-Management - ຂ່າວສານປະເທດລາວ
-- 2026-12-10 07:05 UTC：China-Laos Railway at five: from transit route to economic corridor - Belt and Road Portal
+- 2026-12-11 02:49 UTC：Laos, Vietnam step up efforts to resolve bottlenecks in strategic projects - ຂ່າວສານປະເທດລາວ
 - 2026-12-09 03:46 UTC：Lao Students Ride the China-Laos Railway Toward New Futures - iChongqing
+- 2026-12-08 01:00 UTC：McCarthyism's vortex - People's Daily Online
 
 ## 南欧江梯级水电站（一期）
 

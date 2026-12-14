@@ -79,7 +79,7 @@
 - 非居民专利申请（件）：5,196（2024 年）
 - 高技术出口占制成品出口（%）：9.73（2021 年）
 - 高技术出口（现价美元）：105.99 亿美元（2021 年）
-- 2025 年有本国作者参与的论文约 189,645 篇（OpenAlex），主要学科：Social Sciences（31,363）、Medicine（23,332）、Engineering（23,294）、Arts and Humanities（13,866）、Agricultural and Biological Sciences（12,478）、Materials Science（8,778）、Business, Management and Accounting（8,647）、Physics and Astronomy（8,509）
+- 2025 年有本国作者参与的论文约 197,642 篇（OpenAlex），主要学科：Social Sciences（33,143）、Medicine（24,416）、Engineering（24,307）、Arts and Humanities（14,721）、Agricultural and Biological Sciences（12,970）、Business, Management and Accounting（9,021）、Materials Science（8,934）、Physics and Astronomy（8,698）
 - 阿列克谢·叶基莫夫（Alexey Ekimov）：诺贝尔化学奖，2023 年
 - 德米特里·穆拉托夫（Dmitri Muratov）：诺贝尔和平奖，2021 年
 - 康斯坦丁·诺沃肖洛夫（Konstantin Novoselov）：诺贝尔物理学奖，2010 年

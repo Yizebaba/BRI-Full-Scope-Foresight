@@ -33,21 +33,6 @@
 - 中国商务部（MOFCOM）：在刚果（金）出现在 1 个项目中。例：2011 年 China’s Ministry of Commerce donates office equipment to University of Kinshasa
 - 国家国际发展合作署（CIDCA）：在刚果（金）出现在 1 个项目中。例：2019 年 CIDCA provides Democratic Republic of the Congo with three air shipment worth of supplies to fight Ebola outbr
 
-## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
-
-- 中国：刚果（金）对其出口 232.82 亿美元，自其进口 47.76 亿美元
-- 南非：刚果（金）对其出口 40.05 亿美元，自其进口 8.62 亿美元
-- 阿联酋：刚果（金）对其出口 14.63 亿美元，自其进口 16.80 亿美元
-- 中国香港：刚果（金）对其出口 23.18 亿美元，自其进口 2973 万美元
-- 坦桑尼亚：刚果（金）对其出口 18.47 亿美元，自其进口 2.42 亿美元
-- 新加坡：刚果（金）对其出口 17.81 亿美元，自其进口 3503 万美元
-- 越南：刚果（金）对其出口 9.76 亿美元，自其进口 4074 万美元
-- 莫桑比克：刚果（金）对其出口 9.78 亿美元，自其进口 2624 万美元
-- 印度：刚果（金）对其出口 1.05 亿美元，自其进口 6.74 亿美元
-- 印度尼西亚：刚果（金）对其出口 6.86 亿美元，自其进口 3177 万美元
-- 瑞士：刚果（金）对其出口 5.66 亿美元，自其进口 1.01 亿美元
-- 赞比亚：刚果（金）对其出口 1.12 亿美元，自其进口 5.16 亿美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Democratic Republic of the Congo - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cod.html

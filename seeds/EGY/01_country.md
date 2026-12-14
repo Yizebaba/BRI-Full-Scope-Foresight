@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：1,272（2024 年）
 - 高技术出口占制成品出口（%）：3.81（2024 年）
 - 高技术出口（现价美元）：8.88 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 75,726 篇（OpenAlex），主要学科：Medicine（18,714）、Engineering（7,058）、Social Sciences（6,654）、Agricultural and Biological Sciences（6,459）、Materials Science（3,616）、Arts and Humanities（3,596）、Computer Science（3,353）、Environmental Science（3,133）
+- 2025 年有本国作者参与的论文约 80,349 篇（OpenAlex），主要学科：Medicine（19,647）、Social Sciences（7,715）、Engineering（7,432）、Agricultural and Biological Sciences（6,655）、Arts and Humanities（4,017）、Materials Science（3,638）、Computer Science（3,582）、Business, Management and Accounting（3,244）
 - 穆罕默德·巴拉迪（Mohamed ElBaradei）：诺贝尔和平奖，2005 年
 - 艾哈迈德·泽维尔（Ahmed Zewail）：诺贝尔化学奖，1999 年
 - 纳吉布·马哈福兹（Naguib Mahfouz）：诺贝尔文学奖，1988 年

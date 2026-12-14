@@ -74,7 +74,7 @@
 - 非居民专利申请（件）：17.00（1986 年）
 - 高技术出口占制成品出口（%）：3.21（2024 年）
 - 高技术出口（现价美元）：285 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 689 篇（OpenAlex），主要学科：Social Sciences（162）、Medicine（91）、Environmental Science（88）、Agricultural and Biological Sciences（73）、Engineering（64）、Business, Management and Accounting（43）、Computer Science（42）、Arts and Humanities（22）
+- 2025 年有本国作者参与的论文约 764 篇（OpenAlex），主要学科：Social Sciences（185）、Environmental Science（105）、Medicine（102）、Agricultural and Biological Sciences（80）、Engineering（68）、Business, Management and Accounting（44）、Computer Science（43）、Arts and Humanities（21）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/FJI ；Wikidata https://www.wikidata.org/ （CC0）。

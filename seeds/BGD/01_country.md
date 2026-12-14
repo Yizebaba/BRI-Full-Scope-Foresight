@@ -74,7 +74,7 @@
 - 非居民专利申请（件）：302（2024 年）
 - 高技术出口占制成品出口（%）：0.54（2018 年）
 - 高技术出口（现价美元）：2.04 亿美元（2018 年）
-- 2025 年有本国作者参与的论文约 37,992 篇（OpenAlex），主要学科：Medicine（7,302）、Engineering（4,494）、Computer Science（4,268）、Agricultural and Biological Sciences（3,768）、Social Sciences（3,574）、Environmental Science（2,427）、Business, Management and Accounting（1,679）、Materials Science（1,508）
+- 2025 年有本国作者参与的论文约 39,660 篇（OpenAlex），主要学科：Medicine（7,961）、Engineering（4,579）、Computer Science（4,425）、Agricultural and Biological Sciences（3,833）、Social Sciences（3,748）、Environmental Science（2,514）、Business, Management and Accounting（1,752）、Materials Science（1,504）
 - 穆罕默德·尤努斯（Muhammad Yunus）：诺贝尔和平奖，2006 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

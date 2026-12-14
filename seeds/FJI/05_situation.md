@@ -4,7 +4,3 @@
 
 - 美国国务院旅行建议：Fiji - Level 1: Exercise Normal Precautions（Mon, 02 Dec 2024）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fji.html 
 - World Monitor 汇总的旅行建议级别：normal
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-12-08 05:06 UTC：M4.7，87 km SSE of Hihifo, Tonga。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs 

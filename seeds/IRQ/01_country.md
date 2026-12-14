@@ -74,7 +74,7 @@
 - 科技期刊论文（篇）：16,724（2023 年）
 - 本国居民专利申请（件）：556（2024 年）
 - 非居民专利申请（件）：82.00（2024 年）
-- 2025 年有本国作者参与的论文约 61,154 篇（OpenAlex），主要学科：Medicine（9,640）、Engineering（7,380）、Social Sciences（6,802）、Computer Science（4,929）、Arts and Humanities（4,448）、Agricultural and Biological Sciences（4,098）、Materials Science（2,974）、Environmental Science（2,845）
+- 2025 年有本国作者参与的论文约 63,206 篇（OpenAlex），主要学科：Medicine（10,146）、Engineering（7,577）、Social Sciences（7,054）、Computer Science（5,136）、Arts and Humanities（4,621）、Agricultural and Biological Sciences（4,152）、Materials Science（3,030）、Environmental Science（2,907）
 - 纳迪娅·穆拉德（Nadia Murad）：诺贝尔和平奖，2018 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

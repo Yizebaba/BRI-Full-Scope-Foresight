@@ -4,8 +4,8 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：丹尼尔·奥尔特加（Daniel Ortega）；职位：尼加拉瓜总统（President of Nicaragua）
-- 政府首脑：丹尼尔·奥尔特加（Daniel Ortega）；职位：尼加拉瓜总统（President of Nicaragua）
+- 国家元首：丹尼尔·奥尔特加（Daniel Ortega）；职位：尼加拉瓜总统（Presidency of Nicaragua）
+- 政府首脑：丹尼尔·奥尔特加（Daniel Ortega）；职位：尼加拉瓜总统（Presidency of Nicaragua）
 - 立法机构：尼加拉瓜国民议会（Asamblea Nacional de Nicaragua）
 - 中央银行：尼加拉瓜中央银行（Central Bank of Nicaragua）
 - 首都：马那瓜（Managua）；货币：尼加拉瓜科多巴（Nicaraguan córdoba）；官方语言：西班牙语（Spanish）
@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：145（2014 年）
 - 高技术出口占制成品出口（%）：0.60（2024 年）
 - 高技术出口（现价美元）：1659 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,349 篇（OpenAlex），主要学科：Social Sciences（378）、Medicine（206）、Agricultural and Biological Sciences（165）、Business, Management and Accounting（114）、Arts and Humanities（75）、Environmental Science（68）、Engineering（61）、Psychology（42）
+- 2025 年有本国作者参与的论文约 1,309 篇（OpenAlex），主要学科：Social Sciences（370）、Medicine（248）、Agricultural and Biological Sciences（164）、Business, Management and Accounting（95）、Arts and Humanities（67）、Environmental Science（67）、Engineering（47）、Economics, Econometrics and Finance（36）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/NIC ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -8,7 +8,7 @@
 - 政府首脑：无数据；职位：委內瑞拉總統（President of Venezuela）
 - 立法机构：委内瑞拉国会（National Assembly  of Venezuela）
 - 中央银行：委内瑞拉中央银行（Central Bank of Venezuela）
-- 首都：加拉加斯（Caracas）；货币：主权玻利瓦尔（sovereign bolivar）；官方语言：西班牙语（Spanish）、委内瑞拉手语（Venezuelan Sign Language）
+- 首都：卡拉卡斯（Caracas）；货币：主权玻利瓦尔（sovereign bolivar）；官方语言：西班牙语（Spanish）、委内瑞拉手语（Venezuelan Sign Language）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -70,7 +70,7 @@
 - 科技期刊论文（篇）：475（2023 年）
 - 本国居民专利申请（件）：63.00（2024 年）
 - 非居民专利申请（件）：197（2024 年）
-- 2025 年有本国作者参与的论文约 5,224 篇（OpenAlex），主要学科：Social Sciences（1,422）、Medicine（1,028）、Arts and Humanities（406）、Agricultural and Biological Sciences（327）、Environmental Science（292）、Business, Management and Accounting（284）、Psychology（177）、Engineering（170）
+- 2025 年有本国作者参与的论文约 5,648 篇（OpenAlex），主要学科：Social Sciences（1,579）、Medicine（1,095）、Arts and Humanities（454）、Agricultural and Biological Sciences（336）、Business, Management and Accounting（304）、Environmental Science（286）、Engineering（188）、Psychology（186）
 - 玛丽亚·科里纳·马查多（María Corina Machado）：诺贝尔和平奖，2025 年
 - 曼纽尔·布卢姆（Manuel Blum）：图灵奖，1995 年
 - 巴茹·贝纳塞拉夫（Baruj Benacerraf）：诺贝尔生理学或医学奖，1980 年

@@ -71,7 +71,7 @@
 - 非居民专利申请（件）：7.00（2022 年）
 - 高技术出口占制成品出口（%）：3.28（2023 年）
 - 高技术出口（现价美元）：8865 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 71 篇（OpenAlex），主要学科：Environmental Science（17）、Medicine（11）、Engineering（8）、Agricultural and Biological Sciences（7）、Energy（7）、Earth and Planetary Sciences（5）、Social Sciences（5）、Biochemistry, Genetics and Molecular Biology（3）
+- 2025 年有本国作者参与的论文约 91 篇（OpenAlex），主要学科：Medicine（22）、Environmental Science（17）、Engineering（9）、Energy（8）、Social Sciences（8）、Agricultural and Biological Sciences（7）、Earth and Planetary Sciences（7）、Biochemistry, Genetics and Molecular Biology（3）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/DJI ；Wikidata https://www.wikidata.org/ （CC0）。

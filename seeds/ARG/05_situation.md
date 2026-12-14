@@ -7,5 +7,10 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-14 08:49 UTC：M4.6，45 km W of San Agustín de Valle Fértil, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p 
 - 2026-12-10 16:56 UTC：M4.7，44 km WNW of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs 
 - 2026-12-09 16:07 UTC：M4.5，22 km ENE of Calingasta, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-14 08:49 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1582578&episodeid=1752463&eventtype=EQ 

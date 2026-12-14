@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：438（2024 年）
 - 高技术出口占制成品出口（%）：22.86（2024 年）
 - 高技术出口（现价美元）：29.48 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 4,993 篇（OpenAlex），主要学科：Social Sciences（1,113）、Medicine（755）、Agricultural and Biological Sciences（614）、Arts and Humanities（386）、Environmental Science（341）、Engineering（284）、Business, Management and Accounting（271）、Computer Science（202）
+- 2025 年有本国作者参与的论文约 5,444 篇（OpenAlex），主要学科：Social Sciences（1,202）、Medicine（903）、Agricultural and Biological Sciences（670）、Arts and Humanities（461）、Environmental Science（373）、Business, Management and Accounting（274）、Engineering（256）、Computer Science（209）
 - 奥斯卡·阿里亚斯·桑切斯（Óscar Arias Sánchez）：诺贝尔和平奖，1987 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

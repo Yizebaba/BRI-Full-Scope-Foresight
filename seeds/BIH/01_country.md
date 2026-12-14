@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：泽利科·科姆希奇（Željko Komšić）、热莉卡·茨维亚诺维奇（Željka Cvijanović）、戴尼斯·贝契罗维奇（Denis Bećirović）；职位：波斯尼亚和黑塞哥维那主席团（Presidency of Bosnia and Herzegovina）
+- 国家元首：泽利科·科姆希奇（Željko Komšić）、戴尼斯·贝契罗维奇（Denis Bećirović）、热莉卡·茨维亚诺维奇（Željka Cvijanović）；职位：波斯尼亚和黑塞哥维那主席团（Presidency of Bosnia and Herzegovina）
 - 政府首脑：博里亚娜·克里什托（Borjana Krišto）；职位：波斯尼亚和黑塞哥维那部长会议主席（Chairman of the Council of Ministers of Bosnia and Herzegovina）
 - 立法机构：波斯尼亚和黑塞哥维那议会（Parliamentary Assembly of Bosnia and Herzegovina）
 - 中央银行：波斯尼亚和黑塞哥维那中央银行（Central Bank of Bosnia and Herzegovina）
@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：13.00（2024 年）
 - 高技术出口占制成品出口（%）：6.16（2024 年）
 - 高技术出口（现价美元）：4.07 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 4,639 篇（OpenAlex），主要学科：Social Sciences（911）、Medicine（862）、Engineering（524）、Arts and Humanities（341）、Agricultural and Biological Sciences（274）、Business, Management and Accounting（263）、Environmental Science（230）、Computer Science（214）
+- 2025 年有本国作者参与的论文约 4,911 篇（OpenAlex），主要学科：Social Sciences（938）、Medicine（928）、Engineering（539）、Arts and Humanities（342）、Agricultural and Biological Sciences（290）、Business, Management and Accounting（283）、Environmental Science（245）、Computer Science（244）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/BIH ；Wikidata https://www.wikidata.org/ （CC0）。

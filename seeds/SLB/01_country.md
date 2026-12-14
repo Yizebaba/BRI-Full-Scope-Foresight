@@ -62,7 +62,7 @@
 - 非居民专利申请（件）：2.00（1989 年）
 - 高技术出口占制成品出口（%）：1.36（2018 年）
 - 高技术出口（现价美元）：17 万美元（2018 年）
-- 2025 年有本国作者参与的论文约 24 篇（OpenAlex），主要学科：Environmental Science（6）、Social Sciences（5）、Medicine（4）、Agricultural and Biological Sciences（3）、Arts and Humanities（2）、Economics, Econometrics and Finance（2）、Business, Management and Accounting（1）、Computer Science（1）
+- 2025 年有本国作者参与的论文约 53 篇（OpenAlex），主要学科：Medicine（16）、Agricultural and Biological Sciences（10）、Environmental Science（8）、Social Sciences（5）、Arts and Humanities（3）、Economics, Econometrics and Finance（3）、Earth and Planetary Sciences（2）、Business, Management and Accounting（1）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SLB ；Wikidata https://www.wikidata.org/ （CC0）。

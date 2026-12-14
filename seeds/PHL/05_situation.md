@@ -8,7 +8,6 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-12 09:27 UTC：M4.9，12 km ESE of Bukid, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2 
-- 2026-12-07 12:22 UTC：M4.6，2 km ESE of Tarragona, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i 
 
 ## 灾害警报（GDACS，近 14 天）
 

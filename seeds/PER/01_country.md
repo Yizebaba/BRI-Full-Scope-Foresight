@@ -8,7 +8,7 @@
 - 政府首脑：无数据；职位：秘鲁总统（President of Peru）
 - 立法机构：共和国国会（Congress of the Republic of Peru）
 - 中央银行：秘鲁中央储备银行（Central Reserve Bank of Peru）
-- 首都：利马（Lima）；货币：秘鲁新索尔（Nuevo sol）；官方语言：西班牙语（Spanish）、克丘亚语（Quechua）、艾马拉语（Aymara）
+- 首都：利马（Lima）；货币：秘鲁新索尔（Nuevo sol）；官方语言：西班牙语（Spanish）、艾马拉语（Aymara）、克丘亚语（Quechua）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：1,081（2024 年）
 - 高技术出口占制成品出口（%）：5.21（2024 年）
 - 高技术出口（现价美元）：2.86 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 46,832 篇（OpenAlex），主要学科：Social Sciences（13,148）、Medicine（7,195）、Business, Management and Accounting（5,824）、Engineering（3,001）、Psychology（2,849）、Agricultural and Biological Sciences（2,396）、Environmental Science（2,342）、Arts and Humanities（1,590）
+- 2025 年有本国作者参与的论文约 47,925 篇（OpenAlex），主要学科：Social Sciences（13,396）、Medicine（7,513）、Business, Management and Accounting（5,865）、Engineering（3,026）、Psychology（2,891）、Agricultural and Biological Sciences（2,545）、Environmental Science（2,379）、Arts and Humanities（1,632）
 - 马里奥·巴尔加斯·略萨（Mario Vargas Llosa）：诺贝尔文学奖，2010 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

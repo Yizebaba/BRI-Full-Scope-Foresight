@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：156,053（2024 年）
 - 高技术出口占制成品出口（%）：26.28（2024 年）
 - 高技术出口（现价美元）：8567.65 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,436,929 篇（OpenAlex），主要学科：Engineering（333,526）、Medicine（208,013）、Computer Science（161,990）、Materials Science（93,162）、Agricultural and Biological Sciences（75,645）、Biochemistry, Genetics and Molecular Biology（75,289）、Environmental Science（75,000）、Social Sciences（58,777）
+- 2025 年有本国作者参与的论文约 1,465,903 篇（OpenAlex），主要学科：Engineering（340,799）、Medicine（215,171）、Computer Science（165,195）、Materials Science（93,103）、Biochemistry, Genetics and Molecular Biology（76,628）、Agricultural and Biological Sciences（76,482）、Environmental Science（75,492）、Social Sciences（61,232）
 - 王虹（Hong Wang）：菲尔兹奖，2026 年
 - 邓煜（Yu Deng）：菲尔兹奖，2026 年
 - 屠呦呦（Tu Youyou）：诺贝尔生理学或医学奖，2015 年

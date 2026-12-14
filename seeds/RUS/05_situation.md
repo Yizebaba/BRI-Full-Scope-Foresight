@@ -20,3 +20,8 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-09 07:08 UTC：M4.5，11 km E of Mugur-Aksy, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-14 14:53 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582611&episodeid=1752499&eventtype=EQ 
+- 2026-12-14 10:08 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582579&episodeid=1752465&eventtype=EQ 

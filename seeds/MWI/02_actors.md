@@ -30,21 +30,6 @@
 - Chinese：在马拉维出现在 1 个项目中。例：2014 年 Chinese grant for Phase II of rural secondary school in Thyolo (linked to #829)
 - 国家开发银行（China Development Bank）：在马拉维出现在 1 个项目中。例：2016 年 CDB provides loan to China-Africa Cotton Malawi Limited for Cotton Planting and Purchasing Project (linked to 
 
-## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
-
-- 中国：马拉维对其出口 6328 万美元，自其进口 7.99 亿美元
-- 南非：马拉维对其出口 3993 万美元，自其进口 5.27 亿美元
-- 坦桑尼亚：马拉维对其出口 2107 万美元，自其进口 5.33 亿美元
-- 印度：马拉维对其出口 5139 万美元，自其进口 2.31 亿美元
-- 阿联酋：马拉维对其出口 1778 万美元，自其进口 2.62 亿美元
-- 比利时：马拉维对其出口 1.71 亿美元，自其进口 3923 万美元
-- 莫桑比克：马拉维对其出口 1613 万美元，自其进口 1.94 亿美元
-- 赞比亚：马拉维对其出口 2271 万美元，自其进口 1.75 亿美元
-- 日本：马拉维对其出口 321 万美元，自其进口 1.37 亿美元
-- 美国：马拉维对其出口 4253 万美元，自其进口 8631 万美元
-- 科威特：马拉维对其出口 243 美元，自其进口 9199 万美元
-- 英国：马拉维对其出口 2623 万美元，自其进口 6235 万美元
-
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Malawi - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mwi.html

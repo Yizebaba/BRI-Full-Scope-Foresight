@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：6.00（2024 年）
 - 高技术出口占制成品出口（%）：23.64（2024 年）
 - 高技术出口（现价美元）：8.93 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 4,890 篇（OpenAlex），主要学科：Social Sciences（915）、Physics and Astronomy（514）、Medicine（479）、Arts and Humanities（471）、Agricultural and Biological Sciences（427）、Engineering（316）、Economics, Econometrics and Finance（213）、Business, Management and Accounting（193）
+- 2025 年有本国作者参与的论文约 5,195 篇（OpenAlex），主要学科：Social Sciences（976）、Medicine（559）、Physics and Astronomy（554）、Arts and Humanities（487）、Agricultural and Biological Sciences（430）、Engineering（334）、Economics, Econometrics and Finance（234）、Computer Science（214）
 - 阿德姆·帕塔普蒂安（Ardem Patapoutian）：诺贝尔生理学或医学奖，2021 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

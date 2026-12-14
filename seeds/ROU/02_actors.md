@@ -5,7 +5,7 @@
 ## 本国政府与机构
 
 - 尼库绍尔·达恩（Nicușor Dan）：罗马尼亚现任国家元首。来源：Wikidata
-- Luca Niculescu：罗马尼亚现任政府首脑。来源：Wikidata
+- 卢卡·尼古列斯库（Luca Niculescu）：罗马尼亚现任政府首脑。来源：Wikidata
 - 罗马尼亚议会（Parliament of Romania）：罗马尼亚的立法机构。来源：Wikidata
 - 羅馬尼亞國家銀行（National Bank of Romania）：罗马尼亚的中央银行。来源：Wikidata
 - 罗马尼亚政府各部门：AidData 记录中的借款方、受援方和项目实施方。

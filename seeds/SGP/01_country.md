@@ -8,7 +8,7 @@
 - 政府首脑：黄循财（Lawrence Wong）；职位：新加坡总理（Prime Minister of Singapore）
 - 立法机构：新加坡国会（Parliament of Singapore）
 - 中央银行：新加坡金融管理局（Monetary Authority of Singapore）
-- 首都：新加坡（Singapore）；货币：新加坡元（Singapore dollar）；官方语言：泰米尔语（Tamil）、英语（English）、现代标准汉语（Standard Chinese）、马来语（Malay）
+- 首都：新加坡（Singapore）；货币：新加坡元（Singapore dollar）；官方语言：英语（English）、现代标准汉语（Standard Chinese）、泰米尔语（Tamil）、马来语（Malay）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：11,523（2024 年）
 - 高技术出口占制成品出口（%）：59.43（2024 年）
 - 高技术出口（现价美元）：2235.93 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 43,164 篇（OpenAlex），主要学科：Medicine（8,382）、Computer Science（8,344）、Engineering（7,571）、Social Sciences（3,031）、Materials Science（1,771）、Biochemistry, Genetics and Molecular Biology（1,591）、Physics and Astronomy（1,590）、Environmental Science（1,445）
+- 2025 年有本国作者参与的论文约 44,987 篇（OpenAlex），主要学科：Medicine（8,813）、Computer Science（8,656）、Engineering（7,884）、Social Sciences（3,212）、Materials Science（1,791）、Biochemistry, Genetics and Molecular Biology（1,635）、Physics and Astronomy（1,634）、Environmental Science（1,495）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SGP ；Wikidata https://www.wikidata.org/ （CC0）。

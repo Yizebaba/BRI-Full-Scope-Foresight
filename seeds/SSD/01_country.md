@@ -56,7 +56,7 @@
 ## 科研、创新与获奖
 
 - 科技期刊论文（篇）：17.18（2023 年）
-- 2025 年有本国作者参与的论文约 275 篇（OpenAlex），主要学科：Social Sciences（114）、Medicine（39）、Agricultural and Biological Sciences（33）、Environmental Science（25）、Business, Management and Accounting（10）、Economics, Econometrics and Finance（8）、Energy（6）、Pharmacology, Toxicology and Pharmaceutics（6）
+- 2025 年有本国作者参与的论文约 337 篇（OpenAlex），主要学科：Social Sciences（119）、Medicine（81）、Agricultural and Biological Sciences（32）、Environmental Science（27）、Business, Management and Accounting（11）、Health Professions（8）、Economics, Econometrics and Finance（7）、Nursing（7）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SSD ；Wikidata https://www.wikidata.org/ （CC0）。

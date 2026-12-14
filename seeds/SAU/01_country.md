@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：4,921（2024 年）
 - 高技术出口占制成品出口（%）：0.54（2024 年）
 - 高技术出口（现价美元）：2.43 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 97,556 篇（OpenAlex），主要学科：Medicine（16,204）、Engineering（11,401）、Computer Science（8,259）、Materials Science（7,485）、Social Sciences（6,017）、Agricultural and Biological Sciences（4,957）、Environmental Science（4,609）、Energy（4,329）
+- 2025 年有本国作者参与的论文约 100,676 篇（OpenAlex），主要学科：Medicine（17,077）、Engineering（11,724）、Computer Science（8,639）、Materials Science（7,526）、Social Sciences（6,316）、Agricultural and Biological Sciences（5,053）、Environmental Science（4,689）、Energy（4,441）
 - 奧馬爾·亞基（Omar M. Yaghi）：诺贝尔化学奖，2025 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

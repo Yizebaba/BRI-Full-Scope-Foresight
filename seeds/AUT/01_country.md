@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：159（2024 年）
 - 高技术出口占制成品出口（%）：18.45（2024 年）
 - 高技术出口（现价美元）：300.90 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 51,535 篇（OpenAlex），主要学科：Medicine（10,657）、Social Sciences（6,324）、Engineering（4,451）、Computer Science（3,793）、Environmental Science（2,881）、Physics and Astronomy（2,621）、Arts and Humanities（2,463）、Biochemistry, Genetics and Molecular Biology（2,379）
+- 2025 年有本国作者参与的论文约 55,255 篇（OpenAlex），主要学科：Medicine（11,759）、Social Sciences（6,887）、Engineering（4,750）、Computer Science（4,012）、Environmental Science（3,015）、Physics and Astronomy（2,722）、Arts and Humanities（2,674）、Biochemistry, Genetics and Molecular Biology（2,483）
 - 费伦茨·克劳斯（Ferenc Krausz）：诺贝尔物理学奖，2023 年
 - 安东·蔡林格（Anton Zeilinger）：诺贝尔物理学奖，2022 年
 - 彼得·汉德克（Peter Handke）：诺贝尔文学奖，2019 年
