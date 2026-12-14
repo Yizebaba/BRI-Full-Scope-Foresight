@@ -4,7 +4,3 @@
 
 - 美国国务院旅行建议：Mozambique - Level 2: Exercise Increased Caution（Fri, 21 Aug 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.moz.html 
 - World Monitor 汇总的旅行建议级别：caution
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-12 11:17 UTC：Green 级 EQ，Earthquake in Mozambique。https://www.gdacs.org/report.aspx?eventid=1582321&episodeid=1752157&eventtype=EQ 

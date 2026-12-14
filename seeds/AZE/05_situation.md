@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-12 07:01 UTC：M4.7，16 km NE of Severo-Vostotchnyi Bank, Azerbaijan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-12 07:01 UTC：Green 级 EQ，Earthquake in Azerbaijan。https://www.gdacs.org/report.aspx?eventid=1582295&episodeid=1752140&eventtype=EQ 

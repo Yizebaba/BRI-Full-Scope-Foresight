@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-08 05:06 UTC：M4.7，87 km SSE of Hihifo, Tonga。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs 
-- 2026-12-07 03:00 UTC：M4.9，249 km E of Levuka, Fiji。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h 
