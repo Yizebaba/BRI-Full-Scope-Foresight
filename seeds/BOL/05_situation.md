@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-11 14:39 UTC：M4.6，93 km WSW of Challapata, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln 
-- 2026-12-08 11:59 UTC：M4.5，11 km SW of Camargo, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx 

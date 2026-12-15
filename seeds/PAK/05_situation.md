@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-14 23:18 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-15 16:59 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -61,9 +61,6 @@
 
 周边自然事件：扫描期间没有记录。
 
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-08 05:45 UTC：9 dead, 6 injured as vehicle carrying wedding party plunges into ravine in KP's Lower Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSODU3MVJ4VlA5U2ZUMEhqWGFPaDlwTnpISldobUJURjhtY2tQbTlLUHJQSTJXOURieno1QkVfaVp5WVBjYmEzRg?oc=5
-
 ## 卡洛特水电站（720 MW）
 
 周边自然事件：扫描期间没有记录。
@@ -73,22 +70,20 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-13 14:53 UTC：Pakistan’s security system for CPEC faces scrutiny over escalating Baloch insurgent attacks: Report - Social News XYZ。https://news.google.com/rss/articles/CBMijgNBVV95cUxNOUZzM3puVXh1UllsZFpZclNlaDJWaDFDSFJVT0dfTTdMYmNWb0d4endIV0d1SF9DYXZzSzQ5ZGNsZTRrS21rMUFWSFk1ZFpEaTdXR3ZweUVNcmdtRkhjR1JZY1VoVU1aczdZc3JaXzFpT09lYnBpTjdZTndYVHZwUjFpbndSLTZqTDRtczZRQUQzOHpZdUE4VHI3b0RVcFlaQVVaSndlQ1dVTUNUX3VfT2FwcHpLWGRWMmd3N3J1eXB5NVp4Q3dwdzgxSlk4WUxUMXFCYmFQUFhGbEtmOVFJSldhMnRRV2VHcEdHZ3pZR21pTnFRdkNMdE41b2tRMVQwZEd4cm50Mm95LW5TRVpJVlRzY3VwUDhCQWhwNjlmMldmczhXVENjWUQ5YWd6T00zVVhDaXBVYWhUUV9iRWFnZmZNaV83XzRTRHFMWTFENDZ0Z2pkTXdKTWdRM3F3Sm13Qy0zLTluNTB5LU5qdzBhYWp4SDhNUXR5bUR4bkkyNWhkS0J1T01LQ2UxdU9FQdIBjgNBVV95cUxNOUZzM3puVXh1UllsZFpZclNlaDJWaDFDSFJVT0dfTTdMYmNWb0d4endIV0d1SF9DYXZzSzQ5ZGNsZTRrS21rMUFWSFk1ZFpEaTdXR3ZweUVNcmdtRkhjR1JZY1VoVU1aczdZc3JaXzFpT09lYnBpTjdZTndYVHZwUjFpbndSLTZqTDRtczZRQUQzOHpZdUE4VHI3b0RVcFlaQVVaSndlQ1dVTUNUX3VfT2FwcHpLWGRWMmd3N3J1eXB5NVp4Q3dwdzgxSlk4WUxUMXFCYmFQUFhGbEtmOVFJSldhMnRRV2VHcEdHZ3pZR21pTnFRdkNMdE41b2tRMVQwZEd4cm50Mm95LW5TRVpJVlRzY3VwUDhCQWhwNjlmMldmczhXVENjWUQ5YWd6T00zVVhDaXBVYWhUUV9iRWFnZmZNaV83XzRTRHFMWTFENDZ0Z2pkTXdKTWdRM3F3Sm13Qy0zLTluNTB5LU5qdzBhYWp4SDhNUXR5bUR4bkkyNWhkS0J1T01LQ2UxdU9FQQ?oc=5
+- 2026-12-15 15:05 UTC：At least six Pakistan Coast Guard personnel killed as BLF storms Pasni headquarters in Balochistan - Firstpost。https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlFtSUlwc0tJRV83N0VRdTRpUy1wNWkwR19uQTNETHlRR2V4WHpsUTZWbmJKS011ODRpRDl5T2VIWHEwVWhvSDA1cEhibUZGeU5hOXVqc2Y2cFBrbG1oWWlGSERwbHJzUjdGdFp0d3YyRl8ya1ZESEJPaURqM01MMnJHR0N5U0sxWUQzWjkyU3ljN1hZRXdsWXFURmlsckpWM2RUbUF3c0U2d1FaN1hUelVwa2p2MGR6OXBOTTQxTl9HX2dmcHM4MW02RVM0Y195TUdFYURuV0lWNW9w0gHiAUFVX3lxTFB5TV9XS3QxTjlaNjN3algwVHhrdnBxV28yS2FMRjVwOU44RTVYWVVqYmNCMFdLUjBKRHlVeXhCcmVaYW1HcmVoaDdkWkxQVTRURFVXRXlrc256SmI1VE43QXY3cnp2NFhFTmhIa1JGMFpUang0QktBWlJad3o5U09aZkFpSnY0ZmxQdmYyVFNxam9kX3Z2NnFXRnUyWEhNanZmdXVTc0s0NzBpWnZUeHB5VzF4WkZKZ1FxZkJMc1hFRUw1WGNUa01zRkFMNmpHY0RsX3lndVJwaWtialNNekR4X2c?oc=5
+- 2026-12-14 06:23 UTC：Pakistan's Military-Led CPEC Security System Faces Intense Scrutiny Amid Escalating Baloch Insurgent Attacks and Gwadar Pullback - Defence.in。https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0ZpSk9sdGlPNHlkY3laSXlwZ0FjcEo1elZtYTZvZlJLNXE5aDJud0RVTDhmOGF6MDhSTXV1VzlLMzRnVlg2Y2Vlek5WTDdERzBaTGlUNF9xUmUtd3JsbGdRMDktR2c1T2VoN28xRTliMko4WEl5WjNxTGhFT1AtZ0RhLV82dmpxdEtlTks0SXNfM2t6N0JqTFI4Q3NHTFh6ZkZPMXBJaXpMeU9wUGdESTg4QkhMWUVJdzU1Z0xYY3VVWEVOVDgwQk8wa0Y1Q2ZfYUx5blgzaHlHZzN3aXVDQzNHR21teTkzVnB3WHZjOWU2SDQ?oc=5
 - 2026-12-12 14:29 UTC：Remote Control From Karachi: A Symbol of Gwadar’s Collapse - Republic World。https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkQtY19fUHB6WU9ZbEJuVVBRbjVTZ0FlTm93QlljTWRhbW5tSnY2dDhTMzlWdmFQeHlJYnBsQ2lJMGc3Ym1WVlNkTFFwT3U2WjgwR1JQOWEwbng4dVMtQk1ONVVWMENZQXNPUHh4Zlg0OHYtS3lXTDRDZGpXY2JmS1V3Z3RtNzFWdTFDRnVxUEdBXzBHMjU3OGkxelZiSWFsZEZWeGlkNUZGZHdwNzdyc3FR0gG3AUFVX3lxTE1jRDRGNy1kN0M4dy1DVzJBRXEydmI5WXdqVWpDQTNOWFVpYjBaWDZyNFRRSk03Rl9OamczejBsZ1RhOWNySUlmU0MwaWdoQWc2U21DZmJoQ1dVWVN1R0FBdzZ5aE9XbGFaS1ctS2ZqZktEVVBkaGROV1VSaVZCa1JzUUpfS0xHRk9IakNUM0o5QzlYMDZ6TEJwOFpqMUJnQnhiVlVtNGRsYjRJTWh0SnFRZk1WZk05RQ?oc=5
-- 2026-12-12 01:50 UTC：Dispute Predates Mine: Baloch insurgency strikes at Pak’s mineral ambitions - DT Next。https://news.google.com/rss/articles/CBMiogFBVV95cUxOcWZGbzE3UU1kQ3pMU200TnFpTUtOcFdHXzJIbnp4VVBLTXJyaGFlOVFTd25UV2hOT0JRMzRpMFVyT1R6T3ozN1F4MVZKZlFZQmNZVFBkQWIwYlR6N1MtYkUtdGU2YUxERWRnM1pRa0JENGdPS1pWYlU3YlFKTjRmUEZ5SlFpekNfSktDSTladEE0aWNfcFEzeUEtR3ByTlNGOHfSAa8BQVVfeXFMT09IRmZHNTBqMEJkSERmbVdaTHpvczZ4cUVsRXdMQjNoV0piUHoyelNGdVFnZG1aWlBVLTJuZktYUU9GZEFnSGFXaWstaUtkbndXY0g0WkkwRk9BT1JNdW44a0EzNGRsN3RMYlNTNFBiU2lfdFkwUkh4TDk4b1JoNVI0OXpCNmJ4alA5UDF3QmJoRmRQbE0zeFpTSC1nR1g1SVVRT01HY0JuNXM2SHU2VQ?oc=5
-- 2026-12-10 07:33 UTC：Balochistan water crisis worsens as women block roads and residents protest in Gwadar - Lokmat Times。https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcDhqYktSel9mcERUOVRqRkU3NmMta3d4NGE2SkRXdFNzQXNjV1NoMEFidWhXXzh5cUV5WGZQOGxEbm1LTmpLNXo3TnZSZnBlT1EyVmZjcko1V09ONWdBY2hSdGtla2hhYnk2VkFHSU10a2dNMVA2UGZ2YlpkNnhnQnNRSnBEenUxM1BaVXA0TGhNcDFPZ0xBTXlOZVBUTzJ5eEgwU0lHTzRWbnltRk5VS1RuWi1OTzVVMjJWV0hTRHpNX0dPeUd2dW1nTlhSd1Jud1BSb1EybmbSAdgBQVVfeXFMT3A4amJLUnpfZnBEVDlUakZFNzZjLWt3eDRhNkpEV3RTc0FzY1dTaDBBYnVoV184eXFFeVhmUDhsRG5tS05qSzV6N052UmZwZU9RMlZmY3JKNVdPTjVnQWNoUnRrZWtoYWJ5NlZBR0lNdGtnTTFQNlBmdmJaZDZ4Z0JzUUpwRHp1MTNQWlVwNExoTXAxT2dMQU15TmVQVE8yeXhIMFNJR080Vm55bUZOVUtUblotTk81VTIyVldIU0R6TV9HT3lHdnVtZ05YUndSbndQUm9RMm5m?oc=5
-- 2026-12-10 07:02 UTC：Balochistan’s water scarcity worsens as women block roads, residents protest - The Tribune。https://news.google.com/rss/articles/CBMiugFBVV95cUxPT1J3WHBWUDJmVVJ4eDNIY18wcDVTSXp0czhlX2RJdlVnYU04eDR6cFlGUXYwdlg0eVJfREZDUXV0cDVxYlQ2NGhBZi1FLXlyeEdVOWVmWkFfbE42aTFMYkF2dk1WQkdVX3ZheGtfQ3FybWJGbFFPZENjWF8yR1VnRnJKeU5fMzNDRUVHRGlsSkk3cW5sT0lfQl9VSG10M0lhOF91UkJhWFZycEVNd0JpdGdyYVljUkRFenfSAboBQVVfeXFMT09Sd1hwVlAyZlVSeHgzSGNfMHA1U0l6dHM4ZV9kSXZVZ2FNOHg0enBZRlF2MHZYNHlSX0RGQ1F1dHA1cWJUNjRoQWYtRS15cnhHVTllZlpBX2xONmkxTGJBdnZNVkJHVV92YXhrX0Nxcm1iRmxRT2RDY1hfMkdVZ0ZySnlOXzMzQ0VFR0RpbEpJN3FubE9JX0JfVUhtdDNJYThfdVJCYVhWcnBFTXdCaXRncmFZY1JERXp3?oc=5
-- 2026-12-10 04:50 UTC：Pakistan strikes Afghanistan, says it killed mine attack leader - Qatar Tribune。https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0NJZ1lJc1hpUDlGQ0FWNWxVYnduUlhodkExck4tNW00VkZ1RWowaWlHM2JWSjhHNklnQ1BCczcwVXVWTG5DdVFsSHc4eVpwSzdIUXBfbmdBT01ObkZaZjQ0akdmTnhJZW9uRzNnY0dzOW5mRkpEN2djOFRfT0w0MHRCWldjdHdHOW5LVGUySVJYUlp0bkhuZUpJWVBuSHlmN2VFdnZMZ2llZGk0emxhVlBOUQ?oc=5
+- 2026-12-10 07:01 UTC：Balochistan’s water scarcity worsens as women block roads, residents protest - ANI News。https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzFQczFqd0FGWG5IcEVLaVl1ZFp6bnVPZEFDQVdoV2hiclQ3VS1HdzdZaDNVaGVOQ2ZWNW1wQWM0LXZCX0FEQ2J0QnhEZmctaEtUWml1bHg4VnJrVGJqZWxISzZqbF93NkZMc3pxQUFzUEdLamNDRmFlelczMDk2RUhyTVlvVlBwV2I4aDd4OE5Fd2hEVUdoTDkwd1MzMjJoQ2xLSm9vR2lPTjN4UGVlT2JYaXJjY2hvakpNQXBCVXY1YTRZNWNZSjVqN2M?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-14 20:54 UTC：WHO Representative Calls for Full Polio Coverage Across Gwadar - Daily Independent
-- 2026-12-14 19:01 UTC：Balochistan minister seeks increased water supply and jobs for Gwadar residents - ARYnews.tv
-- 2026-12-14 18:18 UTC：China Pulls Back From Gwadar Port Amid Security Scares, Munir's Billion-Dollar Investment Dream Ends - The Times of India
-- 2026-12-14 17:35 UTC：Baloch FC Gwadar Wins District General League Football Championship 2026 - Daily Independent
-- 2026-12-14 17:30 UTC：Gwadar Teaching Hospital Treats Over 12,000 Outpatients in November, Conducts 7,605 Laboratory Tests - Daily Independent
-- 2026-12-14 17:26 UTC：Gwadar Port Authority Assures Additional Water Supply to Help Address City’s Shortage - Daily Independent
-- 2026-12-14 15:56 UTC：China’s Gwadar Pullback: A Blow To Pakistan’s CPEC Ambitions - The Times of India
-- 2026-12-14 15:49 UTC：Chinese Firms 'Flee' Gwadar Ops, Move 700 Kms Away; Reko Diq Kills Munir's Billion-Dollar Dreams - The Times of India
+- 2026-12-15 12:37 UTC：Four Police Personnel Rescued After Terrorist Ambush on ATF Escort Near Pasni Zero Point - Balochistan Pulse
+- 2026-12-15 11:31 UTC：China–Pakistan Digital Education Alliance Launches First-Phase SME Training Programme - Gwadar Pro
+- 2026-12-15 11:31 UTC：Ahsan Iqbal calls for Pakistan to follow China's EV revolution - Gwadar Pro
+- 2026-12-15 11:26 UTC：Pakistani researcher highlights Quinoa's potential for global food security - Gwadar Pro
+- 2026-12-15 08:14 UTC：BSDI Phase-II to Improve Healthcare in Gwadar - The Daily CPEC
+- 2026-12-15 07:38 UTC：Gwadar (GWD) to Karachi (KHI) November 2027 Flight Schedule - FlyTeam
+- 2026-12-15 07:32 UTC：Karachi (KHI) to Gwadar (GWD) November 2027 Flight Schedule - FlyTeam
+- 2026-12-15 07:05 UTC：China's Pakistan bet faces big setback: Chinese operator shifts Gwadar port operations to Karachi as forei - The Economic Times
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

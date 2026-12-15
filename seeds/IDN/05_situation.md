@@ -12,12 +12,11 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-14 11:06 UTC：M4.6，31 km NNW of Bima, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642 
-- 2026-12-08 01:03 UTC：M5，18 km NNE of Labuan Lombok, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww 
+- 2026-12-10 02:56 UTC：M4.5，42 km SW of Sigli, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb 
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-14 11:06 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582581&episodeid=1752468&eventtype=EQ 
-- 2026-12-13 13:06 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582482&episodeid=1752343&eventtype=EQ 
+- 2026-12-15 05:15 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582691&episodeid=1752638&eventtype=EQ 
 
 ## 自然事件（NASA EONET，近 30 天）
 
