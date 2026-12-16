@@ -16,6 +16,8 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-15 19:23 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582784&episodeid=1752710&eventtype=EQ 
+- 2026-12-15 14:05 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582767&episodeid=1752680&eventtype=EQ 
 - 2026-12-15 05:15 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1582691&episodeid=1752638&eventtype=EQ 
 
 ## 自然事件（NASA EONET，近 30 天）

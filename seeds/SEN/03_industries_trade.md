@@ -2,11 +2,11 @@
 
 本国没有向 UN Comtrade 申报近三年的分行业数据。
 
-## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 109 次（前 30 天 120 次），进口约 917460 公吨，出口约 586947 公吨。
-- Dakar港：靠港 102 次，进口约 909929 公吨，出口约 183706 公吨
-- Senegal - Offshore Oil Terminal 2港：靠港 4 次，进口约 7531 公吨，出口约 0 公吨
-- Senegal - Offshore Oil Terminal 1港：靠港 3 次，进口约 0 公吨，出口约 403241 公吨
+全国靠港 106 次（前 30 天 120 次），进口约 884257 公吨，出口约 416640 公吨。
+- Dakar港：靠港 102 次，进口约 879754 公吨，出口约 150957 公吨
+- Senegal - Offshore Oil Terminal 1港：靠港 2 次，进口约 0 公吨，出口约 265683 公吨
+- Senegal - Offshore Oil Terminal 2港：靠港 2 次，进口约 4503 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

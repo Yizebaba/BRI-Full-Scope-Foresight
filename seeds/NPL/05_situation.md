@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-15 16:59 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-16 07:58 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -25,14 +25,14 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
+- 2026-12-10 06:30 UTC：Families of Rasuwagadhi Hydropower employees stage protest demanding insurance and compensation - OnlineKhabar English News。https://news.google.com/rss/articles/CBMizgFBVV95cUxPeklIQnNfTGc0OTNNS0xNSHpWQUhRUGpsaWE5d0h4ekFaRXdOanNZekpGN1hCUENzUmdvQkQ3Nk9vcjhxRmx1TnJQRTNNajN1Ymhhb0J3Q1Awd3paYW9mdzU1emhlWHRNMjJYcFJNRFpXZ2E4RFFleHJxWUpZRlJIdU1uSm5rN21qWVdmd3RZdkYtcXRIU0xBTjUwT0dqMHBzSUxsZkVkMHlmTjczWWlyajdUUWJqZkpvMzZoc0lsS0N2UWlKZVdVUUNJckNqZw?oc=5
 - 2026-12-10 05:46 UTC：Families of Victims of Bhote Koshi Flood Protest in Kathmandu Demanding Insurance and Compensation - Ratopati。https://news.google.com/rss/articles/CBMi0wFBVV95cUxObVlxY28tLWdJRTV3bVdLOS1NMVBMVDVxbDJ6VV9EOHdHbkpKd09jaGlZaTJTaU5vYTRIX21EQmxMYUJ5cDNDTlYtMkdIVVgtZUExWkpkRlRtOUhSMHh5dUlQbkFnNzk3cXhPd1BCcjJkOVVOQ1hHNjVvY3Zyb2FYM3JXY3o3TFB2cEJHSGx6TEpNSXZ6RHVRTHlUX1hSNFFTZ1B5RFhBQXZZZU1fWjNZTlF6cXpGZ2VJZTZLQlZaZjZfN1RReFpqZDY4blpIN0hBakMw?oc=5
 - 2026-12-09 11:46 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
 - 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
 - 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - Hamro Patro
-- 2026-12-15 02:47 UTC：Price Hikes Hit Nepali Market Amidst China Border Disruptions - Ratopati
-- 2026-12-15 02:45 UTC：Price Hikes Hit Nepali Market Amidst China Border Disruptions - Hamro Patro
 - 2026-12-13 01:45 UTC：RASUWAGADHI HYDROPOWER COMPANY LIMITED (RHPL) slips 0.88% to 157.90 - NEPSE Trading
 
 ## 热索瓦加迪（Timure）口岸边检站
@@ -59,6 +59,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-15 20:11 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 - 2026-12-13 14:51 UTC：Rasuwa floods cause over Rs 89 billion in physical damage to energy sector - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZ3c1h1alBuWEsxNl91SWo3NG00UzBNZlYyblNkUmJzUW5OeHl0WEtnZE44OWJJSm03V2x0Wjg1dmFWZTZnYzVvRnhVRlJseEZfSFNIZllQajlDSU1KbHlxUDViQThjYzU0ZDJoVmdYX0dHQ181VTZjeHNmZjdYSzVYeldvdXJRUFZEekhhRnM3Z3JDWW1YNHhqSlVENXVEX2ZhVXhmRE00d2xrX2ZtYUVLQng?oc=5
 - 2026-12-10 08:00 UTC：Himalayan flood death toll passes 1,000 as search continues - 朝日新聞。https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1akpPVFF4R3l4aHY4UHhycEtsZEpyZzVlbDJlUmxBN0ltWUZNNWxnZnZfNXJ3V09tSkpXUzBuZ196N1ZxWG5nRElFaEZsS0RxeTk5anc5QmJUeFJfd0E?oc=5
 
@@ -71,6 +72,7 @@
 - 2026-12-13 14:51 UTC：Rasuwa floods cause over Rs 89 billion in physical damage to energy sector - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZ3c1h1alBuWEsxNl91SWo3NG00UzBNZlYyblNkUmJzUW5OeHl0WEtnZE44OWJJSm03V2x0Wjg1dmFWZTZnYzVvRnhVRlJseEZfSFNIZllQajlDSU1KbHlxUDViQThjYzU0ZDJoVmdYX0dHQ181VTZjeHNmZjdYSzVYeldvdXJRUFZEekhhRnM3Z3JDWW1YNHhqSlVENXVEX2ZhVXhmRE00d2xrX2ZtYUVLQng?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
 - 2026-12-14 13:15 UTC：Chilime Hydropower calls AGM to approve dividend; book closure set for Jan 1 - myRepublica
 
 ## 吉隆—加德满都跨境铁路（规划）

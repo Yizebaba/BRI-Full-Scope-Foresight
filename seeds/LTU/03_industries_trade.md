@@ -201,10 +201,10 @@
 | 锡及其制品（HS 80，Tin; articles thereof） | 20 美元 | 无数据 |
 | 铅及其制品（HS 78，Lead and articles thereof） | 3 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-04 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 249 次（前 30 天 256 次），进口约 1545345 公吨，出口约 1277927 公吨。
-- Klaipeda港：靠港 242 次，进口约 944360 公吨，出口约 1277927 公吨
-- Butinge Oil Terminal港：靠港 7 次，进口约 600985 公吨，出口约 0 公吨
+全国靠港 250 次（前 30 天 253 次），进口约 1516236 公吨，出口约 1270554 公吨。
+- Klaipeda港：靠港 244 次，进口约 992369 公吨，出口约 1270554 公吨
+- Butinge Oil Terminal港：靠港 6 次，进口约 523867 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-15 16:59 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-16 07:58 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -70,20 +70,28 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-15 15:05 UTC：At least six Pakistan Coast Guard personnel killed as BLF storms Pasni headquarters in Balochistan - Firstpost。https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVlFtSUlwc0tJRV83N0VRdTRpUy1wNWkwR19uQTNETHlRR2V4WHpsUTZWbmJKS011ODRpRDl5T2VIWHEwVWhvSDA1cEhibUZGeU5hOXVqc2Y2cFBrbG1oWWlGSERwbHJzUjdGdFp0d3YyRl8ya1ZESEJPaURqM01MMnJHR0N5U0sxWUQzWjkyU3ljN1hZRXdsWXFURmlsckpWM2RUbUF3c0U2d1FaN1hUelVwa2p2MGR6OXBOTTQxTl9HX2dmcHM4MW02RVM0Y195TUdFYURuV0lWNW9w0gHiAUFVX3lxTFB5TV9XS3QxTjlaNjN3algwVHhrdnBxV28yS2FMRjVwOU44RTVYWVVqYmNCMFdLUjBKRHlVeXhCcmVaYW1HcmVoaDdkWkxQVTRURFVXRXlrc256SmI1VE43QXY3cnp2NFhFTmhIa1JGMFpUang0QktBWlJad3o5U09aZkFpSnY0ZmxQdmYyVFNxam9kX3Z2NnFXRnUyWEhNanZmdXVTc0s0NzBpWnZUeHB5VzF4WkZKZ1FxZkJMc1hFRUw1WGNUa01zRkFMNmpHY0RsX3lndVJwaWtialNNekR4X2c?oc=5
-- 2026-12-14 06:23 UTC：Pakistan's Military-Led CPEC Security System Faces Intense Scrutiny Amid Escalating Baloch Insurgent Attacks and Gwadar Pullback - Defence.in。https://news.google.com/rss/articles/CBMi8wFBVV95cUxOa0ZpSk9sdGlPNHlkY3laSXlwZ0FjcEo1elZtYTZvZlJLNXE5aDJud0RVTDhmOGF6MDhSTXV1VzlLMzRnVlg2Y2Vlek5WTDdERzBaTGlUNF9xUmUtd3JsbGdRMDktR2c1T2VoN28xRTliMko4WEl5WjNxTGhFT1AtZ0RhLV82dmpxdEtlTks0SXNfM2t6N0JqTFI4Q3NHTFh6ZkZPMXBJaXpMeU9wUGdESTg4QkhMWUVJdzU1Z0xYY3VVWEVOVDgwQk8wa0Y1Q2ZfYUx5blgzaHlHZzN3aXVDQzNHR21teTkzVnB3WHZjOWU2SDQ?oc=5
-- 2026-12-12 14:29 UTC：Remote Control From Karachi: A Symbol of Gwadar’s Collapse - Republic World。https://news.google.com/rss/articles/CBMisgFBVV95cUxNVkQtY19fUHB6WU9ZbEJuVVBRbjVTZ0FlTm93QlljTWRhbW5tSnY2dDhTMzlWdmFQeHlJYnBsQ2lJMGc3Ym1WVlNkTFFwT3U2WjgwR1JQOWEwbng4dVMtQk1ONVVWMENZQXNPUHh4Zlg0OHYtS3lXTDRDZGpXY2JmS1V3Z3RtNzFWdTFDRnVxUEdBXzBHMjU3OGkxelZiSWFsZEZWeGlkNUZGZHdwNzdyc3FR0gG3AUFVX3lxTE1jRDRGNy1kN0M4dy1DVzJBRXEydmI5WXdqVWpDQTNOWFVpYjBaWDZyNFRRSk03Rl9OamczejBsZ1RhOWNySUlmU0MwaWdoQWc2U21DZmJoQ1dVWVN1R0FBdzZ5aE9XbGFaS1ctS2ZqZktEVVBkaGROV1VSaVZCa1JzUUpfS0xHRk9IakNUM0o5QzlYMDZ6TEJwOFpqMUJnQnhiVlVtNGRsYjRJTWh0SnFRZk1WZk05RQ?oc=5
-- 2026-12-10 07:01 UTC：Balochistan’s water scarcity worsens as women block roads, residents protest - ANI News。https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzFQczFqd0FGWG5IcEVLaVl1ZFp6bnVPZEFDQVdoV2hiclQ3VS1HdzdZaDNVaGVOQ2ZWNW1wQWM0LXZCX0FEQ2J0QnhEZmctaEtUWml1bHg4VnJrVGJqZWxISzZqbF93NkZMc3pxQUFzUEdLamNDRmFlelczMDk2RUhyTVlvVlBwV2I4aDd4OE5Fd2hEVUdoTDkwd1MzMjJoQ2xLSm9vR2lPTjN4UGVlT2JYaXJjY2hvakpNQXBCVXY1YTRZNWNZSjVqN2M?oc=5
+- 2026-12-16 06:20 UTC：Gwadar Attack: 10 Civilians, Soldier Martod - Bol News。https://news.google.com/rss/articles/CBMirgFBVV95cUxOd3UzcXJ2bnJRaTJEYWlvRGJFcnZ1TGJ5YlR0WWVub20wSTd2WlFjSU9ERXlVRXNDT1Q2VFNxazRUejZxdFdaUVExSkdzRC1lSTJZTHRXSGlCNXhqYUloeVdwdWFfYldkeWt3X245SnpUVEZ1Vnd2YmFmRlYyQ1pCNkM1UmxDZXFMYVE1eWx5WDlhck1LSlZMbUM0dC0wRmJCWHlUSUxEYlJ4aHNqWVE?oc=5
+- 2026-12-16 05:32 UTC：10 civilians, soldier martyred, 6 terrorists killed in Gwadar - Howl.Link。https://news.google.com/rss/articles/CBMiO0FVX3lxTE9PZ0JtUTREVm5uSnJFYlI4bjExbk5mZWFISUFTaVA0TnV3WnN6SWIwclJORkNVQkEtQWdF?oc=5
+- 2026-12-16 04:33 UTC：Six Indian proxy terrorists killed, 10 civilians martyred in Gwadar: ISPR - Pakistan Observer。https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkZYRnFLNXNDdDN6RFMwdGJES3N6bzJYQncza0RJYXRhcnpKYnV1RDdkaHFrdmJBaHlqZER0R2xuLWhLSnltUUhiMEpRMV9HeTJQeExWdHdFN2Z5OEVPQWsyS0lPWFBlVWxmcnNXd1NqM2Y2ZWJXNXh3YWNoU0YydTA4NnRiZ1JlX29nYUY4WlZxUm1jM09sWGtGSGw?oc=5
+- 2026-12-15 23:59 UTC：Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest - Arab News。https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNHV2RFVlNFQ3RExod1lTdGlMelB6a051QWZHSGdCdkxLNGEwRFlOUXlyUmFIZU00VGxmNUluNlNWdkJtTy1QUjFManV4cUV2YTQta1lzWlptbXpTbFc4VUJHS0ozRVhCTzNhRXc1Q3gySGNYclBBVWxJMFcwV01wMzhkd2NvSlZPWHl2T2dSVWRPYzU3bmNkSW9WR1VhbmlaR1hGMG93THI4NUQzZ2RsUjcwUC11cUZ5UVNLN29xaEc?oc=5
+- 2026-12-15 22:26 UTC：Leaders vow to dismantle terror networks, bring perpetrators of deadly Gwadar attack to justice - شبكة تواصل الإخبارية。https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZ3FwV3FBSzZaQW5TTEEwT1FaY05NUTJBLVpzWkVQSHhhZ0xHbkFCZ1pydjkxQ1ZZRVZVWnc0Z2ZaVHRfaXNlTUs2WGpRTFRzSTMw?oc=5
+- 2026-12-15 20:35 UTC：Soldier and 10 civilians martyred as 6 terrorists killed in Pasni clearance operation: ISPR - The Express Tribune。https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcUFyQy1sanc0N0QwTEktSHlMMnUyUjF0N0R1emxkWVJLRzExXzNxQkxIMXdrNFVBdUJKSHpZQjJ2eUVkcEptZDNFOTBmOWdFNlFQZWx1dWZITGF2ZDZlcGRKcm5HTDVLV0Q2VXI2WHhPVzd1TThzZ1QtNnljcEcxbUIxdmZFRUJCMmxUb29qaWdvaHFLUHZJY1BaQWlXa0hYTG1mRG1ySkkxWFpyeVZaV1cxQ3dCcm91MFVrVUFLYXdvUQ?oc=5
+- 2026-12-15 20:22 UTC：Gwadar Attack: ISPR Blames India-Sponsored Terrorists, 10 Civilians Martyred - Times of Islamabad。https://news.google.com/rss/articles/CBMitgFBVV95cUxQYTJPT2lWVFpadWoybWV2UzQtblFQSWlHa1dlZkh1dGVISFdBSW9KWmk1MzRtMmMwMGpmbHRxN1c5NUV3MHlkelktUXlrRHNmRk55Qi02UXoyRTBCODdUcjRlX1JOVXgxR0RFTHlIeTl5Wjk4RGlKV3Z5X2RjUFF2Y2hvR0E1bjNzUEkxeWNzZFAzQ29qYkt4VmtDYTJaR2N2ZE1rcDIzeDNOV0tIZ2xvcnZTZ1NFUQ?oc=5
+- 2026-12-15 19:29 UTC：10 civilians, a soldier martyred; 6 militants killed in Gwadar attack - samaa tv。https://news.google.com/rss/articles/CBMingFBVV95cUxQR1JNZFpGZmREbjgySTRHaXVMOG1naFlNMzJlb001dWdjM2xodGgxM3lrMGVaVU1aanpZdDNBWEttcHVHdW1QM3JseEZqYWc4R0VmTGRNcGFwU2p0Yy1hNFNnYVNSZHd0ZTViUTJHTTFxZjBmMTBuQm0tR2RmUE9aMHREb1Bka3BXZGw1OUVtcTNOQ0xJdVNrVndXS2ZKQQ?oc=5
+- 2026-12-15 19:03 UTC：10 civilians, soldier martyred, six terrorists killed in Gwadar: ISPR - Business Recorder。https://news.google.com/rss/articles/CBMiqgFBVV95cUxQanBTQnYyS3d3X2tuWUlsTkdtUXJjcFpnVFM4VUx6cjdfWjVRcW0zUERERUdkVTdpeE95d09feE03Znd1Y2M1WmxodFA5cmVUQXNDa1dITmsxRzBYdUpyQUM0SDRHcTB2dV9CMGt2UUpXNXdoNW9yZXhCMkFEUHRSdGduYlVrXzdKSHl0bElfZzRmVERaT29SRnNRR3Rma3hXVzZMeHZlRmRXQdIBVkFVX3lxTE15OURNQ3NpVzZiSlkyVVVDLTJqOVZsYTBNOGx4QmZoOUVNVU9pbzlmLWRJZ2JXamRjYkw5Mk55dWxnNkNBU1ZualRUb19lRUhCbEx0UE5n?oc=5
+- 2026-12-15 18:51 UTC：Soldier, 10 civilians martyred; six India-backed terrorists killed in Gwadar: ISPR - Geo News。https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1N4ckNmTkx0Tkh4bXRXeVMzSVNSYl9tZVlyNGEwOTQxczRJWnlOLTlkRTV2VnozbncycG5GVXNUeUI5Unl5WERDZUdtRzREOTV4MzNQSmYta0ZFQUcxaVFBLU9oYTM3YXBNdW9mSHN6LUhJbVdka3pBRnV0MTRlaDlYXzd2M1JfaTZEdFdsVVpqdlhYdmZOU3ROV3JBdTZpYkFiSUUwQ3liQWRzWkZIa2owTE1BTnJtdDFvYVdhUQ?oc=5
+- 2026-12-15 18:31 UTC：Six terrorists killed in Gwadar; 10 civilians, soldier martyred - Aaj English TV。https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OajVLZVNqNkVIelU4cTJJTVFNU1hCMjN2dHVqUWlxdXQ4dHNkSXVmQVpIOWFCckRZb0NScUJOX0hQcGRLdXBHY3pYVzItUdIBU0FVX3lxTFBXMkYxcUduWHljV2xmZFhGbE51bC1TeklhZEJaTDdoZzlhLTNDcUp6TWtXVjhmZThiUXZzdndHOUZVX1lOWkQtZHpRZXpyM2xzM0Vj?oc=5
+- 2026-12-15 18:29 UTC：Six terrorists, including woman, killed in Gwadar Operation: ISPR - 24 News HD。https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFBkMzRxNGVtTDZPbk04MVpaWnA3Vm5DZVp0MFJZajV1dzFUVm5YQUNGaXRlTVlZZVNzcGlqc1NOR1dYTTJwWDFONzk0QktjcXI0c1VUejBCb1g4SEJUc2NleWpEdDZQNWxsM0xaOE1PNWd2ZGtlVzFwTmlVSjdXc2xMZzMtSVF0U091V0J2VW9JN2dGYlZqWTBLdw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-16 04:52 UTC：Gwadar Operation: Six Militants Neutralised, 10 Civilians Lose Lives - Aaj News - Aaj TV
+- 2026-12-16 04:33 UTC：Security forces kill six Indian-sponsored terrorists as 10 civilians martyred in Gwadar - Daily Pakistan
+- 2026-12-16 03:33 UTC：Chinese Operator Has Withdrawn From Gwadar Port Due to Insurgency - The Maritime Executive
+- 2026-12-15 20:02 UTC：Gwadar Operation | 6 Militants Neutralised, 10 Civilians Lose Their Lives | Aaj News - Aaj TV
+- 2026-12-15 20:02 UTC：Gwadar Operation | 6 Militants Neutralised, 10 Civilians Lose Their Lives | Aaj News - Aaj English TV
+- 2026-12-15 19:36 UTC：Healthcare Classroom, Vocational Training Facilities Opened in Gwadar - Daily Independent
 - 2026-12-15 12:37 UTC：Four Police Personnel Rescued After Terrorist Ambush on ATF Escort Near Pasni Zero Point - Balochistan Pulse
-- 2026-12-15 11:31 UTC：China–Pakistan Digital Education Alliance Launches First-Phase SME Training Programme - Gwadar Pro
-- 2026-12-15 11:31 UTC：Ahsan Iqbal calls for Pakistan to follow China's EV revolution - Gwadar Pro
-- 2026-12-15 11:26 UTC：Pakistani researcher highlights Quinoa's potential for global food security - Gwadar Pro
-- 2026-12-15 08:14 UTC：BSDI Phase-II to Improve Healthcare in Gwadar - The Daily CPEC
-- 2026-12-15 07:38 UTC：Gwadar (GWD) to Karachi (KHI) November 2027 Flight Schedule - FlyTeam
-- 2026-12-15 07:32 UTC：Karachi (KHI) to Gwadar (GWD) November 2027 Flight Schedule - FlyTeam
-- 2026-12-15 07:05 UTC：China's Pakistan bet faces big setback: Chinese operator shifts Gwadar port operations to Karachi as forei - The Economic Times
+- 2026-12-15 11:31 UTC：China reaffirms counterterrorism support for Pakistan, vows to deepen strategic partnership - Gwadar Pro
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
