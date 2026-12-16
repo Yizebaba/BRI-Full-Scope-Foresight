@@ -104,31 +104,31 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 The China Belt and Road Initiative (BRI) and the 17+1 cooperation platform, as an integral part of it, is the key framework for China's foreign policy towards most parts of the world, including the Western Balkans (WB). Through its global initiative and cooperation platform, China creates a range of opportunities for facilitating trade and increasing export, financial integration and greater Chinese investment, major infrastructure projects, as well as their funding. This chapter analyzes the real situation regarding these aspects in the WB countries, especially focused on North Macedonia. The analysis indicates that there has been some progress in co-operation, but the WB countries (excluding Serbia) have failed to maximize their interests either in bilateral co-operation or in the framework of the BRI initiative and the 17+1 platform. Conclusively, despite all the great expectations, the trade exchange, Chinese investments, and the realized infrastructure projects do not reach a significant level.
 
 https://doi.org/10.4018/978-1-7998-8021-9.ch011
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 224）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 229）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 229）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 119）
+### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 123）
 
 China’s commercial ties with the outside world have long been symbolized by the ancient Silk Road, which began as a tortuous trading network of mountain paths and sea routes that provided a lifeline for the Chinese economy. Now the leadership in Beijing is reviving the concept with an ambitious plan to build and upgrade highways, railways, ports, and other infrastructure throughout Asia and Europe designed to enrich the economies of China and some 60 of its nearby trading partners. The so-called Belt and Road Initiative has generated enthusiasm and high hopes but also skepticism and wariness. And as big as China’s ambitions are, many obstacles stand in the way. In this volume of essays edited by Sean Miner and Simeon Djankov, PIIE experts analyze the initiative’s opportunities for China and the world, along with the logistical problems and political, economic, and security implications that have generated concerns.
 
 https://openalex.org/W2514923130
-### Moving the Green Belt and Road Initiative: From Words to Actions（2018，，被引 105）
-
-（无摘要）
-
-https://openalex.org/W3016774441
 ### Energy and Ecological Sustainability: Challenges and Panoramas in Belt and Road Initiative Countries（2018，Sustainability，被引 127）
 
 Innovation and globalization fosters a tendency towards multiparty collaboration and strategic contacts among nations. A similar path was followed by the Chinese administration in 2013, with its “Belt and Road Initiative” (BRI). The most important objective of the present fact-finding study was to demonstrate the links between economic growth, energy consumption, urbanization, gross fixed capital formation, trade openness, financial development and carbon emissions (ecological degradation) from a panel of 47 BRI economies, over a time span of 1980 to 2016. Dynamic panel estimations (dynamic ordinary least square (DOLS) and fully modified ordinary least square (FMOLS)) were engaged to examine the long-run links between the subjected variables. Synchronized outcomes for the full panel show that energy consumption, gross fixed capital formation, economic growth, financial development, and urbanization unfavorably led to environmental degradation (CO2 emissions). However, trade openness is negatively correlated with emissions. Furthermore, pairwise panel Granger causative estimations justified bi-directional links from all regressors towards CO2 emissions, except for trade openness, which had unidirectional ties with environmental quality. In cross-country, long-run assessments, different results were found, with CO2 emissions being greatly increased by economic growth in all countries and energy consumption in 30 countries; other predictors testified to some mixed interactions with CO2 emissions in the country-level examination. The reported investigation provides some noteworthy guiding principles and policy inferences aimed at governments and ecological supervisory administrations, suggesting assertive moves towards truncated used of carbon fossil fuels and dependency on renewable energy, establishing waste and water treatment plants, familiarizing themselves with the concept of a green economy, and making the general public aware of eco-friendly investments in BRI e
 
 https://doi.org/10.3390/su10082743
+### Moving the Green Belt and Road Initiative: From Words to Actions（2018，，被引 105）
+
+（无摘要）
+
+https://openalex.org/W3016774441
 ### THE PLACE OF THE REPUBLIC OF NORTH MACEDONIA IN THE GEOPOLITICAL INTERESTS OF CHINA AFTER THE RENAMING PERIOD（2021，Horizons - International Scientific Journal，被引 0）
 
 The political and economic situation in the Republic of Nort Macedonia and the declarative commitments of the EU for the European future of the country, are a serious geopolitical challenge for the EU and an opportunity for the penetration of China's interests in the region. In fact, China's strategy is present in all Western Balkan countries and we can perceive it primarily through the One Belt One Road Initiative (OBOR) or known as the Belt and Road Initiative (BRI) and the 17+1 cooperation platform as a framework, for the implementation of Chinese projects. The above two serious projects contribute and have contributed to the change in the perception of China's foreign policy capacity. The Covid pandemic has only further strengthened China's influence globally, in the context of the global struggle for dominance in the production of vaccines against Covid 19. This paper aims to show how North Macedonia, as a small country, is positioned within the geostrategic interests of China expressed through the initiative known as the Belt and Road Initiative (BRI) and the 17+1 cooperation platform, but also in the context of the current Covid situation.
@@ -140,4 +140,4 @@ This paper examines the patterns and economic effects of foreign direct investme
 
 https://doi.org/10.1596/1813-9450-8607
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

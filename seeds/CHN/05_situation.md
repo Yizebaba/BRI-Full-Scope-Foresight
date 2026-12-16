@@ -15,7 +15,6 @@
 - 2026-12-15 18:54 UTC：M4.7，92 km SE of Gul’cha, Kyrgyzstan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw 
 - 2026-12-13 21:13 UTC：M5.4，73 km ENE of Dingxi, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t 
 - 2026-12-10 18:01 UTC：M4.7，296 km S of Aqqan, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2 
-- 2026-12-09 11:10 UTC：M4.5，121 km ENE of Murghob, Tajikistan。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78 
 
 ## 灾害警报（GDACS，近 14 天）
 

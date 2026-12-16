@@ -61,4 +61,47 @@ Since its founding in 1949, the People's Republic of China (PRC) has had a diplo
 - 2011-09-01 · Brief · Niue – country risk profile。http://documents.worldbank.org/curated/en/736491468180877335
   摘要：In this country risk profile, the Niue’s earthquake and tropical cyclone risk profiles are derived from an estimation of the direct losses to buildings, infrastructure assets and major crops that are caused by all the simulated potential future events. The direct losses include the cost of repairing or replacing the damaged assets, but do not include other losses such as contents losses, business interruption losses and losses to primary industries other than agriculture. The direct losses for tropical cyclones are caused by wind and flooding due to rain and storm surge, while losses for earthquakes are caused by ground shaking and tsunami inundation. After assessing the cost of repairing or rebuilding the damaged assets due to the impact of all the simulated potential future events, it is possible to estimate in a probabilistic sense the severity of losses for future catastrophes. Niue is expected to incur, on average, 0.9 million USD per year in losses due to earthquakes and tropical cyclones. In the next 50 years, Niue has a 50 percent chance of experiencing a loss exceeding 15 million USD and casualties larger than 20 people, and a 10 percent chance of experiencing a loss exceeding 60 million USD and casualties larger than 25 people. The risk information can help identify existing vulnerable areas and communities located in or adjacent to these areas. It also can assist in supporting more targeted intervention in community-based disaster risk management and climate change
 
-抓取时间：2026-12-09T18:29:37Z
+## 学术论文（OpenAlex）
+
+### Risks of Biological Invasion on the Belt and Road（2019，Current Biology，被引 123）
+
+（无摘要）
+
+https://doi.org/10.1016/j.cub.2018.12.036
+### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 99）
+
+The impact that the Belt and Road Initiative (BRI) has had on carbon emissions is a hotly debated issue. Using a panel dataset of 178 countries from 2002 to 2017, and applying the quantile difference‐in‐difference method in different industries, this study finds that, first, the BRI overall tends to reduce the carbon emission intensity of BRI countries. Second, the impact of BRI on reducing the carbon emission intensity is significant for BRI countries at higher (0.8 and 0.9) and lower (0.2 and 0.3) carbon emission intensity quantiles but it is insignificant for those at medium levels. Third, the BRI has significant impacts on reducing carbon emission intensity in the energy‐intensive industries, and this effect is the highest at the quantile level of 0.9 for all three industries considered here: transportation, electric and heating, and manufacturing and construction. These results indicate that establishing BRI cooperation with China will improve the environment and enhance the sustainable development ability of BRI countries.
+
+https://doi.org/10.1111/cwe.12374
+### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 44）
+
+China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
+
+https://doi.org/10.1093/wbro/lkab004
+### Logistics and supply chain innovation in the context of the Belt and Road Initiative (BRI)（2019，Transportation Research Part E Logistics and Transportation Review，被引 50）
+
+（无摘要）
+
+https://doi.org/10.1016/j.tre.2019.10.009
+### A New Trend: Pacific Island Language Teaching as Part of the Belt and Road Initiative（2019，ANU Open Research (Australian National University)，被引 2）
+
+China’s push for the Belt and Road Initiative (BRI) in the Pacific is receiving growing attention. All eight Pacific Island countries (PICs) that recognise Beijing, including Cook Islands, Federated States of Micronesia, Fiji, Niue, Papua New Guinea, Samoa, Tonga and Vanuatu, have signed up to the BRI, an ambitious but controversial program designed to link China with countries in Asia, Africa, Europe, Latin America and even the Pacific. While much of the spotlight is on the impact of the BRI overseas, this paper takes a unique approach by discussing the start of an ambitious PIC language-teaching program in China and offering a brief case study of Samoan language teaching. It considers the teaching as designed to facilitate the rollout of the BRI in those PICs with which China has diplomatic relations. While the teaching has the potential to promote China’s understanding of the region, the sustainability of teaching languages with relatively few speakers is in question.
+
+https://doi.org/10.25911/5d25bee8b1f6d
+### A Search for Coherence: The Belt and Road Initiative in the Pacific Islands（2021，ANU Press eBooks，被引 24）
+
+（无摘要）
+
+https://doi.org/10.2307/j.ctv1h45mkn.13
+### Two Paths: Why States Join or Avoid China’s Belt and Road Initiative（2023，Global Studies Quarterly，被引 49）
+
+Although China’s motives for developing the Belt and Road Initiative (BRI) have been well studied, scholars have yet to comprehensively examine why states seek to join the initiative. We fill this gap by examining how and why states join the BRI. Countries join by signing a Memorandum of Understanding (MOU) with China on cooperation under the BRI framework. These MOUs create few or no obligations for the states who sign them but increase the possibility of reaping future economic benefits. Thus, we argue that most states should join the BRI unless they view the costs of participation as higher. We hypothesize, and find support for, the argument that democracies are less likely to join because they view participating in a Chinese-led initiative as more costly than non-democracies. Our statistical analysis using a new dataset of BRI participants and paired case studies provides quantitative and qualitative support for this argument.
+
+https://doi.org/10.1093/isagsq/ksad049
+### The Belt and Road Initiative: Economic Causes and Effects（2023，Asian Economic Papers，被引 7）
+
+Chinese investment abroad has grown significantly in connection with the Belt and Road Initiative (BRI). This paper tries to answer two questions: First, what considerations gave birth to the BRI? And second, what are the project's economic effects in terms of capital flows and international trade? It is found that the project is above all a way to deal with large surplus capacity in China's capital-intensive industries, to increase growth in relatively poor regions of the country, and to secure a supply of energy and raw materials. For other countries involved in the project, BRI investments are a means to increase production and international trade. International trade and foreign direct investment have been positively affected, although to a limited extent. Finally, there are concerns that lack of transparency in Chinese lending may lead to increased corruption, and that some countries will face financial difficulties.
+
+https://doi.org/10.1162/asep_a_00861
+
+抓取时间：2026-12-16T15:39:47Z

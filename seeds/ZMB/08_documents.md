@@ -15,7 +15,7 @@ Natural resources in Zambia include minerals, wildlife, forestry, freshwater, an
 
 ### China–Zambia relations
 
-China–Zambia relations refers to the current and historical relationship between the People's Republic of China (PRC) and Zambia.
+The People's Republic of China (PRC) and Zambia established diplomatic relations in October 1964, shortly after the Zambia Independence Act 1964.
 
 
 == Historical relations ==
@@ -47,10 +47,6 @@ Academic Ching Kwang Lee's analysis of Chinese capital in Zambia contends that i
 China's Belt and Road initiative has financed hundreds of infrastructure projects in dozens of countries, including Zambia. Chinese project loans often come in the form of build-operate-transfer (BOT), resulting in Chinese or joint management of specific projects, although there is usually never a complete take-over of institutions. In Zambia, this is the case for the hydropower projects with ZESCO, the digitalisation of the broadcasting service ZNBC, and two airports.
 Chinese capital investments and loans have faced claims of lacking substantial assessment and affordability guidelines.  It has been claimed that the repayment capabilities and the credible social benefits of some projects to the Zambian public have failed to be evaluated by Chinese financiers, ultimately contributing to Zambian debt accumulation. As a result of the BOT model and a lack of thorough assessments on Zambia's debt repayment capabilities, Zambia is suffering a sovereign-debt crisis, with China as its largest creditor at $6 billion.
 From 2000 to 2011, there are approximately 64 Chinese official development finance projects identified in Zambia through various media reports. These projects range from a loan to fund Kafue Gorge Lower power project, to a loan for expanding the Kariba North bank power station near Siavonga, or US$211 million for debt relief in 2006.
-
-
-== Military relations ==
-China has provided military aid to Zambia, including equipment and training programs. Cooperation includes defense agreements and exchanges, strengthening Zambia's security sector.
 
 
 == Sino-Zambian infrastructure projects ==
@@ -92,7 +88,7 @@ Between 2002 and 2008, the value of Zambia's mineral exports grew 500%. However,
 === Collum and Combishi Mines ===
 In February 2010 a Chinese supervisor, Zhong Tinghui, was killed at the privately owned Collum Coal Mine. In October that year, two Chinese managers opened fire on African mine workers during a riot at the mine and injured 11. In early August 2012 Chinese mine manager, Wu Shengzai, was killed following a pay dispute.
 Fifty-one employees at a Chinese-owned explosives plant were killed in an explosion in April 2005. The following year a riot broke out at the Chambishi mine. The next day a Zambian worker was shot and wounded leading to the storming of the Chinese residential compound and another five workers were shot and wounded by a panicked Chinese manager. The explosion at the explosives plant and the events at Chambishi mine became one of biggest issues in the 2006 Zambian presidential elections. With opposition candidate Michael Sata taking an anti-PRC stance, stating that were he to win the election, he would renounce Zambia's recognition of the PRC and recognize the Republic of China in Taiwan. Sata lost the election to then-incumbent president Levy Mwanawasa.
-In February 2007 the Chinese government sought to mitigate anti-PRC feeling in Chambishi by promising to invest US$800 million into the creation of a China-Zambian economic zone and help the country to industrialize.
+In February 2007, the Chinese government sought to mitigate anti-PRC feeling in Chambishi by promising to invest US$800 million into the creation of a China-Zambian economic zone and help the country to industrialize.
 
 
 === 2025 Sino-Metals Leach Zambia dam disaster ===
@@ -100,12 +96,8 @@ In February 2007 the Chinese government sought to mitigate anti-PRC feeling in C
 On 18 February 2025, a tailings dam at the Chinese state-owned Sino-Metals Leach Zambia mine collapsed, spilling 50 million liters of acidic waste into a tributary of the Kafue River, Zambia's most vital waterway. The spill led to mass fish deaths, destroyed crops, and disrupted water supplies for over 700,000 people in Kitwe. Zambia deployed the air force to neutralize the acid with lime, while Sino-Metals’ chairman apologized and pledged restoration efforts. The disaster intensified concerns over China's environmental impact in Zambia, where a 2025 Human Rights Watch report criticized Zambia for allowing Chinese and other companies to operate in lead-contaminated areas, endangering children's health. The company required a non-disclosure agreement for compensation claims.
 
 
-== Cultural relations ==
-China promotes cultural exchange through scholarships, language programs, and Confucius Institutes in Zambia.
-
-
-== Bibliography ==
-Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (in Spanish). Barcelona: Crítica. pp. 194–201. ISBN 9788498922578.
+== Public opinion ==
+According to a 2014 poll by Afrobarometer, 72 percent of Zambians viewed China's economic and political influence positively. By 2022, Afrobarometer reported that 42 percent of Zambians viewed China's influence positively.
 
 
 == References ==
@@ -123,14 +115,14 @@ Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (
   摘要：Zambia’s economy strengthened in 2026, supported by agriculture, improved electricity supply, easing inflation, and a stronger external position. Real GDP growth is projected to average 5.2 percent during 2026–2028, but remains insufficient to reduce poverty rapidly. High poverty, limited formal job creation, debt vulnerabilities, dependence on mining, and climate and global risks underscore the need for reforms to support inclusive growth and better jobs.
 - 2026-10-01 · Brief · Macro Poverty Outlook for Zambia : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099811210232626000
   摘要：Zambia’s economy strengthened in 2026, supported by agriculture, improved electricity supply, easing inflation, and a stronger external position. Real GDP growth is projected to average 5.2 percent during 2026–2028 but remains insufficient to reduce poverty rapidly. High poverty, limited formal job creation, debt vulnerabilities, dependence on mining, and climate and global risks underscore the need for reforms to support inclusive growth and better jobs.
-- 2026-12-09 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - National Energy Advancement and Transformation Program - P179380（项目：ZM-National Energy Advancement and Transformation Program -- P179380）。http://documents.worldbank.org/curated/en/099120826194522601
-- 2026-11-12 · Program Information Document · Appraisal Program Information Document (PID)（项目：ZM-Water Supply and Sanitation Services in Growth Centers: Program for Results (PforR) -- P179237）。http://documents.worldbank.org/curated/en/099111226180537969
-- 2026-10-28 · Environmental and Social Review Summary · Appraisal Environmental and Social Review Summary (ESRS) - Zambia Healthcare Innovation and Transformation Project - P516062（项目：ZM-Zambia Healthcare Innovation and Transformation Project -- P516062）。http://documents.worldbank.org/curated/en/099102826050034529
-- 2026-10-28 · Project Information Document · Appraisal Project Information Document (PID)（项目：ZM-Zambia Healthcare Innovation and Transformation Project -- P516062）。http://documents.worldbank.org/curated/en/099102826114077382
-- 2026-10-27 · Procedure and Checklist · Labor Management Procedures Irrigated and Sustainable Agriculture for Transformation Project  (P514111)（项目：ZM-Irrigated and Sustainable Agriculture for Transformation Project -- P514111）。http://documents.worldbank.org/curated/en/099102726082523758
-- 2026-10-27 · Procedure and Checklist · Labor Management Procedures RETRADE-SA MPA Phase 4: Zambia - Malawi Interconnector Project (P515018)（项目：ZM-RETRADE-SA MPA Phase 4: Zambia - Malawi Interconnector Project -- P515018）。http://documents.worldbank.org/curated/en/099102726174052539
-- 2026-10-26 · Environmental and Social Management Plan ·  Environmental and Social Management Framework (ESMF) Irrigated and Sustainable Agriculture for Transformation Project  (P514111)（项目：ZM-Irrigated and Sustainable Agriculture for Transformation Project -- P514111）。http://documents.worldbank.org/curated/en/099102626115518470
-- 2026-10-15 · Climate Co-Benefits Assessment · Climate Finance Assessment (P514111)（项目：ZM-Irrigated and Sustainable Agriculture for Transformation Project -- P514111）。http://documents.worldbank.org/curated/en/099101526173030029
+- 2026-12-15 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Lobito Integrated Forestry Economy Project - P520428（项目：ZM-Lobito Integrated Forestry Economy Project -- P520428）。http://documents.worldbank.org/curated/en/099121526160561543
+- 2026-12-15 · Project Information Document · Initial Project Information Document (PID) - Lobito Integrated Forestry Economy Project - P520428（项目：ZM-Lobito Integrated Forestry Economy Project -- P520428）。http://documents.worldbank.org/curated/en/099121526160511319
+- 2026-12-15 · Implementation Completion Report Review · Zambia - Shock responsive social protection（项目：ZM-Scaling-up Shock Responsive Social Protection Project -- P179095）。http://documents.worldbank.org/curated/en/099121426191037441
+- 2026-12-14 · Implementation Completion Report Review · Zambia - TRALARD（项目：ZM-Transforming Landscapes for Resilience and Development in Zambia -- P164764）。http://documents.worldbank.org/curated/en/099121426113041167
+- 2026-12-10 · Procedure and Checklist · Procedures for managing serious incidents. Digital Zambia Acceleration Project (DZAP) (P505094)（项目：ZM-Digital Zambia Acceleration Project (DZAP) -- P505094）。http://documents.worldbank.org/curated/en/099121026072542238
+- 2026-12-10 · Project Information Document · Initial Project Information Document (PID) - Zambia Mineral Investment Governance and Economic Sustainability Project - P519985（项目：ZM-Zambia Mineral Investment, Governance and Economic Sustainability Project -- P519985）。http://documents.worldbank.org/curated/en/099121026152512547
+- 2026-12-10 · Procedure and Checklist · Labour Procedure Guidelines Digital Zambia Acceleration Project (DZAP) (P505094)（项目：ZM-Digital Zambia Acceleration Project (DZAP) -- P505094）。http://documents.worldbank.org/curated/en/099121026071576831
+- 2026-12-10 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Zambia Mineral Investment Governance and Economic Sustainability Project - P519985（项目：ZM-Zambia Mineral Investment, Governance and Economic Sustainability Project -- P519985）。http://documents.worldbank.org/curated/en/099121026152597548
 
 ## 学术论文（OpenAlex）
 
@@ -175,4 +167,4 @@ This book investigates the history, political economy and spatiality of Chinese 
 
 https://doi.org/10.4324/9781003208594
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

@@ -127,7 +127,7 @@ Ho, Conal Guan-Yow (February 2008a), "Living Transitions: A Primer to Chinese Pr
 
 ## 学术论文（OpenAlex）
 
-### From Chinese dam building in Africa to the Belt and Road Initiative: Assembling infrastructure projects and their linkages（2019，Political Geography，被引 132）
+### From Chinese dam building in Africa to the Belt and Road Initiative: Assembling infrastructure projects and their linkages（2019，Political Geography，被引 133）
 
 （无摘要）
 
@@ -168,4 +168,4 @@ How much and which AI does Ghana need when its challenges remain largely infrast
 
 https://doi.org/10.60690/sdwyd559
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

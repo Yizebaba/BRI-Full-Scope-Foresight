@@ -95,7 +95,7 @@ https://doi.org/10.15804/ajepss.2022.1.12
 This research paper scrutinizes the One Belt, One Road (OBOR) of China, and its associated initiatives that affect the geopolitics with regards to the Horn of Africa. China's OBOR initiative connect countries like Somali, Ethiopia, Eritrea, and Djibouti through Maritime Silk Road that promotes political ties between Africa and China and enhancing the geopolitical interests of Beijing. The statistical data analysis on the Geopolitics of China's Maritime Silk Road Initiative as well as the reintegration of the Middle East and Africa into China's System of Accumulation has led to GBM (government business media) complex. This allows for regional and transactional relations between the governments of countries within the Horn of Africa and the Chinese government. China's One Belt, One Road studies show that those above five central countries located in the Horn of Africa have been impacted as they have infrastructural developments such as railways, Maritimes, and pipelines that connect them to Chinese ports clusters in countries such as Sudan. This has also left military connections and foreign debts between the countries.
 
 https://doi.org/10.5281/zenodo.3836886
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 493）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -121,4 +121,4 @@ The Belt and Road Initiative (BRI) mobilizes Chinese construction and investment
 
 https://doi.org/10.1017/s0305741023000966
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

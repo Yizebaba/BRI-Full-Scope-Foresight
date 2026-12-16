@@ -67,7 +67,7 @@ https://doi.org/10.3389/fsoc.2022.793018
 The research purpose of this paper is to examine the role of the BRI in China-Africa relations and the mutual interdependence between the BRI and other forms of Chinese presence in Africa. In order to attain this goal, the method of analysis of secondary data will be employed regarding concluded agreements, trade exchange, Official Development Assistance (ODA), foreign direct investment (FDI), debt, instruments of soft power and plans for the future. The analysis allows the several conclusions to be drawn. The BRI is so flexible that it can be extended in a relatively simple way and in a short period to other African countries. The BRI is the structuring factor in China’s strategic approach to Africa and can give new impetus to Chinese trade, investment and contracts in Africa. The former institutional co-operation framework that encompassed the whole of Africa was very general and did not result in the identification of such concrete sectoral priorities as is the case with the BRI. The Initiative has exerted influence on China’s policy in Africa. There is no doubt that the Initiative’s core task in Africa is infrastructure connectivity, but one of the tasks proposed for the future is industrial relocation. If this task is accomplished, it may be fundamental for Africa’s development.
 
 https://doi.org/10.14746/ps.2019.1.10
-### Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda（2021，Transport Policy，被引 66）
+### Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda（2021，Transport Policy，被引 68）
 
 （无摘要）
 
@@ -77,15 +77,15 @@ https://doi.org/10.1016/j.tranpol.2021.10.008
 To what extent do national strategic interests influence countries’ distribution of health assistance during a global health crisis? We examine China's global COVID-19 vaccine allocation, focusing on the relationship between its vaccine prioritization and its geopolitical expansion through the Belt and Road Initiative (BRI). We claim China uses its vaccine diplomacy as a comprehensive tool to promote its grand strategy and expand its global leadership and influence. Employing a newly available dataset on Chinese COVID-19 vaccine deliveries for a cross-section of 108 BRI member countries, our study shows that countries with foreign direct investment flows into BRI projects have received more vaccines from China. Our findings confirm that donor strategic concerns affect bilateral foreign assistance. Our results remain robust to several robustness checks, including endogeneity concerns.
 
 https://doi.org/10.1017/bap.2022.26
+### Reconfiguring maritime networks due to the Belt and Road Initiative: impact on bilateral trade flows（2021，Maritime Economics & Logistics，被引 50）
+
+（无摘要）
+
+https://doi.org/10.1057/s41278-021-00192-9
 ### The Belt and Road Initiative: Economic Causes and Effects（2023，Asian Economic Papers，被引 7）
 
 Chinese investment abroad has grown significantly in connection with the Belt and Road Initiative (BRI). This paper tries to answer two questions: First, what considerations gave birth to the BRI? And second, what are the project's economic effects in terms of capital flows and international trade? It is found that the project is above all a way to deal with large surplus capacity in China's capital-intensive industries, to increase growth in relatively poor regions of the country, and to secure a supply of energy and raw materials. For other countries involved in the project, BRI investments are a means to increase production and international trade. International trade and foreign direct investment have been positively affected, although to a limited extent. Finally, there are concerns that lack of transparency in Chinese lending may lead to increased corruption, and that some countries will face financial difficulties.
 
 https://doi.org/10.1162/asep_a_00861
-### Reconfiguring maritime networks due to the Belt and Road Initiative: impact on bilateral trade flows（2021，Maritime Economics & Logistics，被引 50）
 
-This paper aims to analyse the potential effects on bilateral trade movements of the reconfiguration of maritime networks brought about by the Belt and Road Initiative (BRI). The gravity model of international trade is applied to examine the hypothesized impact of maritime network reconfiguration on the bilateral trade between nine exporting countries (Egypt, Saudi Arabia, Israel, Panama, Colombia, Costa Rica, Singapore, Malaysia and Indonesia) and their 128 trading partners. The panel data on the five components of the Liner Shipping Bilateral Connectivity Index, the export value, the gross domestic product (GDP) of the nine exporting countries, the GDP of their trading partners and the maritime distance linking them to these 128 trading partners for each of the years from 2008 to 2016 are used in the analysis. The results show that the estimated coefficient for the number of transhipments is negative, revealing an inverse relationship between transhipments and bilateral exports, reconfirming that a redesign of the maritime supply chain network in response to the BRI could significantly improve bilateral export values. Furthermore, a reduction in the number of required transhipments, because of a reconfiguration of maritime networks with BRI trading partners, will improve the maritime network structure between countries located along the three strategic chokepoints: the Suez Canal, the Panama Canal, and the Strait of Malacca. In general terms, the BRI-driven reconfiguration of maritime supply networks is linked to an improvement in the productivity of nine exporting countries. An innovative gravity-based econometric model, estimated on a large set of panel data, is introduced below, aiming at the modelling of the effect of BRI on supply chain network reconfiguration.
-
-https://doi.org/10.1057/s41278-021-00192-9
-
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

@@ -82,4 +82,4 @@ In November 2019, El Salvador permitted the opening of its first Confucius Insti
 - 2026-11-30 · Environmental and Social Management Framework · Revised  IP/SSAHUTLC Planning Framework Growing Up and Learning Together: Comprehensive Early Childhood Development in El Salvador (P171316)（项目：SV-Growing Up and Learning Together: Comprehensive Early Childhood Development in El Salvador -- P171316）。http://documents.worldbank.org/curated/en/099113026083018647
 - 2026-11-11 · Environmental and Social Management Plan · Environmental and Social Management Plan (ESMP) El Salvador Transport and Resilient Infrastructure Project (P178720)（项目：SV-El Salvador Transport and Resilient Infrastructure Project -- P178720）。http://documents.worldbank.org/curated/en/099111126130519684
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

@@ -174,12 +174,12 @@ The permanent headquarters of the CDB is located in Wildey, St. Michael, Barbado
 
 ## 学术论文（OpenAlex）
 
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 230）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 229）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### China's Belt and Road Initiative in Latin America: What has Changed?（2021，Journal of Current Chinese Affairs，被引 117）
+### China's Belt and Road Initiative in Latin America: What has Changed?（2021，Journal of Current Chinese Affairs，被引 118）
 
 When China invited the Latin American countries to participate in the Belt and Road Initiative, it fuelled expectations of a much closer and more productive relationship with the region. In practice, however, there is little evidence that this was happening even before the coronavirus disease 2019 pandemic. The article shows that neither the policy statements by China nor the trends in economic relations indicate a substantive change in Sino–Latin American relations and that the Belt and Road Initiative represents a repackaging of existing relations and the continuation of trends that have been underway since the global financial crisis.
 
@@ -189,7 +189,7 @@ https://doi.org/10.1177/18681026211047871
 The impact that the Belt and Road Initiative (BRI) has had on carbon emissions is a hotly debated issue. Using a panel dataset of 178 countries from 2002 to 2017, and applying the quantile difference‐in‐difference method in different industries, this study finds that, first, the BRI overall tends to reduce the carbon emission intensity of BRI countries. Second, the impact of BRI on reducing the carbon emission intensity is significant for BRI countries at higher (0.8 and 0.9) and lower (0.2 and 0.3) carbon emission intensity quantiles but it is insignificant for those at medium levels. Third, the BRI has significant impacts on reducing carbon emission intensity in the energy‐intensive industries, and this effect is the highest at the quantile level of 0.9 for all three industries considered here: transportation, electric and heating, and manufacturing and construction. These results indicate that establishing BRI cooperation with China will improve the environment and enhance the sustainable development ability of BRI countries.
 
 https://doi.org/10.1111/cwe.12374
-### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 41）
+### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 44）
 
 China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
 
@@ -215,4 +215,4 @@ This paper established a combined dataset from 2004 to 2015 for 129 host countri
 
 https://doi.org/10.3390/su10114060
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

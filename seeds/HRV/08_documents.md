@@ -98,7 +98,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### Fragmented Governance in the Belt and Road Initiative: Aligning Policy With SDGs 8 and 9（2025，Global Policy，被引 5）
+### Fragmented Governance in the Belt and Road Initiative: Aligning Policy With SDGs 8 and 9（2025，Global Policy，被引 7）
 
 This study investigates how fragmented governance shapes the Belt and Road Initiative's (BRI) contributions to Sustainable Development Goals (SDGs) 8 and 9. Although the BRI's stated objectives align with the SDG agenda, empirical evidence from EU countries reveals that institutional fragmentation and policy misalignment can significantly hinder sustainable development outcomes. Employing a mixed‐methods approach, the study applies Latent Dirichlet Allocation (LDA) to a corpus of 321 BRI‐related policy documents to extract thematic patterns and assess their semantic alignment with SDG 8 and 9 keyword frameworks. It then analyzes governance fragmentation at the domestic level, EU‐member states level, and China‐EU level, complemented by case studies of Italy, Poland, Croatia, and Slovenia to explore how different levels of fragmentation impede BRI project implementation and weaken SDG progress. The findings reveal three key insights: (1) BRI‐related discourse demonstrates moderate alignment with SDGs 8 and 9 in terms of policy narratives; (2) governance fragmentation in EU countries is multi‐dimensional and structurally embedded; and (3) fragmentation undermines BRI project continuity and its developmental impact. This research proposes a three‐pronged policy framework comprising politically neutral commitment mechanisms, EU‐compatible regulatory alignment guidelines, and adaptive pathways for SDG compliance—designed to strengthen institutional coherence and enhance the sustainability of cross‐border BRI cooperation.
 
@@ -123,12 +123,12 @@ https://doi.org/10.36250/00839_03
 The modernized Silk and Road is a comprehensive initiative launched by the Chinese government with the ambition of uniting the fundamental fulcrum of modern society and state.
 
 https://openalex.org/W7245782393
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 504）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 509）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 286）
+### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 287）
 
 China's Belt and Road Initiative (BRI), launched in 2013, is rapidly subsuming much of China's political and economic involvement abroad. As a far‐reaching infrastructure development and investment strategy, officially involving more than 130 countries, the expansion of the BRI raises important questions about its environmental impacts and its implications for environmental governance. This article examines how China is actively and rapidly developing an institutional architecture for its envisioned “green BRI,” considering the key actors, policies, and initiatives involved in the environmental governance of the BRI. We find that the current institutional architecture of the “green BRI” relies on voluntary corporate self‐governance and a multitude of international and transnational sustainability initiatives. The effectiveness of the environmental governance of the BRI not only hinges on China's priorities and commitments, but also on the political willingness and capacity of BRI partner countries to maintain, implement, and enforce stringent environmental laws and regulations. We conclude by outlining several environmental governance challenges and an agenda for future research.
 
@@ -139,4 +139,4 @@ The strategic position of the northern Mediterranean ports gained importance wit
 
 https://doi.org/10.5539/ijef.v12n3p55
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

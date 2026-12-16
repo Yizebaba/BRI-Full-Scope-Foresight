@@ -93,4 +93,4 @@ Immigration to China
 。http://documents.worldbank.org/curated/en/099548304212535449
   摘要：Monetary poverty in Colombia has maintained a significant downward trajectory. Official national monetary poverty declined from 31.8 percent in 2024 to 28.0 percent in 2025, lifting 1.8 million people out of poverty. Extreme poverty fell from 11.7 to 9.6 percent (down 2.1 percentage points). Progress was broad-based across geographic domains: urban monetary poverty fell by 4.0 percentage points (from 28.6 to 24.6 percent), while rural poverty dropped by 3.0 percentage points (from 42.5 to 39.5 percent). Rural extreme poverty also declined (2.7 percentage points) to 19.1 percent.
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

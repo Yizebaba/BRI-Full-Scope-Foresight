@@ -69,18 +69,16 @@ Georgia–Hong Kong relations
 - 2026-07-02 · Project Appraisal Document · Georgia - Bank Resolution Readiness Project
 （项目：GE-Georgia Bank Resolution Readiness Project -- P511994）。http://documents.worldbank.org/curated/en/099070226185018388
   摘要：Georgia Bank Resolution Readiness Project for Georgia has the development objectives to strengthen the financing mechanism and the operational framework for bank resolution. Component: Provision of contributions to the Resolution Fund (RF) in case of occurrence of an eligible trigger event. This single component provides a pre-arranged contingent backstop through Investment Project Financing with Deferred Drawdown Option (IPF DDO) that can be drawn only after a formal decision by the National Bank of Georgia (NBG) to place one or more commercial banks into resolution, authorize the use of the RF, and define the additional contribution required to supplement the RF’s available balance. The component finances contributions to the RF strictly for legally permitted resolution expenditures, including support to implement resolution tools and measures such as providing loans and guarantees to a bank under resolution or a bridge bank, providing loans and guarantees to an acquiring institution to facilitate transfers, compensating the negative difference between transferred assets and liabilities, improving the liquidity of a bank under resolution where allowed by law, covering bail-in related expenses to restore net asset value to zero, and compensating creditors or shareholders where required under the no creditor worse off safeguard. The hierarchy of loss absorption is preserved so that shareholders and creditors bear losses before RF resources are deployed, consistent with the Ba
-- 2026-06-26 · Board Report · Record of Approval on an Absence of Objection Basis on June 26, 2026
-。http://documents.worldbank.org/curated/en/099062926181522707
-  摘要：The Board of Directors approved on June 26, 2026 an investment in Georgia – JSC TBC Leasing for the MFP SME TBC Lsng Project (IFC/R2026-0238, dated June 22, 2026) consisting of a senior loan of up to US$40 million in JSC TBC Leasing.
 - 2026-11-18 · Implementation Completion Report Review · Georgia - EWHCIP（项目：GE-East-West Highway Corridor Improvement Project -- P149952）。http://documents.worldbank.org/curated/en/099111826173589575
 - 2026-11-09 · Environmental and Social Assessment; Social Assessment; Environmental Assessment · Environmental and Social Impact Assessment  Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project (P513957)（项目：GE-Trans-Caspian Transport Corridor - Georgia Accessibility and Transport Enhancement Project -- P513957）。http://documents.worldbank.org/curated/en/099110926081016558
 - 2026-10-29 · Project Information Document · Initial Project Information Document (PID) - Rail Access and Intermodal Linkages - P519919（项目：GE-Rail Access and Intermodal Linkages -- P519919）。http://documents.worldbank.org/curated/en/099102926110070260
 - 2026-10-29 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Rail Access and Intermodal Linkages - P519919（项目：GE-Rail Access and Intermodal Linkages -- P519919）。http://documents.worldbank.org/curated/en/099102926110081550
 - 2026-09-30 · Project Agreement · Official Documents- Implementation Agreement with United Water Supply Company of Georgia Limited Liability Company for GFPP Grant TF0D3233.pdf（项目：GE-Georgia Water Supply, Sanitation, Wastewater, and Hazardous Waste GFPP -- P518850）。http://documents.worldbank.org/curated/en/099093026101530689
+- 2026-09-30 · Agreement · Official Documents- Implementation Agreement with Solid Waste Management Company of Georgia Limited Liability Company for GFPP Grant TF0D3233.pdf（项目：GE-Georgia Water Supply, Sanitation, Wastewater, and Hazardous Waste GFPP -- P518850）。http://documents.worldbank.org/curated/en/099093026101528970
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 13）
+### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 15）
 
 （无摘要）
 
@@ -121,4 +119,4 @@ https://doi.org/10.1596/34122
 
 https://openalex.org/W2997395323
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

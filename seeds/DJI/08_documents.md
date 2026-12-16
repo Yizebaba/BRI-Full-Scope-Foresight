@@ -115,12 +115,12 @@ The group has drawn Western media criticism related to the Belt and Road Initiat
 
 ## 学术论文（OpenAlex）
 
-### China’s spatial fix and ‘debt diplomacy’ in Africa: constraining belt or road to economic transformation?（2021，Canadian Journal of African Studies / Revue canadienne des études africaines，被引 174）
+### China’s spatial fix and ‘debt diplomacy’ in Africa: constraining belt or road to economic transformation?（2021，Canadian Journal of African Studies / Revue canadienne des études africaines，被引 175）
 
 Mounting overaccumulation of capital and material has compelled the Chinese government to seek solutions overseas. The Belt and Road Initiative (BRI), with its transregional infrastructure projects connecting Eurasia and Africa, is the hallmark venture in this effort. Chinese road, railway, port and energy projects, implemented under the BRI banner, have become widespread in Africa. This article traces drivers of the BRI in the post-reform evolution of the Chinese economy and conceptualises the BRI as a multi-vector “spatial fix” aimed at addressing chronic overaccumulation. Focusing on Kenya, Djibouti and Ethiopia, the paper documents how loan financing related to BRI projects reveals contradictions that arise from China’s spatial fix in Africa. Concerns about a looming debt crisis on the continent and the questionable economic sustainability of some BRI projects have become more pressing amidst the COVID-19-induced economic contraction. Hopes for Africa’s economic transformation based on increasing connectivity under the BRI are unlikely to materialise.
 
 https://doi.org/10.1080/00083968.2020.1868014
-### China’s Military Base in Djibouti: A Microcosm of China’s Growing Competition with the United States and New Bipolarity（2019，Journal of Contemporary China，被引 99）
+### China’s Military Base in Djibouti: A Microcosm of China’s Growing Competition with the United States and New Bipolarity（2019，Journal of Contemporary China，被引 100）
 
 This article analyzes China’ and the People’s Liberation Army (PLA)’s rationale in opening what it calls a ‘logistical support facility’ in Djibouti as well as the missions that it is supposed to fulfil. The author also presents this base’s activities since its opening on 1 August 2017 and explores the potential role that the Chinese military stationed in Djibouti could play to secure Xi Jinping’s Belt and Road initiative and protect Chinese interests and nationals in Africa or the Middle East. Finally, it assesses the PLA base’s relations with other militaries present in Djibouti, particularly the US, the French and the Japanese, concluding that Djibouti operates as a microcosm of a multipolar world heading towards a bipolar, though asymmetrical, world order.
 
@@ -156,4 +156,4 @@ China’s Belt and Road Initiative (BRI) has fundamentally reshaped contemporary
 
 https://doi.org/10.31920/2056-5658/2026/v13n2a6
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

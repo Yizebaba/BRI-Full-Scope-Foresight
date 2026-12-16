@@ -150,10 +150,10 @@ https://doi.org/10.1007/978-3-031-90502-5
 The six monarchies of the Persian Gulf – Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the United Arab Emirates – present a useful case study to examine the implications of the Belt and Road Initiative (BRI) on regions. This chapter uses a level of analysis approach to understand the opportunities and challenges inherent in the BRI when approached from the perspective of the Gulf monarchies. The analysis of the impact of the BRI on the Gulf monarchies is presented at three levels: the domestic, regional, and international. The Gulf monarchies are actively involved in BRI projects to support their own development agendas, making the initiative a useful means of addressing domestic pressures for economic diversification. At the regional level, the BRI has the potential to be more problematic for the Gulf monarchies. At the international level, the GCC states must try to maintain equilibrium between cooperation with China and India.
 
 https://doi.org/10.4324/9780429202346-6
-### Qatar’s Role in China’s Belt and Road Initiative: Bridging Two Economic Titans, Mohamad Zreik (2025)（2025，Journal of Gulf studies.，被引 0）
+### Qatar’s Role in China’s Belt and Road Initiative: Bridging Two Economic Titans, Mohamad Zreik (2025)（2025，Journal of Gulf Studies，被引 0）
 
 Review of: Qatar’s Role in China’s Belt and Road Initiative: Bridging Two Economic Titans, Mohamad Zreik (2025) Cham: Springer Nature (Palgrave Macmillan), 175 pp., ISBN 978-3-03190-501-8, h/bk, GBP 89.99
 
 https://doi.org/10.1386/jgs_00020_5
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

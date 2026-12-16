@@ -19,6 +19,8 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-16 17:27 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582915&episodeid=1752859&eventtype=EQ 
+- 2026-12-16 09:47 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582867&episodeid=1752804&eventtype=EQ 
 - 2026-12-15 08:08 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582705&episodeid=1752620&eventtype=EQ 
 - 2026-12-15 06:21 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582695&episodeid=1752600&eventtype=EQ 
 - 2026-12-15 02:54 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1582679&episodeid=1752581&eventtype=EQ 

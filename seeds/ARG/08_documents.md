@@ -180,15 +180,15 @@ https://doi.org/10.82589/muir-1139
 China is already a global builder of infrastructure. Under President Xi Jinping’s signature foreign policy, the Belt and Road Initiative, China intends to take this activity to another level with a $1 trillion global strategy to finance, build, and connect new transport infrastructure, industrial corridors, and trade routes from China to Central Asia, the Middle East, Africa, and Europe. But China’s grand plan requires political acceptance from foreign governments and societies over the long run. Before the Belt and Road, Latin America was one of the main destinations for Chinese infrastructure loans overseas. Argentina is an early story of the Belt and Road facing local pushback. It is a microcosm for how China, a one-party authoritarian state, is reacting to democratic political change and democracy endangering its interests overseas. The one-sided economic conditions of China’s loans held important political, social, and environmental consequences for host countries that over time swing back against Chinese interests.
 
 https://doi.org/10.1093/oso/9780190061081.003.0004
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 493）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### The Drivers of Confucius Institutes in BRI Politics in Africa and Latin America（2025，Springer eBooks，被引 0）
+### Green Coloniality and the Politics of Extractivism: A Southern Criminology Analysis of China’s Role in Lithium Mining in Argentina and Zimbabwe（2025，Springer eBooks，被引 3）
 
 （无摘要）
 
-https://doi.org/10.1007/978-3-031-80400-7_12
+https://doi.org/10.1007/978-3-031-74932-2_101-1
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

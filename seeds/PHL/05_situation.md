@@ -12,6 +12,7 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-16 11:51 UTC：Green 级 EQ，Earthquake in Philippines。https://www.gdacs.org/report.aspx?eventid=1582879&episodeid=1752817&eventtype=EQ 
 - 2026-12-15 13:11 UTC：Green 级 EQ，Earthquake in Philippines。https://www.gdacs.org/report.aspx?eventid=1582734&episodeid=1752644&eventtype=EQ 
 - 2026-12-15 13:01 UTC：Green 级 EQ，Earthquake in Philippines。https://www.gdacs.org/report.aspx?eventid=1582751&episodeid=1752662&eventtype=EQ 
 - 2026-12-15 02:25 UTC：Green 级 EQ，Earthquake in Philippines。https://www.gdacs.org/report.aspx?eventid=1582676&episodeid=1752577&eventtype=EQ 

@@ -110,13 +110,6 @@ Further phases of the project are currently being built by a partnership between
 The Cairo LRT system is operated and maintained by RATP Dev and CAC (CREC and AVIC) under contract with the National Authority for Tunnels, i.e. the Egyptian Ministry for Transportation.
 
 来源：https://en.wikipedia.org/wiki/Cairo_Light_Rail_Transit
-### Suez Economic and Trade Cooperation Zone
-
-The Suez Economic and Trade Cooperation Zone (SETC) is an industrial estate near the city of Suez, Egypt, established by a joint partnership between the governments of the People's Republic of China and the Arab Republic of Egypt, for the purposes of inviting Chinese companies to set up industries, as part of the Belt and Road project.
-It was built by the Tianjin Economic-Technological Development Area (TEDA). The SETC zone was created in 2008 and extended in 2016 in a ceremony attended by CCP general secretary Xi Jinping on a state visit to Egypt.
-The zone hosts several enterprises and manufacturing companies, including Jushi, which produces fiberglass in Egypt primarily for export  The EU introduced significant tariffs on fiberglass imports from Egypt as a result, alleging they were dumping the fiberglass.
-
-来源：https://en.wikipedia.org/wiki/Suez_Economic_and_Trade_Cooperation_Zone
 
 ## 世界银行最新文件（Documents & Reports）
 
@@ -154,7 +147,7 @@ The zone hosts several enterprises and manufacturing companies, including Jushi,
 
 ## 学术论文（OpenAlex）
 
-### The Multiple Roles of Egypt in China’s ‘Belt and Road’ Initiative（2019，Asian Journal of Middle Eastern and Islamic Studies，被引 17）
+### The Multiple Roles of Egypt in China’s ‘Belt and Road’ Initiative（2019，Asian Journal of Middle Eastern and Islamic Studies，被引 18）
 
 Egypt was the first country in Africa and the Arab World to establish diplomatic relations with the People’s Republic of China. In 2016, the official visit of President Xi Jinping to Egypt began a new chapter in the two countries’ relations and will open a brand-new page in their foreign affairs. This paper, based on the changes that have taken place in Egypt’s diplomacy, highlights the core concepts of Egypt’s diplomatic strategy towards China and focuses on how these outlooks can be compatible with China’s ‘Belt and Road’ Initiative (BRI). Egypt boasts many important features: a unique geographic location which makes Egypt the meeting point of the Arab World, Africa, Asia, and Europe through the Mediterranean Sea and Red Sea; a unique civilisation and culture, with a longstanding history and interactions throughout millennia with the empires of Greece, Persia, Rome, Turkey, and more. Egypt is also considered a converging point of Islam and Christianity, boasting a relatively stable political and social order, and a fully-fledged economic system. All these features help Egypt to have global outreach; it contributes great value to China’s BRI and enables Egypt to play a key role in the world with China as a strategic partner. This paper also analyses the characteristics of Egypt’s new diplomacy and how they lay a solid foundation for the development of Sino-Egyptian relations. The strategic vision between Egypt and China is not limited to trade and investments, but there are still missing pieces to fill in which depend on the regional and global arenas, such as the Palestinian-Israeli conflict, Middle East security governance, national defense, and counterterrorism.
 
@@ -174,7 +167,7 @@ https://openalex.org/W2372816664
 The “Belt and Road” initiative is a foreign cooperation initiative proposed and actively promoted by China in 2013. Its purpose is to promote the formation of a community of responsibilities, interests, and destiny among countries along the route by building mutually trusting economic and trade relations under the background of a new type of globalization. The Middle East is an important region for the “Belt and Road” initiative, and its attitudes and policies are crucial to the smooth progress of the “Belt and Road” initiative. There are many countries in the Middle East, and their national conditions are also different. It is not realistic to study one by one. Therefore, this article attempts to start from the representative and overall significance of regional powers to study their perceptions of the “Belt and Road” initiative. This article takes Egypt, a major country in the Middle East, as the main research object to study its perception of the “Belt and Road” initiative. This article applies the theoretical methods of cognitive psychology to Egypt for case analysis. First, this article divides the subject of cognition into three levels: political, academic, and non-governmental; In the end, this article proposes countermeasures to deepen the benign cognition based on Egypt’s cognition of the “Belt and Road” initiative.
 
 https://openalex.org/W3201166923
-### The Hegemonic Ambitions of the Belt and Road Initiative: Institutional Contexts in Egypt and Morocco（2025，African studies quarterly.，被引 0）
+### The Hegemonic Ambitions of the Belt and Road Initiative: Institutional Contexts in Egypt and Morocco（2025，African Studies Quarterly，被引 0）
 
 This article explores the national reception of the Belt and Road Initiative (BRI), comparing the cases of Egypt and Morocco. The aim is to find out whether the BRI promotes development in the target countries and, secondarily, whether it actually succeeds in enabling China to establish the BRI as a hegemonic standard in these countries by making them more dependent. To this end, we will explore in particular the impact of national institutional contexts in modulating its effects, and show two different trajectories. For example, Morocco, which has better institutional capacities, modulates the BRI to its advantage better than Egypt, which is on a trajectory of dependence.
 
@@ -184,7 +177,7 @@ https://doi.org/10.32473/asq.23.3/4.137514
 This paper explores the critical role of developing and managing dry ports and logistics zones in advancing the Belt and Road Initiative (BRI) in Egypt. As global trade expands and international supply chains evolve, dry ports have become essential in alleviating seaport congestion, reducing transportation expenses, and enhancing multimodal logistics operations. Egypt's distinctive geographical position, plentiful natural resources, and the Suez Canal Economic Zone establish it as an essential ally in the Belt and Road Initiative. The study used a mixed-methods approach, integrating theoretical analysis with empirical investigation, to explore the correlation between dry port development and the effective execution of the BRI in Egypt. The results indicate significant positive relationships among the creation and administration of dry ports, the provision of integrated logistics services, and the achievement of BRI objectives. The findings highlight the importance of contemporary logistics infrastructure in improving trade connections, drawing foreign investment, and establishing Egypt as a pivotal logistics center connecting Africa, Asia, and Europe. Policy proposals underscore the necessity for ongoing investment in dry port expansion, intermodal transport integration, and public-private partnerships to maintain Egypt's position within the global commerce network.
 
 https://doi.org/10.21608/rijcs.2025.392810.1341
-### THE INVOLVEMENT OF AFRICA IN THE ADMINISTRATION OF THE ONE BELT ONE ROAD INITIATIVE: AN ANALYSIS（2018，International Journal of Research -GRANTHAALAYAH，被引 4）
+### THE INVOLVEMENT OF AFRICA IN THE ADMINISTRATION OF THE ONE BELT ONE ROAD INITIATIVE: AN ANALYSIS（2018，International Journal of Research -GRANTHAALAYAH，被引 5）
 
 The paper examines the new Chinese global initiative of the one belt one road, looking at the new Silk Road from the administrative and beneficial connectivity. Using the secondary methodology, findings show that, the initiative has not really included Africa in its connection, as only Kenya and Egypt are fully integrated. The paper concludes that Africa needs more representation and inclusivity to have a very inclusive global initiative. The paper also recommends that, china should not make Africa and other Asian nations dumping grounds for its finished goods, among other things.
 
@@ -195,4 +188,4 @@ This paper provides a comparative empirical study to examine the differentiated 
 
 https://doi.org/10.63468/sshrr.360
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

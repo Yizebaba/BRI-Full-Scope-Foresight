@@ -41,6 +41,10 @@ The Maldives has significantly strengthened its relationship with China, undersc
 
 
 == Economic relations ==
+
+
+=== Chinese lending and infrastructure ===
+Between 2013 and 2018, under President Abdulla Yameen Abdul Gayoom, the Maldives borrowed heavily from Chinese lenders, principally the Export–Import Bank of China, to finance major infrastructure projects. Major projects financed with Chinese loans included the Sinamalé Bridge, which opened in 2018 and linked the capital, Malé, with Hulhumalé and Hulhulé, and the expansion of Velana International Airport. The bridge was built with about US$200 million in Chinese financing.
 In 2017, Maldives joined the Belt and Road Initiative (BRI).
 Following the defeat of Abdulla Yameen in the  September 2018 presidential election, the government of Ibrahim Mohamed Solih raised concerns about the level of Chinese debt incurred by Yameen's government. In December 2019, the then-Speaker of the People's Majlis and former president Mohamed Nasheed labelled debts incurred to build projects such as the Sinamalé Bridge, part of a debt-trap. Former Maldivian officials and Chinese representatives criticized Nasheed's lack of detailed accounting, and worried that the amount was still a large amount for the islands.
 China's enduring economic partnership with the Maldives for over a decade has remained robust, positioning Beijing well to steadily pursue its strategic goals in Male.
@@ -109,6 +113,8 @@ The emergence of the String of Pearls is indicative of China's growing geopoliti
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-15 · Report · Maldives Development Update。http://documents.worldbank.org/curated/en/099755312152613366
+  摘要：The Maldives Development Update (MDU) has two main goals. First, it takes the pulse of the Maldivian economy by outlining key developments over the past 12 months. Placing these developments in a global context and drawing on them, the MDU then analyzes the outlook over the medium term. Second, every other edition of the MDU provides a more in-depth analysis of selected economic and policy issues. It has a wide audience, including policy makers, policy analysts from think tanks or nongovernmental organizations, and business and financial sector professionals interested in the economic development of Maldives. The report was prepared using published data available on or before October 23, 2026. Data sources include the World Bank, International Monetary Fund, Ministry of Finance and Planning, Maldives Monetary Authority, Maldives Bureau of Statistics, Ministry of Tourism and Environment, and press reports.
 - 2026-10-09 · Brief · Maldives Poverty and Equity Brief : October 2026
 。http://documents.worldbank.org/curated/en/099704204212537380
   摘要：In 2026, the World Bank estimates a poverty rate of 10.4 percent. Poverty remains heavily concentrated in the atolls, where more than 90 percent of the poor live, reflecting weaker labor market outcomes outside the capital. Disadvantaged groups also continue to be excluded from the labor market: the gender gap in labor force participation, for instance, stood above 30 percentage points among working-age adults in 2022. The country's dispersed geography further complicates public service delivery to remote islands, driving up prices outside the capital. Latest estimates show inflation reaching 3.5 percent year-on-year in the atolls, compared with 1.9 percent in Malé.
@@ -135,6 +141,5 @@ The emergence of the String of Pearls is indicative of China's growing geopoliti
   摘要：The current conflict in the Middle East is expected to significantly affect Maldives, disrupting tourism and driving up import costs. In 2026, growth is projected to slow, inflation to rise, unemployment to increase slightly as service sector earnings fall, and poverty to increase with eroding real incomes. Foreign exchange (FX) liquidity pressures are intensifying, while buffers in the form of usable reserves remain low.
 - 2026-04-02 · Brief · Maldives Gender Landscape。http://documents.worldbank.org/curated/en/099049507012213356
   摘要：This briefing showcases the gender landscape in Maldives on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
-- 2026-12-04 · Implementation Completion Report Review · Maldives - MV: Youth Employability and Resilience（项目：MV-Maldives: Enhancing Employability and Resilience of Youth Project -- P163818）。http://documents.worldbank.org/curated/en/099120326225029658
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

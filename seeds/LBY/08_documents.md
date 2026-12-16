@@ -133,7 +133,7 @@ https://doi.org/10.52152/22.2.287(2024)
 （无摘要）
 
 https://doi.org/10.1007/978-981-92-1762-5_13
-### China and New Middle East（2021，Journal of Balkan and Near Eastern Studies，被引 32）
+### China and New Middle East（2021，Journal of Balkan and Near Eastern Studies，被引 34）
 
 A New Middle East is emerging, which is shaped by the result of geo-strategic competitions in the region among key state actors. The power structure of the new Middle East can be summarized as a weakened and divided Arab world facing more powerful non-Arab actors, which has conditioned the emergence of three significant camps in the region. Major regional state actors and some sub-state armed actors are playing an increasing role in the geo-strategic competitions in the focal point countries of Syria, Iraq, Yemen, Lebanon, and Libya. China has important interests in the Middle East, and key elements of its policy are taking shape. Institutional mechanisms of cooperation have been created and a network of partnerships with some regional countries has been established. The Belt and Road Initiative remains the key framework for China’s cooperation with the region.
 
@@ -148,10 +148,10 @@ https://doi.org/10.4324/9781003268864-8
 （无摘要）
 
 https://doi.org/10.1007/978-981-19-7423-6_44
-### CHINA IN THE STRUGGLE FOR RESOURCES IN AFRICA AND ARAB WORLD（2018，Vestnik RUDN International Relations，被引 8）
+### CHINA IN THE STRUGGLE FOR RESOURCES IN AFRICA AND ARAB WORLD（2018，Vestnik RUDN International Relations，被引 9）
 
 The article is dedicated to the struggle for resources in Africa and Arab East, and especially the China’s role in this struggle. Announced by the Beijing in 2002, the course of “going abroad” was marked by the economic expansion of Chinese companies in Africa and Arab countries, largely due to the interest in raw materials, primarily in oil. At the same time, the African and Arab countries are among the foreign policy strategic priorities of the leading Western powers, whose activity in this region has also increased. As shown in the article, the competition for access to natural resources contributed to the emergence of conflicts in the region. The methodological basis of the study is a comparative political approach, methods of analysis and synthesis. The scientific novelty of the paper is that, although the problem of the struggle for resources in Africa and in Arab world is reflected in publications in our country and abroad, the peculiarities of China’s position in this matter have not been yet the object of serious research. The analysis of the topic is relevant in the conditions when Western countries attempt to regulate crises by force, often bypassing the Security Council and the UN Charter. Some analysts view the USA and NATO actions in Libya and the French campaign 2012 in Mali in the light of West desire to displace China from Africa. They also connect crisis in Syria and Iraq with US actions. As the paper shows, Beijing remains committed to the principle of non-interference in internal affairs of other states and stands for political solution of conflicts. But at the same time, it pays an increasing attention to strengthening its military presence in Africa and Arab countries. The author comes to the conclusion that the realization of the initiative “One belt - One road” increases China’s needs in resources for the implementation of ambitious projects in the space of the “belt and road”. The Western countries will resist, so the struggle for resources 
 
 https://doi.org/10.22363/2313-0660-2018-18-3-595-611
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

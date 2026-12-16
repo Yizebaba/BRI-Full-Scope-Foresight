@@ -9,3 +9,11 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-19 15:55 UTC：UK FCDO Turkey。https://www.gov.uk/foreign-travel-advice/turkey 
+
+## 地震（USGS，M4.5+，近 7 天）
+
+- 2026-12-16 10:45 UTC：M4.5，22 km NNE of Sincik, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-16 10:45 UTC：Green 级 EQ，Earthquake in Turkey。https://www.gdacs.org/report.aspx?eventid=1582870&episodeid=1752809&eventtype=EQ 

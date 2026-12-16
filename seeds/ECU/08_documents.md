@@ -92,4 +92,4 @@ China-Latin America relations
 - 2026-10-15 · Climate Co-Benefits Assessment · Climate Finance Assessment (P514986)（项目：EC-Second Job Creation and Fiscal Sustainability Development Policy Financing -- P514986）。http://documents.worldbank.org/curated/en/099101526172030623
 - 2026-08-26 · Project Information Document · Appraisal Project Information Document (PID)（项目：EC-Ecuador: Diesel subsidy reform crediting program -- P515157）。http://documents.worldbank.org/curated/en/099082626184520228
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

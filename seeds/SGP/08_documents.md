@@ -167,6 +167,10 @@ The railway network is expected to increase regional economic integration and in
 - 2026-03-25 · Brief · Singapore Gender Landscape
 。http://documents.worldbank.org/curated/en/099628008312338483
   摘要：This brief showcases the gender landscape in Singapore on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
+- 2026-02-25 · Announcement · Announcement of World Bank Group’s IFC Commits to Seraya Partners Fund II to Support Sustainable Infrastructure Development in Southeast Asia on February 25, 2026。http://documents.worldbank.org/curated/en/099449412112633328
+  摘要：This press release announces that the International Finance Corporation (IFC), a member of the World Bank Group, has committed to Second Seraya Partners Fund, a private equity infrastructure fund managed by Seraya Partners. The investment aims to address critical infrastructure gaps in emerging markets across Southeast Asia by supporting private sector participation and investment in infrastructure development. Through this commitment, IFC seeks to mobilize private capital, strengthen essential infrastructure, promote sustainable economic growth, and enhance economic resilience in the region.
+- 2026-01-19 · Announcement · Announcement of Sarvesh Suri Named IFC’s new Regional Vice President for Asia and the Pacific on January 19, 2026。http://documents.worldbank.org/curated/en/099437212102642516
+  摘要：This press release announces the appointment of Sarvesh Suri as IFC’s Regional Vice President for Asia and the Pacific on January 19, 2026. With 25 years of global investment and development experience, Suri brings extensive expertise and a proven track record in fostering public-private partnerships to support economic growth and development across the region.
 - 2026-01-15 · Announcement · Announcement of IFC Partners with Sify Infinit Spaces to Provide Sustainability-Linked Financing Advisory Services for its Data Center Business on January 15, 2026。http://documents.worldbank.org/curated/en/099724312072623628
   摘要：This press release announces a partnership between IFC and Sify Infinit Spaces Limited (SISL), a wholly owned subsidiary of Sify Technologies Limited, to provide Sustainability-Linked Financing (SLF) advisory services for SISL projects. The collaboration aims to support sustainable financing practices, strengthen environmental and sustainability performance, and promote responsible investment in SISL’s projects.
 - 2025-10-08 · Brief · Prosperity Data360 Tourism Country Snapshots : Singapore。http://documents.worldbank.org/curated/en/099834310162527307
@@ -182,10 +186,48 @@ The railway network is expected to increase regional economic integration and in
   摘要：The inaugural Singapore Water Center (SWC) Annual Report presents the center’s activities and results for fiscal year 2025 (June 19, 2024 to June 30, 2025). Launched through a partnership between the Government of Singapore and the World Bank Group, the SWC leverages Singapore’s integrated urban water management expertise to advance water security and resilience globally. Guided by four strategic pillars - policy and leadership, innovative practices and technology, innovative finance, and water monitoring - the SWC delivered five major capacity building activities on utility leadership, non-revenue water management, and flood risk management, engaging more than 300 high-level government officials, ministry directors and senior staff, water utility CEOs, managers and technical experts from the East Asia and the Pacific and South Asia regions. Flagship initiatives included co-organizing a high-level water finance roundtable that culminated in the formation of a Water Finance Working Group to facilitate mobilization of private capital for sector investments. The SWC also contributed to Singapore case studies on two World Bank Group global reports on water reuse and sanitation, showcasing practical pathways for circularity, service delivery, and climate resilience. Working with partners across government, academia, industry, and regional platforms, the SWC combines knowledge exchange, technical training, and demonstration to accelerate adoption of proven solutions.
 - 2025-06-12 · Announcement · Announcement of IFC and QBE Insurance Team Up to Drive Building Resilience in Asia Pacific on June 12, 2025。http://documents.worldbank.org/curated/en/099256211202635443
   摘要：This press release announces IFC’s collaboration with QBE Asia to strengthen building resilience and help address the persistent property insurance gap across the Asia-Pacific region.
-- 2025-01-17 · Brief · Prosperity Data360 Finance, Competitiveness and Innovation Country Snapshots : Singapore
-。http://documents.worldbank.org/curated/en/099621101212561134
-  摘要：This Factsheet provides an overview of the finance, competitiveness and innovation sector in Singapore according to key performance indicators.
-- 2024-12-17 · Brief · Prosperity Data360 Justice Country Snapshots : Singapore。http://documents.worldbank.org/curated/en/099657312242410559
-  摘要：This Factsheet provides an overview of the Justice sector in Singapore according to key performance indicators.
 
-抓取时间：2026-12-09T18:29:37Z
+## 学术论文（OpenAlex）
+
+### Does the Connectivity of the Belt and Road Initiative Contribute to the Economic Growth of the Belt and Road Countries?（2019，Emerging Markets Finance and Trade，被引 62）
+
+Since the Belt and Road Initiative (BRI) has been implemented for five years, it is time to ask whether the BRI contributes to Belt and Road (BR) countries’ economic growth, and how are the five elements of connectivity implemented between China and its partner countries since the BRI was proposed. This study focuses on the development of the five elements of connectivity between China and the BR countries from 2008 to 2017 using a comprehensive connectivity index extracted from principle component analysis, and then investigating if the connectivity has contributed to the economic growth of the BR countries with quantitative analysis of the fixed effect econometrical model. It is found that Russia, South Korea, and Singapore presented the top three levels of connectivity with China with regard to the overall connectivity index, varying from 1.4 to 2.4. Madagascar and Panama have the lowest level of connectivity with China, with values of −0.8 to −1.1. The result of the fixed effect model shows that the connectivity of the BR countries with China contributes to their economic growth. This provides quantitative evidence that the connectivity between BR countries and China has a significant influence on the economic growth of those countries.
+
+https://doi.org/10.1080/1540496x.2019.1643315
+### China's "Belt and Road" in Southeast Asia: Constructing the Strategic Narrative in Singapore（2019，Asian perspective，被引 51）
+
+China's Belt and Road Initiative (BRI) is viewed by most as symbolic of a new era of Chinese initiative and ambition. But while much attention has focused on how the BRI fits into China's—and specifically Xi Jinping's—grand narrative of national rejuvenation, less has been said about regional narratives—that is, the narratives of China's target audiences. Toward addressing this oversight, I consider the case of Singapore in relation to BRI. Specifically, I give attention to strategic narratives that offer analytic windows into the complex relationships being negotiated between China and Southeast Asian states. Strategic narratives, as instruments of policy, also play roles in constructing the strategic space in which BRI enters, with implications for the opportunities and constraints faced by China in Southeast Asia.
+
+https://doi.org/10.1353/apr.2019.0010
+### Singapore’s Role in the Belt and Road Initiative（2018，Springer eBooks，被引 7）
+
+（无摘要）
+
+https://doi.org/10.1007/978-981-10-7116-4_4
+### Singapore–China Connectivity and its Role in the Belt and Road Initiative（2019，China An International Journal，被引 20）
+
+This article discusses the role of Singapore in the Belt and Road Initiative (BRI) and its efforts to add value to and complement China's forays into the BRI region. Although Singapore does not have any major BRI-related infrastructure projects on its shores, it is an important regional financing hub and plays a pivotal role as a gateway to the Southeast Asia region, which is a key part of the Maritime Silk Road. Singapore possesses an outstanding business environment that enables it to facilitate investments into Southeast Asia, into which many BRI-related investments are flowing .
+
+https://doi.org/10.1353/chn.2019.0040
+### Singapore in Chinas Belt and Road Initiative（2021，Edward Elgar Publishing eBooks，被引 0）
+
+Nearly seven years have gone by since the BRI was first proposed by President Xi Jinping. Singapore has been a strong supporter for and an active participant in the initiative, and is believed to be a key link especially for the Maritime Silkroad. As BRI is promoted as mutually beneficial to participating parties, the chapter aims to examine two perspectives. First, from China's perspective, what is Singapore's significance in facilitating the initiative and how to enhance productive cooperation? Second, from Singapore's perspective, how will the BRI and its smooth implementation help promote regional integration and strengthen the economies in Southeast Asia and beyond? The discussion focuses on both the many comparative advantages of China and Singapore, and the growing challenges the two countries, or Asia as a whole, are facing. We believe, these challenges, including the rising anti-globalisation tendencies, have made regional cooperation ever more important and urgent.
+
+https://doi.org/10.4337/9781789908718.00027
+### Reversing China’s Belt-and-Road Initiative—Singapore’s Response to the BRI and Its Quest for Relevance（2019，East Asia，被引 20）
+
+（无摘要）
+
+https://doi.org/10.1007/s12140-019-09317-7
+### One Belt One Road – Opportunities and Risks for Singapore（2017，SSRN Electronic Journal，被引 1）
+
+（无摘要）
+
+https://doi.org/10.2139/ssrn.3048113
+### Dispute Settlement in the Belt and Road Initiative: Lessons from the Singapore Experience（2020，The Chinese Journal of Comparative Law，被引 8）
+
+Historically, Singapore has played an important role in the growth and success of the old maritime Silk Road. Today, Singapore remains an important stop on the Belt and Road, though its advantages now also lie in its position as a trusted, neutral forum for the efficient resolution of disputes as well as a platform for the sharing of ideas for the development of a legal framework for dispute resolution in the Belt and Road Initiative. Three initiatives have been taken by Singapore to strengthen its new position, including the Asian Business Law Institute, the Singapore International Commercial Court, and the Singapore–China Annual Legal and Judicial Roundtable.
+
+https://doi.org/10.1093/cjcl/cxaa013
+
+抓取时间：2026-12-16T15:39:47Z

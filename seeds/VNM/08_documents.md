@@ -176,4 +176,47 @@ The Two Corridors, One Belt (abbreviated as TCOB) is a connectivity initiative i
 - 2024-06-03 · Implementation Completion Report Review · Viet Nam - VN-Northern Delta Transport Dev（项目：VN-Northern Delta Transport Development Project -- P095129）。http://documents.worldbank.org/curated/en/099060324144513555
 - 2024-03-20 · Implementation Completion Report Review · Viet Nam - -HCMC Green Transport Development（项目：VN-Ho Chi Minh City Green Transport Development -- P126507）。http://documents.worldbank.org/curated/en/099032024144566453
 
-抓取时间：2026-12-09T18:29:37Z
+## 学术论文（OpenAlex）
+
+### The Belt and Road Initiative in Vietnam: Challenges and Prospects（2018，，被引 44）
+
+（无摘要）
+
+https://openalex.org/W2804754490
+### The Belt and Road Initiative and Its Perceived Impacts on the Textile and Garment Industry of Vietnam（2019，Journal of Open Innovation Technology Market and Complexity，被引 41）
+
+The main purpose of this study was to find out the perceived impacts on the garment and textile industry of Vietnam from the Belt and Road Initiative (the BRI), a global-scale developmental and trade facilitation policy of China. The research applied both desk review and in-depth interviews with 54 leaders and high-ranked officials from public and private sectors in 2017 to identify potential impacts of the BRI on the Vietnam textile and garment industry. In addition, perceived challenges and opportunities of the BRI were also examined. Respondents from both sectors agreed that the initiative could foster textile export and the development of infrastructure. Apart from that, the main challenge is recognized as the poor competitiveness of Vietnamese textile firms on the international commercial playground. Solution insights that were offered through interviews suggested that the competence of domestic apparel brands and establishment of ODM (Original Design Manufacturing) and OBM (Own Brand Manufacturing) business models in Vietnamese textile producers may play the key roles in coping with the new challenges and in grasping opportunities that the initiative has to offer. From the perspective of the state, an improved public administration system is perceived as the key element in supporting the enterprises for upcoming challenges.
+
+https://doi.org/10.3390/joitmc5030059
+### The Belt and Road Initiative in ASEAN - Vietnam（2020，SSRN Electronic Journal，被引 3）
+
+（无摘要）
+
+https://doi.org/10.2139/ssrn.3932759
+### Situational Analysis of Vietnam for Belt and Road Initiative（2018，International Conference on Economics, Business, Management and Corporate Social Responsibility (EBMCSR)，被引 7）
+
+This paper is motivated to investigate the situational analysis of Vietnam in the implementation of the Belt and Road Initiative (BRI) of China. The bilateral relation between Vietnam and China and Vietnam’s perspective towards OBOR project were discussed in specific in order to address the impacts of BRI and the role of Vietnam in this ambitious project of China. To more important, a SWOT analysis is taken as portrayed to explore strengths, weaknesses, opportunities, and threats of Vietnam under the context of The Belt and Road Initiative. The Result, we found that Vietnam can receive numerous benefits from the BRI Project.
+
+https://doi.org/10.2991/ebmcsr-18.2018.33
+### Impact of the belt and road initiative on commercial maritime power（2020，Transportation Research Part A Policy and Practice，被引 40）
+
+（无摘要）
+
+https://doi.org/10.1016/j.tra.2020.02.023
+### The Belt and Road Initiative: Vietnam’s Perspectives（2019，Series on China's belt and road initiative，被引 0）
+
+（无摘要）
+
+https://doi.org/10.1142/9789811205774_0010
+### Synergies of sustainable development goals between China and countries along the Belt and Road initiative（2019，Current Opinion in Environmental Sustainability，被引 66）
+
+（无摘要）
+
+https://doi.org/10.1016/j.cosust.2019.10.008
+### The Belt and Road Initiative in ASEAN - Overview（2021，SSRN Electronic Journal，被引 22）
+
+（无摘要）
+
+https://doi.org/10.2139/ssrn.3932776
+
+抓取时间：2026-12-16T15:39:47Z

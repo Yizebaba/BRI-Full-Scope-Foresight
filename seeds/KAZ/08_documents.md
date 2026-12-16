@@ -212,7 +212,7 @@ The corridor is a part of the Belt and Road Initiative and among the corridors a
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 225）
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 227）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
@@ -237,20 +237,20 @@ https://doi.org/10.37178/ca-c.20.1.07
 （无摘要）
 
 https://doi.org/10.1007/978-3-030-37389-4_7
-### The impact of the Belt and Road Initiative on Kazakhstan（2023，MAP Social Sciences，被引 4）
-
-In 2013, the Belt and Road Initiative (BRI) was announced in Astana. It was expected to connect as the New Silk Road the producing East and consuming West. In line with this, Kazakhstan introduced a major infrastructure program called “NurlyZhol” to improve the logistic corridor. Now, after almost 10 years after its announcement it is worth seeing whether the country benefited from the programs and whether the expectations set up 10 years ago came true. Besides the literature, the experience of 10 experts in the region was used. Strong involvement of China, politically and economically, supports the development of the logistics corridor. Not only the logistics sector showed growth, potential also for the future, but the agriculture and renewable energy sectorsas well might light for the country’s economy as to the international experts. Negative impacts, due to hindrances on the land corridor, which goes partially through Russia to Europe, hinders the projects to use their full potential.
-
-https://doi.org/10.53880/2744-2454.2023.3.1.33
 ### The Belt and Road Initiative: Case of Kazakhstan（2019，Series on China's belt and road initiative，被引 5）
 
 （无摘要）
 
 https://doi.org/10.1142/9789811203275_0005
+### The impact of the Belt and Road Initiative on Kazakhstan（2023，MAP Social Sciences，被引 4）
+
+In 2013, the Belt and Road Initiative (BRI) was announced in Astana. It was expected to connect as the New Silk Road the producing East and consuming West. In line with this, Kazakhstan introduced a major infrastructure program called “NurlyZhol” to improve the logistic corridor. Now, after almost 10 years after its announcement it is worth seeing whether the country benefited from the programs and whether the expectations set up 10 years ago came true. Besides the literature, the experience of 10 experts in the region was used. Strong involvement of China, politically and economically, supports the development of the logistics corridor. Not only the logistics sector showed growth, potential also for the future, but the agriculture and renewable energy sectorsas well might light for the country’s economy as to the international experts. Negative impacts, due to hindrances on the land corridor, which goes partially through Russia to Europe, hinders the projects to use their full potential.
+
+https://doi.org/10.53880/2744-2454.2023.3.1.33
 ### Belt and Road Initiative for Kazakhstan: Opportunities and Risks（2018，Springer eBooks，被引 9）
 
 （无摘要）
 
 https://doi.org/10.1007/978-981-13-2998-2_17
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

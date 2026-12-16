@@ -129,4 +129,4 @@ Lancang-Mekong Cooperation (LMC) is a multilateral format established in 2016 fo
 - 2026-11-17 · Agreement · Official Documents- Amendments to the Financing Agreement for Credit 5789-KH and Additional Credit 6279-KH.pdf（项目：KH-KH - Road Asset Management Project II -- P150572）。http://documents.worldbank.org/curated/en/099111726095023716
 - 2026-10-22 · Environmental and Social Review Summary · Initial Environmental and Social Review Summary (ESRS) - Sustainable Climate-Resilient Accelerated Local Economic Development - P518779（项目：KH-Sustainable Climate-Resilient Accelerated Local Economic Development -- P518779）。http://documents.worldbank.org/curated/en/099102126231519666
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

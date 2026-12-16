@@ -79,6 +79,10 @@ Foreign relations of China
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-10 · Report · Երկրի Տնտեսական Զարկերակը Պետական ծախսերի բարելավում՝ հանուն առավել արդյունավետ և դիմակայուն գյուղատնտեսության ոլորտի。http://documents.worldbank.org/curated/en/099314312102638889
+  摘要：Հայաստանի տնտեսությունը մնում է կայուն, սակայն մի քանի ոլորտներ պահանջում են հատուկ քաղաքականության ուշադրություն: Աճը շարունակում է գերազանցել ներուժը, սակայն աշխատաշուկայի պայմանները համապատասխանաբար չեն բարելավվել: Գնաճը մեղմանում է, սակայն սննդամթերքի գնաճը շարունակում է մտահոգիչ լինել, հատկապես խոցելի տնային տնտեսությունների համար, որոնք իրենց բյուջեի ավելի մեծ մասը ծախսում են սննդի վրա: Այս հրատարակության հատուկ ուշադրության կենտրոնում է գյուղատնտեսության ոլորտը: Տարիներ շարունակ գյուղատնտեսության ոլորտում աշխատանքի արտադրողականության նվազումից հետո՝ վերջին միտումները զգուշավոր լավատեսության հիմք են տալիս․ 2023 թվականից ի վեր համեստ աճը վկայում է, որ ոռոգման ենթակառուցվածքի, գյուղացիական տնտեսությունների արդիականացման և ներդրումների աջակցության ուղղությամբ զգալի ներդրումները թերևս սկսում են արդյունք տալ՝ արտացոլելով Կառավարության իրական նվիրվածությունը ոլորտին։ Սակայն այս սկզբնական ձեռքբերումների պահպանման և մասշտաբների մեծացման համար անհրաժեշտ է չսահմանափակվել սկզբնական արձագանքի շնորհիվ ստացված գործիքներով։ Բերքատվությունը շարունակում է զգալի զիջել տարածաշրջանի համադրելի երկրներին, Հայաստանի 300,000 գյուղացիական տնային տնտեսությունների հիմնական մասը դուրս է մնում Կառավարության աջակցության ծրագրերի ընդգրկման շրջանակից, իսկ գյուղերում, չնայած նվազելուն, աղքատության մակարդակը երկրում ամենաբարձրն է մնում։ Հետևաբար, անմիջական առաջնահերթությունը գյուղատնտեսության ծախսերի կառուցվածքի և արդյունավետության բարելավումն է։ Հանրային աջակցության հասցեական վերակողմնորոշումը, հիմնվել
+- 2026-12-09 · Report · Armenia’s Economic Pulse : Better Public Spending for a More Productive and Resilient Agriculture Sector。http://documents.worldbank.org/curated/en/099022312092637317
+  摘要：Armenia’s economy remains robust, but several areas require special policy attention. Growth continues to exceed potential, yet labor market conditions have not improved accordingly. Inflation is moderating, but food inflation remains a concern, especially for vulnerable households, who spend a larger share of their budgets on food. The special focus of this edition is on the agriculture sector. After years of declining labor productivity in the agriculture sector, recent trends offer cautious encouragement: modest gains since 2023 suggest that significant public investments in irrigation infrastructure, farm modernization, and investment support may be beginning to yield returns — a reflection of the Government’s genuine commitment to the sector. Yet sustaining and scaling these early gains requires moving beyond the instruments that produced the initial response. Yields remain far below regional comparators, most of Armenia’s 300,000 farming households remain outside the reach of government support programs, and rural poverty, while declining, remains the highest in the country. Thus, the immediate priority is to improve the composition and effectiveness of agricultural spending. A targeted reorientation of public support — building on existing investments in infrastructure and farm modernization while expanding into the currently underfunded areas of knowledge, market access, and food safety — would yield substantially higher and more broadly shared returns.
 - 2026-10-01 · Brief · Macro Poverty Outlook for Armenia : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099256210202624421
   摘要：Following a strong 7.1 percent growth in 2025, growth has remained robust at 6 percent year-on-year in H1 2026, driven mostly by consumption and high services growth on the supply side. Average inflation in July 2026 was 4.5 percent, mostly driven by food inflation. The budget recorded a surplus in H1 2026 even though a deficit had been planned. Growth is expected to moderate over the medium term.
 - 2026-10-01 · Brief · Macro Poverty Outlook for Armenia : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099459110142637856
@@ -103,21 +107,19 @@ Foreign relations of China
 - 2026-04-30 · Brief · Armenia Human Capital Country Brief
 。http://documents.worldbank.org/curated/en/099537006292639341
   摘要：Human capital - people’s knowledge, skills, and health - drives productivity and growth. The Human Capital Index Plus (HCI+) measures the human capital a child born today can expect to accumulate over their working life, extending the original HCI by incorporating tertiary education and work experience. This brief summarizes Armenia's HCI+ score and its performance in building human capital.
-- 2026-12-09 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Armenia - Enabling Universal Health Coverage Program - P179482（项目：AM-Armenia - Enabling Universal Health Coverage Program -- P179482）。http://documents.worldbank.org/curated/en/099120826194620194
-- 2026-12-09 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Armenia Enabling the Energy Transition Program - P179336（项目：AM-Armenia Enabling the Energy Transition Program -- P179336）。http://documents.worldbank.org/curated/en/099120826194016453
 
 ## 学术论文（OpenAlex）
 
-### Armenia and the belt and road initiative: perspectives from Europe, the Caucasus, and Central Asia（2026，Eurasian Geography and Economics，被引 0）
-
-（无摘要）
-
-https://doi.org/10.1080/15387216.2026.2774812
 ### Armenia’s Foreign Policy Options Within China’s Belt and Road Initiative: A Small State Perspective（2025，Journal of Eurasian Studies，被引 7）
 
 Within the intricate tapestry of global geopolitics, small states occupy a distinctive and nuanced position, encountering a myriad of unique challenges and opportunities. This article critically explores Armenia’s complex engagement with China’s Belt and Road Initiative (BRI) through the lens of small state theory, accentuating the geopolitical consequences arising from potential border openings following the 2020 Nagorno-Karabakh War. Integrating small-state theory, the analysis fills a scholarly gap, providing nuanced insights into how Armenia’s foreign policy influences its BRI integration. Despite a decade since the launch of the Initiative, Armenia is not included in any BRI corridors and struggles to attract significant Chinese infrastructure investments compared to its neighbouring countries. The article concludes that Armenia’s cautious approach, prioritising security over immediate economic gains, exemplifies the delicate equilibrium small states navigate in the pursuit of global initiatives. In other words, Armenia, as a small state, seeks to align its interests with China’s mega-initiative while grappling with limitations on its participation.
 
 https://doi.org/10.1177/18793665251362864
+### Armenia and the belt and road initiative: perspectives from Europe, the Caucasus, and Central Asia（2026，Eurasian Geography and Economics，被引 0）
+
+（无摘要）
+
+https://doi.org/10.1080/15387216.2026.2774812
 ### Armenia and the Belt and Road Initiative: Perspectives from Europe, the Caucasus, and Central Asia（2025，Routledge eBooks，被引 0）
 
 This book analyses the opportunities enabled for Armenia by China’s Belt and Road Initiative (BRI) in the framework of economic cooperation, policy diversification, social inclusion and regional cohesion. Structured in five parts, the chapters outline the economic, geopolitical and legal agenda for Armenia, in order to formulate policy diversification and risk mitigation principles for participation in BRI projects. Experiences from Russia, Central Asia and the Caucasus are included in the discussion. Offering international and Armenian perspectives on the advantages and disadvantages of participation in the Belt and Road Initiative, the book also suggests an alternative for Armenia: A deepening of its cooperation with democracies in the EU, and India. A critically timed study, this book is an important addition to the literature of the South Caucasus region, the Indo-Pacific, and China studies. It will be of interest to policymakers and researchers in the field of international relations, security studies and area studies.
@@ -149,4 +151,4 @@ China's political and economic interests in the South Caucasus region are evolvi
 
 https://openalex.org/W7220201850
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

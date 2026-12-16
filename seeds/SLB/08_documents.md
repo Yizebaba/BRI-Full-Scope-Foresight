@@ -112,4 +112,47 @@ The Ownership, Unity and Responsibility Party (or OUR Party) is a political part
 - 2026-12-08 · Financing Agreement · Official Documents- Financing Agreement for Second Additional Financing Agreement for Credit 8184-SB.pdf（项目：SB-Second Solomon Islands Roads and Aviation Project -- P176548）。http://documents.worldbank.org/curated/en/099120826103515220
 - 2026-12-08 · Agreement · Official Documents- Second Amendment to the Financing Agreement for Credit 7110-SB and Grant E034-SB and Amendment to the Additional Financing Agreement for Grant E416-SB, Credit 7714-SB and Credit 7715-SB.pdf（项目：SB-Second Solomon Islands Roads and Aviation Project -- P176548）。http://documents.worldbank.org/curated/en/099120826104077329
 
-抓取时间：2026-12-09T18:29:37Z
+## 学术论文（OpenAlex）
+
+### A Search for Coherence: The Belt and Road Initiative in the Pacific Islands（2021，ANU Press eBooks，被引 24）
+
+（无摘要）
+
+https://doi.org/10.2307/j.ctv1h45mkn.13
+### China and the Solomon Islands（2024，Springer eBooks，被引 0）
+
+（无摘要）
+
+https://doi.org/10.1007/978-981-97-2883-1_6
+### The Belt and Road Initiative and Pacific Island Countries（2026，Journal of Island and Marine Studies，被引 0）
+
+Lei Yu and Sophia Sui (eds.), China’s “Belt and Road” Initiative (BRI) in the Pacific Island Countries (PICs): Geo-economic and Political Implications for China-PICs Relations, Peter Lang Verlag, 2025, ISBN 9783034354295 hb, 9783034354301 ebk
+
+https://doi.org/10.59711/jims.12.110044
+### CHINESE INVOLVEMENT IN VANUATU AND SOLOMON ISLAND FOREIGN POLICY AGAINST THE PAPUA ISSUE（2020，Sociae Polites，被引 7）
+
+The influence of China in the Pacific region increases due to the Belt and Road Initiative (BRI) program that focuses its assistance and soft loans on the development of basic infrastructure and other supporting infrastructure. Increased economic influence has an impact on changes in regional geopolitical maps. China appears to be increasingly dominant in influencing the foreign policy of the region’s countries, including China’s involvement in controlling Vanuatu and Solomon Island’s foreign policy. At present, the issue of Papua is on the main agenda of Vanuatu and Solomon Island’s foreign policy. Significant funds are needed to finance the process of advocating for the issue of Papua in the Pacific region and the international community. One source of funding comes from Chinese aid. This article will review China’s position as a source of the financing for the Papuan separatist movement based in Vanuatu and Solomon Islands, by using a power approach and economic diplomacy. Keywords: China, Belt, and Road Initiative, economic, diplomacy, Power, Vanuatu, Solomon Island, and Internationalization of Papuan Issues.
+
+https://doi.org/10.33541/sp.v20i2.1931
+### A road to island sovereignty and empowerment? Fiji’s aims within the Belt and Road Initiative（2020，Island Studies Journal，被引 21）
+
+Though peripheral to China’s policies of global engagement, the small island developing states (SIDS) of the Pacific are becoming an annex to Beijing’s project for a 21st-Century Maritime Silk Road under the Belt and Road Initiative (BRI). Traditionally part of the West’s exclusive sphere of influence, the Pacific Islands have become a contested space, seeking to benefit from the rivalries between the major powers. Among the foremost of these small island states is Fiji, whose Prime Minister Frank Bainimarama has enhanced Fiji’s engagement with China. His government has sought to raise Fiji’s profile on the international stage, seeking to be a regional power among the small states of the Pacific, and to carry the latter’s voice and interests to global fora. Though on significantly different scales, both China and Fiji have embraced a form of ‘go global’ ambition. This paper examines the concrete and theoretical aspects of China’s involvement in Fiji within the BRI and what Beijing and Suva each hope to achieve from this partnership. It will consider potential long-term trends, and whether this initiative may be empowering for Fiji and will discuss whether a SIDS can repurpose to its own advantage a much more powerful state’s initiative, despite the latter’s relative lack of interest in remote small island countries.
+
+https://doi.org/10.24043/isj.128
+### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 99）
+
+The impact that the Belt and Road Initiative (BRI) has had on carbon emissions is a hotly debated issue. Using a panel dataset of 178 countries from 2002 to 2017, and applying the quantile difference‐in‐difference method in different industries, this study finds that, first, the BRI overall tends to reduce the carbon emission intensity of BRI countries. Second, the impact of BRI on reducing the carbon emission intensity is significant for BRI countries at higher (0.8 and 0.9) and lower (0.2 and 0.3) carbon emission intensity quantiles but it is insignificant for those at medium levels. Third, the BRI has significant impacts on reducing carbon emission intensity in the energy‐intensive industries, and this effect is the highest at the quantile level of 0.9 for all three industries considered here: transportation, electric and heating, and manufacturing and construction. These results indicate that establishing BRI cooperation with China will improve the environment and enhance the sustainable development ability of BRI countries.
+
+https://doi.org/10.1111/cwe.12374
+### BALUTAN KONFUSIANISME DALAM MANUVER GEOSTRATEGI TIONGKOK DI KEPULAUAN SOLOMON MELALUI BELT AND ROAD INITIATIVE PADA TAHUN 2019-2022（2025，SIBATIK JOURNAL Jurnal Ilmiah Bidang Sosial Ekonomi Budaya Teknologi dan Pendidikan，被引 1）
+
+This article investigates China's geostrategy in the Solomon Islands using a Relational Theory approach developed by Yaqing Qin, which is heavily inspired by Confucian community values. Unlike Western-dominated theory and approaches to geostrategy, China pursues its geostrategy by widening the circle of interactions and deepening their intimacy with other countries across the world. Therefore, relational strength becomes the primary means of China's power projection, as expressed in an inclusive and equitable economic and development strategy. This article focuses on the critical role of China's Belt and Road Initiative (BRI) as a flexible and inclusive geostrategic instrument, emphasizing mutual respect and goal alignment with the Solomon Islands. As a result, the Solomon Islands government believes that formal collaboration with China will improve national legitimacy and sovereignty. Through this relational approach, China has successfully formed an alternative international governance that is based on long-term relationships and mutually beneficial interests rather than domination and expansionist approaches to broadening its geostrategy in other countries or region.
+
+https://openalex.org/W7217095856
+### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 44）
+
+China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
+
+https://doi.org/10.1093/wbro/lkab004
+
+抓取时间：2026-12-16T15:39:47Z

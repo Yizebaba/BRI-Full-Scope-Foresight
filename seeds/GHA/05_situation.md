@@ -11,12 +11,6 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034470&episodeid=5&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034473&episodeid=3&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034420&episodeid=4&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana, Burkina Faso。https://www.gdacs.org/report.aspx?eventid=1034434&episodeid=3&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034362&episodeid=6&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=5&eventtype=WF 
-- 2026-12-06 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034452&episodeid=3&eventtype=WF 
-- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034453&episodeid=4&eventtype=WF 
-- 2026-12-03 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034325&episodeid=13&eventtype=WF 
+- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034362&episodeid=7&eventtype=WF 
+- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=6&eventtype=WF 
+- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034420&episodeid=5&eventtype=WF 

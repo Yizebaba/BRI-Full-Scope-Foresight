@@ -139,15 +139,15 @@ https://openalex.org/W7213688136
 China's Green Promise: Does It Travel? China is building roads, railways, and dams across Africa and beyond. But is it also exporting environmental protection? That is the question at the heart of this research. As China becomes one of the world's most powerful builders and lenders, understanding whether its environmental commitments are real or merely rhetorical, has consequences for the planet. A bold domestic vision Over the past decade, China has developed a bold domestic vision it calls "Ecological Civilization". Essentially, this is China’s own version of sustainable development. The Chinese government has pledged to bring this vision to its international projects too. This is particularly evident through the Belt and Road Initiative, a massive global infrastructure programme spanning dozens of countries. The question is whether this promise hold up in practice? A gap between narrative and reality This research followed the paper trail from Communist Party ideology, through Chinese national law, all the way to construction projects on the ground in Kenya and Zimbabwe. What it found is a significant gap between the narrative and the reality. China promotes ecological values in international agreements and policy documents, but when you look at actual investment projects in African countries, those values are not consistently applied. Overridden by ideology One key finding is that Chinese law abroad is never fully independent from Communist Party ideology. This matters because it means environmental protections can be overridden whenever they conflict with the Party's broader political and economic goals. The conclusion is that the legal tools are in place, but the political will to enforce them consistently does not yet follow.
 
 https://openalex.org/W7236932863
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 225）
+### Green Coloniality and the Politics of Extractivism: A Southern Criminology Analysis of China’s Role in Lithium Mining in Argentina and Zimbabwe（2025，Springer eBooks，被引 3）
+
+（无摘要）
+
+https://doi.org/10.1007/978-3-031-74932-2_101-1
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 227）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
 https://doi.org/10.1002/app5.265
-### Green Coloniality and the Politics of Extractivism: A Southern Criminology Analysis of China's Role in Lithium Mining in Argentina and Zimbabwe（2025，SSRN Electronic Journal，被引 0）
 
-（无摘要）
-
-https://doi.org/10.2139/ssrn.5584851
-
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

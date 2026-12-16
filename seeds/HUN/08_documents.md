@@ -124,7 +124,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 56）
+### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 57）
 
 Central and Eastern European countries, like Hungary and Slovakia, are located along the Western section of the Belt and Road Initiative (BRI) and serve as a gateway to the European Union. Thus, the participation of the CEE region is inevitable in the BRI, and the attitude of national governments and the public opinion may have an impact on the future of EU-China relations in the framework of the new “Silk Road” connecting the East to the West. The following paper offers an introduction to the so-called 16 + 1 cooperation of China and its 16 partners in the CEE region, and analyzes the political environment, public support, and media discourse of the BRI in two selected countries of Central and Eastern Europe.
 
@@ -144,7 +144,7 @@ https://openalex.org/W7198594339
 This essay argues that modes of conceptualizing global-local entanglements provide a useful lens for looking at the different ways Belt and Road Initiative (BRI) projects localize in BRI-host countries. The essay draws on recent work on George Ritzer to examine examples of BRI projects where global norms and practices are locally conceived and controlled, in contrast to other cases where the projects barely reflect local culture. Examples of Serbia and Hungary are provided to illuminate these points.
 
 https://doi.org/10.1017/s1557466023028449
-### Member States’ Influence in Shaping the EU as a Global Actor: Hungary, Italy, and the Netherlands in China’s Belt and Road Engagement（2025，Global Europe，被引 5）
+### Member States’ Influence in Shaping the EU as a Global Actor: Hungary, Italy, and the Netherlands in China’s Belt and Road Engagement（2025，Global Europe，被引 6）
 
 In an era defined by escalating global challenges and increasing geopolitical tensions, the imperative for international cooperation has become more complex, particularly in the context of the EU’s interactions with China. This analysis delves into the dynamics of developing a unified EU foreign policy towards China, focusing on the engagement of Hungary, Italy, and the Netherlands with the Belt and Road Initiative (BRI). These countries exemplify the diverse responses within the EU to China’s expansive strategy, reflecting the broader EU struggle to balance economic interests with values and norms. This chapter aims to explore China’s motivations for engaging with selected EU Member States and these countries’ expectations from the BRI, analysing the implications for the EU’s collective position on China’s global ambitions. Through detailed case studies, the analysis will uncover the factors influencing each Member State’s approach to the BRI and China, contributing to the discourse on the EU’s geopolitical role and coherence in global politics.
 
@@ -186,4 +186,4 @@ https://openalex.org/W3154958098
 
 https://doi.org/10.1007/978-3-030-86122-3_10
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

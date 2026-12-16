@@ -80,11 +80,10 @@ Murphy, Dawn C. (2022). China's rise in the Global South : the Middle East, Afri
 - 2026-10-12 · Implementation Completion Report Review · Lebanon - LB: Beirut Housing and CCI Recovery（项目：LB-Beirut Housing Rehabilitation and Cultural and Creative Industries Recovery -- P176577）。http://documents.worldbank.org/curated/en/099101226161534237
 - 2026-10-08 · Environmental and Social Management Plan · Environmental and Social Management Framework (ESMF) Employment Creation for Vulnerable Lebanese Citizens and Syrian Displaced Population in Livestock Value Chain (P176547)（项目：LB-Employment Creation for Vulnerable Lebanese Citizens and Syrian Displaced Population in Livestock Value Chain -- P176547）。http://documents.worldbank.org/curated/en/099100826090520421
 - 2026-09-30 · Implementation Completion Report Review · Lebanon - LB: Bldg Beirut Businesses Back   Better（项目：LB-Building Beirut Businesses Back & Better (B5) Fund -- P176013）。http://documents.worldbank.org/curated/en/099093026114553363
-- 2026-08-10 · Agreement · Official Documents- Loan Agreement for Loan 98810-LB.pdf（项目：LB-Lebanon Digital Acceleration Project -- P506791）。http://documents.worldbank.org/curated/en/099081026113042657
 
 ## 学术论文（OpenAlex）
 
-### The Chinese Presence in the Arab Region: Lebanon at the Heart of the Belt and Road Initiative（2021，International Journal of Business and Systems Research，被引 17）
+### The Chinese Presence in the Arab Region: Lebanon at the Heart of the Belt and Road Initiative（2021，International Journal of Business and Systems Research，被引 16）
 
 In 2013, Chinese President Xi Jinping announced the launch of the Belt and Road Initiative, which aims to revive the ancient Silk Road. China uses new information technology and advanced equipment to implement projects, and the Chinese administration has allocated huge sums for the smooth running of the proposed projects. The Chinese administration has recently raised its relations with the Arab region to take advantage of its strategic geographic location along the land and sea routes for the initiative and to reach Arab oil due to increasing Chinese consumption. In this paper, the researcher used qualitative descriptive analysis to explain the bilateral relationship in-depth and understand the Belt and Road Initiative in the Arab region. The paper concluded Lebanon's important role in the smooth running of the initiative in the Arab region. The Lebanese role will not be effective without the official decision to partner with China.
 
@@ -99,7 +98,7 @@ https://doi.org/10.13106/jafeb.2022.vol9.no2.0151
 October 7th marked a turning point in Levant region, given the subsequent developments that extended to both Lebanon and Syria. These events have raised several questions about the future of the “Belt and Road” Initiative in this region, particularly in the prevailing state of instability. Launched by Beijing in 2013, this initiative is regarded as a holistic vision aimed at fostering global development and strengthening interconnectedness between nations. Through it, China aims to enhance the spread of global infrastructure, fostering connectivity and communication, which would lead to geopolitical stability. However, amid the current changes, stability has become threatened, jeopardizing any investment project in the region. This paper examines the evaluation of the Belt and Road Initiative in Levant region, specifically following the events of October 7th. It will assess the initiative in light of recent changes, providing an analysis within the framework of the theory of interdependence. This theory has been used in the analysis due to its alignment with the theoretical framework of the Belt and Road Initiative. The findings of the research reveal significant challenges facing the initiative in this region.
 
 https://doi.org/10.1007/s44282-025-00179-4
-### China and New Middle East（2021，Journal of Balkan and Near Eastern Studies，被引 32）
+### China and New Middle East（2021，Journal of Balkan and Near Eastern Studies，被引 34）
 
 A New Middle East is emerging, which is shaped by the result of geo-strategic competitions in the region among key state actors. The power structure of the new Middle East can be summarized as a weakened and divided Arab world facing more powerful non-Arab actors, which has conditioned the emergence of three significant camps in the region. Major regional state actors and some sub-state armed actors are playing an increasing role in the geo-strategic competitions in the focal point countries of Syria, Iraq, Yemen, Lebanon, and Libya. China has important interests in the Middle East, and key elements of its policy are taking shape. Institutional mechanisms of cooperation have been created and a network of partnerships with some regional countries has been established. The Belt and Road Initiative remains the key framework for China’s cooperation with the region.
 
@@ -109,7 +108,7 @@ https://doi.org/10.1080/19448953.2021.1888248
 （无摘要）
 
 https://doi.org/10.1016/j.bdr.2025.100540
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 504）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 509）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
@@ -119,10 +118,10 @@ https://doi.org/10.1596/978-1-4648-1392-4
 A New Middle East is emerging, which is shaped by the result of geo-strategic competitions in the region among key state actors. The power structure of the new Middle East can be summarized as a weakened and divided Arab world facing more powerful non-Arab actors, which has conditioned the emergence of three significant camps in the region. Major regional state actors and some sub-state armed actors are playing an increasing role in the geo-strategic competitions in the focal point countries of Syria, Iraq, Yemen, Lebanon, and Libya. China has important interests in the Middle East, and key elements of its policy are taking shape. Institutional mechanisms of cooperation have been created and a network of partnerships with some regional countries has been established. The Belt and Road Initiative remains the key framework for China’s cooperation with the region.
 
 https://doi.org/10.4324/9781003402312-4
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 487）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 493）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z

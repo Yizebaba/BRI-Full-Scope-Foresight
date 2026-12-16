@@ -129,4 +129,4 @@ In addition, several Pacific countries, including Australia, Fiji, New Zealand, 
 - 2026-04-16 · Brief · Macro Poverty Outlook for Fiji : April 2026。http://documents.worldbank.org/curated/en/099514308062621177
   摘要：Growth remained strong in 2025 at 3.2 percent, driven by construction, forestry, and robust private consumption amid low inflation and an accommodative monetary policy. Recent global developments may dampen growth in 2026. Poverty has declined, external balances have stabilized and reserves remain adequate. Expansionary fiscal stance has kept public debt high. Medium-term growth is expected to return to trend, hinging on fiscal consolidation and reforms.
 
-抓取时间：2026-12-09T18:29:37Z
+抓取时间：2026-12-16T15:39:47Z
