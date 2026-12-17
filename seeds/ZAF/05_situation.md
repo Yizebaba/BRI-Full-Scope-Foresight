@@ -9,4 +9,3 @@
 
 - 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in South Africa。https://www.gdacs.org/report.aspx?eventid=1034433&episodeid=10&eventtype=WF 
 - 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in South Africa。https://www.gdacs.org/report.aspx?eventid=1034507&episodeid=4&eventtype=WF 
-- 2026-12-10 00:00 UTC：Green 级 WF，Forest fires in South Africa。https://www.gdacs.org/report.aspx?eventid=1034527&episodeid=3&eventtype=WF 

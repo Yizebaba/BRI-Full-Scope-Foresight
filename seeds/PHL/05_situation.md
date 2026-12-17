@@ -9,3 +9,7 @@
 
 - 2026-12-15 13:11 UTC：M4.9，3 km WNW of Nuing, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br 
 - 2026-12-12 09:27 UTC：M4.9，12 km ESE of Bukid, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR 
