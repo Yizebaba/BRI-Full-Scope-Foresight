@@ -10,7 +10,3 @@
 - 2026-12-15 06:43 UTC：M4.6，97 km WSW of Abra Pampa, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6 
 - 2026-12-14 08:49 UTC：M4.6，45 km W of San Agustín de Valle Fértil, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63p 
 - 2026-12-10 16:56 UTC：M4.7，44 km WNW of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhhs 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-15 06:43 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1582697&episodeid=1752623&eventtype=EQ 

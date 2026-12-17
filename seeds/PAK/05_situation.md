@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-16 18:51 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-17 00:52 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -70,7 +70,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-16 16:35 UTC：Pakistan says 10 civilians killed in militant attack - Oman Observer。https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUHY3NUJ6QXR5R3otUHhGS2ZfS21lZmdDbWtNOEZiS3FJdFhidlY5b0NoNWEzTHNkTVpsRy1VcVY4am9UMC1DMUZ3VTJ3TnkxbzJ3TENwQmNraW1BN1BnQ3J3NFh4bUNzV1BKeG1ObHlrM1VDUkM4YnpYaE5RZFZRRHpWWnRyN2JTNl9WQmJ2WlZJeVJwQXAyTzF2TmtBQldlSmNIbVlzNHZfMm_SAVpBVV95cUxNbF9jWkE4WDl2NFpzM0U0MjAtdnFlMjkxN3h3Qjd2NVVhNHdWSDVUV3g0RGYySUlQWEdjNVBCb3FrOHg5NFhZYWU4aXhOa2IxdkNCY0l4YWU1V2c?oc=5
+- 2026-12-16 20:16 UTC：pasni-attack-explained-gwadar-balochistan - Balochistan Pulse。https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFpJOFc1UFp5SC1BeUdOdjJZcDZkUkdCRmtEWDBrM280aFltd3VnT1prSGJYbFlpRXlDOVVlZUZRUTd1czgtdWpTUkozeS1jalBjWlRscHFkSmtWVGdSekZWd2dOZDBQbHZiNWVCdWVmUEE1QzFSMUZWRkxfbGlIREZwQ1AybmJjMmZkQkVIdWNLS2dIci1QV1dTUWY4bGVwWkdr?oc=5
 - 2026-12-16 16:00 UTC：At least 11 dead in attacks in southern Pakistan - Taipei Times。https://news.google.com/rss/articles/CBMieEFVX3lxTE1LdUNENHhSWDFrclpVbVhYcEpyUGhxaElrdS0wUFdHaEVqOU9NUmRjU0tTVER0QnNYdjM3Wl9EVk5WV0FZR0FVS3NVaGtJNVh2bTF3aG9qUlVqNkwtRWVDNzBjZ0xNOEd6MWtzeUx0d3ZvWGhEbUxFag?oc=5
 - 2026-12-16 15:30 UTC：Nine people shot dead near Churbandar, says Gwadar police - Minute Mirror。https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1NNWUl6VEh6VGFMVUxPYTF4QTdLcFNoX3pqMmZUaDZvel8ta1VqS2FHdXNmc0lhUGJoZTNWSEoySENZZTFiZG5SUUtZZjFDV09INmJYeHN3UXhnNjRMXzZwbnV0c0dPUVl6alNSN1ROTTNYQS11TTlpTmlXeVlxTHR2ekhxMjg0Y2ZZYmZVU2xTaGpWTnBn?oc=5
 - 2026-12-16 15:17 UTC：Six Indian proxy terrorists killed, 10 civilians martyred in Gwadar: ISPR - Pakistan Observer。https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkZYRnFLNXNDdDN6RFMwdGJES3N6bzJYQncza0RJYXRhcnpKYnV1RDdkaHFrdmJBaHlqZER0R2xuLWhLSnltUUhiMEpRMV9HeTJQeExWdHdFN2Z5OEVPQWsyS0lPWFBlVWxmcnNXd1NqM2Y2ZWJXNXh3YWNoU0YydTA4NnRiZ1JlX29nYUY4WlZxUm1jM09sWGtGSGw?oc=5
@@ -81,7 +81,7 @@
 - 2026-12-16 10:07 UTC：11 killed in exchange of fire between Pakistani forces and separatist militants in Gwadar - İlke Haber Ajansı。https://news.google.com/rss/articles/CBMixwFBVV95cUxOU21JUUJBeXVLU1FUcG45bmgxdFZELWMwbmhva2g5ZVVvVzJSOTBSYjNhZ3FZNkJ2ZDFxR3Utb25DYTlyMDBFdUk4YlFxRTlGMml3RWxfVG5VejlsWFkxYkFuSlFFaS1hN0xxd2t3RnQ1SWg2Y3NPZHJ6eGV1Z1dMRFFmNFVWTzc0U0h4b2xHNU5RUElVNE5BSWhPSG9EODFwZEw2OHdJOEhDdFYwREtqOWlvbl9fYkJ5Sl9ITVdLeHdjaTN1Z3U4?oc=5
 - 2026-12-16 09:44 UTC：Balochistan Violence Escalates: 10 civilians killed in Gwadar, Pakistan blames India - DNA India。https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTBzbnJMYjZCc3l4Q241czZJVE13WElxTUc5b3BzQlBreEVhdlJ1dnNlTDJEdjF4bmZ2ekhoMnJudTVrOU9CTUstNzlVbTg1S3o1WGFKSUM2aTFmUTVjLTlHOWlfSzNtbW1DbEE3eDdzUVJBdXVUVWFuV0Ziay1XYXQ2V2dYd3RpM3JWQzRsQW5qWGQwSHdjdzM4Umo4NXBzdjFoeWs5cjlRNTRaRndHOHJMLUtRMmFLbWlVNWxtTEJJMG5pYTNN0gHMAUFVX3lxTE9lSWxmQ3pKREFucUlITHJhQ015YXlwYWxsMERjZTlWczNWMW1UQl9TQzlLSmNma1NyeV9KMU50RVJxMXBBWDNWYnFTc05YS3U3QUxIbTU5WW9xMEZtTWJNeHc2T2NiaFdvY3RzUE9FQmJvckpxOHlKMXh2N2FpdTRrZ2NhWDJCVzBRdjJLR3FoRE8zSkVRVnVwUk9rblFmUURVN2JXUUlidTItTjFDck9ySTVLb1FzZnRILTlETVdhSERCdHJ5TDgzYVBWdQ?oc=5
 - 2026-12-16 09:36 UTC：Gwadar Attack: 10 Civilians, Soldier Martod - Bol News。https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdlhNb0FnbFpwazE4eC1IMTUxZ2l5Qm1KRTVTaTRIM09FUV93eEpPRzRBb2oxaUlYNUI0ak5MdXlqbW03R182ZG5nWmVaQm1RVjRCVHQ2SnVuMGxickwtRTBNaWlfeEdXRW1vdjZJZER1MUlfV1BDWWhuLW11aktGV1E5ZXRYbDljVnNnSzZseHhyUFNJUEVCa1ktY2gxZ01nN1pQQU1UTW4?oc=5
-- 2026-12-16 09:12 UTC：Terror attack on highway in Gwadar, Pakistan: 11 killed, 7 injured - Haberler.com。https://news.google.com/rss/articles/CBMihgFBVV95cUxQYjRiaUpWaW9JR3lBc0VZOXRGSjl3WWJRSXNvb2tGVWRDX1pULXhRWGZHV3JMREl3MUdDZDc5QnFmZlFXeXhCWGNMRHRlTmdvbHZZV000NENxNV9zWUtTSUJFLU91cmJnWHhldWkyckN0TjVlNElhYjBHdmZUX2kxY09JWHVuZw?oc=5
+- 2026-12-16 09:36 UTC：Pakistani military says 10 civilians killed in militant attack - Free Malaysia Today。https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkdCWGFYZWxSalVqNWRydUdrTTBRNk50RFlxdm9qMnZ4VFMzMG1oTklfTms0U2p3MkRRMldlNzNuRWQxbTJ6MkcwSFh5b3o1RXNFT1dCYVVnZ29Vc09EYlBmcnlES1RITExQdUwzc3d4ZEJDNHhpVnFnRHR0Zm1iNWZrV1FEX3FyQmZXdC1wQXRqY0E5Y2kyYTloVWV0TjFWVDU3TU5nNk96WlJHRFU1Z1ZwWVd2VHEyZzRTZ1BNRQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-16 17:41 UTC：University of Gwadar Announces Multiple Teaching Jobs - Bloom Pakistan

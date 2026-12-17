@@ -9,7 +9,3 @@
 
 - 2026-12-15 17:50 UTC：M4.5，48 km SE of Boyuibe, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj 
 - 2026-12-11 14:39 UTC：M4.6，93 km WSW of Challapata, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-15 17:50 UTC：Green 级 EQ，Earthquake in Bolivia。https://www.gdacs.org/report.aspx?eventid=1582773&episodeid=1752688&eventtype=EQ 

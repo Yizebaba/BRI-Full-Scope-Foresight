@@ -15,7 +15,3 @@
 - 2026-12-15 18:54 UTC：M4.7，92 km SE of Gul’cha, Kyrgyzstan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw 
 - 2026-12-13 21:13 UTC：M5.4，73 km ENE of Dingxi, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t 
 - 2026-12-10 18:01 UTC：M4.7，296 km S of Aqqan, China。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhj2 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-15 18:54 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1582777&episodeid=1752706&eventtype=EQ 
