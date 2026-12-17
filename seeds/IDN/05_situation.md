@@ -12,7 +12,10 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-14 11:06 UTC：M4.6，31 km NNW of Bima, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642 
-- 2026-12-10 02:56 UTC：M4.5，42 km SW of Sigli, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=119&eventtype=FL 
 
 ## 自然事件（NASA EONET，近 30 天）
 
