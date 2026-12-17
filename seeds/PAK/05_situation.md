@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-17 19:15 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-17 23:00 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -64,9 +64,6 @@
 
 周边自然事件：扫描期间没有记录。
 
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-17 17:22 UTC：CPEC 2.0, CPIC and CKPP: Building Corridors of Knowledge - Pakistan Observer
-
 ## 瓜达尔港
 
 周边自然事件：扫描期间没有记录。
@@ -86,14 +83,14 @@
 - 2026-12-16 09:44 UTC：Balochistan Violence Escalates: 10 civilians killed in Gwadar, Pakistan blames India - DNA India。https://news.google.com/rss/articles/CBMixwFBVV95cUxQMTBzbnJMYjZCc3l4Q241czZJVE13WElxTUc5b3BzQlBreEVhdlJ1dnNlTDJEdjF4bmZ2ekhoMnJudTVrOU9CTUstNzlVbTg1S3o1WGFKSUM2aTFmUTVjLTlHOWlfSzNtbW1DbEE3eDdzUVJBdXVUVWFuV0Ziay1XYXQ2V2dYd3RpM3JWQzRsQW5qWGQwSHdjdzM4Umo4NXBzdjFoeWs5cjlRNTRaRndHOHJMLUtRMmFLbWlVNWxtTEJJMG5pYTNN0gHMAUFVX3lxTE9lSWxmQ3pKREFucUlITHJhQ015YXlwYWxsMERjZTlWczNWMW1UQl9TQzlLSmNma1NyeV9KMU50RVJxMXBBWDNWYnFTc05YS3U3QUxIbTU5WW9xMEZtTWJNeHc2T2NiaFdvY3RzUE9FQmJvckpxOHlKMXh2N2FpdTRrZ2NhWDJCVzBRdjJLR3FoRE8zSkVRVnVwUk9rblFmUURVN2JXUUlidTItTjFDck9ySTVLb1FzZnRILTlETVdhSERCdHJ5TDgzYVBWdQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-17 20:02 UTC：Pasni and Gwadar to Receive 12 Hours of Water Supply Daily - Daily Independent
 - 2026-12-17 13:55 UTC：Balochistan Health Card Program launched at Gwadar hospital - UrduPoint
-- 2026-12-17 11:36 UTC：Pakistani Student Wins “Golden Microphone” at Lancang-Mekong Youth Event - Gwadar Pro
+- 2026-12-17 11:41 UTC：Pakistani Student Wins “Golden Microphone” at Lancang-Mekong Youth Event - Gwadar Pro
 - 2026-12-17 05:21 UTC：University of Gwadar announces Spring 2027 teaching jobs: eligibility, how to apply - Pakistan Connect
 - 2026-12-16 17:41 UTC：University of Gwadar Announces Multiple Teaching Jobs - Bloom Pakistan
 - 2026-12-16 14:09 UTC：Gwadar Hospital Trains Buleda Medical Staff - The Daily CPEC
 - 2026-12-16 14:04 UTC：Gwadar Hospital Trains Buleda Healthcare Staff in Clinical and Administrative Skills - Daily Independent
 - 2026-12-16 13:47 UTC：Gwadar’s Pak-China Friendship hospital trains staff from Buleda Breaking - Independent News Pakistan
-- 2026-12-16 04:52 UTC：Gwadar Operation: Six Militants Neutralised, 10 Civilians Lose Lives - Aaj News - Aaj TV
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

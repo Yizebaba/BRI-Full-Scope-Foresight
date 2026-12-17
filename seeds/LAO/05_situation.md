@@ -10,7 +10,7 @@
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=5&eventtype=DR 
 - 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR 
 
-# 老挝项目周边近期态势（截至 2026-12-17 19:15 UTC）
+# 老挝项目周边近期态势（截至 2026-12-17 23:00 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -28,11 +28,11 @@
 - 2026-12-17 07:00 UTC：China’s pan-Asian railway vision takes shape with Mekong River bridge deal - South China Morning Post
 - 2026-12-15 17:13 UTC：China-Laos Railway to boost agricultural exports - Khmer Times
 - 2026-12-15 10:00 UTC：Five-year Fruitful Operation of China-Laos Railway - 中国科技网
-- 2026-12-15 05:25 UTC：Laos spells out requirements for foreigners seeking citizenship - The Star
 - 2026-12-15 04:09 UTC：Laos seeks to tap China-Laos Railway to boost agricultural exports - The Star
 - 2026-12-14 01:15 UTC：LAOS-VIENTIANE-LAOS-CHINA RAILWAY-FIFTH ANNIVERSARY-PRESS CONFERENCE - Big News Network.com
 - 2026-12-13 13:56 UTC：Laos-China Railway opens new chapter in Lao history: president - Xinhua
 - 2026-12-13 02:42 UTC：Laos in 2026: Bold step into 2027 with a thinner economic cushion - The Star
+- 2026-12-11 14:59 UTC：Laos–China Railway Marks Five Years of Operations, Sets New Priorities for Self-Management - ຂ່າວສານປະເທດລາວ
 
 ## 南欧江梯级水电站（一期）
 

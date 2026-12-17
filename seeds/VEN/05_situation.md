@@ -10,10 +10,6 @@
 
 - 2026-08-31：XXX101 与 Civilians，死亡 1 人。UCDP 引用来源：Últimas Noticias
 
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-12-10 21:21 UTC：M4.6，19 km ENE of Caraballeda, Venezuela。https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhkr 
-
 ## 灾害警报（GDACS，近 14 天）
 
 - 2022-09-21 00:00 UTC：Orange 级 DR，Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela。https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR 

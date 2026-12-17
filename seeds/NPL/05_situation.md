@@ -13,7 +13,7 @@
 
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=5&eventtype=DR 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-17 19:15 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-17 23:00 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -43,17 +43,6 @@
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-15 02:07 UTC：Timure Health Post Operates Temporarily After Flood Damage - Ratopati。https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1J0ck05ZjQ2Z1BOZGJpU25adDhiNXNhbjM3YllUT1FnZkotQk9WQ2d1bS1XTW1id09NT0hubXZGdzlESlFDbzZNNllxd2FuUExibS1Da0RHQXJxOC16Zk1lYkxsS2RGYUo0bTlvbkVMeVVYZUJYUTRKY2p1dE1rSUJTeC1ud011cmFXd2dR?oc=5
-- 2026-12-15 02:02 UTC：Timure Health Post Operates Temporarily After Flood Damage - Hamro Patro。https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmVjbkVtejVXS0kxTUJwemViWk5SNFZaUWdSN2pWZ1EtRm1hcmJPVjBZQl9SX25OTnlOZFY0bFpFNFVLNllWYjMzeU9tZWpqazI2SVFWVXBEbmlUcFhCTkY0eU5Da0hjVnNvZUtPMjhxQ2RiaS1fYk91ZUdsb2h3eXdyNTVYdDNJVTJMcTNRZU5fWjF6UFJ0d3MzSGpOX094elZ5M3ZsbXhhcnNfQ3c5TXA2VV93S285MWRjVQ?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - Hamro Patro
-- 2026-12-15 07:39 UTC：Timure Health Post resumes services - OnlineKhabar English News
-- 2026-12-15 07:03 UTC：Timure Health Post resumes services - The Rising Nepal
-- 2026-12-13 01:45 UTC：RASUWAGADHI HYDROPOWER COMPANY LIMITED (RHPL) slips 0.88% to 157.90 - NEPSE Trading
 
 ## 上特里苏利 3A 水电站（60 MW）
 
