@@ -9,7 +9,3 @@
 
 - 2026-12-15 22:23 UTC：M4.5，25 km E of Lata, Solomon Islands。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb 
 - 2026-12-13 08:39 UTC：M5.1，15 km SW of Lata, Solomon Islands。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5za 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-16 10:30 UTC：Green 级 EQ，Earthquake in Solomon Is.。https://www.gdacs.org/report.aspx?eventid=1582898&episodeid=1752837&eventtype=EQ 

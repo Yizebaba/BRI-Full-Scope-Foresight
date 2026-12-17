@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-17 07:05 UTC）
+# 老挝项目周边近期态势（截至 2026-12-17 14:15 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -18,6 +18,16 @@
 ## 中老铁路
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-15 17:13 UTC：China-Laos Railway to boost agricultural exports - Khmer Times
+- 2026-12-15 10:00 UTC：Five-year Fruitful Operation of China-Laos Railway - 中国科技网
+- 2026-12-15 05:25 UTC：Laos spells out requirements for foreigners seeking citizenship - The Star
+- 2026-12-15 04:09 UTC：Laos seeks to tap China-Laos Railway to boost agricultural exports - The Star
+- 2026-12-14 01:15 UTC：LAOS-VIENTIANE-LAOS-CHINA RAILWAY-FIFTH ANNIVERSARY-PRESS CONFERENCE - Big News Network.com
+- 2026-12-13 13:56 UTC：Laos-China Railway opens new chapter in Lao history: president - Xinhua
+- 2026-12-13 02:42 UTC：Laos in 2026: Bold step into 2027 with a thinner economic cushion - The Star
+- 2026-12-11 14:59 UTC：Laos–China Railway Marks Five Years of Operations, Sets New Priorities for Self-Management - ຂ່າວສານປະເທດລາວ
 
 ## 南欧江梯级水电站（一期）
 

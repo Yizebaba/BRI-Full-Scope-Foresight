@@ -15,7 +15,7 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=119&eventtype=FL 
+- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=115&eventtype=FL 
 
 ## 自然事件（NASA EONET，近 30 天）
 

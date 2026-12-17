@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-17 07:05 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-17 14:15 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -22,19 +22,6 @@
 ## 沙布鲁贝西—热索瓦加迪公路
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
-- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - Hamro Patro
-- 2026-12-15 02:47 UTC：Price Hikes Hit Nepali Market Amidst China Border Disruptions - Ratopati
-- 2026-12-15 02:45 UTC：Price Hikes Hit Nepali Market Amidst China Border Disruptions - Hamro Patro
-- 2026-12-13 01:45 UTC：RASUWAGADHI HYDROPOWER COMPANY LIMITED (RHPL) slips 0.88% to 157.90 - NEPSE Trading
-- 2026-12-11 10:37 UTC：President Paudel issues ordinance to amend electricity-related laws - OnlineKhabar English News
 
 ## 热索瓦加迪（Timure）口岸边检站
 
@@ -55,9 +42,19 @@
 
 周边自然事件：扫描期间没有记录。
 
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-15 17:25 UTC：Bhote Koshi flash floods leave 8 South Koreans missing and 10 stranded - Nepalnews.com。https://news.google.com/rss/articles/CBMimgNBVV95cUxQSEVkM0VmNFJnSkxFYk4zMGZCS0dSM0F0RTg5Y1lmdjVqOGVLUWZQdGZTaXlzekc4cFZpR2JXT3dfOXB2V2wzOWNoQ0VFcWh1bXNhWmh4WmdmMlNZNndPVnZPOFN3UFRWV0RXMGgtdEx3MjhtekpEemtGQjdMTm5WMTRHM3hQeUtfLWVQX215SENYbTRtMWNSWTA1S3JXTHFrQXRxWE41aW5TYWpoWFNpb3Uwc3lQSnZHc0ZQVE1KdzVRTlBfS0xxSDFlWUg4VkRmNGl5bHYxa05FMTBuRDRVQjdwT0N4RHZKZFNBTTFwUUlUbU1EU0w1SWJzbDJyMk50ak9tMHhvcUZBVHp6Mkl2VEF3WDRua2FYU3VZVWpTaEUtdnBCRXdRNnhZRkhybGlCR1NaVGxVaEZWYmNXR2tNZUhUOWUzWW12N2VpVFpTMUpBNDhVbFpUUGVJUnQzSFY3YV80OU5IdmQ2SFZtX2lkMzgyRERYUGhXZ3ZqdjBqaFVmODJhZTVqUThrMU9jY083S3o5M294YjdQZw?oc=5
+
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-14 03:20 UTC：Hydro rebuild cost after flood over Rs. 218B - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTFBweHlZUHhGT1hkV0k2VmFmU05KT3plMG5BRUEwc2xUakNDUk5iRE1SMHotYmFtN29FeE5fYXhCaVZhQlREY0ltNmxxNkZsc3k3?oc=5
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
+- 2026-12-14 13:15 UTC：Chilime Hydropower calls AGM to approve dividend; book closure set for Jan 1 - myRepublica
 
 ## 吉隆—加德满都跨境铁路（规划）
 
