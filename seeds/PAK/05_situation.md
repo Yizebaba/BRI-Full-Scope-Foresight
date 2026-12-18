@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-18 08:05 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-18 14:56 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -57,6 +57,9 @@
 
 周边自然事件：扫描期间没有记录。
 
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-18 12:43 UTC：Pakistan struggles to secure Chinese funding for key CPEC project amid mounting debt - IANS LIVE
+
 ## 卡洛特水电站（720 MW）
 
 周边自然事件：扫描期间没有记录。
@@ -69,6 +72,9 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-18 13:58 UTC：100 Pakistani troops killed near Gwadar? Baloch strike raises stakes - India Today。https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbTNLUXVoY3EyV0JGVjlyX3pYalNOXzRIZ1JHVWZsc3JUWW9xcVRTc3JBVUF2b1FnN2FXZ2lqdjBmclFJSEM4UEkzcnVZTVd2WWtZV2p1OEZtV3djN3Njc1hKZW45SHhrbEhtZElZTXlrd2h5UHNXSmQzNm5EMjJPQk1ZSjNwUGVvSU4wQWMxc2tOSkY4OXNUN2lXbmRaajVuV3R4WTViaXNnNWh1LTNrYzZyNmdKalhZeW5VTmNlVmRRMmk0REpob0NIS0doc09QUkExd9IB2gFBVV95cUxQVjVVR2F2c1kzelVaUEhOdlM1emtDVzJYTzF3NVktcl90cW5fVzgwV0RlYlFNaG5iQjVqTk5oUDNUYUJRaTZUUWpoamo1T0NabXlBQzFaOHBhUWREUFphZlczT3RkQzdnTnRSeWRDalZIVU1qc3NnRnRUYWdIcU1SVlVWcTd6M3JqRm52d05BeDVvZWFuQThtNWdFbHBWZnhjVDNBZUVnZnBRNHY5N051Zk1nUVJnZWZVN1J2cmd2Yy0tVHNib2o1dmllVlRuUDZnOGZ4eXRPZDcwZw?oc=5
+- 2026-12-18 11:50 UTC：Over 100 Pakistani personnel killed in Gwadar, claims Balochistan Liberation Front - The Hawk。https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmxBVkVBcHRjaDYxMDB2WUZGTU1yUXZXdG1RWmpVOFFHd3hSdGdFa0NReW5GUURlYWZKUXRWOHRBdldiSWpyMnBXYzBBUTE2RmNWVEhtN2FtWEptN1VMS1pkbXl5RXBILVRRRWtmaUpDWXY5T1lMM2FLYzJ2c0pRMERmVzI3VU9nT0lLaTZJUjNTZDZXampYWC0yd2VJS1RPNHc4cFVhQXM2Yi13Tjc3TUJLWGtwOE52S2J4SGdrYzF3dw?oc=5
+- 2026-12-18 11:45 UTC：Over 100 Pakistani personnel killed in Gwadar, claims Balochistan Liberation Front - Social News XYZ。https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb242TTlaV3ZEdE02SU84UG9SdFhfZDU1c0ZteUJzSWZTWG5LbHRMcW5tVkZBdTFsWkJoeW9TYk1HcGlpZDhXOXdkM1kydkxlQkZGNUVoWTc2SFRHYWd5aE5rS0xoUmgtdldBT0UtdVZzb3l3R2NobGR4S3RGa0xRUFprT2c3bzBXWWpReHg3Rmk4OVBHSEZOUzJjRTZBWGZub21xbXBrTC12RkFGRGNiSmVQNm5ZdldUNEpGcEtlNWVFZ9IBwgFBVV95cUxNb242TTlaV3ZEdE02SU84UG9SdFhfZDU1c0ZteUJzSWZTWG5LbHRMcW5tVkZBdTFsWkJoeW9TYk1HcGlpZDhXOXdkM1kydkxlQkZGNUVoWTc2SFRHYWd5aE5rS0xoUmgtdldBT0UtdVZzb3l3R2NobGR4S3RGa0xRUFprT2c3bzBXWWpReHg3Rmk4OVBHSEZOUzJjRTZBWGZub21xbXBrTC12RkFGRGNiSmVQNm5ZdldUNEpGcEtlNWVFZw?oc=5
 - 2026-12-17 06:27 UTC：Armed Attack Near Gwadar, Pakistan Kills 11 Including Civilians and Soldier - خبرگزاری اطلس。https://news.google.com/rss/articles/CBMigwFBVV95cUxNalc1bHZkWDROY0hBblJ1UnZ4QUpqd09aOG9UTDhGWVgyTEhoUHRSTk52cU96c25VYVpuakkyY0pWR3pDd1NfcEh2SktyTy1ucnZyeHRiQzlscGxOdDRFQzZyRjZjVlJNYkIzQzVDU3BBbVVoRjNjRGpSc1VrZUppUWk5Yw?oc=5
 - 2026-12-16 21:37 UTC：Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters。https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzFNX2g0Njg0SXpnS1dQVno0ZU5uSmZfeHdLRDhCZ09KOE1QNlRWcXZaWVNONHptRG5GcUxHV29haWxyVnRFMHBvSGg5RUFUZkNldzFSUkdTdG5OTkhSbWhMODEtTlh2RjhKWUJlV2hwTVZqQmxQUVJ0OV9nOHNMY2xDa2ZEemxjb2U0NFpyVk9scjlnYzNueHNHa21KdVhwRE1BY18yai01bkNqSmlYVDdIbHlVZ1BOUWdJcGtPLXpWamdNR2t5elRR?oc=5
 - 2026-12-16 20:16 UTC：pasni-attack-explained-gwadar-balochistan - Balochistan Pulse。https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFpJOFc1UFp5SC1BeUdOdjJZcDZkUkdCRmtEWDBrM280aFltd3VnT1prSGJYbFlpRXlDOVVlZUZRUTd1czgtdWpTUkozeS1jalBjWlRscHFkSmtWVGdSekZWd2dOZDBQbHZiNWVCdWVmUEE1QzFSMUZWRkxfbGlIREZwQ1AybmJjMmZkQkVIdWNLS2dIci1QV1dTUWY4bGVwWkdr?oc=5
@@ -78,19 +84,16 @@
 - 2026-12-16 15:17 UTC：Six Indian proxy terrorists killed, 10 civilians martyred in Gwadar: ISPR - Pakistan Observer。https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkZYRnFLNXNDdDN6RFMwdGJES3N6bzJYQncza0RJYXRhcnpKYnV1RDdkaHFrdmJBaHlqZER0R2xuLWhLSnltUUhiMEpRMV9HeTJQeExWdHdFN2Z5OEVPQWsyS0lPWFBlVWxmcnNXd1NqM2Y2ZWJXNXh3YWNoU0YydTA4NnRiZ1JlX29nYUY4WlZxUm1jM09sWGtGSGw?oc=5
 - 2026-12-16 13:35 UTC：KP traders among nine people found dead near Gwadar - ARYnews.tv。https://news.google.com/rss/articles/CBMiekFVX3lxTE51NkFtQzJGSDhsNG9iN2VlWER3UnRoUnlCelRpTURwQmNXNHp0OElMVHd5LTh3SHZmWVpWM196MmQwZ0JrQnJmNVJTYjJEWGNDa3RmdjFNS0V0eEpTLW8tRTVQYXRJLWc2ZzhoS0FkNXdlZU1tMlpOYlF3?oc=5
 - 2026-12-16 13:34 UTC：Pakistan denounces the death of ten civilians and one soldier in an attack near Gwadar - Demócrata。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZi1YYTJVaEpYUlhkMDd2YTJVTUh4dGlsWmVxazBuMnVHWDNYbUozUzg5UUd2cmRHSkpNZzVPR2RweFJmQ1VWQ0U5NTF4bTlkeTk3bEZHWlJqcEFlVXA4VjV0MmFfekdNMHk3QVA4ZkxTYmFXbEQ0YnJ1eUUzTUdac2tCSE02WjlIa3o3dW5pc3pYdWVMNWxCXzZMRWpjUjBOQURxWDh1bldGYk1FREx3RENrSTBMeUh5ZUpoVW9oTnp1OWhST2s3btIBzgFBVV95cUxNMnNLbjcyUEdsZjBkY240SGQtaXdfcnNjeFozWWFCOVIwanRTQVdpd3FVTnpwcVgxYU5ONno0MGFuenFac0MxcnZTZlB0SDhNUkdMQWFXTmdLRkx2cHZBMmwyRnBhVDFqU2hGLTM5RjVpc3FMbTE2R1N6azlkVEwxTE1CZ0lGSTBTdGp3NHJHVnNIOXAtSW5SajBneF9NOUR2UEhzRWd5bjVUUmpUUTBfeHZ5UkdtbHpJNjdhNnFMb2VtUzNreGhHd2l4anZFQQ?oc=5
-- 2026-12-16 12:20 UTC：Pakistan Reports Civilian Deaths in Gwadar Clashes, Deadly Blast Outside Police Station in Sindh - KabulNow。https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmZURS1XRWVGUGtOWXQ5STNPTE5QZzBtcHM1UEFrM19rUjFISzhlWWJDcGdfMjM2TWdyZDZ6bkp2OXpISktoeFFjM2U1RlpoeFM4a2VuVi10ZlNWRzNfTldMMjFza1V3YVhHQkt2WF9wWVMwV1dpRGdzbFVHclFsSEwyR1U3Q0JWY1UxaXV1d0RLMTJsRmtCNkVTT0hsbE5zYVlobE4tVDFlQ0h0WWdHeFhvb2xVS09SNmZwZ3ZaTzZCamc?oc=5
-- 2026-12-16 10:51 UTC：Pasni Attack in Gwadar: What We Know So Far – The Pakistan Daily - Howl.Link。https://news.google.com/rss/articles/CBMiO0FVX3lxTE85UFhkcVN4MVFxaHFhQWhWcDh6Ykw5cnRaU3pBUW9DXzUxR2t5aFU5aElWZ1BDYXZ6WnJj?oc=5
-- 2026-12-16 10:07 UTC：11 killed in exchange of fire between Pakistani forces and separatist militants in Gwadar - İlke Haber Ajansı。https://news.google.com/rss/articles/CBMixwFBVV95cUxOU21JUUJBeXVLU1FUcG45bmgxdFZELWMwbmhva2g5ZVVvVzJSOTBSYjNhZ3FZNkJ2ZDFxR3Utb25DYTlyMDBFdUk4YlFxRTlGMml3RWxfVG5VejlsWFkxYkFuSlFFaS1hN0xxd2t3RnQ1SWg2Y3NPZHJ6eGV1Z1dMRFFmNFVWTzc0U0h4b2xHNU5RUElVNE5BSWhPSG9EODFwZEw2OHdJOEhDdFYwREtqOWlvbl9fYkJ5Sl9ITVdLeHdjaTN1Z3U4?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-18 14:53 UTC：Gwadar and Pasni to Receive 750,000 Gallons of Water Daily - www.dailyindependent.com.pk
+- 2026-12-18 13:45 UTC：5,016 Bottles of Foreign Liquor and Beer Seized in Gwadar Smuggling Operation - UrduPoint
+- 2026-12-18 12:08 UTC：Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back - The Times of India
+- 2026-12-18 11:51 UTC：Gwadar Crackdown: Balochistan Excise Intercepts 5,016 Bottles of Smuggled Foreign Liquor - https://quettavoice.com/
+- 2026-12-18 11:15 UTC：Pakistan’s Gwadar Port faces challenges as Chinese operator shifts operations: Report - Social News XYZ
+- 2026-12-18 11:05 UTC：Why Serious Investors Would Avoid Pakistan After the Gwadar Episode - Oneindia
+- 2026-12-18 11:03 UTC：Gwadar, Pasni to receive 750,000 gallons of water daily Breaking - Independent News Pakistan
 - 2026-12-18 06:58 UTC：Will We Stop Taking Gwadar for Granted? - Daily Times
-- 2026-12-17 23:56 UTC：Pakistan’s Balochistan violence spreads to the Makran coast near China’s Gwadar port - IntelliNews
-- 2026-12-17 22:36 UTC：WATCH: Gwadar Port Development Showcased in New Video - Times of Islamabad
-- 2026-12-17 20:02 UTC：Pasni and Gwadar to Receive 12 Hours of Water Supply Daily - Daily Independent
-- 2026-12-17 13:55 UTC：Balochistan Health Card Program launched at Gwadar hospital - UrduPoint
-- 2026-12-17 05:21 UTC：University of Gwadar announces Spring 2027 teaching jobs: eligibility, how to apply - Pakistan Connect
-- 2026-12-16 17:41 UTC：University of Gwadar Announces Multiple Teaching Jobs - Bloom Pakistan
-- 2026-12-16 14:09 UTC：Gwadar Hospital Trains Buleda Medical Staff - The Daily CPEC
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

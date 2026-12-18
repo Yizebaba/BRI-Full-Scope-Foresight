@@ -17,8 +17,7 @@
 
 - 2026-12-18 07:06 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583169&episodeid=1753138&eventtype=EQ 
 - 2026-12-18 01:40 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583137&episodeid=1753099&eventtype=EQ 
-- 2026-12-17 15:42 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583085&episodeid=1753043&eventtype=EQ 
-- 2026-12-17 14:36 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583079&episodeid=1753036&eventtype=EQ 
+- 2026-12-16 01:00 UTC：Green 级 FL，Flood in Ecuador, Indonesia。https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=4&eventtype=FL 
 - 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=121&eventtype=FL 
 
 ## 自然事件（NASA EONET，近 30 天）

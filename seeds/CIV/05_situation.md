@@ -5,6 +5,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034586&episodeid=2&eventtype=WF 
-- 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034447&episodeid=9&eventtype=WF 
-- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034396&episodeid=11&eventtype=WF 
+- 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034447&episodeid=10&eventtype=WF 
+- 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Côte d'Ivoire。https://www.gdacs.org/report.aspx?eventid=1034508&episodeid=6&eventtype=WF 

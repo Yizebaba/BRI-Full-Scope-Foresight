@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-18 08:05 UTC）
+# 老挝项目周边近期态势（截至 2026-12-18 14:56 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -21,8 +21,8 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-18 02:21 UTC：Thailand targets 2030 for new Mekong rail bridge - TravelMole
+- 2026-12-17 07:00 UTC：China’s pan-Asian railway vision takes shape with Mekong River bridge deal - South China Morning Post
 - 2026-12-15 17:13 UTC：China-Laos Railway to boost agricultural exports - Khmer Times
-- 2026-12-15 10:00 UTC：Five-year Fruitful Operation of China-Laos Railway - 中国科技网
 - 2026-12-15 04:09 UTC：Laos seeks to tap China-Laos Railway to boost agricultural exports - The Star
 - 2026-12-14 01:15 UTC：LAOS-VIENTIANE-LAOS-CHINA RAILWAY-FIFTH ANNIVERSARY-PRESS CONFERENCE - Big News Network.com
 - 2026-12-13 13:56 UTC：Laos-China Railway opens new chapter in Lao history: president - Xinhua
