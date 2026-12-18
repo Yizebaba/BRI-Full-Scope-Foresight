@@ -13,9 +13,4 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-15 18:54 UTC：M4.7，92 km SE of Gul’cha, Kyrgyzstan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw 
-- 2026-12-13 21:13 UTC：M5.4，73 km ENE of Dingxi, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-06-21 00:00 UTC：Green 级 DR，Drought in China, Kyrgyzstan, Kazakhstan, Mongolia。https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=15&eventtype=DR 
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Laos, Myanmar, Nepal, Thailand, Vietnam。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=5&eventtype=DR 
+- 2026-12-13 21:13 UTC：M5.4，74 km ENE of Dingxi, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t 

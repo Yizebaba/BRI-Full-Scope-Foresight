@@ -9,7 +9,3 @@
 
 - 2026-12-15 17:50 UTC：M4.5，48 km SE of Boyuibe, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj 
 - 2026-12-11 14:39 UTC：M4.6，93 km WSW of Challapata, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2022-09-21 00:00 UTC：Orange 级 DR，Drought in Aruba, Bolivia, Brazil, Colombia, , French Guiana, Guyana, Panama, Peru, Suriname, Venezuela。https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=17&eventtype=DR 

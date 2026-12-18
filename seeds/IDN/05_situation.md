@@ -13,13 +13,6 @@
 
 - 2026-12-14 11:06 UTC：M4.6，31 km NNW of Bima, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642 
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-17 15:42 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583085&episodeid=1753043&eventtype=EQ 
-- 2026-12-17 14:36 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583079&episodeid=1753036&eventtype=EQ 
-- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=115&eventtype=FL 
-- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Singapore, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=23&eventtype=DR 
-
 ## 自然事件（NASA EONET，近 30 天）
 
 - 2026-12-08 00:00 UTC：Volcanoes，Karangtang Volcano, Indonesia。https://volcano.si.edu/volcano.cfm?vn=267020 

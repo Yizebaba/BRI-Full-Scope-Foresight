@@ -8,12 +8,3 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-16 04:00 UTC：CDC Travel Notices Level 2 - Yellow Fever in Ghana。https://wwwnc.cdc.gov/travel/notices/level2/yellow-fever-ghana 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034362&episodeid=9&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034363&episodeid=7&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034473&episodeid=5&eventtype=WF 
-- 2026-12-06 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034452&episodeid=6&eventtype=WF 
-- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034453&episodeid=7&eventtype=WF 
-- 2026-12-03 00:00 UTC：Green 级 WF，Forest fires in Ghana。https://www.gdacs.org/report.aspx?eventid=1034325&episodeid=15&eventtype=WF 
