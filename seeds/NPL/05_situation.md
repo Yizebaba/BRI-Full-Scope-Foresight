@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-18 02:07 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-18 08:05 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -56,6 +56,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-18 06:37 UTC：Protest held in front of Israeli embassy over killing of Nepali peacekeepers - OnlineKhabar English News。https://news.google.com/rss/articles/CBMifkFVX3lxTE1JU3pqOEJUUUg0ZmxvTEs4elJiR01ZZDZJQ0l6dlVtc2s1Vzcwa2N4S251Ykp0Q0VVeHZOT29aSFBjM2dtOXVvbVplOHNPUVMxQ3NoY19pVDhRU1ZGdV9LeXpBZnBENDZ0OV9iSHRGcU9kZV85UFo2RUpldUdIdw?oc=5
 - 2026-12-15 17:25 UTC：Bhote Koshi flash floods leave 8 South Koreans missing and 10 stranded - Nepalnews.com。https://news.google.com/rss/articles/CBMimgNBVV95cUxQSEVkM0VmNFJnSkxFYk4zMGZCS0dSM0F0RTg5Y1lmdjVqOGVLUWZQdGZTaXlzekc4cFZpR2JXT3dfOXB2V2wzOWNoQ0VFcWh1bXNhWmh4WmdmMlNZNndPVnZPOFN3UFRWV0RXMGgtdEx3MjhtekpEemtGQjdMTm5WMTRHM3hQeUtfLWVQX215SENYbTRtMWNSWTA1S3JXTHFrQXRxWE41aW5TYWpoWFNpb3Uwc3lQSnZHc0ZQVE1KdzVRTlBfS0xxSDFlWUg4VkRmNGl5bHYxa05FMTBuRDRVQjdwT0N4RHZKZFNBTTFwUUlUbU1EU0w1SWJzbDJyMk50ak9tMHhvcUZBVHp6Mkl2VEF3WDRua2FYU3VZVWpTaEUtdnBCRXdRNnhZRkhybGlCR1NaVGxVaEZWYmNXR2tNZUhUOWUzWW12N2VpVFpTMUpBNDhVbFpUUGVJUnQzSFY3YV80OU5IdmQ2SFZtX2lkMzgyRERYUGhXZ3ZqdjBqaFVmODJhZTVqUThrMU9jY083S3o5M294YjdQZw?oc=5
 - 2026-12-13 14:51 UTC：Rasuwa floods cause over Rs 89 billion in physical damage to energy sector - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZ3c1h1alBuWEsxNl91SWo3NG00UzBNZlYyblNkUmJzUW5OeHl0WEtnZE44OWJJSm03V2x0Wjg1dmFWZTZnYzVvRnhVRlJseEZfSFNIZllQajlDSU1KbHlxUDViQThjYzU0ZDJoVmdYX0dHQ181VTZjeHNmZjdYSzVYeldvdXJRUFZEekhhRnM3Z3JDWW1YNHhqSlVENXVEX2ZhVXhmRE00d2xrX2ZtYUVLQng?oc=5
 
