@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-18 19:40 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-18 23:33 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -83,14 +83,14 @@
 - 2026-12-16 13:34 UTC：Pakistan denounces the death of ten civilians and one soldier in an attack near Gwadar - Demócrata。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZi1YYTJVaEpYUlhkMDd2YTJVTUh4dGlsWmVxazBuMnVHWDNYbUozUzg5UUd2cmRHSkpNZzVPR2RweFJmQ1VWQ0U5NTF4bTlkeTk3bEZHWlJqcEFlVXA4VjV0MmFfekdNMHk3QVA4ZkxTYmFXbEQ0YnJ1eUUzTUdac2tCSE02WjlIa3o3dW5pc3pYdWVMNWxCXzZMRWpjUjBOQURxWDh1bldGYk1FREx3RENrSTBMeUh5ZUpoVW9oTnp1OWhST2s3btIBzgFBVV95cUxNMnNLbjcyUEdsZjBkY240SGQtaXdfcnNjeFozWWFCOVIwanRTQVdpd3FVTnpwcVgxYU5ONno0MGFuenFac0MxcnZTZlB0SDhNUkdMQWFXTmdLRkx2cHZBMmwyRnBhVDFqU2hGLTM5RjVpc3FMbTE2R1N6azlkVEwxTE1CZ0lGSTBTdGp3NHJHVnNIOXAtSW5SajBneF9NOUR2UEhzRWd5bjVUUmpUUTBfeHZ5UkdtbHpJNjdhNnFMb2VtUzNreGhHd2l4anZFQQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-18 15:30 UTC：Gwadar and Pasni Agree on 12-Hour Daily Water Supply - The Daily CPEC
+- 2026-12-18 20:27 UTC：Balochistan Excise Department Seizes 5,016 Bottles of Foreign Liquor and Beer in Gwadar - Daily Independent
+- 2026-12-18 20:07 UTC：Bugti Reviews Gwadar Development and Fisheries Initiatives During Pasni Visit - Daily Independent
+- 2026-12-18 18:57 UTC：Pak’s Gwadar Port faces challenges as Chinese operator shifts operations - BizzBuzz
+- 2026-12-18 16:22 UTC：Gwadar and Pasni Agree on 12-Hour Daily Water Supply - The Daily CPEC
 - 2026-12-18 14:53 UTC：Gwadar and Pasni to Receive 750,000 Gallons of Water Daily - Daily Independent
 - 2026-12-18 13:58 UTC：Gwadar, Pasni to receive 750,000 gallons of water daily Breaking - Independent News Pakistan
 - 2026-12-18 13:45 UTC：5,016 Bottles of Foreign Liquor and Beer Seized in Gwadar Smuggling Operation - UrduPoint
 - 2026-12-18 12:08 UTC：Pakistan's Gwadar dream wobbles as BLF claims 100-plus military deaths, China scales back - The Times of India
-- 2026-12-18 11:51 UTC：Gwadar Crackdown: Balochistan Excise Intercepts 5,016 Bottles of Smuggled Foreign Liquor - https://quettavoice.com/
-- 2026-12-18 11:30 UTC：Pakistan's Gwadar Port Faces Challenges As Chinese Operator Shifts Operations: Report - Mena FN
-- 2026-12-18 11:20 UTC：Gwadar Port operator shifts management to Karachi: Report - Howl.link
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
