@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-19 08:30 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-19 14:33 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -23,45 +23,9 @@
 
 周边自然事件：扫描期间没有记录。
 
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
-- 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
-- 2026-12-13 05:26 UTC：Rasuwa-Bhote Koshi Flood Caused by Climate Change, Not Rain: National Planning Commission Report - Ratopati。https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0dPVDJnSHpSbDFaYW9GYXZnTmRDS3B5WXpnb1pvb2RzYUc3SEZzSUgwWWFMSzJPRlNrU0hfWHp4SkwyN3FWOTdkeWY1RlNJRk9pcVRoQ1czUjFsSDNlN0xJZkxTZW5pWTBfSk96QVNRbWg3bVMxTUlfTUswNm5WaGNPeUVyREZBODlMRExpQjBtZm43cE12TTI1YW5TRi12cDNRSU94TThPWGhrbndxT1pySno3ZTYxaUlnWi01Rl82dlBReWliZkFPaUVvWDRCYkFpWlRHMA?oc=5
-- 2026-12-13 05:11 UTC：Rasuwa-Bhotekoshi Flood Causes Severe Damage to Infrastructure and Cultural Heritage - Ratopati。https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbHZIYVJtOU16aWIwWDFFUHlwbXkya25Sd0k5c1lJYVRQcGMyUTJocVk3enI1ems0bTBacV9ncGlPZERwTzQ1NW40bllrT0FYMmJJaHBpeG82aUtaTUFOb3dIelJYQ1cxNW9HSV8tSXNOQjdCWjM1alBaTEV6dFhzWnhON0JjNGtZVjExb0dWRTJPdDJCVk1kN3pVRmc1V1hKX1d6QVBpVzRVNmtCNGdSeDZvVG9sTlRhWnRIOEdWS3ZZcnhDTmN6MlJWdmFVamdoZ2FqREZfT0FnZ0pTYVNWRFNoZ29kT2V3T1ZLNVk3bw?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
-- 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
-- 2026-12-18 09:12 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Hamro Patro
-- 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
-- 2026-12-16 22:38 UTC：Nepal, China resume trade through Tatopani border crossing for 10 days in December - Daily Excelsior
-- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
-- 2026-12-16 02:22 UTC：Tatopani border to open for 10 days - The Rising Nepal
-- 2026-12-15 11:37 UTC：Tatopani border crossing to reopen for 10 days in December - myRepublica
-
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-18 06:37 UTC：Protest held in front of Israeli embassy over killing of Nepali peacekeepers - OnlineKhabar English News。https://news.google.com/rss/articles/CBMifkFVX3lxTE1JU3pqOEJUUUg0ZmxvTEs4elJiR01ZZDZJQ0l6dlVtc2s1Vzcwa2N4S251Ykp0Q0VVeHZOT29aSFBjM2dtOXVvbVplOHNPUVMxQ3NoY19pVDhRU1ZGdV9LeXpBZnBENDZ0OV9iSHRGcU9kZV85UFo2RUpldUdIdw?oc=5
-- 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
-- 2026-12-15 11:42 UTC：Bhotekoshi Flood Victims Endure Hardship Four Months Later - Ratopati。https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3VMdlpHbzRtRUF4V0MtbFpoTXRVVHRodlUxUWNfV0FCS3VncjBGZ2FZVEswdTBoQ3lTTVpBbk9adGVtc1dFRmxRaGhISjJqUGpWYWpsQjl4Rk51c190bHBoTXpnWkw3SEdLdEJvUXhnOGV5ZDZVeks0bFZpazJ4TjJIQXFualRvRFUtNkR2b3REWVEyOW5jTjF0aw?oc=5
-- 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
-- 2026-12-15 02:07 UTC：Timure Health Post Operates Temporarily After Flood Damage - Ratopati。https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1J0ck05ZjQ2Z1BOZGJpU25adDhiNXNhbjM3YllUT1FnZkotQk9WQ2d1bS1XTW1id09NT0hubXZGdzlESlFDbzZNNllxd2FuUExibS1Da0RHQXJxOC16Zk1lYkxsS2RGYUo0bTlvbkVMeVVYZUJYUTRKY2p1dE1rSUJTeC1ud011cmFXd2dR?oc=5
-- 2026-12-15 02:02 UTC：Timure Health Post Operates Temporarily After Flood Damage - Hamro Patro。https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmVjbkVtejVXS0kxTUJwemViWk5SNFZaUWdSN2pWZ1EtRm1hcmJPVjBZQl9SX25OTnlOZFY0bFpFNFVLNllWYjMzeU9tZWpqazI2SVFWVXBEbmlUcFhCTkY0eU5Da0hjVnNvZUtPMjhxQ2RiaS1fYk91ZUdsb2h3eXdyNTVYdDNJVTJMcTNRZU5fWjF6UFJ0d3MzSGpOX094elZ5M3ZsbXhhcnNfQ3c5TXA2VV93S285MWRjVQ?oc=5
-- 2026-12-13 05:26 UTC：Rasuwa-Bhote Koshi Flood Caused by Climate Change, Not Rain: National Planning Commission Report - Ratopati。https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0dPVDJnSHpSbDFaYW9GYXZnTmRDS3B5WXpnb1pvb2RzYUc3SEZzSUgwWWFMSzJPRlNrU0hfWHp4SkwyN3FWOTdkeWY1RlNJRk9pcVRoQ1czUjFsSDNlN0xJZkxTZW5pWTBfSk96QVNRbWg3bVMxTUlfTUswNm5WaGNPeUVyREZBODlMRExpQjBtZm43cE12TTI1YW5TRi12cDNRSU94TThPWGhrbndxT1pySno3ZTYxaUlnWi01Rl82dlBReWliZkFPaUVvWDRCYkFpWlRHMA?oc=5
-- 2026-12-13 05:11 UTC：Rasuwa-Bhotekoshi Flood Causes Severe Damage to Infrastructure and Cultural Heritage - Ratopati。https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbHZIYVJtOU16aWIwWDFFUHlwbXkya25Sd0k5c1lJYVRQcGMyUTJocVk3enI1ems0bTBacV9ncGlPZERwTzQ1NW40bllrT0FYMmJJaHBpeG82aUtaTUFOb3dIelJYQ1cxNW9HSV8tSXNOQjdCWjM1alBaTEV6dFhzWnhON0JjNGtZVjExb0dWRTJPdDJCVk1kN3pVRmc1V1hKX1d6QVBpVzRVNmtCNGdSeDZvVG9sTlRhWnRIOEdWS3ZZcnhDTmN6MlJWdmFVamdoZ2FqREZfT0FnZ0pTYVNWRFNoZ29kT2V3T1ZLNVk3bw?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-18 20:14 UTC：Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana
-- 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
-- 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
-- 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
-- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
-- 2026-12-15 07:39 UTC：Timure Health Post resumes services - OnlineKhabar English News
-- 2026-12-15 07:03 UTC：Timure Health Post resumes services - The Rising Nepal
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -70,13 +34,6 @@
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-14 03:20 UTC：Hydro rebuild cost after flood over Rs. 218B - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTFBweHlZUHhGT1hkV0k2VmFmU05KT3plMG5BRUEwc2xUakNDUk5iRE1SMHotYmFtN29FeE5fYXhCaVZhQlREY0ltNmxxNkZsc3k3?oc=5
-- 2026-12-13 14:51 UTC：Rasuwa floods cause over Rs 89 billion in physical damage to energy sector - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZ3c1h1alBuWEsxNl91SWo3NG00UzBNZlYyblNkUmJzUW5OeHl0WEtnZE44OWJJSm03V2x0Wjg1dmFWZTZnYzVvRnhVRlJseEZfSFNIZllQajlDSU1KbHlxUDViQThjYzU0ZDJoVmdYX0dHQ181VTZjeHNmZjdYSzVYeldvdXJRUFZEekhhRnM3Z3JDWW1YNHhqSlVENXVEX2ZhVXhmRE00d2xrX2ZtYUVLQng?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
 
 ## 吉隆—加德满都跨境铁路（规划）
 

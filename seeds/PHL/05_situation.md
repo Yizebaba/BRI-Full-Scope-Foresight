@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-15 13:11 UTC：M4.9，3 km WNW of Nuing, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br 
-- 2026-12-12 09:27 UTC：M4.9，12 km ESE of Bukid, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2 
