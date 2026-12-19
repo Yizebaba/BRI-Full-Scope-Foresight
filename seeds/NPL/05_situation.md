@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-19 18:45 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-19 22:00 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -64,8 +64,8 @@
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
 - 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
+- 2026-12-15 14:24 UTC：Nepali prime minister demands global climate action after Himalayan disaster - New Age BD
 - 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
-- 2026-12-15 07:39 UTC：Timure Health Post resumes services - OnlineKhabar English News
 
 ## 上特里苏利 3A 水电站（60 MW）
 

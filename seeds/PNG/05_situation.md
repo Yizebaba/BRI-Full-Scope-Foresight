@@ -9,7 +9,6 @@
 
 - 2026-12-16 08:09 UTC：M4.6，3 km E of Kimbe, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu 
 - 2026-12-13 01:51 UTC：M4.9，28 km SSW of Mendi, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn 
-- 2026-12-12 20:37 UTC：M4.9，41 km WSW of Panguna, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj 
 
 ## 灾害警报（GDACS，近 14 天）
 
