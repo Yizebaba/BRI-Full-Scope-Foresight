@@ -14,4 +14,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-19 08:22 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1583340&episodeid=1753333&eventtype=EQ 
-- 2026-12-18 13:23 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1583203&episodeid=1753177&eventtype=EQ 
