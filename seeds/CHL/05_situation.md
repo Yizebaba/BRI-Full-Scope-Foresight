@@ -9,4 +9,3 @@
 
 - 2026-12-18 10:29 UTC：M4.5，48 km SE of San Pedro de Atacama, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v 
 - 2026-12-13 12:41 UTC：M4.6，24 km WSW of Ovalle, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609 
-- 2026-12-13 00:32 UTC：M4.5，36 km WNW of Ollagüe, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9 

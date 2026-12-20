@@ -19,10 +19,10 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034630&episodeid=2&eventtype=WF 
-- 2026-12-10 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034632&episodeid=2&eventtype=WF 
-- 2026-12-09 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034633&episodeid=2&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034556&episodeid=4&eventtype=WF 
 - 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034348&episodeid=15&eventtype=WF 
+- 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034550&episodeid=6&eventtype=WF 
 - 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034514&episodeid=6&eventtype=WF 
-- 2026-12-06 00:00 UTC：Green 级 WF，Forest fires in Benin, Nigeria。https://www.gdacs.org/report.aspx?eventid=1034639&episodeid=1&eventtype=WF 
-- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034476&episodeid=10&eventtype=WF 
+- 2026-12-06 00:00 UTC：Green 级 WF，Forest fires in Benin, Nigeria。https://www.gdacs.org/report.aspx?eventid=1034639&episodeid=2&eventtype=WF 
+- 2026-12-05 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034476&episodeid=11&eventtype=WF 
+- 2026-12-04 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034520&episodeid=5&eventtype=WF 
