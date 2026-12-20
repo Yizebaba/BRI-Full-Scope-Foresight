@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-20 00:46 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-20 06:06 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,12 +24,11 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-19 04:29 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
+- 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
 - 2026-12-19 00:00 UTC：Glacier collapse caused Bhotekoshi floods: Chinese Embassy - nepalkhabar。https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yZHM2ZW1qNFZ3dy1jQWNiNnVjTWQzRDNsTXFXYjJQcTAtQW1mczU4SmVRNTFwMnd0bDZhVVdyU2xHS0cwd25ZRE5BeWZfc21pa09LemRhVFk?oc=5
-- 2026-12-18 12:53 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
 - 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
-- 2026-12-13 05:26 UTC：Rasuwa-Bhote Koshi Flood Caused by Climate Change, Not Rain: National Planning Commission Report - Ratopati。https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0dPVDJnSHpSbDFaYW9GYXZnTmRDS3B5WXpnb1pvb2RzYUc3SEZzSUgwWWFMSzJPRlNrU0hfWHp4SkwyN3FWOTdkeWY1RlNJRk9pcVRoQ1czUjFsSDNlN0xJZkxTZW5pWTBfSk96QVNRbWg3bVMxTUlfTUswNm5WaGNPeUVyREZBODlMRExpQjBtZm43cE12TTI1YW5TRi12cDNRSU94TThPWGhrbndxT1pySno3ZTYxaUlnWi01Rl82dlBReWliZkFPaUVvWDRCYkFpWlRHMA?oc=5
-- 2026-12-13 05:11 UTC：Rasuwa-Bhotekoshi Flood Causes Severe Damage to Infrastructure and Cultural Heritage - Ratopati。https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbHZIYVJtOU16aWIwWDFFUHlwbXkya25Sd0k5c1lJYVRQcGMyUTJocVk3enI1ems0bTBacV9ncGlPZERwTzQ1NW40bllrT0FYMmJJaHBpeG82aUtaTUFOb3dIelJYQ1cxNW9HSV8tSXNOQjdCWjM1alBaTEV6dFhzWnhON0JjNGtZVjExb0dWRTJPdDJCVk1kN3pVRmc1V1hKX1d6QVBpVzRVNmtCNGdSeDZvVG9sTlRhWnRIOEdWS3ZZcnhDTmN6MlJWdmFVamdoZ2FqREZfT0FnZ0pTYVNWRFNoZ29kT2V3T1ZLNVk3bw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
@@ -46,6 +45,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-20 02:40 UTC：Home Minister assures flood victims of additional relief, support - myRepublica。https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjJ1NDFDaUJ6TXRnLXNRYkpPdDdPcGd2dUUwNGNSRnRDSFlobFF6dVdNcGJoOFpoM3o5TkptN0F6alRybUtfWDAtQl9ENWtaMktyYllDU1FwWFIyNmEtcmRiR3cyY0ZuZ0F1dXVKTUNmZ2p2NGtrY091akVfQlY5TE5KT2ppR1dyTXpGY2dhX2d4YzFMY0VFOC1vX0VmdjBTdVZvYTVwWnJOdHRKZ2NodUYyZkxzTTJ1TGF3?oc=5
 - 2026-12-19 16:12 UTC：Home Minister Sudhan Gurung Visits Rasuwa Flood-Affected Areas, Reviews Relief Efforts - Ratopati。https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm42cFdYN2pDNDRkdEt4X1hTSG9laUQyMFlOcW82ZTdxWFRiamtQODBSd3BSaTBPRU5HUWZ5cVd0OW5zWmZOcGliUFllRDdPTFlDaW92bjBud1ZEdXROSjBGY2xxd2xOc3U3UTZYeWNKNlJWMl93Q3lMYldzcF81eFZlUjBTNWMta0N0UlhTXzBTdUNHN0E?oc=5
 - 2026-12-18 12:53 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-18 06:37 UTC：Protest held in front of Israeli embassy over killing of Nepali peacekeepers - OnlineKhabar English News。https://news.google.com/rss/articles/CBMifkFVX3lxTE1JU3pqOEJUUUg0ZmxvTEs4elJiR01ZZDZJQ0l6dlVtc2s1Vzcwa2N4S251Ykp0Q0VVeHZOT29aSFBjM2dtOXVvbVplOHNPUVMxQ3NoY19pVDhRU1ZGdV9LeXpBZnBENDZ0OV9iSHRGcU9kZV85UFo2RUpldUdIdw?oc=5
@@ -54,18 +54,16 @@
 - 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
 - 2026-12-15 02:07 UTC：Timure Health Post Operates Temporarily After Flood Damage - Ratopati。https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1J0ck05ZjQ2Z1BOZGJpU25adDhiNXNhbjM3YllUT1FnZkotQk9WQ2d1bS1XTW1id09NT0hubXZGdzlESlFDbzZNNllxd2FuUExibS1Da0RHQXJxOC16Zk1lYkxsS2RGYUo0bTlvbkVMeVVYZUJYUTRKY2p1dE1rSUJTeC1ud011cmFXd2dR?oc=5
 - 2026-12-15 02:02 UTC：Timure Health Post Operates Temporarily After Flood Damage - Hamro Patro。https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmVjbkVtejVXS0kxTUJwemViWk5SNFZaUWdSN2pWZ1EtRm1hcmJPVjBZQl9SX25OTnlOZFY0bFpFNFVLNllWYjMzeU9tZWpqazI2SVFWVXBEbmlUcFhCTkY0eU5Da0hjVnNvZUtPMjhxQ2RiaS1fYk91ZUdsb2h3eXdyNTVYdDNJVTJMcTNRZU5fWjF6UFJ0d3MzSGpOX094elZ5M3ZsbXhhcnNfQ3c5TXA2VV93S285MWRjVQ?oc=5
-- 2026-12-13 05:26 UTC：Rasuwa-Bhote Koshi Flood Caused by Climate Change, Not Rain: National Planning Commission Report - Ratopati。https://news.google.com/rss/articles/CBMi1wFBVV95cUxOa0dPVDJnSHpSbDFaYW9GYXZnTmRDS3B5WXpnb1pvb2RzYUc3SEZzSUgwWWFMSzJPRlNrU0hfWHp4SkwyN3FWOTdkeWY1RlNJRk9pcVRoQ1czUjFsSDNlN0xJZkxTZW5pWTBfSk96QVNRbWg3bVMxTUlfTUswNm5WaGNPeUVyREZBODlMRExpQjBtZm43cE12TTI1YW5TRi12cDNRSU94TThPWGhrbndxT1pySno3ZTYxaUlnWi01Rl82dlBReWliZkFPaUVvWDRCYkFpWlRHMA?oc=5
-- 2026-12-13 05:11 UTC：Rasuwa-Bhotekoshi Flood Causes Severe Damage to Infrastructure and Cultural Heritage - Ratopati。https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbHZIYVJtOU16aWIwWDFFUHlwbXkya25Sd0k5c1lJYVRQcGMyUTJocVk3enI1ems0bTBacV9ncGlPZERwTzQ1NW40bllrT0FYMmJJaHBpeG82aUtaTUFOb3dIelJYQ1cxNW9HSV8tSXNOQjdCWjM1alBaTEV6dFhzWnhON0JjNGtZVjExb0dWRTJPdDJCVk1kN3pVRmc1V1hKX1d6QVBpVzRVNmtCNGdSeDZvVG9sTlRhWnRIOEdWS3ZZcnhDTmN6MlJWdmFVamdoZ2FqREZfT0FnZ0pTYVNWRFNoZ29kT2V3T1ZLNVk3bw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 20:14 UTC：Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana
 - 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
+- 2026-12-18 09:12 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Hamro Patro
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
 - 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
-- 2026-12-15 08:10 UTC：MP Acharya urges government to finalise new Rasuwagadhi border crossing and highway alignment - OnlineKhabar English News
-- 2026-12-15 07:39 UTC：Timure Health Post resumes services - OnlineKhabar English News
+- 2026-12-15 14:24 UTC：Nepali prime minister demands global climate action after Himalayan disaster - New Age BD
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -73,7 +71,6 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-18 06:37 UTC：Protest held in front of Israeli embassy over killing of Nepali peacekeepers - OnlineKhabar English News。https://news.google.com/rss/articles/CBMifkFVX3lxTE1JU3pqOEJUUUg0ZmxvTEs4elJiR01ZZDZJQ0l6dlVtc2s1Vzcwa2N4S251Ykp0Q0VVeHZOT29aSFBjM2dtOXVvbVplOHNPUVMxQ3NoY19pVDhRU1ZGdV9LeXpBZnBENDZ0OV9iSHRGcU9kZV85UFo2RUpldUdIdw?oc=5
-- 2026-12-16 08:00 UTC：Himalayan flood death toll passes 1,000 as search continues - 朝日新聞。https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1akpPVFF4R3l4aHY4UHhycEtsZEpyZzVlbDJlUmxBN0ltWUZNNWxnZnZfNXJ3V09tSkpXUzBuZ196N1ZxWG5nRElFaEZsS0RxeTk5anc5QmJUeFJfd0E?oc=5
 - 2026-12-15 17:25 UTC：Bhote Koshi flash floods leave 8 South Koreans missing and 10 stranded - Nepalnews.com。https://news.google.com/rss/articles/CBMimgNBVV95cUxQSEVkM0VmNFJnSkxFYk4zMGZCS0dSM0F0RTg5Y1lmdjVqOGVLUWZQdGZTaXlzekc4cFZpR2JXT3dfOXB2V2wzOWNoQ0VFcWh1bXNhWmh4WmdmMlNZNndPVnZPOFN3UFRWV0RXMGgtdEx3MjhtekpEemtGQjdMTm5WMTRHM3hQeUtfLWVQX215SENYbTRtMWNSWTA1S3JXTHFrQXRxWE41aW5TYWpoWFNpb3Uwc3lQSnZHc0ZQVE1KdzVRTlBfS0xxSDFlWUg4VkRmNGl5bHYxa05FMTBuRDRVQjdwT0N4RHZKZFNBTTFwUUlUbU1EU0w1SWJzbDJyMk50ak9tMHhvcUZBVHp6Mkl2VEF3WDRua2FYU3VZVWpTaEUtdnBCRXdRNnhZRkhybGlCR1NaVGxVaEZWYmNXR2tNZUhUOWUzWW12N2VpVFpTMUpBNDhVbFpUUGVJUnQzSFY3YV80OU5IdmQ2SFZtX2lkMzgyRERYUGhXZ3ZqdjBqaFVmODJhZTVqUThrMU9jY083S3o5M294YjdQZw?oc=5
 - 2026-12-13 14:51 UTC：Rasuwa floods cause over Rs 89 billion in physical damage to energy sector - Nepalnews.com。https://news.google.com/rss/articles/CBMitAFBVV95cUxOTWZ3c1h1alBuWEsxNl91SWo3NG00UzBNZlYyblNkUmJzUW5OeHl0WEtnZE44OWJJSm03V2x0Wjg1dmFWZTZnYzVvRnhVRlJseEZfSFNIZllQajlDSU1KbHlxUDViQThjYzU0ZDJoVmdYX0dHQ181VTZjeHNmZjdYSzVYeldvdXJRUFZEekhhRnM3Z3JDWW1YNHhqSlVENXVEX2ZhVXhmRE00d2xrX2ZtYUVLQng?oc=5
 
