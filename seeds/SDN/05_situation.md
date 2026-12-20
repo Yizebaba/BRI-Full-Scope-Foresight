@@ -13,3 +13,9 @@
 ## 国际新闻要闻（经 World Monitor）
 
 - 2026-10-19 12:00 UTC：UN condemns deadly wave of drone strikes in war-torn Sudan（UN News）。https://news.un.org/feed/view/en/story/2026/10/1168628 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034648&episodeid=4&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034535&episodeid=10&eventtype=WF 
+- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034471&episodeid=16&eventtype=WF 

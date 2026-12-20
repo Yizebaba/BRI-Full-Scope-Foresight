@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-18 10:29 UTC：M4.5，48 km SE of San Pedro de Atacama, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v 
-- 2026-12-13 12:41 UTC：M4.6，24 km WSW of Ovalle, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609 
