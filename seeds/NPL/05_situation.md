@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-20 17:11 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-20 20:41 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -35,11 +35,11 @@
 - 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
-- 2026-12-18 09:12 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Hamro Patro
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
 - 2026-12-16 22:38 UTC：Nepal, China resume trade through Tatopani border crossing for 10 days in December - Daily Excelsior
 - 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
 - 2026-12-16 02:22 UTC：Tatopani border to open for 10 days - The Rising Nepal
+- 2026-12-15 14:24 UTC：Nepali prime minister demands global climate action after Himalayan disaster - New Age BD
 
 ## 热索瓦加迪（Timure）口岸边检站
 
@@ -64,12 +64,17 @@
 - 2026-12-18 20:14 UTC：Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana
 - 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
-- 2026-12-18 09:12 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Hamro Patro
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
+- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
 
 ## 上特里苏利 3A 水电站（60 MW）
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-18 06:37 UTC：Protest held in front of Israeli embassy over killing of Nepali peacekeepers - OnlineKhabar English News。https://news.google.com/rss/articles/CBMifkFVX3lxTE1JU3pqOEJUUUg0ZmxvTEs4elJiR01ZZDZJQ0l6dlVtc2s1Vzcwa2N4S251Ykp0Q0VVeHZOT29aSFBjM2dtOXVvbVplOHNPUVMxQ3NoY19pVDhRU1ZGdV9LeXpBZnBENDZ0OV9iSHRGcU9kZV85UFo2RUpldUdIdw?oc=5
+- 2026-12-16 08:00 UTC：Himalayan flood death toll passes 1,000 as search continues - 朝日新聞。https://news.google.com/rss/articles/CBMiXkFVX3lxTFB1akpPVFF4R3l4aHY4UHhycEtsZEpyZzVlbDJlUmxBN0ltWUZNNWxnZnZfNXJ3V09tSkpXUzBuZ196N1ZxWG5nRElFaEZsS0RxeTk5anc5QmJUeFJfd0E?oc=5
+- 2026-12-15 17:25 UTC：Bhote Koshi flash floods leave 8 South Koreans missing and 10 stranded - Nepalnews.com。https://news.google.com/rss/articles/CBMimgNBVV95cUxQSEVkM0VmNFJnSkxFYk4zMGZCS0dSM0F0RTg5Y1lmdjVqOGVLUWZQdGZTaXlzekc4cFZpR2JXT3dfOXB2V2wzOWNoQ0VFcWh1bXNhWmh4WmdmMlNZNndPVnZPOFN3UFRWV0RXMGgtdEx3MjhtekpEemtGQjdMTm5WMTRHM3hQeUtfLWVQX215SENYbTRtMWNSWTA1S3JXTHFrQXRxWE41aW5TYWpoWFNpb3Uwc3lQSnZHc0ZQVE1KdzVRTlBfS0xxSDFlWUg4VkRmNGl5bHYxa05FMTBuRDRVQjdwT0N4RHZKZFNBTTFwUUlUbU1EU0w1SWJzbDJyMk50ak9tMHhvcUZBVHp6Mkl2VEF3WDRua2FYU3VZVWpTaEUtdnBCRXdRNnhZRkhybGlCR1NaVGxVaEZWYmNXR2tNZUhUOWUzWW12N2VpVFpTMUpBNDhVbFpUUGVJUnQzSFY3YV80OU5IdmQ2SFZtX2lkMzgyRERYUGhXZ3ZqdjBqaFVmODJhZTVqUThrMU9jY083S3o5M294YjdQZw?oc=5
 
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
