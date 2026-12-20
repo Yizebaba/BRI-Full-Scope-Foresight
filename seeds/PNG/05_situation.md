@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-16 08:09 UTC：M4.6，3 km E of Kimbe, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-19 08:22 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1583340&episodeid=1753333&eventtype=EQ 
