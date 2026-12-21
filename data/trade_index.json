@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-14T20:01:40Z",
+"generated": "2026-12-21T11:08:41Z",
 "source": "UN Comtrade 公共预览接口",
 "countries": {
 "NPL": {
@@ -297,9 +297,9 @@
 "china_year": 2025
 },
 "BDI": {
-"year": 2023,
+"year": 2025,
 "basis": "本国申报",
-"n_ind": 95,
+"n_ind": 97,
 "n_partners": 25,
 "china_year": 2025
 },
@@ -325,46 +325,46 @@
 "china_year": 2025
 },
 "TCD": {
-"year": 2024,
+"year": 2025,
 "basis": "镜像：各国对它的申报",
 "n_ind": 0,
 "n_partners": 25,
-"china_year": null
+"china_year": 2025
 },
 "COM": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 88,
+"n_partners": 25,
+"china_year": 2025
 },
 "COD": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
 "china_year": 2025
 },
 "COG": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2024,
+"basis": "本国申报",
+"n_ind": 97,
+"n_partners": 25,
+"china_year": 2025
 },
 "CIV": {
-"year": null,
-"basis": null,
-"n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"year": 2025,
+"basis": "本国申报",
+"n_ind": 96,
+"n_partners": 25,
+"china_year": 2025
 },
 "GNQ": {
-"year": null,
-"basis": null,
+"year": 2025,
+"basis": "镜像：各国对它的申报",
 "n_ind": 0,
-"n_partners": 0,
-"china_year": null
+"n_partners": 25,
+"china_year": 2025
 },
 "ERI": {
 "year": null,
