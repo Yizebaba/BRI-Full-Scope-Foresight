@@ -7,6 +7,7 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-20 14:41 UTC：M4.5，101 km W of El Aguilar, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm 
 - 2026-12-18 22:38 UTC：M5.1，100 km W of El Aguilar, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t 
 - 2026-12-18 14:24 UTC：M4.5，90 km WNW of San Antonio de los Cobres, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r 
 - 2026-12-15 06:43 UTC：M4.6，97 km WSW of Abra Pampa, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6 
@@ -14,4 +15,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-20 14:41 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1583530&episodeid=1753584&eventtype=EQ 
 - 2026-11-26 01:00 UTC：Green 级 FL，Flood in Argentina。https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=9&eventtype=FL 

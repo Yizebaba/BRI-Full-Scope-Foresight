@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-20 20:41 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-21 00:20 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -53,13 +53,6 @@
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-19 01:54 UTC：22 police and patrolling posts closed in Mansehra - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yZHhRNGFFNXhScnVEVi16VHFpZHRPNk5VWElzeVptMW1EUjI3bmZXZFlBMVpKSGN1RDExYXZTY3lubjQ5YzN6OA?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-19 10:56 UTC：Pakistan Seeks $1.1 Billion Chinese Loan for Karakoram Highway Project - TechJuice
-- 2026-12-18 12:39 UTC：Pakistan struggles to secure Chinese funding for key CPEC project amid mounting debt - Social News XYZ
 
 ## 卡洛特水电站（720 MW）
 
@@ -83,13 +76,13 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-20 18:20 UTC：Pakistan faces 'strategic retreat' in Balochistan as insecurity hits Reko Diq, Gwadar: Report - The Hawk
+- 2026-12-20 18:13 UTC：Pakistan faces ‘strategic retreat’ in Balochistan as insecurity hits Reko Diq, Gwadar: Report - Social News XYZ
 - 2026-12-20 05:16 UTC：pakistan-navy-balochistan-excise-recover-large-consignment-smuggled-liquor-pishukan-gwadar Archives - TV ONE USA
 - 2026-12-19 21:16 UTC：Education Reforms Essential for Brighter Future, Says Nodezai - Daily Independent
 - 2026-12-19 20:29 UTC：Pakistan Navy Seizes Large Liquor Consignment In Joint Anti-Smuggling Operation In Gwadar - WE News English
 - 2026-12-19 18:01 UTC：As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s Security Bill Alone - Outlook India
 - 2026-12-19 14:40 UTC：Amir Muqam Announces Compensation, Government Jobs for Gwadar and Pasni Martyrs’ Families - UrduPoint
 - 2026-12-19 11:10 UTC：BLF Claims Responsibility for 9 Terrorists Involved in Pasni-Gwadar Highway Vandalism - Balochistan Pulse
-- 2026-12-19 10:05 UTC：Pakistan Navy seizes large liquor consignment in Gwadar operation - Minute Mirror
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

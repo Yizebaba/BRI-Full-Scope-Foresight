@@ -13,4 +13,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-15 18:54 UTC：M4.7，92 km SE of Gul’cha, Kyrgyzstan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw 
-- 2026-12-13 21:13 UTC：M5.4，74 km ENE of Dingxi, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t 

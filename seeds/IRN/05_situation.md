@@ -16,8 +16,10 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-20 14:37 UTC：M4.6，117 km SSE of Kūh Sefīd, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl 
 - 2026-12-20 03:54 UTC：M4.5，15 km SSE of Shūsh, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-20 14:37 UTC：Green 级 EQ，Earthquake in Iran。https://www.gdacs.org/report.aspx?eventid=1583533&episodeid=1753581&eventtype=EQ 
 - 2026-12-20 03:54 UTC：Green 级 EQ，Earthquake in Iran。https://www.gdacs.org/report.aspx?eventid=1583468&episodeid=1753475&eventtype=EQ 
