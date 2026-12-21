@@ -12,7 +12,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-20 05:48 UTC：M4.9，6 km E of Corinto, Nicaragua。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-20 05:48 UTC：Green 级 EQ，Earthquake in Nicaragua。https://www.gdacs.org/report.aspx?eventid=1583481&episodeid=1753492&eventtype=EQ 

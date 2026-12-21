@@ -15,7 +15,3 @@
 - 2026-12-21 12:40 UTC：M5.3，32 km ESE of Erciş, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg 
 - 2026-12-19 21:36 UTC：M5.8，34 km ESE of Erciş, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn 
 - 2026-12-16 10:45 UTC：M4.5，22 km NNE of Sincik, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ij 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-21 12:40 UTC：Green 级 EQ，Earthquake in Turkey。https://www.gdacs.org/report.aspx?eventid=1583667&episodeid=1753693&eventtype=EQ 
