@@ -15,10 +15,10 @@
 - GDP（现价）：237.38 亿美元（2022 年）
 - GDP 实际增长率（%）：-0.2（2022 年）
 - 人均 GDP（现价）：1057 美元（2022 年）
-- 人口：2562 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：42.9（2022 年）
-- 工业（含建筑业）增加值占 GDP（%）：11.9（2022 年）
-- 服务业增加值占 GDP（%）：44.7（2022 年）
+- 人口：2573 万（2025 年）
+- 农林牧渔业增加值占 GDP（%）：41.7（2022 年）
+- 工业（含建筑业）增加值占 GDP（%）：16.7（2022 年）
+- 服务业增加值占 GDP（%）：45.6（2022 年）
 - 通货膨胀率（CPI，%）：13.4（2019 年）
 - 失业率（%，ILO 估算）：13.6（2025 年）
 - 外国直接投资净流入：8.04 亿美元（2011 年）
@@ -54,7 +54,7 @@
 - 高技术出口占制成品出口（%）：1.4（2010 年）
 - 高技术出口（现价）：3881 万美元（2010 年）
 
-产业结构：农业约占 GDP 的 43%，工业（含建筑业）约 12%，服务业约 45%。
+产业结构：农业约占 GDP 的 42%，工业（含建筑业）约 17%，服务业约 46%。
 
 ## 军事与安全
 
@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：23.00（2023 年）
 - 高技术出口占制成品出口（%）：1.38（2010 年）
 - 高技术出口（现价美元）：3881 万美元（2010 年）
-- 2025 年有本国作者参与的论文约 3,005 篇（OpenAlex），主要学科：Medicine（976）、Social Sciences（263）、Agricultural and Biological Sciences（237）、Engineering（223）、Dentistry（206）、Computer Science（173）、Environmental Science（116）、Business, Management and Accounting（93）
+- 2025 年有本国作者参与的论文约 3,010 篇（OpenAlex），主要学科：Medicine（975）、Social Sciences（264）、Agricultural and Biological Sciences（236）、Engineering（223）、Dentistry（206）、Computer Science（173）、Environmental Science（116）、Business, Management and Accounting（93）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SYR ；Wikidata https://www.wikidata.org/ （CC0）。

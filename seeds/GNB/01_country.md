@@ -12,14 +12,14 @@
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：25.28 亿美元（2025 年）
-- GDP 实际增长率（%）：5.8（2025 年）
-- 人均 GDP（现价）：1124 美元（2025 年）
+- GDP（现价）：25.25 亿美元（2025 年）
+- GDP 实际增长率（%）：5.7（2025 年）
+- 人均 GDP（现价）：1123 美元（2025 年）
 - 人口：225 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：40.6（2025 年）
+- 农林牧渔业增加值占 GDP（%）：40.7（2025 年）
 - 工业（含建筑业）增加值占 GDP（%）：15.7（2025 年）
-- 制造业增加值占 GDP（%）：8.6（2025 年）
-- 服务业增加值占 GDP（%）：39.1（2025 年）
+- 制造业增加值占 GDP（%）：8.5（2025 年）
+- 服务业增加值占 GDP（%）：39.0（2025 年）
 - 通货膨胀率（CPI，%）：0.9（2025 年）
 - 失业率（%，ILO 估算）：2.7（2025 年）
 - 外国直接投资净流入：3357 万美元（2025 年）
@@ -66,7 +66,7 @@
 - 科技期刊论文（篇）：13.70（2023 年）
 - 高技术出口占制成品出口（%）：5.81（2015 年）
 - 高技术出口（现价美元）：18 美元（2015 年）
-- 2025 年有本国作者参与的论文约 79 篇（OpenAlex），主要学科：Medicine（30）、Environmental Science（13）、Social Sciences（10）、Immunology and Microbiology（8）、Agricultural and Biological Sciences（6）、Biochemistry, Genetics and Molecular Biology（5）、Business, Management and Accounting（2）、Economics, Econometrics and Finance（2）
+- 2025 年有本国作者参与的论文约 79 篇（OpenAlex），主要学科：Medicine（30）、Environmental Science（12）、Social Sciences（10）、Immunology and Microbiology（8）、Agricultural and Biological Sciences（7）、Biochemistry, Genetics and Molecular Biology（5）、Business, Management and Accounting（2）、Economics, Econometrics and Finance（2）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/GNB ；Wikidata https://www.wikidata.org/ （CC0）。

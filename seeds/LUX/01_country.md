@@ -5,10 +5,10 @@
 ## 国家机构与领导人（Wikidata，现任）
 
 - 国家元首：纪尧姆大公储（Guillaume V, Grand Duke of Luxembourg）；职位：卢森堡大公（Grand Duke of Luxembourg）
-- 政府首脑：埃米尔·罗伊特（Émile Reuter）、约瑟夫·贝希（Joseph Bech）、维克托·德·托纳科（Victor de Tornaco）、埃马纽埃尔·塞尔韦（Emmanuel Servais）、爱德华·蒂尔热（Édouard Thilges）、费利克斯·德·布洛克豪森（Félix de Blochausen）、马蒂亚斯·蒙热纳（Mathias Mongenast）、盧克‧弗里登（Luc Frieden）、皮埃尔·迪蓬（Pierre Dupong）、莱昂·考夫曼（Léon Kauffman）、维克托·托恩（Victor Thorn）、皮埃尔·弗里登（Pierre Frieden）、加斯帕尔-泰奥多尔-伊尼亚斯·德·拉方丹（Gaspard-Théodore-Ignace de la Fontaine）、于贝尔·卢奇（Hubert Loutsch）、让-雅克·维尔马尔（Jean-Jacques Willmar）、夏尔-马蒂亚斯·西蒙斯（Charles-Mathias Simons）、保罗·艾申（Paul Eyschen）、皮埃尔·普吕姆（Pierre Prüm）；职位：卢森堡首相（Prime Minister of Luxembourg）
+- 政府首脑：维克托·德·托纳科（Victor de Tornaco）、埃马纽埃尔·塞尔韦（Emmanuel Servais）、爱德华·蒂尔热（Édouard Thilges）、马蒂亚斯·蒙热纳（Mathias Mongenast）、皮埃尔·弗里登（Pierre Frieden）、加斯帕尔-泰奥多尔-伊尼亚斯·德·拉方丹（Gaspard-Théodore-Ignace de la Fontaine）、约瑟夫·贝希（Joseph Bech）、盧克‧弗里登（Luc Frieden）、费利克斯·德·布洛克豪森（Félix de Blochausen）、于贝尔·卢奇（Hubert Loutsch）、让-雅克·维尔马尔（Jean-Jacques Willmar）、夏尔-马蒂亚斯·西蒙斯（Charles-Mathias Simons）、埃米尔·罗伊特（Émile Reuter）、皮埃尔·普吕姆（Pierre Prüm）、皮埃尔·迪蓬（Pierre Dupong）、莱昂·考夫曼（Léon Kauffman）、维克托·托恩（Victor Thorn）、保罗·艾申（Paul Eyschen）；职位：卢森堡首相（Prime Minister of Luxembourg）
 - 立法机构：众议院（Chamber of Deputies）
 - 中央银行：无数据
-- 首都：卢森堡市（Luxembourg）；货币：欧元（euro）；官方语言：德语（German）、法语（French）、卢森堡语（Luxembourgish）
+- 首都：卢森堡市（Luxembourg）；货币：欧元（euro）；官方语言：法语（French）、德语（German）、卢森堡语（Luxembourgish）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -51,8 +51,8 @@
 - 科技期刊论文（篇）：1175.8（2023 年）
 - 本国居民专利申请（件）：119.0（2024 年）
 - 非居民专利申请（件）：3714.0（2024 年）
-- 高技术出口占制成品出口（%）：5.1（2024 年）
-- 高技术出口（现价）：6.35 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：5.5（2025 年）
+- 高技术出口（现价）：7.18 亿美元（2025 年）
 
 产业结构：农业约占 GDP 的 0%，工业（含建筑业）约 9%（其中制造业约 4%），服务业约 81%。
 
@@ -69,14 +69,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：1.07（2023 年）
+- 研发支出占 GDP（%）：1.06（2023 年）
 - 每百万人研究人员：5,359（2023 年）
 - 科技期刊论文（篇）：1,176（2023 年）
 - 本国居民专利申请（件）：119（2024 年）
 - 非居民专利申请（件）：3,714（2024 年）
-- 高技术出口占制成品出口（%）：5.07（2024 年）
-- 高技术出口（现价美元）：6.35 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 6,072 篇（OpenAlex），主要学科：Social Sciences（1,213）、Computer Science（793）、Medicine（735）、Engineering（727）、Economics, Econometrics and Finance（280）、Arts and Humanities（266）、Environmental Science（233）、Psychology（215）
+- 高技术出口占制成品出口（%）：5.50（2025 年）
+- 高技术出口（现价美元）：7.18 亿美元（2025 年）
+- 2025 年有本国作者参与的论文约 6,069 篇（OpenAlex），主要学科：Social Sciences（1,212）、Computer Science（792）、Medicine（738）、Engineering（727）、Economics, Econometrics and Finance（280）、Arts and Humanities（265）、Environmental Science（233）、Psychology（215）
 - 朱尔·A·奥夫曼（Jules A. Hoffmann）：诺贝尔生理学或医学奖，2011 年
 - 加布里埃尔·李普曼（Gabriel Lippmann）：诺贝尔物理学奖，1908 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

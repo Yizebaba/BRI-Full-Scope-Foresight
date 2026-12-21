@@ -38,7 +38,7 @@
 - 侨汇收入占 GDP（%）：27.5（2025 年）
 - 城镇人口比例（%）：75.5（2025 年）
 - 通电人口比例（%）：98.7（2024 年）
-- 互联网用户比例（%）：66.5（2024 年）
+- 互联网用户比例（%）：82.2（2025 年）
 - 农业就业占比（%）：13.9（2025 年）
 - 工业就业占比（%）：23.1（2025 年）
 - 服务业就业占比（%）：63.0（2025 年）
@@ -53,8 +53,8 @@
 - 科技期刊论文（篇）：64.6（2023 年）
 - 本国居民专利申请（件）：6.0（2024 年）
 - 非居民专利申请（件）：138.0（2024 年）
-- 高技术出口占制成品出口（%）：5.6（2024 年）
-- 高技术出口（现价）：2.47 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：6.6（2025 年）
+- 高技术出口（现价）：2.93 亿美元（2025 年）
 
 产业结构：农业约占 GDP 的 4%，工业（含建筑业）约 24%（其中制造业约 13%），服务业约 59%。
 
@@ -76,9 +76,9 @@
 - 科技期刊论文（篇）：64.56（2023 年）
 - 本国居民专利申请（件）：6.00（2024 年）
 - 非居民专利申请（件）：138（2024 年）
-- 高技术出口占制成品出口（%）：5.61（2024 年）
-- 高技术出口（现价美元）：2.47 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 1,208 篇（OpenAlex），主要学科：Social Sciences（372）、Medicine（233）、Arts and Humanities（95）、Engineering（77）、Agricultural and Biological Sciences（75）、Environmental Science（59）、Psychology（53）、Computer Science（44）
+- 高技术出口占制成品出口（%）：6.57（2025 年）
+- 高技术出口（现价美元）：2.93 亿美元（2025 年）
+- 2025 年有本国作者参与的论文约 1,235 篇（OpenAlex），主要学科：Social Sciences（368）、Medicine（255）、Arts and Humanities（95）、Agricultural and Biological Sciences（80）、Engineering（77）、Environmental Science（59）、Psychology（52）、Computer Science（45）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SLV ；Wikidata https://www.wikidata.org/ （CC0）。

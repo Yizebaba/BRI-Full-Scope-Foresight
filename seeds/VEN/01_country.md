@@ -20,7 +20,7 @@
 - 工业（含建筑业）增加值占 GDP（%）：0.0（2011 年）
 - 制造业增加值占 GDP（%）：0.0（2011 年）
 - 服务业增加值占 GDP（%）：0.0（2011 年）
-- 通货膨胀率（CPI，%）：254.9（2016 年）
+- 通货膨胀率（CPI，%）：252.0（2025 年）
 - 失业率（%，ILO 估算）：5.3（2025 年）
 - 外国直接投资净流入：-5.22 亿美元（2025 年）
 - 货物和服务出口占 GDP（%）：14.9（2025 年）
@@ -44,7 +44,7 @@
 - 武装部队人数：343000.0（2020 年）
 - 武器进口（SIPRI 趋势指标值 TIV）：98000000.0（2023 年）
 - 武器出口（SIPRI 趋势指标值 TIV）：40000000.0（2009 年）
-- 研发支出占 GDP（%）：0.3（2014 年）
+- 研发支出占 GDP（%）：7851616267.4（2016 年）
 - 每百万人研究人员：180.0（2023 年）
 - 科技期刊论文（篇）：474.6（2023 年）
 - 本国居民专利申请（件）：63.0（2024 年）
@@ -65,12 +65,12 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.34（2014 年）
+- 研发支出占 GDP（%）：7,851,616,267（2016 年）
 - 每百万人研究人员：180（2023 年）
 - 科技期刊论文（篇）：475（2023 年）
 - 本国居民专利申请（件）：63.00（2024 年）
 - 非居民专利申请（件）：197（2024 年）
-- 2025 年有本国作者参与的论文约 5,648 篇（OpenAlex），主要学科：Social Sciences（1,579）、Medicine（1,095）、Arts and Humanities（454）、Agricultural and Biological Sciences（336）、Business, Management and Accounting（304）、Environmental Science（286）、Engineering（188）、Psychology（186）
+- 2025 年有本国作者参与的论文约 5,514 篇（OpenAlex），主要学科：Social Sciences（1,531）、Medicine（1,108）、Arts and Humanities（356）、Agricultural and Biological Sciences（335）、Business, Management and Accounting（304）、Environmental Science（284）、Psychology（190）、Engineering（188）
 - 玛丽亚·科里纳·马查多（María Corina Machado）：诺贝尔和平奖，2025 年
 - 曼纽尔·布卢姆（Manuel Blum）：图灵奖，1995 年
 - 巴茹·贝纳塞拉夫（Baruj Benacerraf）：诺贝尔生理学或医学奖，1980 年

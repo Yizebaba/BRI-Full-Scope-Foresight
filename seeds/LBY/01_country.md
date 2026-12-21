@@ -6,25 +6,25 @@
 
 - 国家元首：阿基拉·萨拉赫·伊萨（Aguila Saleh Issa）、穆罕默德·門菲（Mohamed al-Menfi）；职位：Chairman of the Presidential Council
 - 政府首脑：阿卜杜勒·哈米德·德拜巴（Abd al-Hamid Al-Dabiba）；职位：利比亚总理（Prime Minister of Libya）
-- 立法机构：最高国务委员会（利比亚）（High Council of State）、利比亚国民代表大会（House of Representatives）
+- 立法机构：利比亚国民代表大会（House of Representatives）、最高国务委员会（利比亚）（High Council of State）
 - 中央银行：利比亚中央银行（Central Bank of Libya）
 - 首都：的黎波里（Tripoli）；货币：利比亚第纳尔（Libyan dinar）；官方语言：阿拉伯语（Arabic）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：480.99 亿美元（2025 年）
-- GDP 实际增长率（%）：13.4（2025 年）
-- 人均 GDP（现价）：6449 美元（2025 年）
+- GDP（现价）：445.54 亿美元（2025 年）
+- GDP 实际增长率（%）：15.9（2025 年）
+- 人均 GDP（现价）：5974 美元（2025 年）
 - 人口：746 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：1.5（2025 年）
-- 工业（含建筑业）增加值占 GDP（%）：73.2（2025 年）
+- 农林牧渔业增加值占 GDP（%）：2.3（2025 年）
+- 工业（含建筑业）增加值占 GDP（%）：44.2（2025 年）
 - 制造业增加值占 GDP（%）：2.8（2017 年）
-- 服务业增加值占 GDP（%）：26.9（2025 年）
-- 通货膨胀率（CPI，%）：1.8（2025 年）
+- 服务业增加值占 GDP（%）：55.3（2025 年）
+- 通货膨胀率（CPI，%）：2.1（2024 年）
 - 失业率（%，ILO 估算）：18.8（2025 年）
 - 外国直接投资净流入：8.28 亿美元（2025 年）
-- 货物和服务出口占 GDP（%）：71.7（2025 年）
-- 货物和服务进口占 GDP（%）：65.9（2025 年）
+- 货物和服务出口占 GDP（%）：80.6（2025 年）
+- 货物和服务进口占 GDP（%）：86.3（2025 年）
 - 经常账户余额占 GDP（%）：4.2（2023 年）
 - 外汇储备（含黄金，美元）：1046.57 亿美元（2025 年）
 - 燃料出口占商品出口（%）：94.4（2019 年）
@@ -51,7 +51,7 @@
 - 高技术出口占制成品出口（%）：0.6（2019 年）
 - 高技术出口（现价）：113 万美元（2019 年）
 
-产业结构：农业约占 GDP 的 2%，工业（含建筑业）约 73%（其中制造业约 3%），服务业约 27%。
+产业结构：农业约占 GDP 的 2%，工业（含建筑业）约 44%（其中制造业约 3%），服务业约 55%。
 
 ## 军事与安全
 
@@ -71,7 +71,7 @@
 - 非居民专利申请（件）：23.00（1996 年）
 - 高技术出口占制成品出口（%）：0.60（2019 年）
 - 高技术出口（现价美元）：113 万美元（2019 年）
-- 2025 年有本国作者参与的论文约 8,636 篇（OpenAlex），主要学科：Medicine（1,542）、Social Sciences（1,483）、Arts and Humanities（845）、Engineering（734）、Agricultural and Biological Sciences（536）、Business, Management and Accounting（520）、Environmental Science（443）、Computer Science（405）
+- 2025 年有本国作者参与的论文约 8,569 篇（OpenAlex），主要学科：Medicine（1,508）、Social Sciences（1,457）、Arts and Humanities（840）、Engineering（733）、Agricultural and Biological Sciences（535）、Business, Management and Accounting（519）、Environmental Science（444）、Computer Science（405）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/LBY ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -8,7 +8,7 @@
 - 政府首脑：黄循财（Lawrence Wong）；职位：新加坡总理（Prime Minister of Singapore）
 - 立法机构：新加坡国会（Parliament of Singapore）
 - 中央银行：新加坡金融管理局（Monetary Authority of Singapore）
-- 首都：新加坡（Singapore）；货币：新加坡元（Singapore dollar）；官方语言：英语（English）、现代标准汉语（Standard Chinese）、泰米尔语（Tamil）、马来语（Malay）
+- 首都：新加坡（Singapore）；货币：新加坡元（Singapore dollar）；官方语言：英语（English）、泰米尔语（Tamil）、马来语（Malay）、现代标准汉语（Standard Chinese）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -35,7 +35,7 @@
 - 入境游客（人次）：274 万（2020 年）
 - 城镇人口比例（%）：100.0（2025 年）
 - 通电人口比例（%）：100.0（2024 年）
-- 互联网用户比例（%）：94.4（2024 年）
+- 互联网用户比例（%）：97.4（2025 年）
 - 农业就业占比（%）：0.1（2025 年）
 - 工业就业占比（%）：14.0（2025 年）
 - 服务业就业占比（%）：85.9（2025 年）
@@ -50,8 +50,8 @@
 - 科技期刊论文（篇）：11893.6（2023 年）
 - 本国居民专利申请（件）：1898.0（2024 年）
 - 非居民专利申请（件）：11523.0（2024 年）
-- 高技术出口占制成品出口（%）：59.4（2024 年）
-- 高技术出口（现价）：2235.93 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：64.5（2025 年）
+- 高技术出口（现价）：2853.35 亿美元（2025 年）
 
 产业结构：农业约占 GDP 的 0%，工业（含建筑业）约 23%（其中制造业约 17%），服务业约 72%。
 
@@ -68,14 +68,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：1.81（2022 年）
+- 研发支出占 GDP（%）：1.79（2022 年）
 - 每百万人研究人员：8,782（2022 年）
 - 科技期刊论文（篇）：11,894（2023 年）
 - 本国居民专利申请（件）：1,898（2024 年）
 - 非居民专利申请（件）：11,523（2024 年）
-- 高技术出口占制成品出口（%）：59.43（2024 年）
-- 高技术出口（现价美元）：2235.93 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 44,987 篇（OpenAlex），主要学科：Medicine（8,813）、Computer Science（8,656）、Engineering（7,884）、Social Sciences（3,212）、Materials Science（1,791）、Biochemistry, Genetics and Molecular Biology（1,635）、Physics and Astronomy（1,634）、Environmental Science（1,495）
+- 高技术出口占制成品出口（%）：64.46（2025 年）
+- 高技术出口（现价美元）：2853.35 亿美元（2025 年）
+- 2025 年有本国作者参与的论文约 45,016 篇（OpenAlex），主要学科：Medicine（8,811）、Computer Science（8,706）、Engineering（7,884）、Social Sciences（3,208）、Materials Science（1,791）、Physics and Astronomy（1,635）、Biochemistry, Genetics and Molecular Biology（1,634）、Environmental Science（1,486）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SGP ；Wikidata https://www.wikidata.org/ （CC0）。

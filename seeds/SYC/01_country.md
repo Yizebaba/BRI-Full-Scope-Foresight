@@ -27,10 +27,10 @@
 - 货物和服务进口占 GDP（%）：92.7（2025 年）
 - 经常账户余额占 GDP（%）：-5.7（2025 年）
 - 外汇储备（含黄金，美元）：7.74 亿美元（2024 年）
-- 燃料出口占商品出口（%）：0.0（2024 年）
-- 矿石和金属出口占商品出口（%）：13.7（2024 年）
-- 食品出口占商品出口（%）：85.9（2024 年）
-- 制成品出口占商品出口（%）：0.3（2024 年）
+- 燃料出口占商品出口（%）：0.0（2025 年）
+- 矿石和金属出口占商品出口（%）：2.4（2025 年）
+- 食品出口占商品出口（%）：97.0（2025 年）
+- 制成品出口占商品出口（%）：0.2（2025 年）
 - 入境游客（人次）：12 万（2020 年）
 - 侨汇收入占 GDP（%）：0.5（2025 年）
 - 城镇人口比例（%）：45.5（2025 年）
@@ -47,8 +47,8 @@
 - 科技期刊论文（篇）：15.2（2023 年）
 - 本国居民专利申请（件）：1.0（2023 年）
 - 非居民专利申请（件）：14.0（2023 年）
-- 高技术出口占制成品出口（%）：0.1（2024 年）
-- 高技术出口（现价）：1082 美元（2024 年）
+- 高技术出口占制成品出口（%）：22.3（2025 年）
+- 高技术出口（现价）：16 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 3%，工业（含建筑业）约 14%（其中制造业约 5%），服务业约 68%。
 
@@ -70,9 +70,9 @@
 - 科技期刊论文（篇）：15.17（2023 年）
 - 本国居民专利申请（件）：1.00（2023 年）
 - 非居民专利申请（件）：14.00（2023 年）
-- 高技术出口占制成品出口（%）：0.09（2024 年）
-- 高技术出口（现价美元）：1082 美元（2024 年）
-- 2025 年有本国作者参与的论文约 153 篇（OpenAlex），主要学科：Agricultural and Biological Sciences（43）、Environmental Science（41）、Medicine（23）、Social Sciences（10）、Earth and Planetary Sciences（7）、Computer Science（6）、Arts and Humanities（5）、Biochemistry, Genetics and Molecular Biology（5）
+- 高技术出口占制成品出口（%）：22.34（2025 年）
+- 高技术出口（现价美元）：16 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 154 篇（OpenAlex），主要学科：Agricultural and Biological Sciences（43）、Environmental Science（41）、Medicine（24）、Social Sciences（10）、Earth and Planetary Sciences（7）、Computer Science（6）、Arts and Humanities（5）、Biochemistry, Genetics and Molecular Biology（5）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SYC ；Wikidata https://www.wikidata.org/ （CC0）。

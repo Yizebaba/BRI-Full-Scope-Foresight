@@ -40,6 +40,7 @@
 - 武装部队人数：53000.0（2020 年）
 - 武器进口（SIPRI 趋势指标值 TIV）：10000000.0（2022 年）
 - 科技期刊论文（篇）：17.2（2023 年）
+- 高技术出口（现价）：1 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 10%，工业（含建筑业）约 33%（其中制造业约 4%），服务业约 57%。
 
@@ -56,7 +57,8 @@
 ## 科研、创新与获奖
 
 - 科技期刊论文（篇）：17.18（2023 年）
-- 2025 年有本国作者参与的论文约 337 篇（OpenAlex），主要学科：Social Sciences（119）、Medicine（81）、Agricultural and Biological Sciences（32）、Environmental Science（27）、Business, Management and Accounting（11）、Health Professions（8）、Economics, Econometrics and Finance（7）、Nursing（7）
+- 高技术出口（现价美元）：1 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 338 篇（OpenAlex），主要学科：Social Sciences（119）、Medicine（81）、Agricultural and Biological Sciences（32）、Environmental Science（27）、Business, Management and Accounting（11）、Health Professions（8）、Economics, Econometrics and Finance（7）、Nursing（7）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SSD ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -5,7 +5,7 @@
 ## 国家机构与领导人（Wikidata，现任）
 
 - 国家元首：图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）、瓦莱托阿·苏阿劳维二世（Va'aletoa Sualauvi II）；职位：萨摩亚国家元首（O le Ao o le Malo）
-- 政府首脑：图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）、菲婭梅·內奧米·馬塔阿法（Fiamē Naomi Mataʻafa）；职位：萨摩亚总理（Prime Minister of Samoa）
+- 政府首脑：菲婭梅·內奧米·馬塔阿法（Fiamē Naomi Mataʻafa）、图伊拉埃帕·萨伊莱莱·马利埃莱额奥伊（Tuilaʻepa Saʻilele Malielegaoi）；职位：萨摩亚总理（Prime Minister of Samoa）
 - 立法机构：萨摩亚立法大会（Legislative Assembly of Samoa）
 - 中央银行：萨摩亚中央银行（Central Bank of Samoa）
 - 首都：阿皮亚（Apia）；货币：薩摩亞塔拉（Samoan tālā）；官方语言：英语（English）、萨摩亚语（Samoan）
@@ -29,10 +29,10 @@
 - 货物和服务进口占 GDP（%）：43.0（2025 年）
 - 经常账户余额占 GDP（%）：6.9（2025 年）
 - 外汇储备（含黄金，美元）：5.98 亿美元（2025 年）
-- 燃料出口占商品出口（%）：33.3（2024 年）
-- 矿石和金属出口占商品出口（%）：1.3（2024 年）
-- 食品出口占商品出口（%）：24.8（2024 年）
-- 制成品出口占商品出口（%）：39.4（2024 年）
+- 燃料出口占商品出口（%）：58.7（2025 年）
+- 矿石和金属出口占商品出口（%）：1.5（2025 年）
+- 食品出口占商品出口（%）：25.7（2025 年）
+- 制成品出口占商品出口（%）：14.0（2025 年）
 - 入境游客（人次）：23,900（2020 年）
 - 侨汇收入占 GDP（%）：22.4（2025 年）
 - 城镇人口比例（%）：17.5（2025 年）
@@ -45,8 +45,8 @@
 - 科技期刊论文（篇）：21.9（2023 年）
 - 本国居民专利申请（件）：1.0（2021 年）
 - 非居民专利申请（件）：2.0（2023 年）
-- 高技术出口占制成品出口（%）：76.7（2024 年）
-- 高技术出口（现价）：1268 万美元（2024 年）
+- 高技术出口占制成品出口（%）：6.4（2025 年）
+- 高技术出口（现价）：23 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 9%，工业（含建筑业）约 10%（其中制造业约 5%），服务业约 72%。
 
@@ -61,9 +61,9 @@
 - 科技期刊论文（篇）：21.85（2023 年）
 - 本国居民专利申请（件）：1.00（2021 年）
 - 非居民专利申请（件）：2.00（2023 年）
-- 高技术出口占制成品出口（%）：76.67（2024 年）
-- 高技术出口（现价美元）：1268 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 95 篇（OpenAlex），主要学科：Medicine（36）、Social Sciences（19）、Agricultural and Biological Sciences（13）、Environmental Science（8）、Biochemistry, Genetics and Molecular Biology（6）、Health Professions（4）、Arts and Humanities（2）、Business, Management and Accounting（2）
+- 高技术出口占制成品出口（%）：6.35（2025 年）
+- 高技术出口（现价美元）：23 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 94 篇（OpenAlex），主要学科：Medicine（36）、Social Sciences（19）、Agricultural and Biological Sciences（12）、Environmental Science（8）、Biochemistry, Genetics and Molecular Biology（6）、Health Professions（4）、Arts and Humanities（2）、Business, Management and Accounting（2）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/WSM ；Wikidata https://www.wikidata.org/ （CC0）。

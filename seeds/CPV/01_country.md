@@ -22,17 +22,17 @@
 - 服务业增加值占 GDP（%）：67.9（2025 年）
 - 通货膨胀率（CPI，%）：2.3（2025 年）
 - 失业率（%，ILO 估算）：11.9（2025 年）
-- 外国直接投资净流入：1.54 亿美元（2025 年）
+- 外国直接投资净流入：1.56 亿美元（2025 年）
 - 外债总额：26.63 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：13.2（2025 年）
 - 货物和服务出口占 GDP（%）：42.0（2025 年）
 - 货物和服务进口占 GDP（%）：53.4（2025 年）
-- 经常账户余额占 GDP（%）：3.6（2025 年）
+- 经常账户余额占 GDP（%）：3.2（2025 年）
 - 外汇储备（含黄金，美元）：12.59 亿美元（2025 年）
 - 燃料出口占商品出口（%）：0.0（2023 年）
 - 矿石和金属出口占商品出口（%）：0.0（2023 年）
-- 食品出口占商品出口（%）：86.4（2024 年）
-- 制成品出口占商品出口（%）：13.6（2024 年）
+- 食品出口占商品出口（%）：88.6（2025 年）
+- 制成品出口占商品出口（%）：11.4（2025 年）
 - 入境游客（人次）：18 万（2020 年）
 - 侨汇收入占 GDP（%）：11.7（2025 年）
 - 城镇人口比例（%）：77.6（2025 年）
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：1.00（2024 年）
 - 高技术出口占制成品出口（%）：1.15（2023 年）
 - 高技术出口（现价美元）：7 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 157 篇（OpenAlex），主要学科：Social Sciences（37）、Medicine（28）、Environmental Science（25）、Agricultural and Biological Sciences（13）、Computer Science（8）、Arts and Humanities（7）、Biochemistry, Genetics and Molecular Biology（5）、Business, Management and Accounting（5）
+- 2025 年有本国作者参与的论文约 158 篇（OpenAlex），主要学科：Social Sciences（37）、Medicine（29）、Environmental Science（25）、Agricultural and Biological Sciences（13）、Computer Science（8）、Arts and Humanities（7）、Biochemistry, Genetics and Molecular Biology（5）、Business, Management and Accounting（5）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/CPV ；Wikidata https://www.wikidata.org/ （CC0）。

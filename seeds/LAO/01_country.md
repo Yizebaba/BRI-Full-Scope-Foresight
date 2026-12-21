@@ -13,7 +13,7 @@
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
 - GDP（现价）：183.03 亿美元（2025 年）
-- GDP 实际增长率（%）：4.5（2025 年）
+- GDP 实际增长率（%）：4.8（2025 年）
 - 人均 GDP（现价）：2325 美元（2025 年）
 - 人口：787 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：16.6（2025 年）
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：48.00（2024 年）
 - 高技术出口占制成品出口（%）：7.42（2023 年）
 - 高技术出口（现价美元）：1.47 亿美元（2023 年）
-- 2025 年有本国作者参与的论文约 1,171 篇（OpenAlex），主要学科：Medicine（358）、Agricultural and Biological Sciences（204）、Social Sciences（179）、Environmental Science（88）、Business, Management and Accounting（52）、Computer Science（44）、Engineering（42）、Immunology and Microbiology（30）
+- 2025 年有本国作者参与的论文约 1,169 篇（OpenAlex），主要学科：Medicine（357）、Agricultural and Biological Sciences（202）、Social Sciences（179）、Environmental Science（88）、Business, Management and Accounting（52）、Computer Science（44）、Engineering（43）、Immunology and Microbiology（30）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/LAO ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -50,8 +50,8 @@
 - 科技期刊论文（篇）：1395.0（2023 年）
 - 本国居民专利申请（件）：30.0（2024 年）
 - 非居民专利申请（件）：653.0（2024 年）
-- 高技术出口占制成品出口（%）：10.2（2024 年）
-- 高技术出口（现价）：3.60 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：1.6（2025 年）
+- 高技术出口（现价）：5957 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 1%，工业（含建筑业）约 54%（其中制造业约 8%），服务业约 60%。
 
@@ -73,9 +73,9 @@
 - 科技期刊论文（篇）：1,395（2023 年）
 - 本国居民专利申请（件）：30.00（2024 年）
 - 非居民专利申请（件）：653（2024 年）
-- 高技术出口占制成品出口（%）：10.20（2024 年）
-- 高技术出口（现价美元）：3.60 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 6,163 篇（OpenAlex），主要学科：Medicine（1,232）、Engineering（793）、Social Sciences（572）、Computer Science（468）、Energy（317）、Business, Management and Accounting（270）、Environmental Science（266）、Physics and Astronomy（229）
+- 高技术出口占制成品出口（%）：1.59（2025 年）
+- 高技术出口（现价美元）：5957 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 6,233 篇（OpenAlex），主要学科：Medicine（1,237）、Engineering（799）、Social Sciences（574）、Computer Science（485）、Energy（317）、Business, Management and Accounting（272）、Environmental Science（269）、Physics and Astronomy（232）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/KWT ；Wikidata https://www.wikidata.org/ （CC0）。

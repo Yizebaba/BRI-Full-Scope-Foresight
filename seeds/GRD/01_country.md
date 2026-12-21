@@ -12,19 +12,19 @@
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：14.20 亿美元（2025 年）
-- GDP 实际增长率（%）：4.4（2025 年）
+- GDP（现价）：14.60 亿美元（2025 年）
+- GDP 实际增长率（%）：5.8（2025 年）
 - 人均 GDP（现价）：1 万美元（2025 年）
 - 人口：12 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：2.5（2025 年）
-- 工业（含建筑业）增加值占 GDP（%）：15.5（2025 年）
-- 制造业增加值占 GDP（%）：3.3（2025 年）
-- 服务业增加值占 GDP（%）：64.9（2025 年）
+- 农林牧渔业增加值占 GDP（%）：3.0（2025 年）
+- 工业（含建筑业）增加值占 GDP（%）：15.1（2025 年）
+- 制造业增加值占 GDP（%）：3.6（2025 年）
+- 服务业增加值占 GDP（%）：62.4（2025 年）
 - 通货膨胀率（CPI，%）：0.6（2025 年）
 - 外国直接投资净流入：1.71 亿美元（2025 年）
 - 外债总额：9.06 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：5.5（2025 年）
-- 经常账户余额占 GDP（%）：-23.1（2025 年）
+- 经常账户余额占 GDP（%）：-22.5（2025 年）
 - 外汇储备（含黄金，美元）：4.08 亿美元（2025 年）
 - 燃料出口占商品出口（%）：0.0（2024 年）
 - 矿石和金属出口占商品出口（%）：1.5（2024 年）
@@ -41,7 +41,7 @@
 - 高技术出口占制成品出口（%）：6.4（2024 年）
 - 高技术出口（现价）：66 万美元（2024 年）
 
-产业结构：农业约占 GDP 的 3%，工业（含建筑业）约 15%（其中制造业约 3%），服务业约 65%。
+产业结构：农业约占 GDP 的 3%，工业（含建筑业）约 15%（其中制造业约 4%），服务业约 62%。
 
 ## 军事与安全
 
@@ -55,7 +55,7 @@
 - 非居民专利申请（件）：17.00（2022 年）
 - 高技术出口占制成品出口（%）：6.44（2024 年）
 - 高技术出口（现价美元）：66 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 670 篇（OpenAlex），主要学科：Medicine（471）、Social Sciences（36）、Immunology and Microbiology（30）、Biochemistry, Genetics and Molecular Biology（20）、Environmental Science（20）、Psychology（18）、Neuroscience（11）、Agricultural and Biological Sciences（9）
+- 2025 年有本国作者参与的论文约 669 篇（OpenAlex），主要学科：Medicine（470）、Social Sciences（36）、Immunology and Microbiology（30）、Biochemistry, Genetics and Molecular Biology（20）、Environmental Science（20）、Psychology（18）、Neuroscience（11）、Agricultural and Biological Sciences（9）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/GRD ；Wikidata https://www.wikidata.org/ （CC0）。

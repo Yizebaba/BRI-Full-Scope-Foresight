@@ -38,7 +38,7 @@
 - 侨汇收入占 GDP（%）：0.1（2025 年）
 - 城镇人口比例（%）：75.3（2025 年）
 - 通电人口比例（%）：100.0（2024 年）
-- 互联网用户比例（%）：94.4（2024 年）
+- 互联网用户比例（%）：95.6（2025 年）
 - 农业就业占比（%）：5.1（2025 年）
 - 工业就业占比（%）：25.8（2025 年）
 - 服务业就业占比（%）：69.1（2025 年）
@@ -72,18 +72,18 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.94（2024 年）
+- 研发支出占 GDP（%）：0.93（2024 年）
 - 每百万人研究人员：2,639（2024 年）
 - 科技期刊论文（篇）：85,558（2023 年）
 - 本国居民专利申请（件）：21,502（2024 年）
 - 非居民专利申请（件）：5,196（2024 年）
 - 高技术出口占制成品出口（%）：9.73（2021 年）
 - 高技术出口（现价美元）：105.99 亿美元（2021 年）
-- 2025 年有本国作者参与的论文约 197,642 篇（OpenAlex），主要学科：Social Sciences（33,143）、Medicine（24,416）、Engineering（24,307）、Arts and Humanities（14,721）、Agricultural and Biological Sciences（12,970）、Business, Management and Accounting（9,021）、Materials Science（8,934）、Physics and Astronomy（8,698）
+- 2025 年有本国作者参与的论文约 198,186 篇（OpenAlex），主要学科：Social Sciences（33,269）、Medicine（24,450）、Engineering（24,398）、Arts and Humanities（14,752）、Agricultural and Biological Sciences（12,992）、Business, Management and Accounting（9,071）、Materials Science（8,939）、Physics and Astronomy（8,706）
 - 阿列克谢·叶基莫夫（Alexey Ekimov）：诺贝尔化学奖，2023 年
 - 德米特里·穆拉托夫（Dmitri Muratov）：诺贝尔和平奖，2021 年
-- 康斯坦丁·诺沃肖洛夫（Konstantin Novoselov）：诺贝尔物理学奖，2010 年
 - 斯坦尼斯拉夫·斯米尔诺夫（Stanislav Smirnov）：菲尔兹奖，2010 年
+- 康斯坦丁·诺沃肖洛夫（Konstantin Novoselov）：诺贝尔物理学奖，2010 年
 - 安德烈·奥昆科夫（Andrei Okounkov）：菲尔兹奖，2006 年
 - 格里戈里·佩雷尔曼（Grigori Perelman）：菲尔兹奖，2006 年
 - 阿列克谢·阿布里科索夫（Alexei Abrikosov）：诺贝尔物理学奖，2003 年
@@ -91,8 +91,8 @@
 - 若雷斯·阿尔费罗夫（Zhores Alferov）：诺贝尔物理学奖，2000 年
 - 马克西姆·孔采维奇（Maxim Kontsevich）：菲尔兹奖，1998 年
 - 米哈伊尔·谢尔盖耶维奇·戈尔巴乔夫（Mikhail Gorbachev）：诺贝尔和平奖，1990 年
-- 亚历山大·索尔仁尼琴（Aleksandr Solzhenitsyn）：诺贝尔文学奖，1970 年
 - 谢尔盖·彼得罗维奇·诺维科夫（Sergei Novikov）：菲尔兹奖，1970 年
+- 亚历山大·索尔仁尼琴（Aleksandr Solzhenitsyn）：诺贝尔文学奖，1970 年
 - 尼古拉·巴索夫（Nikolay Basov）：诺贝尔物理学奖，1964 年
 - 亚历山大·普罗霍罗夫（Alexander Prokhorov）：诺贝尔物理学奖，1964 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

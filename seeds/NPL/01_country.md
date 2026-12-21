@@ -20,7 +20,7 @@
 - 工业（含建筑业）增加值占 GDP（%）：12.1（2025 年）
 - 制造业增加值占 GDP（%）：5.0（2025 年）
 - 服务业增加值占 GDP（%）：54.4（2025 年）
-- 通货膨胀率（CPI，%）：2.7（2025 年）
+- 通货膨胀率（CPI，%）：8.8（2016 年）
 - 失业率（%，ILO 估算）：10.5（2025 年）
 - 外国直接投资净流入：4355 万美元（2025 年）
 - 外债总额：118.69 亿美元（2025 年）
@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：43.00（2017 年）
 - 高技术出口占制成品出口（%）：0.62（2022 年）
 - 高技术出口（现价美元）：382 万美元（2022 年）
-- 2025 年有本国作者参与的论文约 13,613 篇（OpenAlex），主要学科：Medicine（4,222）、Social Sciences（2,049）、Agricultural and Biological Sciences（1,204）、Environmental Science（920）、Business, Management and Accounting（722）、Arts and Humanities（716）、Engineering（640）、Economics, Econometrics and Finance（419）
+- 2025 年有本国作者参与的论文约 13,618 篇（OpenAlex），主要学科：Medicine（4,223）、Social Sciences（2,050）、Agricultural and Biological Sciences（1,206）、Environmental Science（920）、Business, Management and Accounting（721）、Arts and Humanities（716）、Engineering（640）、Economics, Econometrics and Finance（418）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/NPL ；Wikidata https://www.wikidata.org/ （CC0）。

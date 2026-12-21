@@ -8,13 +8,13 @@
 - 政府首脑：哈姆扎·阿卜迪·巴雷（Hamza Abdi Barre）；职位：索马里总理（Prime Minister of Somalia）
 - 立法机构：索馬利亞聯邦議會（Federal Parliament of Somalia）
 - 中央银行：Central Bank of Somalia
-- 首都：摩加迪休（Mogadishu）；货币：索马里先令（Somali shilling）；官方语言：索马里语（Somali）、阿拉伯语（Arabic）
+- 首都：摩加迪休（Mogadishu）；货币：索马里先令（Somali shilling）；官方语言：阿拉伯语（Arabic）、索马里语（Somali）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：129.95 亿美元（2025 年）
-- GDP 实际增长率（%）：3.0（2025 年）
-- 人均 GDP（现价）：661 美元（2025 年）
+- GDP（现价）：132.34 亿美元（2025 年）
+- GDP 实际增长率（%）：3.1（2025 年）
+- 人均 GDP（现价）：673 美元（2025 年）
 - 人口：1965 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：55.8（1990 年）
 - 工业（含建筑业）增加值占 GDP（%）：9.7（1986 年）
@@ -23,9 +23,9 @@
 - 外国直接投资净流入：8.34 亿美元（2025 年）
 - 外债总额：17.87 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：0.5（2025 年）
-- 中央政府债务占 GDP（%）：12.7（2024 年）
-- 货物和服务出口占 GDP（%）：29.2（2025 年）
-- 货物和服务进口占 GDP（%）：98.8（2025 年）
+- 中央政府债务占 GDP（%）：345062.8（2024 年）
+- 货物和服务出口占 GDP（%）：20.3（2025 年）
+- 货物和服务进口占 GDP（%）：74.7（2025 年）
 - 外汇储备（含黄金，美元）：2311 万美元（1989 年）
 - 燃料出口占商品出口（%）：1.1（1982 年）
 - 矿石和金属出口占商品出口（%）：0.0（1982 年）
@@ -63,7 +63,7 @@
 - 科技期刊论文（篇）：152（2023 年）
 - 本国居民专利申请（件）：1.00（1984 年）
 - 非居民专利申请（件）：7.00（1985 年）
-- 2025 年有本国作者参与的论文约 1,305 篇（OpenAlex），主要学科：Medicine（449）、Social Sciences（251）、Agricultural and Biological Sciences（81）、Economics, Econometrics and Finance（81）、Business, Management and Accounting（71）、Computer Science（48）、Environmental Science（47）、Health Professions（43）
+- 2025 年有本国作者参与的论文约 1,288 篇（OpenAlex），主要学科：Medicine（445）、Social Sciences（247）、Agricultural and Biological Sciences（81）、Economics, Econometrics and Finance（81）、Business, Management and Accounting（71）、Computer Science（48）、Environmental Science（47）、Health Professions（41）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SOM ；Wikidata https://www.wikidata.org/ （CC0）。

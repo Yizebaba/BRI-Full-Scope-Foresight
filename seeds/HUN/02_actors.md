@@ -6,7 +6,7 @@
 
 - 鲍卡·安德拉什（András Baka）：匈牙利现任国家元首。来源：Wikidata
 - 蘇尤克·道馬什（Tamás Sulyok）：匈牙利现任国家元首。来源：Wikidata
-- 毛焦尔·彼得（Péter Magyar）：匈牙利现任政府首脑。来源：Wikidata
+- 毛焦尔·彼得：匈牙利现任政府首脑。来源：Wikidata
 - 匈牙利国民议会（National Assembly）：匈牙利的立法机构。来源：Wikidata
 - 匈牙利国家银行（Hungarian National Bank）：匈牙利的中央银行。来源：Wikidata
 - 匈牙利政府各部门：AidData 记录中的借款方、受援方和项目实施方。

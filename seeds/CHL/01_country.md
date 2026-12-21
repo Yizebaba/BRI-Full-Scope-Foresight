@@ -51,8 +51,8 @@
 - 科技期刊论文（篇）：8573.4（2023 年）
 - 本国居民专利申请（件）：390.0（2024 年）
 - 非居民专利申请（件）：2829.0（2024 年）
-- 高技术出口占制成品出口（%）：8.6（2024 年）
-- 高技术出口（现价）：10.77 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：9.3（2025 年）
+- 高技术出口（现价）：11.64 亿美元（2025 年）
 
 产业结构：农业约占 GDP 的 3%，工业（含建筑业）约 31%（其中制造业约 9%），服务业约 56%。
 
@@ -74,9 +74,9 @@
 - 科技期刊论文（篇）：8,573（2023 年）
 - 本国居民专利申请（件）：390（2024 年）
 - 非居民专利申请（件）：2,829（2024 年）
-- 高技术出口占制成品出口（%）：8.63（2024 年）
-- 高技术出口（现价美元）：10.77 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 38,234 篇（OpenAlex），主要学科：Social Sciences（7,821）、Medicine（6,309）、Physics and Astronomy（2,756）、Engineering（2,721）、Arts and Humanities（2,607）、Agricultural and Biological Sciences（2,064）、Environmental Science（2,015）、Psychology（1,424）
+- 高技术出口占制成品出口（%）：9.32（2025 年）
+- 高技术出口（现价美元）：11.64 亿美元（2025 年）
+- 2025 年有本国作者参与的论文约 38,143 篇（OpenAlex），主要学科：Social Sciences（7,747）、Medicine（6,312）、Physics and Astronomy（2,754）、Engineering（2,719）、Arts and Humanities（2,575）、Agricultural and Biological Sciences（2,064）、Environmental Science（2,013）、Psychology（1,421）
 - 巴勃罗·聂鲁达（Pablo Neruda）：诺贝尔文学奖，1971 年
 - 加夫列拉·米斯特拉尔（Gabriela Mistral）：诺贝尔文学奖，1945 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

@@ -47,13 +47,13 @@
 - 武装部队人数：223000.0（2020 年）
 - 武器进口（SIPRI 趋势指标值 TIV）：21000000.0（2025 年）
 - 武器出口（SIPRI 趋势指标值 TIV）：4000000.0（2022 年）
-- 研发支出占 GDP（%）：0.3（2019 年）
+- 研发支出占 GDP（%）：0.2（2019 年）
 - 每百万人研究人员：22.1（2019 年）
 - 科技期刊论文（篇）：9799.4（2023 年）
 - 本国居民专利申请（件）：410.0（2020 年）
 - 非居民专利申请（件）：598.0（2020 年）
-- 高技术出口占制成品出口（%）：2.7（2024 年）
-- 高技术出口（现价）：5008 万美元（2024 年）
+- 高技术出口占制成品出口（%）：2.2（2025 年）
+- 高技术出口（现价）：7439 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 23%，工业（含建筑业）约 16%（其中制造业约 8%），服务业约 58%。
 
@@ -71,14 +71,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.28（2019 年）
+- 研发支出占 GDP（%）：0.20（2019 年）
 - 每百万人研究人员：22.12（2019 年）
 - 科技期刊论文（篇）：9,799（2023 年）
 - 本国居民专利申请（件）：410（2020 年）
 - 非居民专利申请（件）：598（2020 年）
-- 高技术出口占制成品出口（%）：2.71（2024 年）
-- 高技术出口（现价美元）：5008 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 78,846 篇（OpenAlex），主要学科：Social Sciences（15,159）、Medicine（12,311）、Agricultural and Biological Sciences（8,918）、Environmental Science（5,941）、Business, Management and Accounting（5,407）、Engineering（5,007）、Economics, Econometrics and Finance（4,265）、Computer Science（3,369）
+- 高技术出口占制成品出口（%）：2.19（2025 年）
+- 高技术出口（现价美元）：7439 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 78,722 篇（OpenAlex），主要学科：Social Sciences（15,138）、Medicine（12,279）、Agricultural and Biological Sciences（8,895）、Environmental Science（5,946）、Business, Management and Accounting（5,393）、Engineering（4,994）、Economics, Econometrics and Finance（4,245）、Computer Science（3,374）
 - 沃莱·索因卡（Wole Soyinka）：诺贝尔文学奖，1986 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

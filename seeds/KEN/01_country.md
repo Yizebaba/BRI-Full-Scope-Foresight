@@ -52,8 +52,8 @@
 - 科技期刊论文（篇）：2078.8（2023 年）
 - 本国居民专利申请（件）：396.0（2024 年）
 - 非居民专利申请（件）：38.0（2024 年）
-- 高技术出口占制成品出口（%）：3.2（2024 年）
-- 高技术出口（现价）：6698 万美元（2024 年）
+- 高技术出口占制成品出口（%）：3.3（2025 年）
+- 高技术出口（现价）：7271 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 23%，工业（含建筑业）约 16%（其中制造业约 7%），服务业约 55%。
 
@@ -70,14 +70,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.81（2024 年）
+- 研发支出占 GDP（%）：0.84（2024 年）
 - 每百万人研究人员：384（2024 年）
 - 科技期刊论文（篇）：2,079（2023 年）
 - 本国居民专利申请（件）：396（2024 年）
 - 非居民专利申请（件）：38.00（2024 年）
-- 高技术出口占制成品出口（%）：3.15（2024 年）
-- 高技术出口（现价美元）：6698 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 17,255 篇（OpenAlex），主要学科：Medicine（3,335）、Social Sciences（3,321）、Agricultural and Biological Sciences（2,448）、Environmental Science（1,399）、Business, Management and Accounting（1,364）、Economics, Econometrics and Finance（952）、Engineering（573）、Arts and Humanities（552）
+- 高技术出口占制成品出口（%）：3.28（2025 年）
+- 高技术出口（现价美元）：7271 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 17,216 篇（OpenAlex），主要学科：Medicine（3,338）、Social Sciences（3,303）、Agricultural and Biological Sciences（2,428）、Environmental Science（1,398）、Business, Management and Accounting（1,364）、Economics, Econometrics and Finance（953）、Engineering（575）、Arts and Humanities（546）
 - 旺加里·马塔伊（Wangari Muta Maathai）：诺贝尔和平奖，2004 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

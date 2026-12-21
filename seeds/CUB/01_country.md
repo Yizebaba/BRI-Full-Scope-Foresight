@@ -24,7 +24,7 @@
 - 外国直接投资净流入：7946 万美元（2025 年）
 - 货物和服务出口占 GDP（%）：42.5（2024 年）
 - 货物和服务进口占 GDP（%）：82.4（2024 年）
-- 外汇储备（含黄金，美元）：0 美元（1974 年）
+- 外汇储备（含黄金，美元）：1.44 亿美元（1960 年）
 - 燃料出口占商品出口（%）：5.7（2021 年）
 - 矿石和金属出口占商品出口（%）：53.4（2022 年）
 - 食品出口占商品出口（%）：30.7（2022 年）
@@ -70,7 +70,7 @@
 - 非居民专利申请（件）：30.00（2024 年）
 - 高技术出口占制成品出口（%）：7.88（2022 年）
 - 高技术出口（现价美元）：1331 万美元（2022 年）
-- 2025 年有本国作者参与的论文约 5,339 篇（OpenAlex），主要学科：Social Sciences（1,373）、Medicine（1,227）、Agricultural and Biological Sciences（577）、Business, Management and Accounting（297）、Engineering（228）、Environmental Science（197）、Arts and Humanities（184）、Computer Science（162）
+- 2025 年有本国作者参与的论文约 5,318 篇（OpenAlex），主要学科：Social Sciences（1,373）、Medicine（1,218）、Agricultural and Biological Sciences（566）、Business, Management and Accounting（297）、Engineering（229）、Environmental Science（198）、Arts and Humanities（183）、Computer Science（162）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/CUB ；Wikidata https://www.wikidata.org/ （CC0）。

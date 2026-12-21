@@ -52,8 +52,8 @@
 - 科技期刊论文（篇）：7676.5（2023 年）
 - 本国居民专利申请（件）：1084.0（2024 年）
 - 非居民专利申请（件）：329.0（2024 年）
-- 高技术出口占制成品出口（%）：1.0（2017 年）
-- 高技术出口（现价）：903 万美元（2017 年）
+- 高技术出口占制成品出口（%）：2.0（2024 年）
+- 高技术出口（现价）：6095 万美元（2024 年）
 
 产业结构：农业约占 GDP 的 15%，工业（含建筑业）约 35%（其中制造业约 9%），服务业约 46%。
 
@@ -70,14 +70,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.44（2024 年）
+- 研发支出占 GDP（%）：0.43（2024 年）
 - 每百万人研究人员：1,764（2024 年）
 - 科技期刊论文（篇）：7,676（2023 年）
 - 本国居民专利申请（件）：1,084（2024 年）
 - 非居民专利申请（件）：329（2024 年）
-- 高技术出口占制成品出口（%）：0.96（2017 年）
-- 高技术出口（现价美元）：903 万美元（2017 年）
-- 2025 年有本国作者参与的论文约 22,375 篇（OpenAlex），主要学科：Engineering（4,182）、Social Sciences（2,473）、Computer Science（1,955）、Medicine（1,796）、Agricultural and Biological Sciences（1,525）、Arts and Humanities（1,381）、Environmental Science（1,361）、Materials Science（1,212）
+- 高技术出口占制成品出口（%）：2.02（2024 年）
+- 高技术出口（现价美元）：6095 万美元（2024 年）
+- 2025 年有本国作者参与的论文约 22,440 篇（OpenAlex），主要学科：Engineering（4,200）、Social Sciences（2,468）、Computer Science（1,957）、Medicine（1,796）、Agricultural and Biological Sciences（1,537）、Arts and Humanities（1,380）、Environmental Science（1,369）、Materials Science（1,218）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/DZA ；Wikidata https://www.wikidata.org/ （CC0）。

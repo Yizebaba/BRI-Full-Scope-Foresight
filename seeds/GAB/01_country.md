@@ -12,21 +12,21 @@
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：214.27 亿美元（2025 年）
-- GDP 实际增长率（%）：2.5（2025 年）
-- 人均 GDP（现价）：8263 美元（2025 年）
+- GDP（现价）：237.52 亿美元（2025 年）
+- GDP 实际增长率（%）：3.2（2025 年）
+- 人均 GDP（现价）：9160 美元（2025 年）
 - 人口：259 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：6.8（2025 年）
-- 工业（含建筑业）增加值占 GDP（%）：47.2（2025 年）
-- 制造业增加值占 GDP（%）：19.1（2025 年）
-- 服务业增加值占 GDP（%）：42.3（2025 年）
+- 农林牧渔业增加值占 GDP（%）：6.9（2025 年）
+- 工业（含建筑业）增加值占 GDP（%）：47.5（2025 年）
+- 制造业增加值占 GDP（%）：16.3（2025 年）
+- 服务业增加值占 GDP（%）：41.4（2025 年）
 - 通货膨胀率（CPI，%）：1.8（2025 年）
 - 失业率（%，ILO 估算）：20.2（2025 年）
 - 外国直接投资净流入：3.79 亿美元（2025 年）
 - 外债总额：78.89 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：15.4（2021 年）
-- 货物和服务出口占 GDP（%）：55.5（2025 年）
-- 货物和服务进口占 GDP（%）：29.4（2025 年）
+- 货物和服务出口占 GDP（%）：43.6（2025 年）
+- 货物和服务进口占 GDP（%）：30.5（2025 年）
 - 经常账户余额占 GDP（%）：1.0（2015 年）
 - 外汇储备（含黄金，美元）：6.39 亿美元（2024 年）
 - 燃料出口占商品出口（%）：54.0（2023 年）
@@ -52,7 +52,7 @@
 - 高技术出口占制成品出口（%）：1.8（2023 年）
 - 高技术出口（现价）：4004 万美元（2023 年）
 
-产业结构：农业约占 GDP 的 7%，工业（含建筑业）约 47%（其中制造业约 19%），服务业约 42%。
+产业结构：农业约占 GDP 的 7%，工业（含建筑业）约 48%（其中制造业约 16%），服务业约 41%。
 
 ## 军事与安全
 
@@ -71,7 +71,7 @@
 - 科技期刊论文（篇）：90.57（2023 年）
 - 高技术出口占制成品出口（%）：1.77（2023 年）
 - 高技术出口（现价美元）：4004 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 659 篇（OpenAlex），主要学科：Medicine（309）、Agricultural and Biological Sciences（60）、Environmental Science（49）、Social Sciences（42）、Economics, Econometrics and Finance（37）、Immunology and Microbiology（33）、Biochemistry, Genetics and Molecular Biology（20）、Engineering（18）
+- 2025 年有本国作者参与的论文约 658 篇（OpenAlex），主要学科：Medicine（311）、Agricultural and Biological Sciences（61）、Environmental Science（49）、Social Sciences（39）、Economics, Econometrics and Finance（37）、Immunology and Microbiology（33）、Biochemistry, Genetics and Molecular Biology（20）、Engineering（18）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/GAB ；Wikidata https://www.wikidata.org/ （CC0）。

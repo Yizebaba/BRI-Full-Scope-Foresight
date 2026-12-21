@@ -8,7 +8,7 @@
 - 政府首脑：罗德里戈·帕斯·佩雷拉（Rodrigo Paz）；职位：玻利维亚总统（president of Bolivia）
 - 立法机构：多民族立法大会（Plurinational Legislative Assembly）
 - 中央银行：玻利维亚中央银行（Central Bank of Bolivia）
-- 首都：拉巴斯（La Paz）、苏克雷（Sucre）；货币：玻利维亚玻利维亚诺（boliviano）；官方语言：西班牙语（Spanish）、克丘亚语（Quechua）、艾马拉语（Aymara）、瓜纳尼语（Guarani）
+- 首都：拉巴斯（La Paz）、苏克雷（Sucre）；货币：玻利维亚玻利维亚诺（boliviano）；官方语言：西班牙语（Spanish）、艾马拉语（Aymara）、克丘亚语（Quechua）、瓜纳尼语（Guarani）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -52,8 +52,8 @@
 - 科技期刊论文（篇）：196.7（2023 年）
 - 本国居民专利申请（件）：10.0（2022 年）
 - 非居民专利申请（件）：216.0（2022 年）
-- 高技术出口占制成品出口（%）：8.8（2024 年）
-- 高技术出口（现价）：5118 万美元（2024 年）
+- 高技术出口占制成品出口（%）：12.4（2025 年）
+- 高技术出口（现价）：9941 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 9%，工业（含建筑业）约 31%（其中制造业约 13%），服务业约 53%。
 
@@ -69,14 +69,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.06（2021 年）
+- 研发支出占 GDP（%）：0.05（2021 年）
 - 每百万人研究人员：63.06（2021 年）
 - 科技期刊论文（篇）：197（2023 年）
 - 本国居民专利申请（件）：10.00（2022 年）
 - 非居民专利申请（件）：216（2022 年）
-- 高技术出口占制成品出口（%）：8.79（2024 年）
-- 高技术出口（现价美元）：5118 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 2,969 篇（OpenAlex），主要学科：Social Sciences（749）、Medicine（698）、Agricultural and Biological Sciences（274）、Environmental Science（227）、Arts and Humanities（189）、Business, Management and Accounting（136）、Engineering（113）、Psychology（103）
+- 高技术出口占制成品出口（%）：12.41（2025 年）
+- 高技术出口（现价美元）：9941 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 2,968 篇（OpenAlex），主要学科：Social Sciences（746）、Medicine（696）、Agricultural and Biological Sciences（273）、Environmental Science（226）、Arts and Humanities（191）、Business, Management and Accounting（136）、Engineering（113）、Psychology（104）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/BOL ；Wikidata https://www.wikidata.org/ （CC0）。

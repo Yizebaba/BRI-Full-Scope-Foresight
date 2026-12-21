@@ -13,9 +13,9 @@
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
 - GDP（现价）：2155.60 亿美元（2025 年）
-- GDP 实际增长率（%）：2.9（2025 年）
-- 人均 GDP（现价）：7 万美元（2025 年）
-- 人口：297 万（2025 年）
+- GDP 实际增长率（%）：1.9（2025 年）
+- 人均 GDP（现价）：8 万美元（2025 年）
+- 人口：287 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：0.3（2025 年）
 - 工业（含建筑业）增加值占 GDP（%）：57.0（2025 年）
 - 制造业增加值占 GDP（%）：7.9（2025 年）
@@ -23,8 +23,8 @@
 - 通货膨胀率（CPI，%）：1.3（2024 年）
 - 失业率（%，ILO 估算）：0.1（2025 年）
 - 外国直接投资净流入：30.33 亿美元（2025 年）
-- 货物和服务出口占 GDP（%）：68.6（2022 年）
-- 货物和服务进口占 GDP（%）：31.6（2022 年）
+- 货物和服务出口占 GDP（%）：68.0（2022 年）
+- 货物和服务进口占 GDP（%）：31.3（2022 年）
 - 经常账户余额占 GDP（%）：14.8（2025 年）
 - 外汇储备（含黄金，美元）：558.47 亿美元（2025 年）
 - 燃料出口占商品出口（%）：83.8（2024 年）
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：1,109（2024 年）
 - 高技术出口占制成品出口（%）：2.81（2024 年）
 - 高技术出口（现价美元）：3.08 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 11,152 篇（OpenAlex），主要学科：Medicine（3,299）、Social Sciences（1,413）、Engineering（1,186）、Computer Science（898）、Arts and Humanities（465）、Biochemistry, Genetics and Molecular Biology（404）、Business, Management and Accounting（400）、Environmental Science（380）
+- 2025 年有本国作者参与的论文约 11,189 篇（OpenAlex），主要学科：Medicine（3,307）、Social Sciences（1,423）、Engineering（1,186）、Computer Science（902）、Arts and Humanities（466）、Biochemistry, Genetics and Molecular Biology（405）、Business, Management and Accounting（401）、Environmental Science（382）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/QAT ；Wikidata https://www.wikidata.org/ （CC0）。

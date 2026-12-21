@@ -12,9 +12,9 @@
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：13.54 亿美元（2025 年）
-- GDP 实际增长率（%）：3.1（2025 年）
-- 人均 GDP（现价）：4039 美元（2025 年）
+- GDP（现价）：13.44 亿美元（2025 年）
+- GDP 实际增长率（%）：3.7（2025 年）
+- 人均 GDP（现价）：4009 美元（2025 年）
 - 人口：34 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：26.6（2024 年）
 - 工业（含建筑业）增加值占 GDP（%）：10.1（2024 年）
@@ -29,7 +29,7 @@
 - 货物和服务出口占 GDP（%）：25.3（2024 年）
 - 货物和服务进口占 GDP（%）：48.0（2024 年）
 - 经常账户余额占 GDP（%）：-11.1（2022 年）
-- 外汇储备（含黄金，美元）：6.15 亿美元（2024 年）
+- 外汇储备（含黄金，美元）：6.82 亿美元（2025 年）
 - 燃料出口占商品出口（%）：0.1（2011 年）
 - 矿石和金属出口占商品出口（%）：1.6（2011 年）
 - 食品出口占商品出口（%）：85.3（2011 年）
@@ -60,7 +60,7 @@
 - 科技期刊论文（篇）：11.87（2023 年）
 - 本国居民专利申请（件）：1.00（2021 年）
 - 非居民专利申请（件）：1.00（2024 年）
-- 2025 年有本国作者参与的论文约 50 篇（OpenAlex），主要学科：Social Sciences（15）、Environmental Science（7）、Earth and Planetary Sciences（6）、Agricultural and Biological Sciences（4）、Medicine（4）、Health Professions（4）、Chemistry（2）、Biochemistry, Genetics and Molecular Biology（1）
+- 2025 年有本国作者参与的论文约 49 篇（OpenAlex），主要学科：Social Sciences（15）、Environmental Science（7）、Earth and Planetary Sciences（6）、Medicine（4）、Health Professions（4）、Agricultural and Biological Sciences（3）、Chemistry（2）、Biochemistry, Genetics and Molecular Biology（1）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/VUT ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -27,7 +27,7 @@
 - 外债还本付息占出口收入（%）：5.5（2025 年）
 - 货物和服务出口占 GDP（%）：98.2（2025 年）
 - 货物和服务进口占 GDP（%）：92.1（2025 年）
-- 经常账户余额占 GDP（%）：6.4（2025 年）
+- 经常账户余额占 GDP（%）：6.5（2025 年）
 - 外汇储备（含黄金，美元）：855.80 亿美元（2025 年）
 - 燃料出口占商品出口（%）：1.0（2023 年）
 - 矿石和金属出口占商品出口（%）：1.1（2023 年）
@@ -37,7 +37,7 @@
 - 侨汇收入占 GDP（%）：5.1（2004 年）
 - 城镇人口比例（%）：38.8（2025 年）
 - 通电人口比例（%）：100.0（2024 年）
-- 互联网用户比例（%）：84.2（2024 年）
+- 互联网用户比例（%）：87.1（2025 年）
 - 农业就业占比（%）：25.0（2025 年）
 - 工业就业占比（%）：34.8（2025 年）
 - 服务业就业占比（%）：40.1（2025 年）
@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：8,678（2024 年）
 - 高技术出口占制成品出口（%）：44.26（2023 年）
 - 高技术出口（现价美元）：1327.77 亿美元（2023 年）
-- 2025 年有本国作者参与的论文约 46,413 篇（OpenAlex），主要学科：Medicine（8,839）、Engineering（6,531）、Social Sciences（4,903）、Computer Science（4,063）、Agricultural and Biological Sciences（3,786）、Business, Management and Accounting（3,462）、Environmental Science（2,235）、Economics, Econometrics and Finance（1,692）
+- 2025 年有本国作者参与的论文约 46,422 篇（OpenAlex），主要学科：Medicine（8,833）、Engineering（6,535）、Social Sciences（4,898）、Computer Science（4,069）、Agricultural and Biological Sciences（3,786）、Business, Management and Accounting（3,463）、Environmental Science（2,237）、Economics, Econometrics and Finance（1,689）
 - 吴宝珠（Ngô Bảo Châu）：菲尔兹奖，2010 年
 - 黎德寿（Le Duc Tho）：诺贝尔和平奖，1973 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

@@ -14,7 +14,7 @@
 
 - GDP（现价）：253.69 亿美元（2025 年）
 - GDP 实际增长率（%）：6.8（2025 年）
-- 人均 GDP（现价）：7108 美元（2025 年）
+- 人均 GDP（现价）：7101 美元（2025 年）
 - 人口：357 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：8.9（2025 年）
 - 工业（含建筑业）增加值占 GDP（%）：37.2（2025 年）
@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：97.00（2024 年）
 - 高技术出口占制成品出口（%）：22.54（2023 年）
 - 高技术出口（现价美元）：5866 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 2,859 篇（OpenAlex），主要学科：Social Sciences（716）、Environmental Science（313）、Arts and Humanities（295）、Medicine（277）、Agricultural and Biological Sciences（200）、Physics and Astronomy（143）、Engineering（126）、Computer Science（121）
+- 2025 年有本国作者参与的论文约 2,678 篇（OpenAlex），主要学科：Social Sciences（554）、Environmental Science（313）、Arts and Humanities（291）、Medicine（274）、Agricultural and Biological Sciences（200）、Physics and Astronomy（144）、Engineering（126）、Computer Science（121）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/MNG ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -8,33 +8,33 @@
 - 政府首脑：埃默森·姆南加古瓦（Emmerson Mnangagwa）；职位：辛巴威總統（President of Zimbabwe）
 - 立法机构：辛巴威議會（Parliament of Zimbabwe）
 - 中央银行：辛巴威儲備銀行（Reserve Bank of Zimbabwe）
-- 首都：哈拉雷（Harare）；货币：印度盧比（Indian rupee）、欧元（euro）、美元（United States dollar）、南非兰特（rand）、津巴布韦元（Zimbabwean dollar）、日元（yen）、澳大利亚元（Australian dollar）、英镑（pound sterling）、人民币（renminbi）、津巴布韦金（Zimbabwe ZiG）；官方语言：英语（English）、恩道方言（Ndau）、科萨语（Xhosa）、卡蘭加語（Kalanga）、文达语（Venda）、切瓦语（Chewa）、聪加语（Tsonga）、修納語（Shona）、南比亞語（Nambya）、Zimbabwe Sign Language、Barwe、科伊桑语系（Khoisan）、茨瓦纳语（Tswana）、索托语（Sesotho）、汤加语（Tonga）、北恩德贝莱语（Northern Ndebele）
+- 首都：哈拉雷（Harare）；货币：印度盧比（Indian rupee）、南非兰特（rand）、美元（United States dollar）、津巴布韦元（Zimbabwean dollar）、日元（yen）、欧元（euro）、澳大利亚元（Australian dollar）、英镑（pound sterling）、津巴布韦金（Zimbabwe ZiG）、人民币（renminbi）；官方语言：英语（English）、恩道方言（Ndau）、切瓦语（Chewa）、科萨语（Xhosa）、文达语（Venda）、卡蘭加語（Kalanga）、聪加语（Tsonga）、北恩德贝莱语（Northern Ndebele）、南比亞語（Nambya）、修納語（Shona）、汤加语（Tonga）、茨瓦纳语（Tswana）、索托语（Sesotho）、科伊桑语系（Khoisan）、Zimbabwe Sign Language、Barwe
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：512.16 亿美元（2025 年）
-- GDP 实际增长率（%）：8.1（2025 年）
-- 人均 GDP（现价）：3021 美元（2025 年）
+- GDP（现价）：487.64 亿美元（2025 年）
+- GDP 实际增长率（%）：8.3（2025 年）
+- 人均 GDP（现价）：2877 美元（2025 年）
 - 人口：1695 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：9.5（2025 年）
-- 工业（含建筑业）增加值占 GDP（%）：37.1（2025 年）
-- 制造业增加值占 GDP（%）：14.9（2025 年）
-- 服务业增加值占 GDP（%）：48.2（2025 年）
+- 农林牧渔业增加值占 GDP（%）：11.1（2025 年）
+- 工业（含建筑业）增加值占 GDP（%）：38.3（2025 年）
+- 制造业增加值占 GDP（%）：16.8（2025 年）
+- 服务业增加值占 GDP（%）：45.1（2025 年）
 - 通货膨胀率（CPI，%）：104.7（2022 年）
 - 失业率（%，ILO 估算）：9.3（2025 年）
-- 外国直接投资净流入：9.65 亿美元（2025 年）
+- 外国直接投资净流入：9.79 亿美元（2025 年）
 - 外债总额：159.90 亿美元（2025 年）
 - 外债还本付息占出口收入（%）：18.9（2025 年）
-- 货物和服务出口占 GDP（%）：18.1（2024 年）
-- 货物和服务进口占 GDP（%）：23.4（2024 年）
-- 经常账户余额占 GDP（%）：1.2（2024 年）
+- 货物和服务出口占 GDP（%）：18.9（2025 年）
+- 货物和服务进口占 GDP（%）：19.9（2025 年）
+- 经常账户余额占 GDP（%）：4.4（2025 年）
 - 外汇储备（含黄金，美元）：4.85 亿美元（2024 年）
-- 燃料出口占商品出口（%）：2.9（2024 年）
-- 矿石和金属出口占商品出口（%）：33.8（2024 年）
-- 食品出口占商品出口（%）：21.6（2024 年）
-- 制成品出口占商品出口（%）：6.7（2024 年）
+- 燃料出口占商品出口（%）：2.4（2025 年）
+- 矿石和金属出口占商品出口（%）：25.7（2025 年）
+- 食品出口占商品出口（%）：16.7（2025 年）
+- 制成品出口占商品出口（%）：6.7（2025 年）
 - 入境游客（人次）：64 万（2020 年）
-- 侨汇收入占 GDP（%）：8.5（2024 年）
+- 侨汇收入占 GDP（%）：6.9（2025 年）
 - 城镇人口比例（%）：40.5（2025 年）
 - 通电人口比例（%）：62.0（2024 年）
 - 互联网用户比例（%）：41.6（2024 年）
@@ -51,10 +51,10 @@
 - 科技期刊论文（篇）：519.9（2023 年）
 - 本国居民专利申请（件）：26.0（2024 年）
 - 非居民专利申请（件）：13.0（2024 年）
-- 高技术出口占制成品出口（%）：2.8（2024 年）
-- 高技术出口（现价）：1389 万美元（2024 年）
+- 高技术出口占制成品出口（%）：3.2（2025 年）
+- 高技术出口（现价）：2126 万美元（2025 年）
 
-产业结构：农业约占 GDP 的 9%，工业（含建筑业）约 37%（其中制造业约 15%），服务业约 48%。
+产业结构：农业约占 GDP 的 11%，工业（含建筑业）约 38%（其中制造业约 17%），服务业约 45%。
 
 ## 军事与安全
 
@@ -73,9 +73,9 @@
 - 科技期刊论文（篇）：520（2023 年）
 - 本国居民专利申请（件）：26.00（2024 年）
 - 非居民专利申请（件）：13.00（2024 年）
-- 高技术出口占制成品出口（%）：2.80（2024 年）
-- 高技术出口（现价美元）：1389 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 3,675 篇（OpenAlex），主要学科：Social Sciences（953）、Medicine（755）、Agricultural and Biological Sciences（402）、Business, Management and Accounting（259）、Environmental Science（250）、Economics, Econometrics and Finance（155）、Arts and Humanities（146）、Engineering（136）
+- 高技术出口占制成品出口（%）：3.25（2025 年）
+- 高技术出口（现价美元）：2126 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 3,674 篇（OpenAlex），主要学科：Social Sciences（952）、Medicine（755）、Agricultural and Biological Sciences（400）、Business, Management and Accounting（259）、Environmental Science（250）、Economics, Econometrics and Finance（155）、Arts and Humanities（147）、Engineering（136）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/ZWE ；Wikidata https://www.wikidata.org/ （CC0）。

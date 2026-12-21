@@ -8,7 +8,7 @@
 - 政府首脑：哈里妮·阿马拉苏里亚（Harini Amarasuriya）；职位：斯里兰卡总统（President of Sri Lanka）
 - 立法机构：斯里蘭卡國會（Parliament of Sri Lanka）
 - 中央银行：斯里蘭卡中央銀行（Central Bank of Sri Lanka）
-- 首都：科伦坡（Colombo）、斯里贾亚瓦德纳普拉科特（Sri Jayawardenepura Kotte）；货币：斯里兰卡卢比（Sri Lankan rupee）；官方语言：僧伽罗语（Sinhala）、泰米尔语（Tamil）
+- 首都：科伦坡（Colombo）、斯里贾亚瓦德纳普拉科特（Sri Jayawardenepura Kotte）；货币：斯里兰卡卢比（Sri Lankan rupee）；官方语言：泰米尔语（Tamil）、僧伽罗语（Sinhala）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -38,7 +38,7 @@
 - 侨汇收入占 GDP（%）：7.6（2025 年）
 - 城镇人口比例（%）：20.5（2025 年）
 - 通电人口比例（%）：100.0（2024 年）
-- 互联网用户比例（%）：54.6（2024 年）
+- 互联网用户比例（%）：49.9（2024 年）
 - 农业就业占比（%）：25.9（2025 年）
 - 工业就业占比（%）：26.3（2025 年）
 - 服务业就业占比（%）：47.8（2025 年）
@@ -48,13 +48,13 @@
 - 武装部队人数：317000.0（2020 年）
 - 武器进口（SIPRI 趋势指标值 TIV）：11000000.0（2025 年）
 - 武器出口（SIPRI 趋势指标值 TIV）：8000000.0（1998 年）
-- 研发支出占 GDP（%）：0.1（2022 年）
-- 每百万人研究人员：94.5（2022 年）
+- 研发支出占 GDP（%）：0.1（2024 年）
+- 每百万人研究人员：116.5（2024 年）
 - 科技期刊论文（篇）：2321.9（2023 年）
 - 本国居民专利申请（件）：253.0（2024 年）
 - 非居民专利申请（件）：181.0（2024 年）
-- 高技术出口占制成品出口（%）：1.5（2024 年）
-- 高技术出口（现价）：1.21 亿美元（2024 年）
+- 高技术出口占制成品出口（%）：1.5（2025 年）
+- 高技术出口（现价）：1.19 亿美元（2025 年）
 
 产业结构：农业约占 GDP 的 8%，工业（含建筑业）约 25%（其中制造业约 17%），服务业约 55%。
 
@@ -71,14 +71,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.11（2022 年）
-- 每百万人研究人员：94.49（2022 年）
+- 研发支出占 GDP（%）：0.10（2024 年）
+- 每百万人研究人员：117（2024 年）
 - 科技期刊论文（篇）：2,322（2023 年）
 - 本国居民专利申请（件）：253（2024 年）
 - 非居民专利申请（件）：181（2024 年）
-- 高技术出口占制成品出口（%）：1.54（2024 年）
-- 高技术出口（现价美元）：1.21 亿美元（2024 年）
-- 2025 年有本国作者参与的论文约 10,376 篇（OpenAlex），主要学科：Medicine（1,971）、Social Sciences（1,282）、Agricultural and Biological Sciences（1,098）、Computer Science（931）、Engineering（894）、Environmental Science（858）、Business, Management and Accounting（735）、Arts and Humanities（360）
+- 高技术出口占制成品出口（%）：1.46（2025 年）
+- 高技术出口（现价美元）：1.19 亿美元（2025 年）
+- 2025 年有本国作者参与的论文约 10,391 篇（OpenAlex），主要学科：Medicine（1,973）、Social Sciences（1,281）、Agricultural and Biological Sciences（1,100）、Computer Science（933）、Engineering（896）、Environmental Science（858）、Business, Management and Accounting（733）、Arts and Humanities（359）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/LKA ；Wikidata https://www.wikidata.org/ （CC0）。

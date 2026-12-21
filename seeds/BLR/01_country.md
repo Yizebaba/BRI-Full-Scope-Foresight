@@ -15,7 +15,7 @@
 - GDP（现价）：933.97 亿美元（2025 年）
 - GDP 实际增长率（%）：1.3（2025 年）
 - 人均 GDP（现价）：1 万美元（2025 年）
-- 人口：909 万（2025 年）
+- 人口：908 万（2025 年）
 - 农林牧渔业增加值占 GDP（%）：6.9（2025 年）
 - 工业（含建筑业）增加值占 GDP（%）：31.6（2025 年）
 - 制造业增加值占 GDP（%）：20.5（2025 年）
@@ -38,7 +38,7 @@
 - 侨汇收入占 GDP（%）：2.5（2025 年）
 - 城镇人口比例（%）：79.5（2025 年）
 - 通电人口比例（%）：100.0（2024 年）
-- 互联网用户比例（%）：94.3（2024 年）
+- 互联网用户比例（%）：95.5（2025 年）
 - 农业就业占比（%）：9.5（2025 年）
 - 工业就业占比（%）：31.1（2025 年）
 - 服务业就业占比（%）：59.5（2025 年）
@@ -71,14 +71,14 @@
 
 ## 科研、创新与获奖
 
-- 研发支出占 GDP（%）：0.59（2024 年）
+- 研发支出占 GDP（%）：0.57（2024 年）
 - 每百万人研究人员：1,568（2024 年）
 - 科技期刊论文（篇）：1,429（2023 年）
 - 本国居民专利申请（件）：256（2024 年）
 - 非居民专利申请（件）：47.00（2024 年）
 - 高技术出口占制成品出口（%）：6.02（2021 年）
 - 高技术出口（现价美元）：9.22 亿美元（2021 年）
-- 2025 年有本国作者参与的论文约 7,869 篇（OpenAlex），主要学科：Social Sciences（1,464）、Medicine（1,246）、Engineering（993）、Materials Science（541）、Arts and Humanities（539）、Business, Management and Accounting（397）、Computer Science（337）、Agricultural and Biological Sciences（330）
+- 2025 年有本国作者参与的论文约 7,887 篇（OpenAlex），主要学科：Social Sciences（1,472）、Medicine（1,246）、Engineering（993）、Materials Science（542）、Arts and Humanities（540）、Business, Management and Accounting（398）、Computer Science（339）、Agricultural and Biological Sciences（329）
 - 阿列斯·比亚利亚茨基（Ales Bialiatski）：诺贝尔和平奖，2022 年
 - 斯韦特兰娜·阿列克西耶维奇（Svetlana Alexievich）：诺贝尔文学奖，2015 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

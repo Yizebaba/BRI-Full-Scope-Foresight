@@ -12,14 +12,14 @@
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
-- GDP（现价）：270.97 亿美元（2025 年）
+- GDP（现价）：267.65 亿美元（2025 年）
 - GDP 实际增长率（%）：19.3（2025 年）
 - 人均 GDP（现价）：3 万美元（2025 年）
 - 人口：84 万（2025 年）
-- 农林牧渔业增加值占 GDP（%）：7.7（2025 年）
-- 工业（含建筑业）增加值占 GDP（%）：75.1（2025 年）
+- 农林牧渔业增加值占 GDP（%）：7.8（2025 年）
+- 工业（含建筑业）增加值占 GDP（%）：75.3（2025 年）
 - 制造业增加值占 GDP（%）：1.9（2025 年）
-- 服务业增加值占 GDP（%）：14.8（2025 年）
+- 服务业增加值占 GDP（%）：15.0（2025 年）
 - 通货膨胀率（CPI，%）：3.3（2025 年）
 - 失业率（%，ILO 估算）：12.0（2025 年）
 - 外国直接投资净流入：89.68 亿美元（2025 年）
@@ -50,8 +50,8 @@
 - 科技期刊论文（篇）：49.6（2023 年）
 - 本国居民专利申请（件）：2.0（2024 年）
 - 非居民专利申请（件）：18.0（2024 年）
-- 高技术出口占制成品出口（%）：13.3（2024 年）
-- 高技术出口（现价）：1332 万美元（2024 年）
+- 高技术出口占制成品出口（%）：0.8（2025 年）
+- 高技术出口（现价）：34 万美元（2025 年）
 
 产业结构：农业约占 GDP 的 8%，工业（含建筑业）约 75%（其中制造业约 2%），服务业约 15%。
 
@@ -71,9 +71,9 @@
 - 科技期刊论文（篇）：49.61（2023 年）
 - 本国居民专利申请（件）：2.00（2024 年）
 - 非居民专利申请（件）：18.00（2024 年）
-- 高技术出口占制成品出口（%）：13.33（2024 年）
-- 高技术出口（现价美元）：1332 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 648 篇（OpenAlex），主要学科：Medicine（194）、Social Sciences（131）、Business, Management and Accounting（51）、Environmental Science（45）、Agricultural and Biological Sciences（44）、Economics, Econometrics and Finance（30）、Health Professions（20）、Computer Science（19）
+- 高技术出口占制成品出口（%）：0.78（2025 年）
+- 高技术出口（现价美元）：34 万美元（2025 年）
+- 2025 年有本国作者参与的论文约 646 篇（OpenAlex），主要学科：Medicine（194）、Social Sciences（131）、Business, Management and Accounting（51）、Environmental Science（45）、Agricultural and Biological Sciences（44）、Economics, Econometrics and Finance（30）、Health Professions（20）、Psychology（19）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/GUY ；Wikidata https://www.wikidata.org/ （CC0）。
