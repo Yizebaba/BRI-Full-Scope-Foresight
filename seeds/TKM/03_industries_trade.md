@@ -96,10 +96,10 @@
 | 毛皮及制品（HS 43，Furskins and artificial fur; manufactures thereof） | 6800 美元 | 无数据 |
 | 铅及其制品（HS 78，Lead and articles thereof） | 2020 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 74 次（前 30 天 93 次），进口约 26083 公吨，出口约 81162 公吨。
-- Turkmenbashi Port港：靠港 72 次，进口约 26083 公吨，出口约 76109 公吨
+全国靠港 76 次（前 30 天 86 次），进口约 24681 公吨，出口约 93204 公吨。
+- Turkmenbashi Port港：靠港 74 次，进口约 24681 公吨，出口约 88151 公吨
 - Okaram港：靠港 2 次，进口约 0 公吨，出口约 5053 公吨
 - Kiyanly LNG Terminal港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 

@@ -2,14 +2,14 @@
 
 本国没有向 UN Comtrade 申报近三年的分行业数据。
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 220 次（前 30 天 229 次），进口约 240990 公吨，出口约 3445007 公吨。
-- Georgetown港：靠港 145 次，进口约 225138 公吨，出口约 66174 公吨
-- Linden港：靠港 24 次，进口约 4480 公吨，出口约 32767 公吨
-- New Amsterdam港：靠港 24 次，进口约 11372 公吨，出口约 8100 公吨
-- Guyana - Offshore Oil Terminal 4港：靠港 8 次，进口约 0 公吨，出口约 1084201 公吨
-- Guyana - Offshore Oil Terminal 1港：靠港 7 次，进口约 0 公吨，出口约 827101 公吨
-- Guyana - Offshore Oil Terminal 2港：靠港 7 次，进口约 0 公吨，出口约 938911 公吨
+全国靠港 197 次（前 30 天 238 次），进口约 233065 公吨，出口约 2928834 公吨。
+- Georgetown港：靠港 132 次，进口约 215996 公吨，出口约 57799 公吨
+- New Amsterdam港：靠港 26 次，进口约 13332 公吨，出口约 9720 公吨
+- Linden港：靠港 16 次，进口约 3737 公吨，出口约 17384 公吨
+- Guyana - Offshore Oil Terminal 4港：靠港 8 次，进口约 0 公吨，出口约 1051901 公吨
+- Guyana - Offshore Oil Terminal 1港：靠港 6 次，进口约 0 公吨，出口约 757013 公吨
+- Guyana - Offshore Oil Terminal 2港：靠港 5 次，进口约 0 公吨，出口约 689667 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

@@ -202,11 +202,11 @@
 | 活植物、花卉（HS 06，Trees and other plants, live; bulbs, roots and the like; cut flowers a） | 620 美元 | 243 美元 |
 | 其他贱金属（HS 81，Metals; n.e.c., cermets and articles thereof） | 360 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 178 次（前 30 天 182 次），进口约 1991575 公吨，出口约 533776 公吨。
-- Abidjan港：靠港 145 次，进口约 1685025 公吨，出口约 332482 公吨
-- San Pedro港：靠港 32 次，进口约 306550 公吨，出口约 131947 公吨
+全国靠港 182 次（前 30 天 176 次），进口约 2057106 公吨，出口约 609083 公吨。
+- Abidjan港：靠港 143 次，进口约 1724150 公吨，出口约 387307 公吨
+- San Pedro港：靠港 38 次，进口约 332956 公吨，出口约 152429 公吨
 - Côte d'Ivoire - Offshore Oil Terminal 1港：靠港 1 次，进口约 0 公吨，出口约 69347 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

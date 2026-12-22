@@ -201,14 +201,14 @@
 | 软木（HS 45，Cork and articles of cork） | 703 美元 | 无数据 |
 | 毛皮及制品（HS 43，Furskins and artificial fur; manufactures thereof） | 91 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 180 次（前 30 天 196 次），进口约 1071599 公吨，出口约 569175 公吨。
-- Luanda港：靠港 117 次，进口约 920701 公吨，出口约 157824 公吨
-- Lobito港：靠港 22 次，进口约 103406 公吨，出口约 12869 公吨
-- Namibe港：靠港 17 次，进口约 41651 公吨，出口约 70948 公吨
-- Soyo Angola LNG Terminal港：靠港 16 次，进口约 951 公吨，出口约 252414 公吨
-- Angola - Offshore Oil Terminal 6港：靠港 6 次，进口约 4890 公吨，出口约 49692 公吨
-- Angola - Offshore Oil Terminal 5港：靠港 1 次，进口约 0 公吨，出口约 25428 公吨
+全国靠港 183 次（前 30 天 181 次），进口约 1089128 公吨，出口约 753286 公吨。
+- Luanda港：靠港 116 次，进口约 938685 公吨，出口约 167350 公吨
+- Lobito港：靠港 22 次，进口约 108528 公吨，出口约 13807 公吨
+- Namibe港：靠港 18 次，进口约 35413 公吨，出口约 71256 公吨
+- Soyo Angola LNG Terminal港：靠港 16 次，进口约 634 公吨，出口约 289211 公吨
+- Angola - Offshore Oil Terminal 6港：靠港 7 次，进口约 5868 公吨，出口约 49692 公吨
+- Malongo港：靠港 2 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

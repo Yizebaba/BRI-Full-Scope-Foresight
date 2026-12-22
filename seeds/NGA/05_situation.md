@@ -19,8 +19,10 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034656&episodeid=4&eventtype=WF 
-- 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034661&episodeid=5&eventtype=WF 
-- 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034348&episodeid=18&eventtype=WF 
-- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034596&episodeid=8&eventtype=WF 
+- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034656&episodeid=5&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034556&episodeid=6&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034657&episodeid=5&eventtype=WF 
+- 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034661&episodeid=6&eventtype=WF 
+- 2026-12-08 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034348&episodeid=19&eventtype=WF 
+- 2026-12-07 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034596&episodeid=9&eventtype=WF 
 - 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda。https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR 

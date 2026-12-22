@@ -205,10 +205,10 @@
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 6861 美元 | 无数据 |
 | 活动物（HS 01，Animals; live） | 900 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 104 次（前 30 天 104 次），进口约 9964 公吨，出口约 333910 公吨。
-- Aktau Port港：靠港 104 次，进口约 9964 公吨，出口约 333910 公吨
-- Bautino港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
+全国靠港 102 次（前 30 天 111 次），进口约 8595 公吨，出口约 335845 公吨。
+- Aktau Port港：靠港 101 次，进口约 8595 公吨，出口约 335845 公吨
+- Bautino港：靠港 1 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

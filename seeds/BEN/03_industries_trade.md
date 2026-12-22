@@ -108,9 +108,9 @@
 | 软木（HS 45，Cork and articles of cork） | 1007 美元 | 无数据 |
 | 蚕丝（HS 50，Silk） | 540 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 74 次（前 30 天 60 次），进口约 519745 公吨，出口约 35160 公吨。
-- Cotonou港：靠港 74 次，进口约 519745 公吨，出口约 35160 公吨
+全国靠港 75 次（前 30 天 65 次），进口约 482821 公吨，出口约 74825 公吨。
+- Cotonou港：靠港 75 次，进口约 482821 公吨，出口约 74825 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

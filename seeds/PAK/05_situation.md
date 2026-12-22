@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-22 18:12 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-22 23:29 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -65,6 +65,7 @@
 - 2026-12-19 01:54 UTC：22 police and patrolling posts closed in Mansehra - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yZHhRNGFFNXhScnVEVi16VHFpZHRPNk5VWElzeVptMW1EUjI3bmZXZFlBMVpKSGN1RDExYXZTY3lubjQ5YzN6OA?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
 - 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
 - 2026-12-21 17:20 UTC：35pc rehabilitation work on Dasu-Sazin section of KKH completed: Tariq Fazal - Pakistan Today
@@ -92,17 +93,16 @@
 - 2026-12-16 15:17 UTC：Six Indian proxy terrorists killed, 10 civilians martyred in Gwadar: ISPR - Pakistan Observer。https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkZYRnFLNXNDdDN6RFMwdGJES3N6bzJYQncza0RJYXRhcnpKYnV1RDdkaHFrdmJBaHlqZER0R2xuLWhLSnltUUhiMEpRMV9HeTJQeExWdHdFN2Z5OEVPQWsyS0lPWFBlVWxmcnNXd1NqM2Y2ZWJXNXh3YWNoU0YydTA4NnRiZ1JlX29nYUY4WlZxUm1jM09sWGtGSGw?oc=5
 - 2026-12-16 13:35 UTC：KP traders among nine people found dead near Gwadar - ARYnews.tv。https://news.google.com/rss/articles/CBMiekFVX3lxTE51NkFtQzJGSDhsNG9iN2VlWER3UnRoUnlCelRpTURwQmNXNHp0OElMVHd5LTh3SHZmWVpWM196MmQwZ0JrQnJmNVJTYjJEWGNDa3RmdjFNS0V0eEpTLW8tRTVQYXRJLWc2ZzhoS0FkNXdlZU1tMlpOYlF3?oc=5
 - 2026-12-16 13:34 UTC：Pakistan denounces the death of ten civilians and one soldier in an attack near Gwadar - Demócrata。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZi1YYTJVaEpYUlhkMDd2YTJVTUh4dGlsWmVxazBuMnVHWDNYbUozUzg5UUd2cmRHSkpNZzVPR2RweFJmQ1VWQ0U5NTF4bTlkeTk3bEZHWlJqcEFlVXA4VjV0MmFfekdNMHk3QVA4ZkxTYmFXbEQ0YnJ1eUUzTUdac2tCSE02WjlIa3o3dW5pc3pYdWVMNWxCXzZMRWpjUjBOQURxWDh1bldGYk1FREx3RENrSTBMeUh5ZUpoVW9oTnp1OWhST2s3btIBzgFBVV95cUxNMnNLbjcyUEdsZjBkY240SGQtaXdfcnNjeFozWWFCOVIwanRTQVdpd3FVTnpwcVgxYU5ONno0MGFuenFac0MxcnZTZlB0SDhNUkdMQWFXTmdLRkx2cHZBMmwyRnBhVDFqU2hGLTM5RjVpc3FMbTE2R1N6azlkVEwxTE1CZ0lGSTBTdGp3NHJHVnNIOXAtSW5SajBneF9NOUR2UEhzRWd5bjVUUmpUUTBfeHZ5UkdtbHpJNjdhNnFMb2VtUzNreGhHd2l4anZFQQ?oc=5
-- 2026-12-16 12:20 UTC：Pakistan Reports Civilian Deaths in Gwadar Clashes, Deadly Blast Outside Police Station in Sindh - KabulNow。https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmZURS1XRWVGUGtOWXQ5STNPTE5QZzBtcHM1UEFrM19rUjFISzhlWWJDcGdfMjM2TWdyZDZ6bkp2OXpISktoeFFjM2U1RlpoeFM4a2VuVi10ZlNWRzNfTldMMjFza1V3YVhHQkt2WF9wWVMwV1dpRGdzbFVHclFsSEwyR1U3Q0JWY1UxaXV1d0RLMTJsRmtCNkVTT0hsbE5zYVlobE4tVDFlQ0h0WWdHeFhvb2xVS09SNmZwZ3ZaTzZCamc?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 19:39 UTC：RISE Initiative Targets Sustainable Livelihoods for Deserving Gwadar Families: Kakar - www.dailyindependent.com.pk
+- 2026-12-22 19:12 UTC：GDA, University of Gwadar Seek Greater Cooperation for Education and Technical Skills - Daily Independent
+- 2026-12-22 16:09 UTC：Pakistan has requested an increase in the capacity for electricity transmission from Iran to the port of Gwadar - انرژی پرس
 - 2026-12-22 09:51 UTC：No decision to make Gwadar a federal territory: Tariq Fazal - UrduPoint
 - 2026-12-22 09:37 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - Times of Islamabad
 - 2026-12-22 09:06 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - The Daily CPEC
 - 2026-12-21 10:12 UTC：Gwadar Port: A Potential Gateway For Russia-Pakistan Trade Connectivity - The Friday Times
 - 2026-12-21 01:04 UTC：Pakistan faces 'strategic retreat' in Balochistan as insecurity hits Reko Diq, Gwadar: Report - The Hans India
-- 2026-12-20 20:37 UTC：Saudi Arabia agrees to invest in new oil refinery in Pakistan's Gwadar - Yeni Safak English
-- 2026-12-19 21:16 UTC：Education Reforms Essential for Brighter Future, Says Nodezai - Daily Independent
-- 2026-12-19 20:29 UTC：Pakistan Navy Seizes Large Liquor Consignment In Joint Anti-Smuggling Operation In Gwadar - WE News English
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

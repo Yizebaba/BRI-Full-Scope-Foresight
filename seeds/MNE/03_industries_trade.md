@@ -183,10 +183,10 @@
 | 锌及其制品（HS 79，Zinc and articles thereof） | 410 美元 | 无数据 |
 | 糖及糖食（HS 17，Sugars and sugar confectionery） | 2 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-11 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 37 次（前 30 天 45 次），进口约 45967 公吨，出口约 92749 公吨。
-- Bar港：靠港 37 次，进口约 45967 公吨，出口约 92749 公吨
+全国靠港 39 次（前 30 天 41 次），进口约 49499 公吨，出口约 72546 公吨。
+- Bar港：靠港 39 次，进口约 49499 公吨，出口约 72546 公吨
 - Bijela港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。
