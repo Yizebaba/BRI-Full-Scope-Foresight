@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-21 22:59 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-22 03:49 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -53,8 +53,6 @@
 - 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
 - 2026-12-15 11:42 UTC：Bhotekoshi Flood Victims Endure Hardship Four Months Later - Ratopati。https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3VMdlpHbzRtRUF4V0MtbFpoTXRVVHRodlUxUWNfV0FCS3VncjBGZ2FZVEswdTBoQ3lTTVpBbk9adGVtc1dFRmxRaGhISjJqUGpWYWpsQjl4Rk51c190bHBoTXpnWkw3SEdLdEJvUXhnOGV5ZDZVeks0bFZpazJ4TjJIQXFualRvRFUtNkR2b3REWVEyOW5jTjF0aw?oc=5
 - 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
-- 2026-12-15 02:07 UTC：Timure Health Post Operates Temporarily After Flood Damage - Ratopati。https://news.google.com/rss/articles/CBMijgFBVV95cUxOU1J0ck05ZjQ2Z1BOZGJpU25adDhiNXNhbjM3YllUT1FnZkotQk9WQ2d1bS1XTW1id09NT0hubXZGdzlESlFDbzZNNllxd2FuUExibS1Da0RHQXJxOC16Zk1lYkxsS2RGYUo0bTlvbkVMeVVYZUJYUTRKY2p1dE1rSUJTeC1ud011cmFXd2dR?oc=5
-- 2026-12-15 02:02 UTC：Timure Health Post Operates Temporarily After Flood Damage - Hamro Patro。https://news.google.com/rss/articles/CBMivAFBVV95cUxOQmVjbkVtejVXS0kxTUJwemViWk5SNFZaUWdSN2pWZ1EtRm1hcmJPVjBZQl9SX25OTnlOZFY0bFpFNFVLNllWYjMzeU9tZWpqazI2SVFWVXBEbmlUcFhCTkY0eU5Da0hjVnNvZUtPMjhxQ2RiaS1fYk91ZUdsb2h3eXdyNTVYdDNJVTJMcTNRZU5fWjF6UFJ0d3MzSGpOX094elZ5M3ZsbXhhcnNfQ3c5TXA2VV93S285MWRjVQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
@@ -79,6 +77,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
 - 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
 
 ## 吉隆—加德满都跨境铁路（规划）
