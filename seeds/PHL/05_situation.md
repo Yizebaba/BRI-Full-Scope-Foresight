@@ -8,3 +8,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-15 13:11 UTC：M4.9，3 km WNW of Nuing, Philippines。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=24&eventtype=DR 

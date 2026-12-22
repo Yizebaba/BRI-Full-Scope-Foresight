@@ -8,3 +8,8 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-18 10:29 UTC：M4.5，48 km SE of San Pedro de Atacama, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-22 05:42 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1583802&episodeid=1753842&eventtype=EQ 
+- 2026-12-22 02:20 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1583782&episodeid=1753831&eventtype=EQ 

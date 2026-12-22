@@ -9,7 +9,11 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-22 03:49 UTC）
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=6&eventtype=DR 
+
+# 尼泊尔项目周边近期态势（截至 2026-12-22 11:20 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -28,23 +32,23 @@
 - 2026-12-19 00:00 UTC：Glacier collapse caused Bhotekoshi floods: Chinese Embassy - nepalkhabar。https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yZHM2ZW1qNFZ3dy1jQWNiNnVjTWQzRDNsTXFXYjJQcTAtQW1mczU4SmVRNTFwMnd0bDZhVVdyU2xHS0cwd25ZRE5BeWZfc21pa09LemRhVFk?oc=5
 - 2026-12-18 22:47 UTC：Nepal Telecom restores two-thirds of FTTH lines affected by Bhotekoshi flood - TechPana。https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGVqOHlXZURYODYzTU4tQmViODNpUm1GOVA5MV90S2diLUd2SDVTUVpHRi1QZjE1QU0tUk05Zno2TnNHZzJ3aTlmV3U0NnhkeGk3UHFpUmREUzVQWC0zNkF3OWQ5Vl9mV1F1eUJkbVVINnoyNGVNT2QzNnlRcHhFcXNOeWhzQ2hSa3dyX3RNdWRFUQ?oc=5
 - 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
-- 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 06:12 UTC：Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs - OnlineKhabar English News
+- 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 - 2026-12-21 05:52 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
 - 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
-- 2026-12-16 22:38 UTC：Nepal, China resume trade through Tatopani border crossing for 10 days in December - Daily Excelsior
-- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
 
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 - 2026-12-20 02:40 UTC：Home Minister assures flood victims of additional relief, support - myRepublica。https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjJ1NDFDaUJ6TXRnLXNRYkpPdDdPcGd2dUUwNGNSRnRDSFlobFF6dVdNcGJoOFpoM3o5TkptN0F6alRybUtfWDAtQl9ENWtaMktyYllDU1FwWFIyNmEtcmRiR3cyY0ZuZ0F1dXVKTUNmZ2p2NGtrY091akVfQlY5TE5KT2ppR1dyTXpGY2dhX2d4YzFMY0VFOC1vX0VmdjBTdVZvYTVwWnJOdHRKZ2NodUYyZkxzTTJ1TGF3?oc=5
 - 2026-12-19 16:12 UTC：Home Minister Sudhan Gurung Visits Rasuwa Flood-Affected Areas, Reviews Relief Efforts - Ratopati。https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm42cFdYN2pDNDRkdEt4X1hTSG9laUQyMFlOcW82ZTdxWFRiamtQODBSd3BSaTBPRU5HUWZ5cVd0OW5zWmZOcGliUFllRDdPTFlDaW92bjBud1ZEdXROSjBGY2xxd2xOc3U3UTZYeWNKNlJWMl93Q3lMYldzcF81eFZlUjBTNWMta0N0UlhTXzBTdUNHN0E?oc=5
 - 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
@@ -52,17 +56,16 @@
 - 2026-12-18 22:47 UTC：Nepal Telecom restores two-thirds of FTTH lines affected by Bhotekoshi flood - TechPana。https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGVqOHlXZURYODYzTU4tQmViODNpUm1GOVA5MV90S2diLUd2SDVTUVpHRi1QZjE1QU0tUk05Zno2TnNHZzJ3aTlmV3U0NnhkeGk3UHFpUmREUzVQWC0zNkF3OWQ5Vl9mV1F1eUJkbVVINnoyNGVNT2QzNnlRcHhFcXNOeWhzQ2hSa3dyX3RNdWRFUQ?oc=5
 - 2026-12-17 23:48 UTC：Bhotekoshi Flood Displaced People's Stories - Ratopati。https://news.google.com/rss/articles/CBMiugFBVV95cUxONEJVN29MRm04NmcxY2JCaG5meGhYTDkxbU5fRWZtQVNaU05rNEVndzRiQUNHa3BZVTFqOWl0MUhEZFNVWldiYUF0TDlyLTFMWkZ6b0dFMG5DanlrRmFVcG8xVzEwSThLY3YwVzFibmE3WlFBWGhxaE9nMGwzaXN6MDBWZUwwZThiM2ZreHlOMzlxUzFxREFNeGJlVFViMGt2WkpaNWpyd3FteGtJTGJDQlFyTUdzYkxGbUE?oc=5
 - 2026-12-15 11:42 UTC：Bhotekoshi Flood Victims Endure Hardship Four Months Later - Ratopati。https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3VMdlpHbzRtRUF4V0MtbFpoTXRVVHRodlUxUWNfV0FCS3VncjBGZ2FZVEswdTBoQ3lTTVpBbk9adGVtc1dFRmxRaGhISjJqUGpWYWpsQjl4Rk51c190bHBoTXpnWkw3SEdLdEJvUXhnOGV5ZDZVeks0bFZpazJ4TjJIQXFualRvRFUtNkR2b3REWVEyOW5jTjF0aw?oc=5
-- 2026-12-15 08:57 UTC：Rasuwa Flood Aftermath: Border Closure, Displacement, and Economic Paralysis Persist - Ratopati。https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLUlMajlkWmRwcW9naGJBYV9tYzRwMlJUU1pZUDNsQmdiVTZxVXJUMXJHN3dLZkkzOHV4WFRpVmszcFRiU3lkcFR6S1BPX00yRHE5ZHIxOTVpZ0hjUFpLYkR1SFVSUmtUOTFiVEVnMEtqU1dyM3duV01XYzNmV3I4ZXlaLVZQNDdYMUlNMWZtRXBTUVljX1BaUVZiUzVOaVV6RzZvc2E1OUk0aU5BNXpQS3FJZU1OdWdUS2M0eDF1cVBoV0VSSHF2Z2RLMEJ6TWtrd2IyUlJR?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 06:12 UTC：Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs - OnlineKhabar English News
+- 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 - 2026-12-21 05:52 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - OnlineKhabar English News
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - Hamro Patro
 - 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 20:14 UTC：Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana
-- 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
-- 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -77,6 +80,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 01:31 UTC：Kathmandu’s power problem lies in the wires, not the watts: NEA - myRepublica
 - 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
 - 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
 

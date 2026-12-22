@@ -14,3 +14,9 @@
 - 2026-08-28 04:00 UTC：CDC Travel Notices Level 2 - Ebola Bundibugyo Virus Disease in the Democratic Republic of the Congo and Uganda。https://wwwnc.cdc.gov/travel/notices/level2/ebola-drc-uganda 
 - 2026-08-04 04:00 UTC：CDC Travel Notices Level 4 - Ebola Bundibugyo Virus Disease in Ituri and Nord-Kivu Provinces of the Democratic Republic of the Congo。https://wwwnc.cdc.gov/travel/notices/level4/ebola-drc-provinces 
 - 2026-08-04 04:00 UTC：CDC Travel Notices Level 3 - Ebola Bundibugyo Virus Disease in Haut-Uélé and Tshopo Provinces of the Democratic Republic of the Congo。https://wwwnc.cdc.gov/travel/notices/level3/ebola-democratic-republic-of-the-congo 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-20 01:00 UTC：Green 级 FL，Flood in Democratic Republic of Congo。https://www.gdacs.org/report.aspx?eventid=1104329&episodeid=1&eventtype=FL 
+- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda。https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR 
+- 2025-12-21 00:00 UTC：Green 级 DR，Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea。https://www.gdacs.org/report.aspx?eventid=1018344&episodeid=32&eventtype=DR 

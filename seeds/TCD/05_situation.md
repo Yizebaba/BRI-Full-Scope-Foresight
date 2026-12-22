@@ -8,6 +8,7 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034677&episodeid=2&eventtype=WF 
-- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=11&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=12&eventtype=WF 
 - 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034650&episodeid=4&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=7&eventtype=WF 
+- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=8&eventtype=WF 
+- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda。https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR 

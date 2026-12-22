@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-22 03:49 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-22 11:20 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -54,28 +54,15 @@
 - 2026-12-21 06:49 UTC：karakoram highway landslide blocks road, stranding thousands - NewzTodays。https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTNENkhkY2VMbHl4ajZPVFhOa0lCUGFSaHJxZENMT3FZbmVDNE5xZzZNbTI1am5uNDMyTHdkeUtUSDQzQ1NaSzdMQk0xYm5KLW4zNU1veWs4Z25wYVhLc18yU0QxWTJ4VGhNZVFYVzJkUTd5dEcwcGR1NTB1RjJIV0hsbWNJOEJ4QVZ2Z2tIZDlmNnM?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-21 20:07 UTC：Heavy snowfall disrupts life in GB as severe cold grips upper parts - The Nation (Pakistan )
+- 2026-12-22 05:10 UTC：Heavy snowfall disrupts life in GB as severe cold grips upper parts - Howl.link
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
 
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-21 19:00 UTC：KKH, other landslide-hit roads cleared in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMilwFBVV95cUxPUW1zLWdodUxSTEVSTzVOdHZ3S0I4SnZOVWxveVhBa0d3WlBOLUl3bC1Udi00eGVWUEJoVXN3QkQwZF9fMV9HR2pHYnkyVnNBRVJtNjhHZm9ndlBvNFJza3JVeUM3Vm82Mm5rb05jN2NTMkZfTkt5ZXVXTnhfQlpjcE54QmpSSklTTVRDSU9zTXZQUV9UQkxv?oc=5
-- 2026-12-19 01:54 UTC：22 police and patrolling posts closed in Mansehra - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE8yZHhRNGFFNXhScnVEVi16VHFpZHRPNk5VWElzeVptMW1EUjI3bmZXZFlBMVpKSGN1RDExYXZTY3lubjQ5YzN6OA?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
-- 2026-12-21 17:20 UTC：35pc rehabilitation work on Dasu-Sazin section of KKH completed: Tariq Fazal - Pakistan Today
-- 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
-- 2026-12-18 12:43 UTC：Pakistan struggles to secure Chinese funding for key CPEC project amid mounting debt - IANS LIVE
-
 ## 卡洛特水电站（720 MW）
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-17 17:22 UTC：CPEC 2.0, CPIC and CKPP: Building Corridors of Knowledge - Pakistan Observer
 
 ## 瓜达尔港
 
@@ -94,14 +81,14 @@
 - 2026-12-16 12:20 UTC：Pakistan Reports Civilian Deaths in Gwadar Clashes, Deadly Blast Outside Police Station in Sindh - KabulNow。https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVmZURS1XRWVGUGtOWXQ5STNPTE5QZzBtcHM1UEFrM19rUjFISzhlWWJDcGdfMjM2TWdyZDZ6bkp2OXpISktoeFFjM2U1RlpoeFM4a2VuVi10ZlNWRzNfTldMMjFza1V3YVhHQkt2WF9wWVMwV1dpRGdzbFVHclFsSEwyR1U3Q0JWY1UxaXV1d0RLMTJsRmtCNkVTT0hsbE5zYVlobE4tVDFlQ0h0WWdHeFhvb2xVS09SNmZwZ3ZaTzZCamc?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-22 09:51 UTC：No decision to make Gwadar a federal territory: Tariq Fazal - UrduPoint
+- 2026-12-22 09:07 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - The Daily CPEC
 - 2026-12-21 10:12 UTC：Gwadar Port: A Potential Gateway For Russia-Pakistan Trade Connectivity - The Friday Times
 - 2026-12-21 05:19 UTC：Pakistan faces ‘strategic retreat’ in Balochistan as insecurity hits Reko Diq, Gwadar: Report - The Rahnuma Daily
 - 2026-12-21 01:04 UTC：Pakistan faces 'strategic retreat' in Balochistan as insecurity hits Reko Diq, Gwadar: Report - The Hans India
 - 2026-12-20 20:37 UTC：Saudi Arabia agrees to invest in new oil refinery in Pakistan's Gwadar - Yeni Safak English
 - 2026-12-20 05:16 UTC：pakistan-navy-balochistan-excise-recover-large-consignment-smuggled-liquor-pishukan-gwadar Archives - TV ONE USA
 - 2026-12-19 21:16 UTC：Education Reforms Essential for Brighter Future, Says Nodezai - Daily Independent
-- 2026-12-19 20:29 UTC：Pakistan Navy Seizes Large Liquor Consignment In Joint Anti-Smuggling Operation In Gwadar - WE News English
-- 2026-12-19 18:01 UTC：As China Steps Back, Cash-Strapped Pakistan Is Left Footing Gwadar’s Security Bill Alone - Outlook India
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
