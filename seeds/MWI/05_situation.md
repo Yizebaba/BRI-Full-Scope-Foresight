@@ -12,7 +12,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-21 16:53 UTC：M4.9，28 km W of Liuli, Tanzania。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-21 16:53 UTC：Green 级 EQ，Earthquake in Malawi。https://www.gdacs.org/report.aspx?eventid=1583704&episodeid=1753733&eventtype=EQ 
