@@ -48,7 +48,7 @@ Between 2013 and 2018, under President Abdulla Yameen Abdul Gayoom, the Maldives
 In 2017, Maldives joined the Belt and Road Initiative (BRI).
 Following the defeat of Abdulla Yameen in the  September 2018 presidential election, the government of Ibrahim Mohamed Solih raised concerns about the level of Chinese debt incurred by Yameen's government. In December 2019, the then-Speaker of the People's Majlis and former president Mohamed Nasheed labelled debts incurred to build projects such as the Sinamalé Bridge, part of a debt-trap. Former Maldivian officials and Chinese representatives criticized Nasheed's lack of detailed accounting, and worried that the amount was still a large amount for the islands.
 China's enduring economic partnership with the Maldives for over a decade has remained robust, positioning Beijing well to steadily pursue its strategic goals in Male.
-As of 2024, the Maldives already owes US$1.3 billion to China, which represents the largest percentage of its debt.
+As of 2024, the Maldives already owes US$1.3 billion to China, which represents the largest percentage of its debt. China has been the Maldives' largest external creditor for much of the past decade; the IMF estimated in 2024 that Chinese lenders held about 42 percent of external public and publicly guaranteed debt, around US$1.37 billion. Analysts argue the concentration of this debt gives Beijing significant leverage, since it is large relative to the Maldives' economy but small relative to China's, leaving China able to restructure or waive substantial amounts. By the end of 2025, India-linked lenders held an even larger share of external public and guaranteed debt (31 percent) than China-linked lenders (24 percent).
 On January 1, 2025, the China-Maldives Free Trade Agreement officially came into effect.
 
 
@@ -142,4 +142,4 @@ The emergence of the String of Pearls is indicative of China's growing geopoliti
 - 2026-04-02 · Brief · Maldives Gender Landscape。http://documents.worldbank.org/curated/en/099049507012213356
   摘要：This briefing showcases the gender landscape in Maldives on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

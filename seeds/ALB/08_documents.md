@@ -89,6 +89,11 @@ strengthen coordination in the United Nations and other international organizati
 Albania joined the Belt and Road Initiative (BRI) in 2017.
 
 
+== Resident diplomatic missions ==
+Albania has an embassy in Beijing.
+China has an embassy in Tirana.
+
+
 == See also ==
 Foreign relations of Albania
 Foreign relations of China
@@ -141,9 +146,16 @@ All six former Yugoslav republics have a broad memoranda of understanding with C
 Cooperation between China and Central and Eastern European Countries (China-CEE, China-CEEC, also 14+1; formerly 17+1 from 2019 to 2021 and 16+1 from 2021 to 2022) is an initiative by the Chinese Ministry of Foreign Affairs to promote business and investment relations between China and 14 countries of Central and Eastern Europe (CEE, CEEC): Albania, Bosnia and Herzegovina, Bulgaria, Croatia, the Czech Republic, Greece, Hungary, Montenegro, North Macedonia, Poland, Romania, Serbia, Slovakia, and Slovenia. Prior to their 2022 withdrawal, Estonia, Latvia, and Lithuania were members of the initiative.
 
 来源：https://en.wikipedia.org/wiki/Cooperation_between_China_and_Central_and_Eastern_European_Countries
+### Jiang Yu
+
+Jiang Yu (Chinese: 姜瑜; pinyin: Jiāng Yú, born June 1964) is a Chinese diplomat who served as the Chinese foreign ministry's special representative for cooperation between China and Central and Eastern European countries from 2022 to 2025. A career diplomat, she was a spokesperson of the ministry from 2006 to 2012 and the fourth woman to hold that post. She later served as deputy commissioner of the ministry in Hong Kong, and as Chinese ambassador to Albania from 2015 to 2018 and to Romania from 2019 to 2022.
+
+来源：https://en.wikipedia.org/wiki/Jiang_Yu
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-17 · Implementation Completion and Results Report · Albania - Project for Integrated Urban and Tourism Development (PIUTD)（项目：AL-Project for Integrated Urban and Tourism Development (PIUTD) -- P155875）。http://documents.worldbank.org/curated/en/099121826111527026
+  摘要：Ratings of the Project for Integrated Urban and Tourism Development for Albania were as follows: outcome was satisfactory, Bank performance was satisfactory, and monitoring and evaluation quality was modest. Lessons and recommendations include the following. First, an integrated approach that combines urban infrastructure upgrades with tourism asset enhancement, destination management, and capacity building is critical for sustainable tourism growth and local economic development; future operations should systematically align hard investments with market development, product diversification beyond sun-sea-sand, and institutional strengthening at municipal and national levels to ensure year-round, spatially dispersed benefits and strong local ownership. Second, well-prepared fast-track investments implemented early can demonstrate quick, visible results, build momentum and stakeholder confidence, and support steady disbursement; future teams should use a Project Preparation Facility to advance designs, safeguard screening, and consultations to enable early works while the broader pipeline is readied. Third, regular, well-designed surveys of visitors, households, and firms should be built into project design to generate outcome-oriented tourism and economic data; results frameworks should include indicators that use these data to track tourism-led local economic development, and comparable surveys in nonproject municipalities should be included to provide counterfactuals and im
 - 2026-10-21 · Working Paper · Albania - Climate Resilience and Agriculture Development Project : Rolling Commitment Plan and Implementation Milestones（项目：AL-Climate Resilience and Agriculture Development Project -- P178715）。http://documents.worldbank.org/curated/en/099102126051033181
   摘要：This document presents the Albania Climate Resilient and Agricultural Development (CRAD) Project Rolling Commitment Plan and Implementation Milestones, outlining current and planned procurement activities, implementation progress, and commitment schedules through September 2027. It summarizes completed, ongoing, and upcoming investments across irrigation and drainage infrastructure, agricultural laboratories, digital agriculture systems, renewable energy installations, cluster development, food hubs, border inspection facilities, and institutional capacity-building activities. The plan highlights key implementation milestones, procurement timelines, expected actions, and contract values for each activity, with already committed investments totaling €22.06 million and an additional €35.54 million planned over the next twelve months. The roadmap supports modernization of agricultural infrastructure, climate resilience, food safety systems, digital transformation, and public sector capacity strengthening to enhance Albania’s agricultural productivity and competitiveness.
 - 2026-10-09 · Brief · Albania Poverty and Equity Brief : October 2026
@@ -170,7 +182,6 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
   摘要：Albania’s economy maintained positive momentum through September 2025, supported by private consumption, tourism, and construction. GDP grew by 3.7 percent in Q3 2025, year on year. Inflation remained below target, while poverty declined amid a tighter labor market and rapid wage growth, which boosted incomes but added to price pressures. Growth is expected to moderate to 3.6 percent in the medium term, reflecting a maturing tourism sector.
 - 2026-04-02 · Brief · Albania Gender Landscape。http://documents.worldbank.org/curated/en/099009306242233233
   摘要：This briefing showcases the gender landscape in Albania on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
-- 2026-12-08 · Project Information Document · Initial Project Information Document (PID) - Albania Integrated Tourism Development Project  - P518880（项目：AL-Albania Integrated Tourism Development Project -- P518880）。http://documents.worldbank.org/curated/en/099120826043091279
 
 ## 学术论文（OpenAlex）
 
@@ -209,10 +220,10 @@ https://doi.org/10.15804/cpls.20221.01
 This Master’s thesis explores differences in environmental and social (E&S) safeguard approaches applied by international development financiers in Albania, a country situated at the intersection of European institutional frameworks and Chinese policy-bank financing under the Belt and Road Initiative. The thesis examines how variations in institutional design, transparency,and regulatory practice may influence sustainability-related outcomes in development finance. The research adopts a two-layered mixed-methods design. First, a qualitative comparative analysis examines the European Bank for Reconstruction and Development’s (EBRD) Environmental and Social Requirements (ESR1–10, excluding ESR9) in relation to financing practices associated with the China Development Bank (CDB) and relevant international treaty commitments, drawing on approximately 40 international case studies. Second, a quantitative portfolio-level model estimates relative E&S risk exposure between 2010 and 2023 using proxies for sectoral risk, project size, and host-country governance quality. These results are subsequently applied to a hypothetical 50 MW photovoltaic park in Fier, Albania as an illustrative“stress test” of institutional approaches. The qualitative findings indicate that while the EBRD maintains a comparatively comprehensive safeguard framework and formal accountability mechanisms, practical implementation may be affected by monitoring limitations and political constraints. In contrast, available evidence suggests that the CDB’s overseas lending framework is characterized by lower transparency and a stronger reliance on host-country regulatory systems, which in some contexts may be associated with weaker enforcement capacity. The quantitative analysis further suggests that Chinese policy bank portfolios tend to display higher modeled average E&S risk exposure and agreater presence in countries with lower institutional quality, as measured by Worldwide Governance Indicators (WGI) of
 
 https://doi.org/10.34726/hss.2026.130351
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 493）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

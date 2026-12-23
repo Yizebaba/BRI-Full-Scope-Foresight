@@ -173,25 +173,25 @@ https://openalex.org/W7132171435
 （无摘要）
 
 https://openalex.org/W3114699569
-### Exploring the structure and influence factors of trade competitive advantage network along the Belt and Road（2020，Physica A Statistical Mechanics and its Applications，被引 45）
+### Exploring the structure and influence factors of trade competitive advantage network along the Belt and Road（2020，Physica A: Statistical Mechanics and its Applications，被引 45）
 
 （无摘要）
 
 https://doi.org/10.1016/j.physa.2020.125057
-### Belt and Road Project and Turkey’s Central Asian goals（2019，Cappadocia Journal of Area Studies (CJAS) Cappadocia University，被引 0）
-
-（无摘要）
-
-https://openalex.org/W7128456743
 ### Middle Corridor Initiative with the Belt and Road Initiative（2019，Routledge eBooks，被引 3）
 
 The Middle Corridor Initiative is also called the Middle Corridor Project, and it is a development plan proposed by the Turkish government to build a transportation network connecting Turkey and China: from Turkey, by way of Georgia, Azerbaijan, the Caspian Sea, Turkmenistan, Kazakhstan, Uzbekistan, Afghanistan and Pakistan, and finally to China. A stable and strong support from governments is necessary for the success of large-scale infrastructure construction, especially for cooperation projects in a developing country, e.g. the Middle Corridor; and China–Central Asia–West Asian Economic Corridor. At present, the political situation is stable in Turkey, which is favourable for the construction of these corridors. In May 2017, at the Belt and Road Forum for International Cooperation, President Erdogan clearly expressed to include this plan as an important component of the Belt and Road Initiative.
 
 https://doi.org/10.4324/9780429203039-88
+### Role of culture in how AI affects the brand experience: comparison of Belt and Road countries（2025，Asia-Pacific Journal of Business Administration，被引 26）
+
+Purpose Culture plays a pivotal role in influencing the customer journey when artificial intelligence (AI) is used, helping to foster consumer–brand interactions. Based on the stimulus–organism–response (SOR) model, this study examined the role of culture on AI–customer–brand interactions, comparing Belt and Road countries. Design/methodology/approach Structural equation modelling was used to analyse 300 responses from participants in Hong Kong and 398 responses from participants in Turkey to a questionnaire. Findings The findings indicated that AI affected brand experience and brand preference in both Hong Kong and Turkey. Multi-group analysis revealed that customisation exerted stronger influences on brand experience for the Hong Kong group, while interaction had a stronger effect on brand experience in the Turkey group. Most importantly, the effect of AI marketing efforts on brand experience was found to be moderated by cultural differences. Research limitations/implications The study’s findings advance knowledge of the crucial role of cultural factors in AI–consumer–brand relationships. These theoretical implications highlight the necessity of integrating cultural intelligence into AI-driven branding strategies. Practical implications Acknowledging this cultural embeddedness can help market practitioners for brand building and policymakers craft more informed and impactful guidelines governing AI–marketing practices and AI–brand management among Belt and Road countries. Originality/value Existing studies on AI–brand interactions have each focused on a single country. There is a glaring lack of research on cross-cultural differences. To fill the gap, this study adopted a cross-cultural perspective to investigate differences in AI–brand interactions between two Belt and Road countries.
+
+https://doi.org/10.1108/apjba-09-2024-0510
 ### Kanal Istanbul, Turkey's Middle Corridor, and the Belt and Road Initiative（2021，TED University - AVESIS，被引 0）
 
 （无摘要）
 
 https://openalex.org/W7238646893
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

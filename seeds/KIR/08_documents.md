@@ -71,4 +71,4 @@ Maamau's government stopped recognizing Taiwan in favour of closer ties with Chi
 - 2026-09-28 · Project Agreement · Official Documents- Project Agreement with Bwebwerikinet LTD for Grant E003-KI.pdf（项目：KI-Kiribati Digital Government Project -- P176108）。http://documents.worldbank.org/curated/en/099092926092038659
 - 2026-09-25 · Financing Agreement · Official Documents- Agreement providing for the Amendment and Restatement of the Financing Agreement for Grant E003-KI.pdf（项目：KI-Kiribati Digital Government Project -- P176108）。http://documents.worldbank.org/curated/en/099092926092026329
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

@@ -123,7 +123,7 @@ https://doi.org/10.5539/ijef.v12n3p55
 This paper aims to examine whether accession to the EU and China are compatible with Western Balkan countries. Six Western Balkan countries hope to become EU member states, but negotiations have not yet progressed, except for Serbia and Montenegro. China is advancing into the West Balkan countries as part of a Belt and Road Initiative (BRI). China has been increasing its investment and loans in Western Balkans since it took over the rights to operate the Greek port of Piraeus in 2019. This paper aims to find out how far the West Balkan states meet the EU accession conditions using the governance indicator. We conducted a comparative analysis of the 5 original member countries of EU, 2 EU member countries of the Balkan region (Slovenia and Croatia), and the six West Balkan countries. After examining China's advance into the West Balkan region from the perspective of ‘debt trap diplomacy’, we checked whether China’s approach in the region is helping the Western Balkan countries to overcome the hurdles of EU membership.
 
 https://doi.org/10.38158/kjeus.26.2.4
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 493）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -139,4 +139,4 @@ This chapter is the quantitative component for the research project on the econo
 
 https://doi.org/10.4324/9781003371427-4
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

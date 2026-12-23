@@ -132,35 +132,35 @@ https://doi.org/10.3760/cma.j.cn112338-20220125-00074
 （无摘要）
 
 https://openalex.org/W2613764016
-### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 133）
+### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 139）
 
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
 https://doi.org/10.1596/1813-9450-8814
-### Common transport infrastructure: A quantitative model and estimates from the Belt and Road Initiative（2019，Journal of Development Economics，被引 172）
+### Common transport infrastructure: A quantitative model and estimates from the Belt and Road Initiative（2019，Journal of Development Economics，被引 175）
 
 （无摘要）
 
 https://doi.org/10.1016/j.jdeveco.2019.102415
-### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 191）
+### The roles of cultural and institutional distance in international trade: Evidence from China's trade with the Belt and Road countries（2018，China Economic Review，被引 193）
 
 （无摘要）
 
 https://doi.org/10.1016/j.chieco.2018.10.001
-### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 114）
+### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 115）
 
 This paper uses the Belt and Road Initiative (B&R), an exogenous innovative model of economic integration proposed by China, to examine the growth effects of economic integration on local economies. From 2013 to 2019, more than 120 countries successively participated in the B&R, which intensified the regional integration and interdependence of B&R countries. Employing a difference-in-differences estimation methodology that exploits the cross-country, cross-time variation in the timing of participation in the Belt and Road Initiative, the author finds that the Belt and Road Initiative materially improved the economic performance of local economies, with particularly strong effects for lower-income countries. This paper also provides suggestive evidence that the growth effects can be interpreted in terms of foreign trade and foreign direct investment inwards.
 
 https://doi.org/10.1016/j.eap.2022.01.004
-### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 99）
+### Does the Belt and Road Initiative Increase the Carbon Emission Intensity of Participating Countries?（2021，China & World Economy，被引 101）
 
 The impact that the Belt and Road Initiative (BRI) has had on carbon emissions is a hotly debated issue. Using a panel dataset of 178 countries from 2002 to 2017, and applying the quantile difference‐in‐difference method in different industries, this study finds that, first, the BRI overall tends to reduce the carbon emission intensity of BRI countries. Second, the impact of BRI on reducing the carbon emission intensity is significant for BRI countries at higher (0.8 and 0.9) and lower (0.2 and 0.3) carbon emission intensity quantiles but it is insignificant for those at medium levels. Third, the BRI has significant impacts on reducing carbon emission intensity in the energy‐intensive industries, and this effect is the highest at the quantile level of 0.9 for all three industries considered here: transportation, electric and heating, and manufacturing and construction. These results indicate that establishing BRI cooperation with China will improve the environment and enhance the sustainable development ability of BRI countries.
 
 https://doi.org/10.1111/cwe.12374
-### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 44）
+### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 46）
 
 China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
 
 https://doi.org/10.1093/wbro/lkab004
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

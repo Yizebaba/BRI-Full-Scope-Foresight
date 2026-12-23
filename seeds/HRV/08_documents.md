@@ -123,12 +123,12 @@ https://doi.org/10.36250/00839_03
 The modernized Silk and Road is a comprehensive initiative launched by the Chinese government with the ambition of uniting the fundamental fulcrum of modern society and state.
 
 https://openalex.org/W7245782393
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 509）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 538）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 287）
+### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 294）
 
 China's Belt and Road Initiative (BRI), launched in 2013, is rapidly subsuming much of China's political and economic involvement abroad. As a far‐reaching infrastructure development and investment strategy, officially involving more than 130 countries, the expansion of the BRI raises important questions about its environmental impacts and its implications for environmental governance. This article examines how China is actively and rapidly developing an institutional architecture for its envisioned “green BRI,” considering the key actors, policies, and initiatives involved in the environmental governance of the BRI. We find that the current institutional architecture of the “green BRI” relies on voluntary corporate self‐governance and a multitude of international and transnational sustainability initiatives. The effectiveness of the environmental governance of the BRI not only hinges on China's priorities and commitments, but also on the political willingness and capacity of BRI partner countries to maintain, implement, and enforce stringent environmental laws and regulations. We conclude by outlining several environmental governance challenges and an agenda for future research.
 
@@ -139,4 +139,4 @@ The strategic position of the northern Mediterranean ports gained importance wit
 
 https://doi.org/10.5539/ijef.v12n3p55
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

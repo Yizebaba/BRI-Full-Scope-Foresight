@@ -51,13 +51,6 @@ Foreign relations of the People's Republic of China
 
 ## 与“一带一路”相关的条目（维基百科导言）
 
-### Andre Vltchek
-
-André Vltchek (Russian: Андре Влчек, [ɐnˈdrɛ ˈvɫ̩t͡ɕɛk], December 29, 1963 – September 22, 2020) was a Soviet-born American political analyst, journalist, and a filmmaker. Vltchek was born in Leningrad but later became a naturalized U.S. citizen after being granted asylum there in his 20s. He lived in the United States, Chile, Peru, Mexico, Vietnam, Samoa, and Indonesia.
-Vltchek covered armed conflicts in Peru, Kashmir, Mexico, Bosnia, Sri Lanka, Congo, India, South Africa, East Timor, Indonesia, Turkey, and the Middle East. He traveled to more than 140 countries, and wrote articles for Der Spiegel, Japanese newspaper The Asahi Shimbun, The Guardian, ABC News and the Czech Republic daily Lidové noviny. From 2004, Vltchek served as a senior fellow at the Oakland Institute.
-Commenting on Vltchek's book Oceania, published in 2010, American linguist Noam Chomsky said that it evoked "the reality of the contemporary world" and that "He has also not failed to trace the painful — and particularly for the West, shameful realities to their historical roots".
-
-来源：https://en.wikipedia.org/wiki/Andre_Vltchek
 ### Kerry Brown (historian)
 
 Kerry Brown (born 1967) is a British historian, author and sinologist specialising in Chinese history, international relations and politics. Brown is a current Professor of Chinese Studies and Director of the Lau China Institute at King's College, London, President of the Kent Archeological Society, and Associate Fellow on the Asia Pacific programme at Chatham House. 
@@ -67,6 +60,10 @@ From 2012 to 2015, he was a Professor of Chinese Politics and Director of the Ch
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-11-25 · Project Appraisal Document · Timor-Leste - Baucau Municipal Capital Water Supply Project as Second Phase of the Water Security and Resilience in the East Asia and Pacific Region Program（项目：4E-Water Security and Resilience in the East Asia and Pacific Region -- P512842,TP-Baucau Municipal Capital Water Supply Project -- P516103）。http://documents.worldbank.org/curated/en/099120126120027468
+  摘要：Baucau Municipal Capital Water Supply Project for Timor-Leste has the development objective to increase access to safely managed water supply services in selected areas of the Municipal Capital of Baucau. Component 1: Water Supply Infrastructure Development will finance a centralized and climate-resilient water supply system in the municipal capital and selected peri-urban areas to serve approximately 37,000 people through about 5,700 household connections, including rehabilitation and protection of water sources and associated pumping, construction of new intakes and pumping stations, installation of raw and treated water transmission mains with bulk meters to improve efficiency, construction of storage buildings and tanks to add flood and drought buffers and support continuous supply, installation of distribution pipelines relying on both gravity and the energy grid, and service connections with micro-metering to improve demand management and water use efficiency. Component 2: Project Management and Supervision will ensure high-quality delivery, sustainability, and accountability of the new system by financing construction supervision, targeted technical assistance, training, community engagement and communications, social accountability tools, monitoring and evaluation, and audits; the new system will be operated by Bee Timor-Leste Empresa Publica (BTL). Sub-components under Component 2 include Sub-component 2.1 Project Supervision, which will provide a Project Supervision
+- 2026-11-24 · Project Appraisal Document · Timor-Leste - Second Timor-Leste Branch Roads Project（项目：TP-Second Timor-Leste Branch Roads Project -- P516518）。http://documents.worldbank.org/curated/en/099120126172521665
+  摘要：Second Timor-Leste Branch Roads Project for Timor-Leste has the development objective/s to improve resilient transport connectivity and enhance market access for agricultural producers along selected sections of the Gleno-Maubisse corridor. Component 1: Gleno-Maubisse Corridor Upgrading will complete reliable, safe, and climate-resilient links between agricultural production areas, tourism destinations, markets, and population centers by upgrading the remaining sections of the corridor with pavement, improved drainage, slope stabilization, and road safety features, supported by road safety audits and construction supervision. Sub-component 1.1: Aituto-Hatubuilico Junction road upgrading will rehabilitate 12 kilometers to national road standards with selective widening, enhanced culverts and drainage, slope stabilization including bioengineering, replacement of a bridge, and safety measures such as shoulders, crossings, sidewalks, rumble strips, reflective line markings, guardrails, and signage; environmental and social instruments prepared under a previous operation are being updated to current requirements, and supervision and post-construction audits will be undertaken. Sub-component 1.2: Hatubuilico Junction-Ramelau Sanctuary road upgrading will rehabilitate 5.4 kilometers to municipal road standards, incorporating climate risk findings and a design-stage safety audit with a focus on landslide- and flood-prone locations and vulnerable users, and will include pavement impro
 - 2026-10-01 · Brief · Macro Poverty Outlook for Timor-Leste : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099437410202612277
   摘要：Timor-Leste is navigating a fiscal transition while growth remains reliant on public spending. Oil and gas production from Bayu-Undan ended in 2025. The Government is pursuing development of fields, but widening fiscal and external deficits increase reliance on the Petroleum Fund. Poverty has declined, but low productivity, limited job creation, and weak diversification persist. Sustainable growth relies on economic transformation, spending efficiency, and revenue mobilization.
 - 2026-10-01 · Brief · Macro Poverty Outlook for Timor-Leste : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099454210142618424
@@ -88,10 +85,6 @@ From 2012 to 2015, he was a Professor of Chinese Politics and Director of the Ch
 - 2026-04-16 · Brief · Macro Poverty Outlook for Timor-Leste : April 2026 Datasheet
 。http://documents.worldbank.org/curated/en/099735108182626166
   摘要：Oil production ended in 2025, shifting Timor-Leste into a post-oil phase in which large fiscal deficits are financed primarily by Petroleum Fund drawdowns, accelerating depletion risks. Growth reached 4.5 percent in 2025 on high public spending and a rebound in tourism and is projected to average about 4 percent in 2026–28. ASEAN and WTO membership provide reform anchors, but the payoff hinges on reform implementation and a credible path towards fiscal sustainability.
-- 2026-04-16 · Brief · Macro Poverty Outlook for Timor-Leste : April 2026。http://documents.worldbank.org/curated/en/099539108062634486
-  摘要：Oil production ended in 2025, shifting Timor-Leste into a post-oil phase in which large fiscal deficits are financed primarily by Petroleum Fund drawdowns, accelerating depletion risks. Growth reached 4.5 percent in 2025 on high public spending and a rebound in tourism and is projected to average about 4 percent in 2026–28. ASEAN and WTO membership provide reform anchors, but the payoff hinges on reform implementation and a credible path towards fiscal sustainability.
-- 2026-04-02 · Brief · Timor-Leste Gender Landscape。http://documents.worldbank.org/curated/en/099002207042214152
-  摘要：This briefing showcases the gender landscape in Timor-Leste on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 
 ## 学术论文（OpenAlex）
 
@@ -136,4 +129,4 @@ China's Belt and Road Initiative (BRI) sets to create connections and build infr
 
 https://doi.org/10.1111/cobi.13317
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

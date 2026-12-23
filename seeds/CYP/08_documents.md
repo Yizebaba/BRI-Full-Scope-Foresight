@@ -113,27 +113,27 @@ The Port of Piraeus (under Chinese management since 2009 and majority Chinese ow
 The paper argues that Chinese involvement in the Eastern Mediterranean is primarily motivated by increasing the country’s economic role within the region through Belt and Road Initiative (BRI). The paper uses case study analysis methodology dwelling on the evolution and content of Chinese involvement in Greece and Cyprus. Primarily focusing of the nature of the Chinese investments in strategic sectors of the two cases in question the role that that China plays in Eastern Mediterranean is described as a ‘silky involvement’. China’s policy choices are also perceived to be an opportunity for Greece and Cyprus to combat the negative effects of 2007–2008 economic crises and to increase their geopolitical stronghold in the post-Cold War geopolitical environment of the Eastern Mediterranean.
 
 https://doi.org/10.1080/19448953.2022.2129320
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 229）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
-### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 133）
+### The Belt and Road Initiative: Economic, Poverty and Environmental Impacts（2019，World Bank, Washington, DC eBooks，被引 139）
 
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
 https://doi.org/10.1596/1813-9450-8814
-### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 123）
+### China’s Belt and Road Initiative: Motives, Scope, and Challenges（2016，RePEc: Research Papers in Economics，被引 124）
 
 China’s commercial ties with the outside world have long been symbolized by the ancient Silk Road, which began as a tortuous trading network of mountain paths and sea routes that provided a lifeline for the Chinese economy. Now the leadership in Beijing is reviving the concept with an ambitious plan to build and upgrade highways, railways, ports, and other infrastructure throughout Asia and Europe designed to enrich the economies of China and some 60 of its nearby trading partners. The so-called Belt and Road Initiative has generated enthusiasm and high hopes but also skepticism and wariness. And as big as China’s ambitions are, many obstacles stand in the way. In this volume of essays edited by Sean Miner and Simeon Djankov, PIIE experts analyze the initiative’s opportunities for China and the world, along with the logistical problems and political, economic, and security implications that have generated concerns.
 
 https://openalex.org/W2514923130
-### Trade Openness and CO2 Emissions: The Heterogeneous and Mediating Effects for the Belt and Road Countries（2021，Sustainability，被引 145）
+### Trade Openness and CO2 Emissions: The Heterogeneous and Mediating Effects for the Belt and Road Countries（2021，Sustainability，被引 147）
 
 To investigate whether increasing trade openness results in more severe environmental problems, this study investigates the impact of trade openness on carbon dioxide (CO2) emissions using panel data from 64 countries along the Belt and Road from 2001–2019. Fully considering the potential heterogeneity, the panel quantile regression approach is utilized. Moreover, this study explores the three major mediating effects of the process, namely the energy-substitution effect, economic effect, and technology effect. The empirical results indicate that the improvement in trade openness has a significantly positive effect on CO2 emissions, and it also shows that the impact varies with different levels of CO2 emissions. Furthermore, the indirect effect of trade openness on CO2 emissions via the economic effect is positive, while the indirect effect via the energy-substitution and the technology effect is negative. Therefore, it is necessary to improve renewable energy consumption, decrease energy intensity, and formulate related policies to reduce carbon emissions policies in terms of local conditions.
 
 https://doi.org/10.3390/su13041958
-### Tourism and Environmental Pollution: Evidence from the One Belt One Road Provinces of Western China（2018，Sustainability，被引 191）
+### Tourism and Environmental Pollution: Evidence from the One Belt One Road Provinces of Western China（2018，Sustainability，被引 192）
 
 The rapid economic development of China and the industrial shift from its eastern to western provinces have resulted in significant negative impacts on the environment. Recently, tourism has emerged as an alternative for economic and environmental development, but it is a double-edged sword. Without the required measures to protect environment, the opportunity cost of tourism is environmental degradation. The western part of China holds a significant advantage for the development of travel and tourism (T&T), due to One Belt One Road (OBOR), unique ancient culture and spectacular variety of natural scenic spots. This region is among the less explored and less developed, but important, parts of China. Taking this point into consideration, this paper aims to examine the impact of tourism on the environmental pollution of five provinces located in the heart of OBOR over the period of 1991–2016. To explore this link, we used the fully modified ordinary least squares (FMOLS) approach and Gregory-Hansen test for robustness check. We applied the Zivot-Andrews unit root test to deal with structural breaks in data. Our results confirm a negative impact of tourism on environment for Ningxia, Qinghai, Gansu, and Shanxi. However, tourism improves the environmental quality of Xinjiang. The negative impact of energy consumption and GDP growth is significant than tourism. Our findings suggest that the relationship varies for different provinces in the same region depending on the specific provincial features and government policies. Furthermore, tourism development has great potential to improve the economic and environmental sustainability in these provinces.
 
@@ -143,10 +143,10 @@ https://doi.org/10.3390/su10103520
 （无摘要）
 
 https://doi.org/10.1016/j.iref.2020.09.011
-### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 114）
+### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 115）
 
 This paper uses the Belt and Road Initiative (B&R), an exogenous innovative model of economic integration proposed by China, to examine the growth effects of economic integration on local economies. From 2013 to 2019, more than 120 countries successively participated in the B&R, which intensified the regional integration and interdependence of B&R countries. Employing a difference-in-differences estimation methodology that exploits the cross-country, cross-time variation in the timing of participation in the Belt and Road Initiative, the author finds that the Belt and Road Initiative materially improved the economic performance of local economies, with particularly strong effects for lower-income countries. This paper also provides suggestive evidence that the growth effects can be interpreted in terms of foreign trade and foreign direct investment inwards.
 
 https://doi.org/10.1016/j.eap.2022.01.004
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

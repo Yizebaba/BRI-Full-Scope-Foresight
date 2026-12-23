@@ -9,7 +9,11 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-23 10:50 UTC）
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
+
+# 尼泊尔项目周边近期态势（截至 2026-12-23 17:50 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -48,7 +52,6 @@
 - 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 - 2026-12-21 08:33 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-20 02:40 UTC：Home Minister assures flood victims of additional relief, support - myRepublica。https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjJ1NDFDaUJ6TXRnLXNRYkpPdDdPcGd2dUUwNGNSRnRDSFlobFF6dVdNcGJoOFpoM3o5TkptN0F6alRybUtfWDAtQl9ENWtaMktyYllDU1FwWFIyNmEtcmRiR3cyY0ZuZ0F1dXVKTUNmZ2p2NGtrY091akVfQlY5TE5KT2ppR1dyTXpGY2dhX2d4YzFMY0VFOC1vX0VmdjBTdVZvYTVwWnJOdHRKZ2NodUYyZkxzTTJ1TGF3?oc=5
-- 2026-12-19 16:12 UTC：Home Minister Sudhan Gurung Visits Rasuwa Flood-Affected Areas, Reviews Relief Efforts - Ratopati。https://news.google.com/rss/articles/CBMilgFBVV95cUxPRm42cFdYN2pDNDRkdEt4X1hTSG9laUQyMFlOcW82ZTdxWFRiamtQODBSd3BSaTBPRU5HUWZ5cVd0OW5zWmZOcGliUFllRDdPTFlDaW92bjBud1ZEdXROSjBGY2xxd2xOc3U3UTZYeWNKNlJWMl93Q3lMYldzcF81eFZlUjBTNWMta0N0UlhTXzBTdUNHN0E?oc=5
 - 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
 - 2026-12-18 09:41 UTC：Bhotekoshi Flood Victims Endure Hardship Four Months Later - Ratopati。https://news.google.com/rss/articles/CBMimwFBVV95cUxOd3VMdlpHbzRtRUF4V0MtbFpoTXRVVHRodlUxUWNfV0FCS3VncjBGZ2FZVEswdTBoQ3lTTVpBbk9adGVtc1dFRmxRaGhISjJqUGpWYWpsQjl4Rk51c190bHBoTXpnWkw3SEdLdEJvUXhnOGV5ZDZVeks0bFZpazJ4TjJIQXFualRvRFUtNkR2b3REWVEyOW5jTjF0aw?oc=5
 

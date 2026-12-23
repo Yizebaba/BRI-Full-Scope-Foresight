@@ -118,7 +118,7 @@ https://doi.org/10.60644/3374
 （无摘要）
 
 https://doi.org/10.1007/978-981-19-6700-9_39
-### AN OVERVIEW OF CHINESE LANGUAGE EDUCATION IN KYRGYZSTAN AMID THE “BELT AND ROAD” INITIATIVE（2025，Bulletin of Kyrgyz State University named after I Arabaev，被引 0）
+### AN OVERVIEW OF CHINESE LANGUAGE EDUCATION IN KYRGYZSTAN AMID THE “BELT AND ROAD” INITIATIVE（2025，Bulletin of Kyrgyz State University named after I. Arabaev，被引 0）
 
 To advance the inclusive development of international Chinese language education and steer its overall progress, a holistic and systematic perspective is essential. Chinese language education in Kyrgyzstan has achieved remarkable outcomes, emerging as a model for the five Central Asian nations. This paper explores the development status, lessons learned, and successful experiences of Chinese language education in Kyrgyzstan across three macro dimensions: basic education, higher education, and social training. Its purpose is to facilitate the advancement of international Chinese language education in the new era and offer insights for language exchange between China and Central Asian countries.
 
@@ -128,7 +128,7 @@ https://doi.org/10.33514/1694-7851-2025-4/1-561-572
 Improving the competitiveness of Kyrgyzstan as a transport logistics centre at the crossroads of Europe and Asia could enable the country to unlock significant untapped benefits of growing cargo flows between the two continents. This study identifies the transport infrastructure and services available in Kyrgyzstan, reviews the country’s extensive recent and future transport investments, and sets out recommendations to ensure its transport network is ready to harness the growth in inland transport from rising East-West trade, particularly in the context of the Belt and Road Initiative, within which Kyrgyzstan could occupy a strategic geographical position. To further capitalize on Kyrgyzstan’s pivotal role in Euro-Asian transport logistics, this study also presents the benefits of adhering to and implementing the full spectrum of UN Transport Conventions and Legal Instruments administered by UNECE, and through its continued participation in UNECE initiatives such as the Euro-Asian Transport Links project. The study also highlights strengthening the harmonization of legislation as one of the most important conditions for the development of the transport infrastructure of Kyrgyzstan and the broader region, of which Kyrgyzstan is a member.
 
 https://doi.org/10.18356/93340fa2-en
-### Central Asian ‘Characteristics’ on China’s New Silk Road: The Role of Landscape and the Politics of Infrastructure（2017，Land，被引 107）
+### Central Asian ‘Characteristics’ on China’s New Silk Road: The Role of Landscape and the Politics of Infrastructure（2017，Land，被引 109）
 
 China’s $1 trillion One Belt, One Road (OBOR) infrastructure project has significant landscape, socio-economic, and political implications in recipient countries. To date, investigation has focused on Chinese motivation and plans rather than OBOR impact in host nations. This paper examines the programme from the perspective of two Central Asian states—Kazakhstan and Kyrgyzstan—that are at the heart of OBOR. We identify geographical factors that constrain infrastructure, recognise geopolitical contestation between Russia and China, address historical and cultural factors, and consider issues of institutional capacity and marginality that may be impediments to China’s initiative. The discussion then focuses on how OBOR may play out in Central Asian landscapes and suggests how to conceive and address the unprecedented transformation in the region’s built environment. Critical issues are that OBOR has not been grounded in the physical geography, practical understanding of OBOR’s impacts is missing, and the state-citizen-China nexus remains unexplored. As pivot nations, OBOR implementation in Kazakhstan and Kyrgyzstan will showcase the Chinese programme’s strengths and highlight its weaknesses.
 
@@ -139,4 +139,4 @@ The aim of the study was to assess the distribution and potential of tourism res
 
 https://doi.org/10.33002/nr2581.6853.070221
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

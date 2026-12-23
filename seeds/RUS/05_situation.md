@@ -17,6 +17,10 @@
 - 2026-10-20 15:04 UTC：Trump "should apply his creativity" to end Russia's war, Ukrainian parliament member says（CBS News）。https://www.cbsnews.com/video/trump-should-apply-his-creativity-to-end-russias-war-ukrainian-parliament-member-says/ 
 - 2026-10-20 12:52 UTC：Europe is preparing for direct talks with Putin, FT reports. One possible proposal: Russia gets Donbas, Ukraine gets NATO membership.（Meduza）。https://meduza.io/en/feature/2026/10/20/europe-is-preparing-for-direct-talks-with-putin-ft-reports-one-possible-proposal-russia-gets-donbas-ukraine-gets-nato-membership 
 
+## 地震（USGS，M4.5+，近 7 天）
+
+- 2026-12-23 12:02 UTC：M4.5，33 km NE of Okhotsk, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k 
+
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-22 11:33 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1583838&episodeid=1753878&eventtype=EQ 
+- 2026-12-23 12:02 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1583994&episodeid=1754049&eventtype=EQ 

@@ -85,45 +85,45 @@ Publiques du Gabon : Améliorer les Politiques Budgétaires pour Obtenir de Meil
 
 ## 学术论文（OpenAlex）
 
-### Chinese Companies in the Extractive Industries of Gabon & the DRC: Perceptions of Transparency（2009，，被引 63）
+### Chinese Companies in the Extractive Industries of Gabon & the DRC: Perceptions of Transparency（2009，，被引 64）
 
 （无摘要）
 
 https://openalex.org/W2316800634
-### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 287）
+### Environmental Governance of China's Belt and Road Initiative（2020，Environmental Policy and Governance，被引 294）
 
 China's Belt and Road Initiative (BRI), launched in 2013, is rapidly subsuming much of China's political and economic involvement abroad. As a far‐reaching infrastructure development and investment strategy, officially involving more than 130 countries, the expansion of the BRI raises important questions about its environmental impacts and its implications for environmental governance. This article examines how China is actively and rapidly developing an institutional architecture for its envisioned “green BRI,” considering the key actors, policies, and initiatives involved in the environmental governance of the BRI. We find that the current institutional architecture of the “green BRI” relies on voluntary corporate self‐governance and a multitude of international and transnational sustainability initiatives. The effectiveness of the environmental governance of the BRI not only hinges on China's priorities and commitments, but also on the political willingness and capacity of BRI partner countries to maintain, implement, and enforce stringent environmental laws and regulations. We conclude by outlining several environmental governance challenges and an agenda for future research.
 
 https://doi.org/10.1002/eet.1901
-### Foreign direct investment along the Belt and Road: A political economy perspective（2021，Journal of International Business Studies，被引 211）
+### Foreign direct investment along the Belt and Road: A political economy perspective（2021，Journal of International Business Studies，被引 221）
 
 In 2013, China launched its ambitious Belt and Road Initiative (BRI), a large portfolio of infrastructure projects across 71 countries intended to link Eurasian markets by rail and sea. The state-led nature of the Initiative combined with its transformative geopolitical implications have conditioned the type of engagement that many governments and firms in host and third countries are willing to take in Chinese-funded BRI projects. Building on two theoretical streams that have originated in international political economy but have received growing attention in international business, varieties of capitalism and geopolitics, this perspective shows how a greater understanding of the institutional and geopolitical context surrounding BRI helps decipher the selection of host-country firms and third-country MNEs in Chinese-funded BRI projects. We portray firm selection in a BRI project as the outcome of a one-tier bargaining game between China and a host country. We show how institutions and geopolitics influence both the legitimacy gap of Chinese SOEs in a host country and the host country’s relative bargaining power, affecting the likelihood that host firms and third-country MNEs are selected in BRI projects. We also discuss the geopolitical jockeying strategies that these firms can adopt to influence the outcome of the bargaining game.
 
 https://doi.org/10.1057/s41267-021-00435-0
-### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 114）
+### Growth effects of economic integration: New evidence from the Belt and Road Initiative（2022，Economic Analysis and Policy，被引 115）
 
 This paper uses the Belt and Road Initiative (B&R), an exogenous innovative model of economic integration proposed by China, to examine the growth effects of economic integration on local economies. From 2013 to 2019, more than 120 countries successively participated in the B&R, which intensified the regional integration and interdependence of B&R countries. Employing a difference-in-differences estimation methodology that exploits the cross-country, cross-time variation in the timing of participation in the Belt and Road Initiative, the author finds that the Belt and Road Initiative materially improved the economic performance of local economies, with particularly strong effects for lower-income countries. This paper also provides suggestive evidence that the growth effects can be interpreted in terms of foreign trade and foreign direct investment inwards.
 
 https://doi.org/10.1016/j.eap.2022.01.004
+### China, Ethiopia and the Significance of the Belt and Road Initiative（2023，The China Quarterly，被引 39）
+
+The Belt and Road Initiative (BRI) mobilizes Chinese construction and investment in developing countries. Ethiopia is Africa's “model” BRI country, due to China's elaborate infrastructure financing and building and its many manufacturing enterprises. Based on field and documentary research, we examine the BRI's meaning, as understood from the perspective of Ethiopia, in comparison to many China-oriented studies. We find that it is an informal Chinese state promise that even when capital flows from China to non-BRI states are curbed, flows to BRI states will be encouraged, and that Ethiopia exercises agency in leveraging the BRI for its development agenda. Using a comprehensive data set, we show that Chinese investment has become even more important in Ethiopia with the BRI and that neither COVID-19 nor Ethiopia's civil war has reversed that trend. We also discuss local criticisms of Chinese activities, which challenge the wholly positive view of the BRI, but do not affirm the US-generated negative narrative.
+
+https://doi.org/10.1017/s0305741023000966
 ### The Belt and Road Initiative as continuity in Chinese foreign policy（2020，Journal of Contemporary East Asia Studies，被引 50）
 
 The emergence of China as a major power has been accompanied by an unprecedented level of external activism, concretized in several regional and transcontinental projects among which the Belt and Road Initiative (BRI) is the most comprehensive one. This article aims to assess the contribution of previous foreign policy initiatives to the BRI, and to evaluate potential implications for Chinese strategic autonomy. It argues that while the Chinese-led initiative based on increasing interdependence and connectivity has a high potential to contribute to common development and regional integration, it also presents some destabilizing risks. The cooperation patterns promoted within the BRI strengthen Chinese strategic autonomy by enhancing its key positions along networks of capital and infrastructure around the world, foster asymmetric partnerships, maximize its influence and consolidate its control over land routes from Central Asia to Europe and the SLOC beyond the South China Sea. In discussing the implications raised by these aspects the article contends that in the long term, the BRI offers China significant opportunities to shape geo-economic landscape and the security architecture.
 
 https://doi.org/10.1080/24761028.2020.1848370
-### China, Ethiopia and the Significance of the Belt and Road Initiative（2023，The China Quarterly，被引 36）
-
-The Belt and Road Initiative (BRI) mobilizes Chinese construction and investment in developing countries. Ethiopia is Africa's “model” BRI country, due to China's elaborate infrastructure financing and building and its many manufacturing enterprises. Based on field and documentary research, we examine the BRI's meaning, as understood from the perspective of Ethiopia, in comparison to many China-oriented studies. We find that it is an informal Chinese state promise that even when capital flows from China to non-BRI states are curbed, flows to BRI states will be encouraged, and that Ethiopia exercises agency in leveraging the BRI for its development agenda. Using a comprehensive data set, we show that Chinese investment has become even more important in Ethiopia with the BRI and that neither COVID-19 nor Ethiopia's civil war has reversed that trend. We also discuss local criticisms of Chinese activities, which challenge the wholly positive view of the BRI, but do not affirm the US-generated negative narrative.
-
-https://doi.org/10.1017/s0305741023000966
-### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 44）
+### Public Procurement, Regional Integration, and the Belt and Road Initiative（2021，The World Bank Research Observer，被引 46）
 
 China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
 
 https://doi.org/10.1093/wbro/lkab004
-### A Framework to Assess Debt Sustainability and Fiscal Risks under the Belt and Road Initiative（2019，World Bank, Washington, DC eBooks，被引 78）
+### A Framework to Assess Debt Sustainability and Fiscal Risks under the Belt and Road Initiative（2019，World Bank, Washington, DC eBooks，被引 81）
 
 This paper provides a framework to assess the impact of infrastructure investment expected under the Belt and Road Initiative (BRI) on the debt vulnerabilities of countries that are located on BRI transport and connectivity corridors in the absence of comprehensive and consistent information on investments and financing terms. Key assumptions relate to the amount of public and publicly guaranteed (PPG) debt financing and its terms, the size and sectoral type of identified BRI investment, and the expected impact of growth in the medium and long term of that investment. BRI debt financing is expected significantly increase PPG debt in a number of countries. The paper provides estimates for both the medium and the long term. In the medium term, defined as the period 2019-2023, debt financing of BRI investment is expected to be fully disbursed while the full growth impact of BRI related infrastructure is not entirely realized. In this initial phase, around one-third of assessed BRI-recipient countries are estimated to face elevated debt vulnerabilities post- BRI, several of which have already high debt vulnerabilities. The impact of BRI on public debt would improve over the longer term under the assumption of a sustained negative interest rate-growth differential and in the absence of the materialization of BRI related fiscal risks. Still, debt to GDP ratio is expected to remain higher in one-third of countries (11 out of 30 with available data).
 
 https://doi.org/10.1596/1813-9450-8891
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

@@ -36,14 +36,14 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-23 10:50 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-23 17:50 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
 ## 国家层面
 
 - 美国国务院旅行建议：Pakistan - Level 3: Reconsider Travel（发布 Tue, 16 Jun 2026）。来源：https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html 
-- 英国外交部旅行建议最近更新于 2026-12-10 10:41 UTC，更新说明：New information about increased security presence in Karachi (‘Warnings and Insurance’ page)。来源：https://www.gov.uk/foreign-travel-advice/pakistan 
+- 英国外交部旅行建议最近更新于 2026-12-23 16:11 UTC，更新说明：New information about political activity and updated information about dual nationals (‘Safety and security’ and ‘Getting help’ pages).。来源：https://www.gov.uk/foreign-travel-advice/pakistan 
 - IODA 近 7 天记录到全国性网络中断告警 0 条。来源：IODA 互联网中断检测（佐治亚理工），https://ioda.inetintel.cc.gatech.edu/
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
@@ -67,7 +67,6 @@
 - 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
 - 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
-- 2026-12-21 17:20 UTC：35pc rehabilitation work on Dasu-Sazin section of KKH completed: Tariq Fazal - Pakistan Today
 - 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
 - 2026-12-18 12:43 UTC：Pakistan struggles to secure Chinese funding for key CPEC project amid mounting debt - IANS LIVE
 
@@ -84,22 +83,20 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-21 19:32 UTC：Another Newly Appointed Naib Tehsildar Reportedly Missing In Balochistan - The Friday Times。https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjlYQ0RPWGNfVHNXYkR5azZPWHVPM1pPTjV0V2ZFLTJJSlNNQWl4VkhwZFlvelZFVXVtMGpNM2JEZzJmQVNZY3AyeHpjQkpXamViVEZ4Y05ITlNDbC01cTFvaVFYczI5OFZKbjkxYmZ5VUYyZFdocnpwTko0b09LRlVlMG14SjFSLUNYLW5mYzFaSllxRnZlWUpQN1ExLXNXb3V0b0Y2M19JRmp0S0hCSkxn?oc=5
+- 2026-12-19 07:38 UTC：Two Terrorists Killed in Intelligence-Based Operation in Pasni, Balochistan - Balochistan Pulse。https://news.google.com/rss/articles/CBMipwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1ONIBpwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1OA?oc=5
+- 2026-12-19 07:13 UTC：Soldier, protester killed in clashes in Pakistan - New Age BD。https://news.google.com/rss/articles/CBMihAFBVV95cUxOby1uOFdWcG5oVWZ5QjFMYXFfRlIxdU80aFVBcUhDVXp1aFNubzJ0NS1sZThLVjRJMVRoVVFoR2lvdDU2bjZWRENacjVtZEwyS01tQklfX2gtVjhlSG82RXc1a2V6VFRUNUR4YTZDbmU2bmVWdGF1ODdGbEFkLXljSTIwSmk?oc=5
 - 2026-12-18 13:58 UTC：100 Pakistani troops killed near Gwadar? Baloch strike raises stakes - India Today。https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbTNLUXVoY3EyV0JGVjlyX3pYalNOXzRIZ1JHVWZsc3JUWW9xcVRTc3JBVUF2b1FnN2FXZ2lqdjBmclFJSEM4UEkzcnVZTVd2WWtZV2p1OEZtV3djN3Njc1hKZW45SHhrbEhtZElZTXlrd2h5UHNXSmQzNm5EMjJPQk1ZSjNwUGVvSU4wQWMxc2tOSkY4OXNUN2lXbmRaajVuV3R4WTViaXNnNWh1LTNrYzZyNmdKalhZeW5VTmNlVmRRMmk0REpob0NIS0doc09QUkExd9IB2gFBVV95cUxQVjVVR2F2c1kzelVaUEhOdlM1emtDVzJYTzF3NVktcl90cW5fVzgwV0RlYlFNaG5iQjVqTk5oUDNUYUJRaTZUUWpoamo1T0NabXlBQzFaOHBhUWREUFphZlczT3RkQzdnTnRSeWRDalZIVU1qc3NnRnRUYWdIcU1SVlVWcTd6M3JqRm52d05BeDVvZWFuQThtNWdFbHBWZnhjVDNBZUVnZnBRNHY5N051Zk1nUVJnZWZVN1J2cmd2Yy0tVHNib2o1dmllVlRuUDZnOGZ4eXRPZDcwZw?oc=5
 - 2026-12-18 11:50 UTC：Over 100 Pakistani personnel killed in Gwadar, claims Balochistan Liberation Front - The Hawk。https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmxBVkVBcHRjaDYxMDB2WUZGTU1yUXZXdG1RWmpVOFFHd3hSdGdFa0NReW5GUURlYWZKUXRWOHRBdldiSWpyMnBXYzBBUTE2RmNWVEhtN2FtWEptN1VMS1pkbXl5RXBILVRRRWtmaUpDWXY5T1lMM2FLYzJ2c0pRMERmVzI3VU9nT0lLaTZJUjNTZDZXampYWC0yd2VJS1RPNHc4cFVhQXM2Yi13Tjc3TUJLWGtwOE52S2J4SGdrYzF3dw?oc=5
-- 2026-12-16 21:37 UTC：Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters。https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzFNX2g0Njg0SXpnS1dQVno0ZU5uSmZfeHdLRDhCZ09KOE1QNlRWcXZaWVNONHptRG5GcUxHV29haWxyVnRFMHBvSGg5RUFUZkNldzFSUkdTdG5OTkhSbWhMODEtTlh2RjhKWUJlV2hwTVZqQmxQUVJ0OV9nOHNMY2xDa2ZEemxjb2U0NFpyVk9scjlnYzNueHNHa21KdVhwRE1BY18yai01bkNqSmlYVDdIbHlVZ1BOUWdJcGtPLXpWamdNR2t5elRR?oc=5
-- 2026-12-16 17:12 UTC：11 killed in Pakistan separatist clashes - Khmer Times。https://news.google.com/rss/articles/CBMihwFBVV95cUxPZVV4Y1JrR1dwMGs0S0dEQVFRLTh0YW5GS3lxRWUwN0xrM0ZBZi03cUZ0R0o5OVFndU51eUlza1dKTEVySHA1YmdFSUFkR0h0b0hJbVRPWnhNcFgzV2FmWi11eTRudEl6M2hxQnJiSERuc3ZMekExckdORGNxN01DS0IzQ2c4d0U?oc=5
-- 2026-12-16 16:00 UTC：At least 11 dead in attacks in southern Pakistan - Taipei Times。https://news.google.com/rss/articles/CBMieEFVX3lxTE1LdUNENHhSWDFrclpVbVhYcEpyUGhxaElrdS0wUFdHaEVqOU9NUmRjU0tTVER0QnNYdjM3Wl9EVk5WV0FZR0FVS3NVaGtJNVh2bTF3aG9qUlVqNkwtRWVDNzBjZ0xNOEd6MWtzeUx0d3ZvWGhEbUxFag?oc=5
-- 2026-12-16 15:30 UTC：Nine people shot dead near Churbandar, says Gwadar police - Minute Mirror。https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1NNWUl6VEh6VGFMVUxPYTF4QTdLcFNoX3pqMmZUaDZvel8ta1VqS2FHdXNmc0lhUGJoZTNWSEoySENZZTFiZG5SUUtZZjFDV09INmJYeHN3UXhnNjRMXzZwbnV0c0dPUVl6alNSN1ROTTNYQS11TTlpTmlXeVlxTHR2ekhxMjg0Y2ZZYmZVU2xTaGpWTnBn?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-23 07:12 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - The Daily CPEC
+- 2026-12-23 12:26 UTC：CPEC: Pakistan and China Protect Marine Environment - Times of Islamabad
+- 2026-12-23 10:54 UTC：ECNEC approves Karachi, Gwadar, KP infrastructure projects - Investify
 - 2026-12-23 03:01 UTC：Pakistan approves $1.67m for NLC subsidiary in China - Gwadar Pro
 - 2026-12-23 02:46 UTC：From Gwadar to Tiangong: CPEC's most valuable cargo is people - China Daily
 - 2026-12-22 19:39 UTC：RISE Initiative Targets Sustainable Livelihoods for Deserving Gwadar Families: Kakar - Daily Independent
 - 2026-12-22 19:12 UTC：GDA, University of Gwadar Seek Greater Cooperation for Education and Technical Skills - Daily Independent
 - 2026-12-22 16:09 UTC：Pakistan has requested an increase in the capacity for electricity transmission from Iran to the port of Gwadar - انرژی پرس
 - 2026-12-22 09:51 UTC：No decision to make Gwadar a federal territory: Tariq Fazal - UrduPoint
-- 2026-12-22 09:37 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - Times of Islamabad
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

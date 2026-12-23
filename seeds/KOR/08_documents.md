@@ -172,4 +172,4 @@ The Biden administration assessed that previous optimistic approaches to China w
 
 来源：https://en.wikipedia.org/wiki/United_States_foreign_policy_toward_the_People%27s_Republic_of_China
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

@@ -160,4 +160,4 @@ The UAE is rich in oil and gas resources, has a stable investment environment, i
 
 https://doi.org/10.2991/978-94-6463-415-0_75
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

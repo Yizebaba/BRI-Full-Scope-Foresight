@@ -94,8 +94,8 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 - 2026-02-25 · Project Appraisal Document · Montenegro - Forest for Shared Prosperity Project
 （项目：ME-Montenegro Forest for Shared Prosperity -- P507869）。http://documents.worldbank.org/curated/en/099022726093015089
   摘要：Montenegro Forests for Shared Prosperity Project for Montenegro has the development objectives of improving the sustainable management of forest resources and enhancing the economic viability of the forest industry in targeted areas. Component 1. Strengthening Sector Governance and System Modernization supports sector reforms and capacity through three Sub-components: Sub-component 1.1 strengthens the policy framework and institutional capacity by developing bylaws and operational guidelines for the new Forest Law, aligning practices with the European Union deforestation and timber regulations, updating forest fire management policies and emergency response plans, conducting market studies to improve timber market transparency, and reinforcing law enforcement coordination to deter illegal logging; Sub-component 1.2 modernizes forest resources measurement and traceability by upgrading the Forest Management Information System (FMIS) with geographic information integration, updating the National Forest Inventory (NFI), improving a timber valuation decision support system, establishing an Electronic Timber Tracking System (ETTS) interoperable with FMIS, updating measuring, reporting, and verification (MRV) for emissions and carbon sequestration, enhancing official forestry statistics with the Statistical Office of Montenegro (MONSTAT), and launching a one-stop web portal for public access to data; Sub-component 1.3 supports the operationalization of the Montenegro Forests Company
+- 2026-12-17 · Loan Agreement · Official Documents- Loan Agreement for Loan K0840-ME.pdf（项目：ME-Montenegro Water Security and Climate Adaptation Phase 1 Project -- P512709）。http://documents.worldbank.org/curated/en/099121726101514948
 - 2026-11-27 · Project Information Document · Updated Project Information Document (PID) - SMART Tax - Project for Innovation in the Tax Administration - P519148（项目：ME-SMART Tax - Project for Innovation in the Tax Administration -- P519148）。http://documents.worldbank.org/curated/en/099112726075520883
-- 2026-11-27 · Environmental and Social Review Summary · Readiness Environmental and Social Review Summary (ESRS) - SMART Tax - Project for Innovation in the Tax Administration - P519148（项目：ME-SMART Tax - Project for Innovation in the Tax Administration -- P519148）。http://documents.worldbank.org/curated/en/099112726105036692
 
 ## 学术论文（OpenAlex）
 
@@ -114,7 +114,7 @@ https://doi.org/10.3390/ijerph18189540
 This paper examined the effect of the belt and road initiative by the Chinese government on the Central and Eastern European countries (CEEs), with focusing on the motorway project in Montenegro, named Bar-Boljare highway.
 
 https://doi.org/10.5823/jarees.2019.41
-### Chinese infrastructural investments in the Balkans: political implications of the highway project in Montenegro（2017，Territory Politics Governance，被引 65）
+### Chinese infrastructural investments in the Balkans: political implications of the highway project in Montenegro（2017，Territory, Politics, Governance，被引 68）
 
 This article considers the political implications of Chinese investment in Montenegro and the geopolitical background of Chinese involvement in the country. Montenegro initiated construction of the highway connecting its port city of Bar to the border with Serbia. The ‘biggest project in Montenegrin history’ was dismissed by Western financial institutions as unfeasible and almost abandoned due to lack of finance. Finally, the Export-Import Bank of China (CHEXIM) offered generous financial resources while the Montenegrin government conceded strong state guarantees and gave the project to Chinese construction company CRBC. This article demystifies the political context of the project and Chinese involvement in Montenegro, offering a new academic contribution to geopolitics and Sino-Balkan studies. The paper also questions if Chinese loans offer something new to Montenegro and their potential conflict with the European Union, the most powerful stakeholder in the region. I use interviews with experts, official papers and leaked documents to analyse the background of the project.
 
@@ -140,4 +140,4 @@ A 165 kilometers motorway cutting vertically the Montenegrin State. That’s the
 
 https://doi.org/10.69117/polidemos.17.26.007
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

@@ -144,7 +144,7 @@ The Russia–China Investment Fund (Russian: Российско-Китайски
 
 ## 学术论文（OpenAlex）
 
-### Does One Belt One Road initiative promote Chinese overseas direct investment?（2017，China Economic Review，被引 681）
+### Does One Belt One Road initiative promote Chinese overseas direct investment?（2017，China Economic Review，被引 690）
 
 （无摘要）
 
@@ -159,22 +159,22 @@ https://doi.org/10.1080/1540496x.2019.1643315
 （无摘要）
 
 https://doi.org/10.1007/s11442-018-1522-9
+### Energy relations between China and the countries along the Belt and Road: An analysis of the distribution of energy resources and interdependence relationships（2019，Renewable and Sustainable Energy Reviews，被引 150）
+
+（无摘要）
+
+https://doi.org/10.1016/j.rser.2019.03.007
 ### Virtual water trade of agricultural products: A new perspective to explore the Belt and Road（2017，The Science of The Total Environment，被引 121）
 
 （无摘要）
 
 https://doi.org/10.1016/j.scitotenv.2017.11.351
-### Energy relations between China and the countries along the Belt and Road: An analysis of the distribution of energy resources and interdependence relationships（2019，Renewable and Sustainable Energy Reviews，被引 148）
-
-（无摘要）
-
-https://doi.org/10.1016/j.rser.2019.03.007
-### Two Ways of Influence-building: The Eurasian Economic Union and the One Belt, One Road Initiative（2017，Europe Asia Studies，被引 83）
+### Two Ways of Influence-building: The Eurasian Economic Union and the One Belt, One Road Initiative（2017，Europe-Asia Studies，被引 85）
 
 Russia and China have been pursuing the Eurasian Economic Union and the One Belt, One Road initiative since the early 2010s, employing two distinct sets of practices in their respective influence-building endeavours. Russia is interested in creating an exclusive sphere of influence in the post-Soviet space, in order to bolster its great power status and secure regional primacy. China, in turn, is expanding its economic influence over a vast geographical area disguising economic expansion behind multilateralism. These differences make Sino–Russian competition in Central Asia less plausible.
 
 https://doi.org/10.1080/09668136.2017.1373270
-### The Belt and Road Initiative and the Eurasian Economic Union: Exploring the “Greater Eurasian Partnership”（2020，Journal of Current Chinese Affairs，被引 70）
+### The Belt and Road Initiative and the Eurasian Economic Union: Exploring the “Greater Eurasian Partnership”（2020，Journal of Current Chinese Affairs，被引 71）
 
 The Russian-led Eurasian Economic Union (EAEU) is a key partner in China’s Belt, and Road Initiative (BRI), since it comprises the majority of territories which the BRI’s overland route, the Silk Road Economic Belt, needs to traverse as it crosses Central Asia on the way to Europe. The goal of this article is to explore the BRI in the context of BRI–EAEU coordination. The first part of the analysis focusses on the ways the Eurasian Economic Commission delineates the “Greater Eurasian Partnership” and counterposes it against China and the BRI. Then, the article compares two sets of interpretations of the BRI and “Greater Eurasian Partnership” obtained from interviews with elites in Kazakhstan and Russia. The interviews indicate that the BRI has had a much more forceful impact on local elites than Russia’s idea of “Greater Eurasian Partnership.”
 
@@ -185,4 +185,4 @@ Russia, the world’s largest country, forms a key part of China’s Belt and Ro
 
 https://doi.org/10.1080/23792949.2016.1239508
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z

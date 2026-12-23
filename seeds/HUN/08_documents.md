@@ -124,7 +124,7 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 57）
+### The Belt and Road Initiative depicted in Hungary and Slovakia（2018，Journal of Contemporary East Asia Studies，被引 58）
 
 Central and Eastern European countries, like Hungary and Slovakia, are located along the Western section of the Belt and Road Initiative (BRI) and serve as a gateway to the European Union. Thus, the participation of the CEE region is inevitable in the BRI, and the attitude of national governments and the public opinion may have an impact on the future of EU-China relations in the framework of the new “Silk Road” connecting the East to the West. The following paper offers an introduction to the so-called 16 + 1 cooperation of China and its 16 partners in the CEE region, and analyzes the political environment, public support, and media discourse of the BRI in two selected countries of Central and Eastern Europe.
 
@@ -139,7 +139,7 @@ https://openalex.org/W7239030609
 It's an interesting topic, Filled of new visions and ideas, The future of trading and logistics, Public opinions and mutual benefits, Mega infrastructures development.
 
 https://openalex.org/W7198594339
-### Global-Local Dynamics in Belt and Road Initiative Projects（2023，Japan focus，被引 6）
+### Global-Local Dynamics in Belt and Road Initiative Projects（2023，Japan focus，被引 7）
 
 This essay argues that modes of conceptualizing global-local entanglements provide a useful lens for looking at the different ways Belt and Road Initiative (BRI) projects localize in BRI-host countries. The essay draws on recent work on George Ritzer to examine examples of BRI projects where global norms and practices are locally conceived and controlled, in contrast to other cases where the projects barely reflect local culture. Examples of Serbia and Hungary are provided to illuminate these points.
 
@@ -186,4 +186,4 @@ https://openalex.org/W3154958098
 
 https://doi.org/10.1007/978-3-030-86122-3_10
 
-抓取时间：2026-12-16T15:39:47Z
+抓取时间：2026-12-23T11:51:48Z
