@@ -13,7 +13,7 @@
 
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=6&eventtype=DR 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-22 18:12 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-23 03:35 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -39,10 +39,10 @@
 - 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 - 2026-12-21 05:52 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
-- 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 - 2026-12-18 09:27 UTC：Temporary Bailey Bridge Construction Intensifies in Syabrubesi - Ratopati
 - 2026-12-17 05:33 UTC：Tatopani border crossing remains shut despite scheduled reopening - The Kathmandu Post
+- 2026-12-16 04:47 UTC：Tatopani border point to reopen temporarily from today - OnlineKhabar English News
 
 ## 热索瓦加迪（Timure）口岸边检站
 
@@ -66,8 +66,8 @@
 - 2026-12-21 05:52 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - OnlineKhabar English News
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - Hamro Patro
-- 2026-12-19 11:17 UTC：Tatopani border point reopens temporarily after three-and-a-half months - myRepublica
 - 2026-12-18 20:14 UTC：Nepal Telecom tower in Timure, Rasuwa now powered by solar energy, 12 kW solar system installed - TechPana
+- 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -80,7 +80,6 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-22 01:31 UTC：Kathmandu’s power problem lies in the wires, not the watts: NEA - myRepublica
 - 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
-- 2026-12-16 01:17 UTC：Nepal moves to split state-owned power utility through ordinance - The Kathmandu Post
 
 ## 吉隆—加德满都跨境铁路（规划）
 
