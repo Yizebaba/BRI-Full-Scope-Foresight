@@ -8,5 +8,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-19 00:00 UTC：Green 级 WF，Forest fires in Cameroon。https://www.gdacs.org/report.aspx?eventid=1034718&episodeid=2&eventtype=WF 
-- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Burundi, Democratic Republic of Congo, Central African Republic, Cameroon, Ethiopia, Kenya, Nigeria, Sudan, South Sudan, Chad, Uganda。https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=17&eventtype=DR 
-- 2025-12-21 00:00 UTC：Green 级 DR，Drought in Angola, Democratic Republic of Congo, Republic of Congo, Cameroon, Gabon, Equatorial Guinea。https://www.gdacs.org/report.aspx?eventid=1018344&episodeid=32&eventtype=DR 

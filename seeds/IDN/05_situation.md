@@ -13,8 +13,7 @@
 
 - 2026-12-22 09:30 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583826&episodeid=1753865&eventtype=EQ 
 - 2026-12-22 00:48 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1583809&episodeid=1753967&eventtype=EQ 
-- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=156&eventtype=FL 
-- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=24&eventtype=DR 
+- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=152&eventtype=FL 
 
 ## 自然事件（NASA EONET，近 30 天）
 

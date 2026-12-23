@@ -11,5 +11,6 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-23 09:11 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1583975&episodeid=1754036&eventtype=EQ 
 - 2026-12-22 05:42 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1583802&episodeid=1753842&eventtype=EQ 
 - 2026-12-22 02:20 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1583782&episodeid=1753831&eventtype=EQ 
