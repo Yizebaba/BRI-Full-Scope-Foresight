@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-24 17:38 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-24 22:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -66,8 +66,10 @@
 
 周边自然事件：扫描期间没有记录。
 
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-24 11:45 UTC：Kathmandu Valley Faces Power Outages Amidst Rising Demand and Infrastructure Challenges - Ratopati。https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1oaENMNWdOWjN4OENNb3hzYTdJRFA3c3pXUTZjTkdBNEIxUzZzbEpnWlpROFNfT0Y1aXZ3SGx0Q2p5a3dtUDExZTRadDZwckZBZjVkYWhjYV83c3B3QTUxdFlVejc4MzRzeTFLRW8wRUtkMkk3OUNFeEJTd2hKc29EMWU4OU9HNlJrRkQ1d1BIdklKWGx6OTc3bTJKUnZrQzBvb2tVUmhUeC1lMV9kQXJGTE9kWEtyM1NlNXdhZkVsNHMxZnh2VThJODdMU0VYUDN0RlNRSUlzV3NtWGJmUUs3VDg?oc=5
+
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-24 11:48 UTC：Nepal Faces Power Cuts Amidst Rising Demand and Infrastructure Challenges - Ratopati
 - 2026-12-23 03:42 UTC：NEA plans 5.3-km bypass line to restore power from Trishuli projects - The Kathmandu Post
 - 2026-12-22 01:31 UTC：Kathmandu’s power problem lies in the wires, not the watts: NEA - myRepublica
 - 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News

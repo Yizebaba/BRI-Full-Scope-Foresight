@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-24 17:38 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-24 22:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -88,13 +88,13 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-23 11:52 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
+- 2026-12-22 00:38 UTC：'Exodus' of skilled Pakistanis alarms Senate - The Express Tribune。https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5
 - 2026-12-21 19:32 UTC：Another Newly Appointed Naib Tehsildar Reportedly Missing In Balochistan - The Friday Times。https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjlYQ0RPWGNfVHNXYkR5azZPWHVPM1pPTjV0V2ZFLTJJSlNNQWl4VkhwZFlvelZFVXVtMGpNM2JEZzJmQVNZY3AyeHpjQkpXamViVEZ4Y05ITlNDbC01cTFvaVFYczI5OFZKbjkxYmZ5VUYyZFdocnpwTko0b09LRlVlMG14SjFSLUNYLW5mYzFaSllxRnZlWUpQN1ExLXNXb3V0b0Y2M19JRmp0S0hCSkxn?oc=5
 - 2026-12-19 07:38 UTC：Two Terrorists Killed in Intelligence-Based Operation in Pasni, Balochistan - Balochistan Pulse。https://news.google.com/rss/articles/CBMipwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1ONIBpwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1OA?oc=5
 - 2026-12-19 07:13 UTC：Soldier, protester killed in clashes in Pakistan - New Age BD。https://news.google.com/rss/articles/CBMihAFBVV95cUxOby1uOFdWcG5oVWZ5QjFMYXFfRlIxdU80aFVBcUhDVXp1aFNubzJ0NS1sZThLVjRJMVRoVVFoR2lvdDU2bjZWRENacjVtZEwyS01tQklfX2gtVjhlSG82RXc1a2V6VFRUNUR4YTZDbmU2bmVWdGF1ODdGbEFkLXljSTIwSmk?oc=5
 - 2026-12-18 13:58 UTC：100 Pakistani troops killed near Gwadar? Baloch strike raises stakes - India Today。https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbTNLUXVoY3EyV0JGVjlyX3pYalNOXzRIZ1JHVWZsc3JUWW9xcVRTc3JBVUF2b1FnN2FXZ2lqdjBmclFJSEM4UEkzcnVZTVd2WWtZV2p1OEZtV3djN3Njc1hKZW45SHhrbEhtZElZTXlrd2h5UHNXSmQzNm5EMjJPQk1ZSjNwUGVvSU4wQWMxc2tOSkY4OXNUN2lXbmRaajVuV3R4WTViaXNnNWh1LTNrYzZyNmdKalhZeW5VTmNlVmRRMmk0REpob0NIS0doc09QUkExd9IB2gFBVV95cUxQVjVVR2F2c1kzelVaUEhOdlM1emtDVzJYTzF3NVktcl90cW5fVzgwV0RlYlFNaG5iQjVqTk5oUDNUYUJRaTZUUWpoamo1T0NabXlBQzFaOHBhUWREUFphZlczT3RkQzdnTnRSeWRDalZIVU1qc3NnRnRUYWdIcU1SVlVWcTd6M3JqRm52d05BeDVvZWFuQThtNWdFbHBWZnhjVDNBZUVnZnBRNHY5N051Zk1nUVJnZWZVN1J2cmd2Yy0tVHNib2o1dmllVlRuUDZnOGZ4eXRPZDcwZw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
 - 2026-12-24 02:30 UTC：Gwadar To Caspian Sea: How Iran Is Trying To Bypass The US Naval Blockade - Outlook India
 - 2026-12-23 23:26 UTC：Pakistani intelligence accused of disappearing 16-year-old Baloch student - Tamil Guardian
 - 2026-12-23 12:26 UTC：CPEC: Pakistan and China Protect Marine Environment - Times of Islamabad
@@ -102,6 +102,7 @@
 - 2026-12-23 07:12 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - The Daily CPEC
 - 2026-12-23 03:01 UTC：Pakistan approves $1.67m for NLC subsidiary in China - Gwadar Pro
 - 2026-12-23 02:46 UTC：From Gwadar to Tiangong: CPEC's most valuable cargo is people - China Daily
+- 2026-12-22 19:39 UTC：RISE Initiative Targets Sustainable Livelihoods for Deserving Gwadar Families: Kakar - Daily Independent
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
