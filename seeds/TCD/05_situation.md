@@ -4,14 +4,3 @@
 
 - 美国国务院旅行建议：Chad - Level 4: Do Not Travel（Tue, 28 Apr 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tcd.html 
 - World Monitor 汇总的旅行建议级别：do-not-travel
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-19 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034717&episodeid=3&eventtype=WF 
-- 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034677&episodeid=6&eventtype=WF 
-- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=16&eventtype=WF 
-- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034650&episodeid=8&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=13&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034659&episodeid=5&eventtype=WF 
-- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda。https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR 
-- 2025-12-21 00:00 UTC：Green 级 DR，Drought in Angola, Democratic Republic of Congo, Central African Republic, Republic of Congo, Cameroon, Gabon, Equatorial Guinea, Nigeria, Chad。https://www.gdacs.org/report.aspx?eventid=1018344&episodeid=33&eventtype=DR 

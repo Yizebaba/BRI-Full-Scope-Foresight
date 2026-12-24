@@ -5,11 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR 
-
-# 老挝项目周边近期态势（截至 2026-12-24 03:09 UTC）
+# 老挝项目周边近期态势（截至 2026-12-24 10:53 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -22,6 +18,11 @@
 ## 中老铁路
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-21 11:00 UTC：Xinhua Silk Road: Xifeng Liquor accelerates expansion in Southeast Asia - The Manila Times
+- 2026-12-21 01:37 UTC：One mile at a time - China Daily
+- 2026-12-19 21:23 UTC：From Farm Produce to Factory Floors: How Laos is deepening industrial ties with China - KBC Digital
 
 ## 南欧江梯级水电站（一期）
 

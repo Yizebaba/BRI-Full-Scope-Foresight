@@ -8,12 +8,3 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-08-07 04:00 UTC：CDC Travel Notices Level 2 - Zika in Indonesia。https://wwwnc.cdc.gov/travel/notices/level2/zika-indonesia 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-24 02:04 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1584115&episodeid=1754197&eventtype=EQ 
-- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR 
-
-## 自然事件（NASA EONET，近 30 天）
-
-- 2026-12-08 00:00 UTC：Volcanoes，Karangtang Volcano, Indonesia。https://volcano.si.edu/volcano.cfm?vn=267020 
