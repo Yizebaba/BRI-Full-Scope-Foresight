@@ -8,3 +8,8 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-24 07:40 UTC：M4.5，83 km ENE of Puerto Ocopa, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-24 07:40 UTC：Green 级 EQ，Earthquake in Peru。https://www.gdacs.org/report.aspx?eventid=1584152&episodeid=1754225&eventtype=EQ 
+- 2026-12-16 01:00 UTC：Green 级 FL，Flood in Peru。https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL 

@@ -20,3 +20,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-24 05:23 UTC：M4.8，15 km NNE of Netrakona, Bangladesh。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-24 05:23 UTC：Green 级 EQ，Earthquake in Bangladesh。https://www.gdacs.org/report.aspx?eventid=1584141&episodeid=1754211&eventtype=EQ 

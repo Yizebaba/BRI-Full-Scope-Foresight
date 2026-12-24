@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-24 10:53 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-24 17:38 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -74,10 +74,12 @@
 
 ## 卡洛特水电站（720 MW）
 
-周边自然事件：扫描期间没有记录。
+周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
+- 2026-12-24 16:23 UTC，GDACS：Green 级 · Earthquake in India，距项目 293.3 km。https://www.gdacs.org/report.aspx?eventid=1584204&episodeid=1754282&eventtype=EQ
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-24 07:41 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
+- 2026-12-24 13:41 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
+- 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
 - 2026-12-24 07:27 UTC：CPEC Drives Pakistan’s Development - The Daily CPEC
 
 ## 瓜达尔港
@@ -93,10 +95,10 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
+- 2026-12-24 02:30 UTC：Gwadar To Caspian Sea: How Iran Is Trying To Bypass The US Naval Blockade - Outlook India
 - 2026-12-23 23:26 UTC：Pakistani intelligence accused of disappearing 16-year-old Baloch student - Tamil Guardian
 - 2026-12-23 12:26 UTC：CPEC: Pakistan and China Protect Marine Environment - Times of Islamabad
 - 2026-12-23 10:54 UTC：ECNEC approves Karachi, Gwadar, KP infrastructure projects - Investify
-- 2026-12-23 10:30 UTC：ECNEC approves Karachi, Gwadar, KP infrastructure projects - Mettis Global
 - 2026-12-23 07:12 UTC：Gwadar Port Could Boost Russia-Pakistan Trade - The Daily CPEC
 - 2026-12-23 03:01 UTC：Pakistan approves $1.67m for NLC subsidiary in China - Gwadar Pro
 - 2026-12-23 02:46 UTC：From Gwadar to Tiangong: CPEC's most valuable cargo is people - China Daily
