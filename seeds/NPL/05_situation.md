@@ -13,7 +13,7 @@
 
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-23 22:48 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-24 03:09 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -28,6 +28,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-23 05:49 UTC：Nuwakot administration urges landlords to offer affordable rooms to flood victims - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1l1Uk1rWnoxV2o0X2dHRG5iWlprZjE0b2tTcWNTZFF3X3ZHVjJRVURnSW9TdUUzQzlrb1RWRzlxRGZMdlRqRmVIUlhEWTdYTEhtc3o1dlZtTWtfVjZoS3F0NUtGNW44M1ZJaUJMbzh4eVZaZFNHYklRVWQyblo4Tjc3M0xCcDU0ZTVfRElmd0xkb1ZwTHVENnY2Ym15cHdtMUVHSURNSmtUbXBQUUE0YjVKcEVXQ2NHU3RDc1NkNFNwWC1vYVRsMjRB?oc=5
 - 2026-12-22 12:24 UTC：Nuwakot administration urges landlords to offer affordable rooms to flood victims - Hamro Patro。https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmluN3NHY1FmUWhwaTk0bXJLNjQxSmhzamJoVGp0THVWaC12SXRRVnhTT0ljSmZ0QnRXSDZyZ2Y0OUxKLVlMV3BJOWwtOFRkaDFBQ3E2elhVRTg3eVZ0Yi00bno1RDBmVXN6WF9Va25CbXNvRmpNZlFiUlNPbUxLVnl4YnVUYU1yZm5ZcEtKbmY2UXBPYU9mb3NUamkyYU1ablgyNGZHcHcyWDhKMXNTd0QxMUFWQndtaEFjYnF5bXdxa0VUaGVsVU8xaF9JTGQy?oc=5
 - 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
@@ -48,7 +49,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-23 05:49 UTC：Nuwakot administration urges landlords to offer affordable rooms to flood victims - myRepublica。https://news.google.com/rss/articles/CBMiygFBVV95cUxPN1l1Uk1rWnoxV2o0X2dHRG5iWlprZjE0b2tTcWNTZFF3X3ZHVjJRVURnSW9TdUUzQzlrb1RWRzlxRGZMdlRqRmVIUlhEWTdYTEhtc3o1dlZtTWtfVjZoS3F0NUtGNW44M1ZJaUJMbzh4eVZaZFNHYklRVWQyblo4Tjc3M0xCcDU0ZTVfRElmd0xkb1ZwTHVENnY2Ym15cHdtMUVHSURNSmtUbXBQUUE0YjVKcEVXQ2NHU3RDc1NkNFNwWC1vYVRsMjRB?oc=5
+- 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 - 2026-12-20 02:40 UTC：Home Minister assures flood victims of additional relief, support - myRepublica。https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjJ1NDFDaUJ6TXRnLXNRYkpPdDdPcGd2dUUwNGNSRnRDSFlobFF6dVdNcGJoOFpoM3o5TkptN0F6alRybUtfWDAtQl9ENWtaMktyYllDU1FwWFIyNmEtcmRiR3cyY0ZuZ0F1dXVKTUNmZ2p2NGtrY091akVfQlY5TE5KT2ppR1dyTXpGY2dhX2d4YzFMY0VFOC1vX0VmdjBTdVZvYTVwWnJOdHRKZ2NodUYyZkxzTTJ1TGF3?oc=5
 - 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
@@ -80,6 +81,9 @@
 ## 吉隆—加德满都跨境铁路（规划）
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-24 01:40 UTC：China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods - The Kathmandu Post。https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnJMOGRPb1dZOU9MOEU1MFVpeUhHbDZEUnMzajJfN18wWnBieWpTcG9NTFdmS05zRS1VNGdiRlJHZnFpU1E4eGwtRmNfNmpBZmdkejREU1dNRDA3akZSbkZKSGR1U3U3ZXJ6elhZVGJDVzg5cDZSQTV1TjdCcWlyWmJZQmY2dDQwUmhWb2dvMkt4TTR1WXV4NGlvdXBUVzEybGJWQjlTX0Vwb2kzTURwSEljbmFRQQ?oc=5
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
