@@ -7,8 +7,10 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-25 03:29 UTC：M4.5，93 km SSW of Atocha, Bolivia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep 
 - 2026-12-23 09:11 UTC：M4.6，99 km E of La Tirana, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-25 03:29 UTC：Green 级 EQ，Earthquake in Bolivia。https://www.gdacs.org/report.aspx?eventid=1584274&episodeid=1754361&eventtype=EQ 
 - 2026-12-15 01:00 UTC：Green 级 FL，Flood in Bolivia。https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL 
