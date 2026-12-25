@@ -14,4 +14,4 @@
 - 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034677&episodeid=7&eventtype=WF 
 - 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034539&episodeid=18&eventtype=WF 
 - 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Chad。https://www.gdacs.org/report.aspx?eventid=1034650&episodeid=10&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=16&eventtype=WF 
+- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Chad。https://www.gdacs.org/report.aspx?eventid=1034637&episodeid=17&eventtype=WF 

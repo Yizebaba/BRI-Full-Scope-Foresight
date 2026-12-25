@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-25 10:14 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-25 17:21 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -34,7 +34,6 @@
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
 - 2026-12-23 08:00 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
-- 2026-12-18 13:39 UTC：When China Decides Which of Nepal’s Borders Are Open - The Diplomat – Asia-Pacific Current Affairs Magazine
 
 ## 热索瓦加迪（Timure）口岸边检站
 

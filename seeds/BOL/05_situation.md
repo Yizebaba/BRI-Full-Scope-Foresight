@@ -13,4 +13,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-25 03:29 UTC：Green 级 EQ，Earthquake in Bolivia。https://www.gdacs.org/report.aspx?eventid=1584274&episodeid=1754361&eventtype=EQ 
-- 2026-12-15 01:00 UTC：Green 级 FL，Flood in Bolivia。https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL 

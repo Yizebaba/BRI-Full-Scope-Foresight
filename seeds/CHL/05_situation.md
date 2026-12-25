@@ -9,7 +9,6 @@
 
 - 2026-12-24 14:41 UTC：M4.5，17 km ENE of San Clemente, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl 
 - 2026-12-23 15:57 UTC：M4.9，71 km SSE of Copiapó, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i 
-- 2026-12-18 10:29 UTC：M4.5，48 km SE of San Pedro de Atacama, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v 
 
 ## 灾害警报（GDACS，近 14 天）
 
