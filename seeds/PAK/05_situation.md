@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-25 17:21 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-25 22:08 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -68,7 +68,6 @@
 - 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
 - 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
-- 2026-12-21 17:20 UTC：35pc rehabilitation work on Dasu-Sazin section of KKH completed: Tariq Fazal - Pakistan Today
 - 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
 
 ## 卡洛特水电站（720 MW）
@@ -77,7 +76,7 @@
 - 2026-12-24 16:23 UTC，GDACS：Green 级 · Earthquake in India，距项目 293.3 km。https://www.gdacs.org/report.aspx?eventid=1584204&episodeid=1754282&eventtype=EQ
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-25 03:45 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - www.malaysiasun.com
+- 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
 - 2026-12-24 13:41 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
 - 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
 - 2026-12-24 07:27 UTC：CPEC Drives Pakistan’s Development - The Daily CPEC
@@ -88,20 +87,20 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 08:24 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - ANI News。https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS1GR1dLX2xPeXhGVkI1YkFUM2U5eHVTcVJtRVMwczVzbGtkUndmUERELXI1OVljMDlwc3k0M3F5ckVlN1ZpNDJVSVJvUDB1SXZzbE9GU081cE1ZdUFTeTRUWnV2UzVfMkdaU2E3RmF4M2dFbG0zcDMzdlFNbGdJWkZhT0JDbnJqdnREQ2psei00ZWd3aVdzMkhKbTNVUUZyd1VmQ1BCTFlKSE8yWlZPRUpDcjJERkxJcjdUMUkzRkRIQ0FWY3oyWEJsN0xXWTdGZ0VBTE9UQ3pxazdE?oc=5
+- 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 - 2026-12-23 11:52 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
 - 2026-12-22 00:38 UTC：'Exodus' of skilled Pakistanis alarms Senate - The Express Tribune。https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5
 - 2026-12-21 19:32 UTC：Another Newly Appointed Naib Tehsildar Reportedly Missing In Balochistan - The Friday Times。https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjlYQ0RPWGNfVHNXYkR5azZPWHVPM1pPTjV0V2ZFLTJJSlNNQWl4VkhwZFlvelZFVXVtMGpNM2JEZzJmQVNZY3AyeHpjQkpXamViVEZ4Y05ITlNDbC01cTFvaVFYczI5OFZKbjkxYmZ5VUYyZFdocnpwTko0b09LRlVlMG14SjFSLUNYLW5mYzFaSllxRnZlWUpQN1ExLXNXb3V0b0Y2M19JRmp0S0hCSkxn?oc=5
-- 2026-12-19 07:38 UTC：Two Terrorists Killed in Intelligence-Based Operation in Pasni, Balochistan - Balochistan Pulse。https://news.google.com/rss/articles/CBMipwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1ONIBpwFBVV95cUxOWTlHTEVHQnVvc0xUN3VoajBRZFV5bGpTb1JEUGF2RFVLQjBaWVR4NVhzdUQ1N29XS3VGY2t5YkNhZW5YUTVuc0dxbkU5eFplQjVlUHVXWm92N2Vndmd0NDlyYnVaYVpmQ3RXY3FzQVJjNTB0OXd5YThPX3Viajc5TXFYUG9OeEVEa01CZFhsWmNUWVEzelRJaDZFUHVNd0FYOFVaSEZ1OA?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-25 13:03 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
+- 2026-12-25 19:03 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
 - 2026-12-25 09:39 UTC：PVTC appoints six Chinese professors as EV technology consultants - Gwadar Pro
 - 2026-12-25 08:47 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
 - 2026-12-24 16:33 UTC：Senate passes bill to create powerful regulator for defence industry - Pakistan Today
 - 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
 - 2026-12-24 02:30 UTC：Gwadar To Caspian Sea: How Iran Is Trying To Bypass The US Naval Blockade - Outlook India
 - 2026-12-23 23:26 UTC：Pakistani intelligence accused of disappearing 16-year-old Baloch student - Tamil Guardian
-- 2026-12-23 10:54 UTC：ECNEC approves Karachi, Gwadar, KP infrastructure projects - Investify
+- 2026-12-23 13:58 UTC：Pakistan Eyes $30B China Exports by 2035 Under CPEC | Bol - Bol News
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

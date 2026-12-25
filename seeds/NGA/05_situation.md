@@ -19,6 +19,8 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034732&episodeid=4&eventtype=WF 
-- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034744&episodeid=1&eventtype=WF 
+- 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034750&episodeid=1&eventtype=WF 
+- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034732&episodeid=5&eventtype=WF 
+- 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034744&episodeid=2&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034657&episodeid=7&eventtype=WF 
 - 2026-12-11 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034661&episodeid=9&eventtype=WF 

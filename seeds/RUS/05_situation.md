@@ -20,7 +20,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-23 12:02 UTC：M4.5，33 km NE of Okhotsk, Russia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-23 12:02 UTC：Green 级 EQ，Earthquake in Russia。https://www.gdacs.org/report.aspx?eventid=1583994&episodeid=1754049&eventtype=EQ 

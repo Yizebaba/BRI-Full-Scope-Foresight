@@ -7,7 +7,7 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-20 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034740&episodeid=2&eventtype=WF 
-- 2026-12-17 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034626&episodeid=14&eventtype=WF 
+- 2026-12-20 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034740&episodeid=3&eventtype=WF 
+- 2026-12-17 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034626&episodeid=15&eventtype=WF 
 - 2026-12-14 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034712&episodeid=3&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Senegal, Gambia。https://www.gdacs.org/report.aspx?eventid=1034698&episodeid=3&eventtype=WF 
+- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Senegal, Gambia。https://www.gdacs.org/report.aspx?eventid=1034698&episodeid=4&eventtype=WF 

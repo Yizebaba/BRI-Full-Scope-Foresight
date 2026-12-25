@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-25 17:21 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-25 22:08 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,7 +24,6 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
 
@@ -33,6 +32,8 @@
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
 - 2026-12-23 08:00 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
+- 2026-12-22 06:12 UTC：Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs - OnlineKhabar English News
+- 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 
 ## 热索瓦加迪（Timure）口岸边检站
@@ -47,7 +48,6 @@
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
-- 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - OnlineKhabar English News
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - Hamro Patro
 
