@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-26 09:00 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-26 15:38 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -60,19 +60,10 @@
 
 周边自然事件：扫描期间没有记录。
 
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-21 19:00 UTC：KKH, other landslide-hit roads cleared in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMilwFBVV95cUxPUW1zLWdodUxSTEVSTzVOdHZ3S0I4SnZOVWxveVhBa0d3WlBOLUl3bC1Udi00eGVWUEJoVXN3QkQwZF9fMV9HR2pHYnkyVnNBRVJtNjhHZm9ndlBvNFJza3JVeUM3Vm82Mm5rb05jN2NTMkZfTkt5ZXVXTnhfQlpjcE54QmpSSklTTVRDSU9zTXZQUV9UQkxv?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
-- 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
-- 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
-- 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
-
 ## 卡洛特水电站（720 MW）
 
 周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-24 16:23 UTC，GDACS：Green 级 · Earthquake in India，距项目 293.3 km。https://www.gdacs.org/report.aspx?eventid=1584204&episodeid=1754282&eventtype=EQ
+- 2026-12-26 08:56 UTC，GDACS：Green 级 · Earthquake in India，距项目 270.0 km。https://www.gdacs.org/report.aspx?eventid=1584448&episodeid=1754547&eventtype=EQ
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
@@ -94,14 +85,14 @@
 - 2026-12-21 22:00 UTC：Kuwaiti air defences respond to hostile missile, drone attacks - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVEbjM3SlNYTlo3Wm5raEdsMmhxQm91VzFGd2t2WnFPVktUMXF4WEV1V3RLaU0xbS1jWGE0TGRDWEppaFFRY3BHa0FFWW1TVGxJSzlIR1ltNXU3Q0V3U0Iwd1hZOVd4NWY3YjNzVHFyQi1TcHZSRV80ME94VV9LVndQT01iUUw0cEpremYzUGJpcGVSV0hYVG1uQmU3VEdG?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-26 09:17 UTC：China-backed education initiative launched in 259 schools across Balochistan - Gwadar Pro
 - 2026-12-26 07:28 UTC：Karachi Trawlers take Rs200bn Worth Fish from Balochistan Annually, Fisheries Minister Claims - Balochistan Pulse
 - 2026-12-25 19:03 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
 - 2026-12-25 08:47 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
+- 2026-12-25 00:18 UTC：PM sees progress in realising Quaid's dream - The Express Tribune
 - 2026-12-24 16:33 UTC：Senate passes bill to create powerful regulator for defence industry - Pakistan Today
 - 2026-12-24 08:27 UTC：Concerns Over Iran Clashes Impacting Afghanistan Trade - TOLOnews
 - 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
-- 2026-12-24 02:30 UTC：Gwadar To Caspian Sea: How Iran Is Trying To Bypass The US Naval Blockade - Outlook India
-- 2026-12-24 00:13 UTC：ECNEC approves Rs73.8b for PakSat-2, space centre - The Express Tribune
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

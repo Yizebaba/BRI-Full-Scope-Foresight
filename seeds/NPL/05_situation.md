@@ -13,7 +13,7 @@
 
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-26 09:00 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-26 15:38 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -28,6 +28,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
@@ -46,6 +47,7 @@
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 05:24 UTC：Nearly 100 killed, over 750 missing in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMiigFBVV95cUxQdklDc3I4dEdCRVc3VWVzZDhvQXZ1dTAzMnVhSTBaT3p2WDUwZHBaWkJxYVphZHhzeGhpUmRCdVNfYldSV0UxQzNES3FDeFk5WkRGeV8xaUpUOVNsRmRkZVBGTkppb0dGNFZ3Z3FLWGp4RXBkUF9OcHJtNjNqUFRIRHd2RzA2VnhoM2c?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
+- 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
@@ -73,13 +75,11 @@
 - 2026-12-23 03:42 UTC：NEA plans 5.3-km bypass line to restore power from Trishuli projects - The Kathmandu Post
 - 2026-12-22 01:31 UTC：Kathmandu’s power problem lies in the wires, not the watts: NEA - myRepublica
 - 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
+- 2026-12-20 06:53 UTC：Frequent power cuts hit Kathmandu amid grid upgrades - The Kathmandu Post
 
 ## 吉隆—加德满都跨境铁路（规划）
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-24 01:40 UTC：China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods - The Kathmandu Post。https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnJMOGRPb1dZOU9MOEU1MFVpeUhHbDZEUnMzajJfN18wWnBieWpTcG9NTFdmS05zRS1VNGdiRlJHZnFpU1E4eGwtRmNfNmpBZmdkejREU1dNRDA3akZSbkZKSGR1U3U3ZXJ6elhZVGJDVzg5cDZSQTV1TjdCcWlyWmJZQmY2dDQwUmhWb2dvMkt4TTR1WXV4NGlvdXBUVzEybGJWQjlTX0Vwb2kzTURwSEljbmFRQQ?oc=5
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
