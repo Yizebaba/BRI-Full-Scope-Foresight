@@ -7,4 +7,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-26 05:05 UTC：Green 级 EQ，Earthquake in Solomon Islands。https://www.gdacs.org/report.aspx?eventid=1584438&episodeid=1754533&eventtype=EQ 
 - 2026-12-25 09:16 UTC：Green 级 EQ，Earthquake in Solomon Islands。https://www.gdacs.org/report.aspx?eventid=1584288&episodeid=1754379&eventtype=EQ 
