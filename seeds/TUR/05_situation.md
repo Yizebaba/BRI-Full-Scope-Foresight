@@ -13,4 +13,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-21 12:40 UTC：M5.3，32 km ESE of Erciş, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg 
-- 2026-12-19 21:36 UTC：M5.8，34 km ESE of Erciş, Turkey。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn 

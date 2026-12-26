@@ -17,4 +17,5 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-16 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034647&episodeid=17&eventtype=WF 
-- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=11&eventtype=WF 
+- 2026-12-15 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, Sudan。https://www.gdacs.org/report.aspx?eventid=1034745&episodeid=6&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=12&eventtype=WF 

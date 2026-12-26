@@ -4,7 +4,3 @@
 
 - 美国国务院旅行建议：Algeria - Level 2: Exercise Increased Caution（Tue, 25 Aug 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dza.html 
 - World Monitor 汇总的旅行建议级别：caution
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-08-21 00:00 UTC：Green 级 DR，Drought in Algeria。https://www.gdacs.org/report.aspx?eventid=1028333&episodeid=1&eventtype=DR 
