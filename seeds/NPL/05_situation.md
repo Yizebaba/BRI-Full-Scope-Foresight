@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-25 22:08 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-26 02:35 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,8 +24,8 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-25 11:49 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
-- 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
@@ -41,13 +41,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-25 05:24 UTC：Nearly 100 killed, over 750 missing in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMiigFBVV95cUxQdklDc3I4dEdCRVc3VWVzZDhvQXZ1dTAzMnVhSTBaT3p2WDUwZHBaWkJxYVphZHhzeGhpUmRCdVNfYldSV0UxQzNES3FDeFk5WkRGeV8xaUpUOVNsRmRkZVBGTkppb0dGNFZ3Z3FLWGp4RXBkUF9OcHJtNjNqUFRIRHd2RzA2VnhoM2c?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
-- 2026-12-19 00:09 UTC：CCTV cameras and seismometers being installed in Rasuwagadhi and Timure areas to monitor floods - TechPana。https://news.google.com/rss/articles/CBMingFBVV95cUxQNFpUU2FONUxOdWpNcXR1aE9fWnpFNXBXd0N5MjkyUlk1TTRHNFpWMzZHSEhidnBROFNNOXZPN0hZZ3NPeDBiLVo1bkFmMmpZT2FMeC0taDE1UDVfbFdrblUwZUlsWVYwVGd1YkFvSmxaaDgwSVJsWDl3THA3cGItVVAyQUFHaE1NbklyWVkxNW1laGNwcW9sR1k3WnExZw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
+- 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - OnlineKhabar English News
 - 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - Hamro Patro
 

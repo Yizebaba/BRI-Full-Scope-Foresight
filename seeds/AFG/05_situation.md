@@ -14,4 +14,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-19 14:13 UTC：M4.5，45 km S of Jurm, Afghanistan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac 
-- 2026-12-18 23:21 UTC：M4.9，17 km WSW of Charikar, Afghanistan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a 

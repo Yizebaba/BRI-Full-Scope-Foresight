@@ -10,4 +10,3 @@
 - 2026-12-23 00:05 UTC：M4.7，62 km NW of Abra Pampa, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv 
 - 2026-12-21 07:23 UTC：M5，8 km NE of La Cocha, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb 
 - 2026-12-20 14:41 UTC：M4.5，101 km W of El Aguilar, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm 
-- 2026-12-18 22:38 UTC：M5.1，100 km W of El Aguilar, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76t 
