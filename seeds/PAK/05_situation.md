@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-27 10:02 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-27 16:54 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -67,6 +67,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
 - 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 - 2026-12-21 19:00 UTC：KKH, other landslide-hit roads cleared in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMilwFBVV95cUxPUW1zLWdodUxSTEVSTzVOdHZ3S0I4SnZOVWxveVhBa0d3WlBOLUl3bC1Udi00eGVWUEJoVXN3QkQwZF9fMV9HR2pHYnkyVnNBRVJtNjhHZm9ndlBvNFJza3JVeUM3Vm82Mm5rb05jN2NTMkZfTkt5ZXVXTnhfQlpjcE54QmpSSklTTVRDSU9zTXZQUV9UQkxv?oc=5
 
@@ -79,7 +80,7 @@
 ## 卡洛特水电站（720 MW）
 
 周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-26 08:56 UTC，GDACS：Green 级 · Earthquake in India，距项目 270.0 km。https://www.gdacs.org/report.aspx?eventid=1584448&episodeid=1754547&eventtype=EQ
+- 2026-12-27 12:29 UTC，GDACS：Green 级 · Earthquake in India，距项目 266.2 km。https://www.gdacs.org/report.aspx?eventid=1584610&episodeid=1754726&eventtype=EQ
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
@@ -99,16 +100,17 @@
 - 2026-12-22 06:54 UTC：Pakistan offers China additional security assurances for mining, CPEC projects following Reko Diq attack - Profit by Pakistan Today。https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2FzQ0hQSkM2Tkl3Y2NxODJxNjZ3MmdDUnhhdFM1Tm9ONS16cjd0bmhIVnVHNTB1QU1DM0lEeDlwY09adE1qVWRNMDQ5TjQ2ZlBXa2dMVXBZTFVHLV9hMGNXeEcycFljaW1QYlI5UmVlM3djMUliQlJROUVZMVp5SUVCRElmQ0VVRUxleGI5WjlkX2RDQXlqSVlmUmtRZjY2UjlpSDhfeWJuX0JBMXZGMWllUzJHWU5DNjNwX1EtMFBYbk1kSU5kN0xEeVh1MUtNRDF6VVpvVTAtd3Q1WjRGc29fMnc?oc=5
 - 2026-12-22 00:38 UTC：'Exodus' of skilled Pakistanis alarms Senate - The Express Tribune。https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5
 - 2026-12-21 22:00 UTC：Kuwaiti air defences respond to hostile missile, drone attacks - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVEbjM3SlNYTlo3Wm5raEdsMmhxQm91VzFGd2t2WnFPVktUMXF4WEV1V3RLaU0xbS1jWGE0TGRDWEppaFFRY3BHa0FFWW1TVGxJSzlIR1ltNXU3Q0V3U0Iwd1hZOVd4NWY3YjNzVHFyQi1TcHZSRV80ME94VV9LVndQT01iUUw0cEpremYzUGJpcGVSV0hYVG1uQmU3VEdG?oc=5
+- 2026-12-21 19:32 UTC：Another Newly Appointed Naib Tehsildar Reportedly Missing In Balochistan - The Friday Times。https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjlYQ0RPWGNfVHNXYkR5azZPWHVPM1pPTjV0V2ZFLTJJSlNNQWl4VkhwZFlvelZFVXVtMGpNM2JEZzJmQVNZY3AyeHpjQkpXamViVEZ4Y05ITlNDbC01cTFvaVFYczI5OFZKbjkxYmZ5VUYyZFdocnpwTko0b09LRlVlMG14SjFSLUNYLW5mYzFaSllxRnZlWUpQN1ExLXNXb3V0b0Y2M19JRmp0S0hCSkxn?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 04:40 UTC：Cold wave grips Balochistan as Kalat freezes at -11°C - The Express Tribune
-- 2026-12-26 09:17 UTC：China-backed education initiative launched in 259 schools across Balochistan - Gwadar Pro
 - 2026-12-26 07:28 UTC：Karachi Trawlers take Rs200bn Worth Fish from Balochistan Annually, Fisheries Minister Claims - Balochistan Pulse
 - 2026-12-25 19:03 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
 - 2026-12-25 08:47 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
 - 2026-12-25 00:18 UTC：PM sees progress in realising Quaid's dream - The Express Tribune
 - 2026-12-24 16:33 UTC：Senate passes bill to create powerful regulator for defence industry - Pakistan Today
 - 2026-12-24 08:27 UTC：Concerns Over Iran Clashes Impacting Afghanistan Trade - TOLOnews
+- 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

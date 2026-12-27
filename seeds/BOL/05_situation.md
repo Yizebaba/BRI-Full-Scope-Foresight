@@ -13,4 +13,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-25 03:29 UTC：Green 级 EQ，Earthquake in Bolivia。https://www.gdacs.org/report.aspx?eventid=1584274&episodeid=1754361&eventtype=EQ 
-- 2026-04-21 00:00 UTC：Orange 级 DR，Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela。https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR 

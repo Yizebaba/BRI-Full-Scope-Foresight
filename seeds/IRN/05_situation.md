@@ -13,7 +13,3 @@
 ## 国际新闻要闻（经 World Monitor）
 
 - 2026-10-20 14:41 UTC：Iran live updates: Trump says US is winning war, 'can leave right now'（ABC News）。 
-
-## 地震（USGS，M4.5+，近 7 天）
-
-- 2026-12-20 14:37 UTC：M4.6，117 km SSE of Kūh Sefīd, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl 
