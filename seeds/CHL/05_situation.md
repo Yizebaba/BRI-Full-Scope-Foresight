@@ -7,10 +7,11 @@
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2026-12-27 03:28 UTC：M4.7，30 km SE of Camiña, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj 
 - 2026-12-24 14:41 UTC：M4.5，17 km ENE of San Clemente, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl 
 - 2026-12-23 15:57 UTC：M4.9，71 km SSE of Copiapó, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i 
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-27 03:28 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1584544&episodeid=1754648&eventtype=EQ 
 - 2026-12-26 14:57 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1584474&episodeid=1754574&eventtype=EQ 
-- 2026-12-24 14:41 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1584192&episodeid=1754298&eventtype=EQ 

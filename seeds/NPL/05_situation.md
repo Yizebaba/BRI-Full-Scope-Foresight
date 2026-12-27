@@ -13,7 +13,7 @@
 
 - 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-26 23:34 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-27 10:02 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -46,6 +46,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 05:24 UTC：Nearly 100 killed, over 750 missing in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMiigFBVV95cUxQdklDc3I4dEdCRVc3VWVzZDhvQXZ1dTAzMnVhSTBaT3p2WDUwZHBaWkJxYVphZHhzeGhpUmRCdVNfYldSV0UxQzNES3FDeFk5WkRGeV8xaUpUOVNsRmRkZVBGTkppb0dGNFZ3Z3FLWGp4RXBkUF9OcHJtNjNqUFRIRHd2RzA2VnhoM2c?oc=5
+- 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWUFpLUhLR1dKTmFZOE9US2pHMDktdFNCT3FwdTQwRHRhRDIxYm1aempKcWVYRzFzOGpGQkNjazZ3ZzhUcHZ1RkZOcVljYmxk?oc=5
 - 2026-12-23 19:55 UTC：Death toll rises to 162 in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMie0FVX3lxTFBfdEdFbWhLR2pOczRrMDZVVVhCNEhKeFZmdlhRRTdiSDdhWC1HRlVtYVo4ZVZrZHh4Y2JWZVhuTDRBaE9MbFFpTkJKVmxMVWZNQmc5MzZCaVFUX2g1Qm5QSlN5dFhRbm5wS0o2ZkxtNllFOHg4TkVhcnpNbw?oc=5
 - 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 
@@ -54,8 +55,6 @@
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
 - 2026-12-21 09:44 UTC：China eyes new trade corridors through Nepal's eastern Himalayan border - The Annapurna Express
-- 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - OnlineKhabar English News
-- 2026-12-20 07:42 UTC：Assessing the APF’s role in the Bhotekoshi disaster - Hamro Patro
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -72,10 +71,8 @@
 - 2026-12-24 11:45 UTC：Kathmandu Valley Faces Power Outages Amidst Rising Demand and Infrastructure Challenges - Ratopati。https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1oaENMNWdOWjN4OENNb3hzYTdJRFA3c3pXUTZjTkdBNEIxUzZzbEpnWlpROFNfT0Y1aXZ3SGx0Q2p5a3dtUDExZTRadDZwckZBZjVkYWhjYV83c3B3QTUxdFlVejc4MzRzeTFLRW8wRUtkMkk3OUNFeEJTd2hKc29EMWU4OU9HNlJrRkQ1d1BIdklKWGx6OTc3bTJKUnZrQzBvb2tVUmhUeC1lMV9kQXJGTE9kWEtyM1NlNXdhZkVsNHMxZnh2VThJODdMU0VYUDN0RlNRSUlzV3NtWGJmUUs3VDg?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-23 03:42 UTC：NEA plans 5.3-km bypass line to restore power from Trishuli projects - The Kathmandu Post
 - 2026-12-22 01:31 UTC：Kathmandu’s power problem lies in the wires, not the watts: NEA - myRepublica
 - 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
-- 2026-12-20 06:53 UTC：Frequent power cuts hit Kathmandu amid grid upgrades - The Kathmandu Post
 
 ## 吉隆—加德满都跨境铁路（规划）
 

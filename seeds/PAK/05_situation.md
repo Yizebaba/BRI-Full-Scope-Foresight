@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-27 02:48 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-27 10:02 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -55,6 +55,7 @@
 - 2026-12-21 06:49 UTC：karakoram highway landslide blocks road, stranding thousands - NewzTodays。https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTNENkhkY2VMbHl4ajZPVFhOa0lCUGFSaHJxZENMT3FZbmVDNE5xZzZNbTI1am5uNDMyTHdkeUtUSDQzQ1NaSzdMQk0xYm5KLW4zNU1veWs4Z25wYVhLc18yU0QxWTJ4VGhNZVFYVzJkUTd5dEcwcGR1NTB1RjJIV0hsbWNJOEJ4QVZ2Z2tIZDlmNnM?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-27 09:22 UTC：18-Year Snowfall Record in Pakistan: Skardu, Astore Cut Off - Bloom Pakistan
 - 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
@@ -71,8 +72,7 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
-- 2026-12-26 09:35 UTC：Heavy snowfall disrupts daily life, blocks roads in GB - 24NewsHD
-- 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
+- 2026-12-26 09:35 UTC：Heavy snowfall disrupts daily life, blocks roads in GB - 24 News HD
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
 - 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
 
@@ -101,6 +101,7 @@
 - 2026-12-21 22:00 UTC：Kuwaiti air defences respond to hostile missile, drone attacks - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVEbjM3SlNYTlo3Wm5raEdsMmhxQm91VzFGd2t2WnFPVktUMXF4WEV1V3RLaU0xbS1jWGE0TGRDWEppaFFRY3BHa0FFWW1TVGxJSzlIR1ltNXU3Q0V3U0Iwd1hZOVd4NWY3YjNzVHFyQi1TcHZSRV80ME94VV9LVndQT01iUUw0cEpremYzUGJpcGVSV0hYVG1uQmU3VEdG?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-27 04:40 UTC：Cold wave grips Balochistan as Kalat freezes at -11°C - The Express Tribune
 - 2026-12-26 09:17 UTC：China-backed education initiative launched in 259 schools across Balochistan - Gwadar Pro
 - 2026-12-26 07:28 UTC：Karachi Trawlers take Rs200bn Worth Fish from Balochistan Annually, Fisheries Minister Claims - Balochistan Pulse
 - 2026-12-25 19:03 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
@@ -108,7 +109,6 @@
 - 2026-12-25 00:18 UTC：PM sees progress in realising Quaid's dream - The Express Tribune
 - 2026-12-24 16:33 UTC：Senate passes bill to create powerful regulator for defence industry - Pakistan Today
 - 2026-12-24 08:27 UTC：Concerns Over Iran Clashes Impacting Afghanistan Trade - TOLOnews
-- 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

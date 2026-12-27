@@ -9,4 +9,4 @@
 
 - 2026-12-20 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034740&episodeid=4&eventtype=WF 
 - 2026-12-17 00:00 UTC：Green 级 WF，Forest fires in Senegal。https://www.gdacs.org/report.aspx?eventid=1034626&episodeid=17&eventtype=WF 
-- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Senegal, Gambia。https://www.gdacs.org/report.aspx?eventid=1034698&episodeid=6&eventtype=WF 
+- 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Senegal, Gambia。https://www.gdacs.org/report.aspx?eventid=1034698&episodeid=7&eventtype=WF 

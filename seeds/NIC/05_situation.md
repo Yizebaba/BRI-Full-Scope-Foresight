@@ -9,6 +9,6 @@
 
 - 2026-09-03 04:00 UTC：CDC Travel Notices Level 2 - Chikungunya in Nicaragua。https://wwwnc.cdc.gov/travel/notices/level2/chikungunya-nicaragua 
 
-## 地震（USGS，M4.5+，近 7 天）
+## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-20 05:48 UTC：M4.9，6 km E of Corinto, Nicaragua。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7dn 
+- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador。https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR 

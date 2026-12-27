@@ -17,4 +17,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-20 14:37 UTC：M4.6，117 km SSE of Kūh Sefīd, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl 
-- 2026-12-20 03:54 UTC：M4.5，15 km SSE of Shūsh, Iran。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7 
