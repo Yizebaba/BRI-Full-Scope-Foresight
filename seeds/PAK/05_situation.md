@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-26 23:34 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-27 02:48 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -51,9 +51,11 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-27 00:42 UTC：Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan - https://deeparrival.com/。https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5
 - 2026-12-21 06:49 UTC：karakoram highway landslide blocks road, stranding thousands - NewzTodays。https://news.google.com/rss/articles/CBMikwFBVV95cUxPdTNENkhkY2VMbHl4ajZPVFhOa0lCUGFSaHJxZENMT3FZbmVDNE5xZzZNbTI1am5uNDMyTHdkeUtUSDQzQ1NaSzdMQk0xYm5KLW4zNU1veWs4Z25wYVhLc18yU0QxWTJ4VGhNZVFYVzJkUTd5dEcwcGR1NTB1RjJIV0hsbWNJOEJ4QVZ2Z2tIZDlmNnM?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
 - 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
@@ -64,13 +66,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 - 2026-12-21 19:00 UTC：KKH, other landslide-hit roads cleared in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMilwFBVV95cUxPUW1zLWdodUxSTEVSTzVOdHZ3S0I4SnZOVWxveVhBa0d3WlBOLUl3bC1Udi00eGVWUEJoVXN3QkQwZF9fMV9HR2pHYnkyVnNBRVJtNjhHZm9ndlBvNFJza3JVeUM3Vm82Mm5rb05jN2NTMkZfTkt5ZXVXTnhfQlpjcE54QmpSSklTTVRDSU9zTXZQUV9UQkxv?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
 - 2026-12-26 09:35 UTC：Heavy snowfall disrupts daily life, blocks roads in GB - 24NewsHD
 - 2026-12-22 22:52 UTC：Pakistan eyes $1b KKH deal at JCC - The Express Tribune
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
-- 2026-12-21 18:17 UTC：Dasu-Sazin highway rehabilitation reaches 35pc completion, Senate told - The Nation (Pakistan )
 - 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
 
 ## 卡洛特水电站（720 MW）
@@ -104,8 +107,8 @@
 - 2026-12-25 08:47 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
 - 2026-12-25 00:18 UTC：PM sees progress in realising Quaid's dream - The Express Tribune
 - 2026-12-24 16:33 UTC：Senate passes bill to create powerful regulator for defence industry - Pakistan Today
-- 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
 - 2026-12-24 08:27 UTC：Concerns Over Iran Clashes Impacting Afghanistan Trade - TOLOnews
+- 2026-12-24 06:38 UTC：Pakistan blames India while 113 vanish in troubled Balochistan - The Avenue Mail
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
