@@ -8,4 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-23 00:05 UTC：M4.7，62 km NW of Abra Pampa, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7zv 
-- 2026-12-21 07:23 UTC：M5，8 km NE of La Cocha, Argentina。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb 

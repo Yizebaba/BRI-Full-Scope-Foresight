@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-28 01:35 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-28 08:49 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -25,7 +25,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwX2RtdmxYcG55eTlRZHFkS1BPQVVUNjRuM05sSnZYdUF6QXBLeGcwM2ZyZWlvRFQ2SGotejRUYmpqajlOQmJRVjM4eDd3QXlzekk3MnVB?oc=5
-- 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
+- 2026-12-24 10:49 UTC：Aid Has Begun Reaching Flood-Hit Areas, Says MoS Kirti Vardhan Singh as India Steps Up Nepal Relief Efforts - DD News。https://news.google.com/rss/articles/CBMizAFBVV95cUxQZFFxMFMwN0c5WmVkWS1udmF6dFdmZ2lwYU5hbGtkT0l0VjduMjBiczlNaHBRX0laMjFXc3lzWk9WUGFVMFhfLS00X0ZNZS1LOGZNM1ctbW03c1lxUWJYM0QzSERpQW9GVS1yeXd5WWRTMlRsVjI3eWRzUGFSb2w3U1ItVWpXWGFUVzZ0b3RfYTd2NUc4Z3BDU0VKYmdsemNObVdValdteWwwTUtrdVJFeVJZWWlpYWF1cmowUkZRMmJRM0F6d2w2U3l1bTE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
@@ -41,9 +41,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-25 05:24 UTC：Nearly 100 killed, over 750 missing in Nepal flash floods - DD News。https://news.google.com/rss/articles/CBMiigFBVV95cUxQdklDc3I4dEdCRVc3VWVzZDhvQXZ1dTAzMnVhSTBaT3p2WDUwZHBaWkJxYVphZHhzeGhpUmRCdVNfYldSV0UxQzNES3FDeFk5WkRGeV8xaUpUOVNsRmRkZVBGTkppb0dGNFZ3Z3FLWGp4RXBkUF9OcHJtNjNqUFRIRHd2RzA2VnhoM2c?oc=5
 - 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWUFpLUhLR1dKTmFZOE9US2pHMDktdFNCT3FwdTQwRHRhRDIxYm1aempKcWVYRzFzOGpGQkNjazZ3ZzhUcHZ1RkZOcVljYmxk?oc=5
-- 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
 - 2026-12-22 06:50 UTC：78 flood-affected families to receive housing and livelihood grants in Gorkha - OnlineKhabar English News。https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlJDOVFFWmk4UFlNbEl5aHhKLW4zb0UwWXlia0pOak9BNFltRGxkLWJydUFGUUotT0NjcXIxYnVrN3hIVzM5Mmlxb2VBZzVUbi0xU0pxaUpxajBWaXZLcTFEbzZCaUZkVms2dm5HRmJyaG1OMUJRMTVtOGhYUXJmVDRqZjVETHo0bzVZSkp2eTF3S2N0MGdhTGV0N1BsUVF5Sm94dmRWV3ctT19lS0dXN29mTDMxUQ?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
@@ -51,6 +49,8 @@
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
 - 2026-12-23 08:00 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
+- 2026-12-22 06:12 UTC：Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs - OnlineKhabar English News
+- 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
 
 ## 上特里苏利 3A 水电站（60 MW）
 
@@ -63,13 +63,6 @@
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-24 15:38 UTC：Kathmandu Valley Faces Power Outages Amidst Rising Demand and Infrastructure Challenges - Ratopati。https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1oaENMNWdOWjN4OENNb3hzYTdJRFA3c3pXUTZjTkdBNEIxUzZzbEpnWlpROFNfT0Y1aXZ3SGx0Q2p5a3dtUDExZTRadDZwckZBZjVkYWhjYV83c3B3QTUxdFlVejc4MzRzeTFLRW8wRUtkMkk3OUNFeEJTd2hKc29EMWU4OU9HNlJrRkQ1d1BIdklKWGx6OTc3bTJKUnZrQzBvb2tVUmhUeC1lMV9kQXJGTE9kWEtyM1NlNXdhZkVsNHMxZnh2VThJODdMU0VYUDN0RlNRSUlzV3NtWGJmUUs3VDg?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-23 03:42 UTC：NEA plans 5.3-km bypass line to restore power from Trishuli projects - The Kathmandu Post
-- 2026-12-22 01:15 UTC：Why is electricity supply becoming increasingly unreliable in Kathmandu? - OnlineKhabar English News
 
 ## 吉隆—加德满都跨境铁路（规划）
 

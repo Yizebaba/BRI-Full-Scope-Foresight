@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-25 14:46 UTC：M4.5，74 km E of Kyzyl-Eshme, Kyrgyzstan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-25 14:46 UTC：Green 级 EQ，Earthquake in Kyrgyzstan。https://www.gdacs.org/report.aspx?eventid=1584335&episodeid=1754463&eventtype=EQ 

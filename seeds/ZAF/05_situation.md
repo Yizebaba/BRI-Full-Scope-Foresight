@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-25 02:47 UTC：M4.8，17 km WSW of Orkney, South Africa。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-25 02:47 UTC：Green 级 EQ，Earthquake in South Africa。https://www.gdacs.org/report.aspx?eventid=1584266&episodeid=1754352&eventtype=EQ 
