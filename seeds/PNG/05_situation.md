@@ -8,3 +8,7 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-24 16:59 UTC：M5.1，130 km S of Kokopo, Papua New Guinea。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-12-27 21:43 UTC：Green 级 EQ，Earthquake in Papua New Guinea。https://www.gdacs.org/report.aspx?eventid=1584679&episodeid=1754822&eventtype=EQ 

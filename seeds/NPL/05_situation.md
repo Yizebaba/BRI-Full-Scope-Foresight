@@ -9,11 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
-
-# 尼泊尔项目周边近期态势（截至 2026-12-27 21:22 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-28 01:35 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -28,13 +24,14 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwX2RtdmxYcG55eTlRZHFkS1BPQVVUNjRuM05sSnZYdUF6QXBLeGcwM2ZyZWlvRFQ2SGotejRUYmpqajlOQmJRVjM4eDd3QXlzekk3MnVB?oc=5
 - 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
-- 2026-12-22 12:24 UTC：Nuwakot administration urges landlords to offer affordable rooms to flood victims - myRepublica。https://news.google.com/rss/articles/CBMizwFBVV95cUxPVVdGb0U0bWRNalNIczExZE4yXy1ia05kckVQRUQ4VGVzT1g2SV9xZEFZdnZzQkdFdldnR0hMLXhMZnJza1NyYTRPc0pxVklPY3JiYUtWUWxZdm9CdHdUdVBRTkE1U3dJZW9wWEF4UjhOZkY2U1A0ZE1md1otc2Ewd1lKY19WWU5UOWdVTzlwNFhfOWl2Yml6MWh6dUhFSXl2Y2E3MFF3d1E5MEN0YjBCT3lUemhzUW1UZWgwTVBoa2RzUGViZnVnLXpPaVpSR0U?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
 - 2026-12-24 06:44 UTC：Road Department to Open Remaining Track to Rasuwagadhi Within Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
+- 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - Hamro Patro
 - 2026-12-23 08:00 UTC：Lowest Price Shares in Nepal Today: Cheapest NEPSE Stocks - NEPSE Trading
 - 2026-12-22 06:12 UTC：Speaker Aryal seeks direct air links between Kathmandu and Chinese business hubs - OnlineKhabar English News
 - 2026-12-22 01:43 UTC：China explores new border crossings amid disruptions at three existing points - The Kathmandu Post
@@ -60,6 +57,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-27 04:19 UTC：Nepal flood losses estimated at $2.56 billion, official says - Awani International。https://news.google.com/rss/articles/CBMipgFBVV95cUxPZFFVak1GQzdiYUhYanluVk1FQjBtNzBwTU9lSktvRmpNTkpNeF9xa2pPTzE0TmZTdTRMTG5aUVpzMV9BQU5wQWJ5dHVCTl9Wb1p4VXg1SWdBdmFRUFNsV2VrODJla3M3ZUwxWlM0aDNWd1RoSk9LcUNnczdTU294a2JnSEI2YjByQ3hYZkNrbURBZGx4VGVYX3F3TDE3RHk0N2RXNmJB?oc=5
 - 2026-12-24 02:01 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 
 ## 上特里苏利 3A—加德满都 220 kV 输电线
