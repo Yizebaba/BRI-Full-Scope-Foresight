@@ -12,7 +12,7 @@
 
 ## 科研、创新与获奖
 
-- 2025 年有本国作者参与的论文约 22 篇（OpenAlex），主要学科：Psychology（7）、Social Sciences（7）、Medicine（3）、Business, Management and Accounting（2）、Economics, Econometrics and Finance（1）、Neuroscience（1）、Physics and Astronomy（1）
+- 2025 年有本国作者参与的论文约 24 篇（OpenAlex），主要学科：Psychology（9）、Social Sciences（7）、Medicine（3）、Business, Management and Accounting（2）、Economics, Econometrics and Finance（1）、Neuroscience（1）、Physics and Astronomy（1）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/NIU ；Wikidata https://www.wikidata.org/ （CC0）。

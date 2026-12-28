@@ -33,6 +33,21 @@
 - 中国海油（CNOOC）：在菲律宾出现在 1 个项目中，涉及金额约 10 万美元。例：2006 年 China National Offshore Oil Corporation (CNOOC) donated $50,000 to Philippine National Oil Company to aid vict
 - Chinese Enterprises’ Mutual Aid Group in Mindanao：在菲律宾出现在 1 个项目中，涉及金额约 5 万美元。例：2021 年 Chinese Enterprises’ Mutual Aid Group in Mindanao donates 4,350 food “Friendship Bags' worth PHP 2.3 million t
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：菲律宾对其出口 93.10 亿美元，自其进口 402.69 亿美元
+- 日本：菲律宾对其出口 115.72 亿美元，自其进口 112.40 亿美元
+- 美国：菲律宾对其出口 135.35 亿美元，自其进口 88.59 亿美元
+- 韩国：菲律宾对其出口 32.98 亿美元，自其进口 112.03 亿美元
+- 中国香港：菲律宾对其出口 123.29 亿美元，自其进口 19.70 亿美元
+- 印度尼西亚：菲律宾对其出口 9.66 亿美元，自其进口 108.70 亿美元
+- 泰国：菲律宾对其出口 29.02 亿美元，自其进口 78.47 亿美元
+- 新加坡：菲律宾对其出口 35.30 亿美元，自其进口 59.73 亿美元
+- 马来西亚：菲律宾对其出口 26.92 亿美元，自其进口 59.37 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：菲律宾对其出口 32.85 亿美元，自其进口 49.56 亿美元
+- 越南：菲律宾对其出口 15.28 亿美元，自其进口 58.71 亿美元
+- 德国：菲律宾对其出口 33.55 亿美元，自其进口 22.90 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Philippines - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.phl.html

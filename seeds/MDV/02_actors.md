@@ -20,6 +20,21 @@
 - Dongfang Electric Corporation：在马尔代夫出现在 1 个项目中，涉及金额约 4243 万美元。例：2018 年 Dongfang Electric Corporation provides $38.9 million supplier's credit for Greater Male' Grid Connection Phase
 - 中国银行（Bank of China）：在马尔代夫出现在 1 个项目中，涉及金额约 2178 万美元。例：2018 年 Bank of China provides $19.9 million loan for 2500 Housing Units Project
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：马尔代夫对其出口 4 万美元，自其进口 6.99 亿美元
+- 印度：马尔代夫对其出口 415 万美元，自其进口 5.31 亿美元
+- 阿联酋：马尔代夫对其出口 33 万美元，自其进口 4.18 亿美元
+- 阿曼：马尔代夫对其出口 无数据，自其进口 3.42 亿美元
+- 马来西亚：马尔代夫对其出口 26 万美元，自其进口 2.14 亿美元
+- 泰国：马尔代夫对其出口 7164 万美元，自其进口 9951 万美元
+- 美国：马尔代夫对其出口 41 万美元，自其进口 1.44 亿美元
+- 斯里兰卡：马尔代夫对其出口 361 万美元，自其进口 1.31 亿美元
+- 新加坡：马尔代夫对其出口 5 万美元，自其进口 1.33 亿美元
+- Italy：马尔代夫对其出口 75 万美元，自其进口 7569 万美元
+- 印度尼西亚：马尔代夫对其出口 4 万美元，自其进口 7602 万美元
+- 法国：马尔代夫对其出口 391 万美元，自其进口 7138 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Maldives - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mdv.html

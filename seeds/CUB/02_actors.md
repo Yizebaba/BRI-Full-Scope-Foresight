@@ -4,7 +4,7 @@
 
 ## 本国政府与机构
 
-- 米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）：古巴现任国家元首。来源：Wikidata
+- 米格尔·迪亚斯-卡内尔：古巴现任国家元首。来源：Wikidata
 - 曼努埃尔·马雷罗（Manuel Marrero Cruz）：古巴现任政府首脑。来源：Wikidata
 - 全國人民政權代表大會（National Assembly of People's Power）：古巴的立法机构。来源：Wikidata
 - 古巴中央银行（Central Bank of Cuba）：古巴的中央银行。来源：Wikidata
@@ -23,6 +23,21 @@
 - Municipal Government of Beijing：在古巴出现在 1 个项目中。例：2013 年 Municipal Government of Beijing donates ambulances to Cuban Ministry of Health
 - PetroChina：在古巴出现在 1 个项目中。例：2012 年 PetroChina and CUPET sign cooperation agreement for recovery of Santa Cruz and Seboruco Oilfields
 - 中国驻当地使领馆：在古巴出现在 1 个项目中。例：2021 年 Chinese Embassy provides a videoconferencing system to Cuba in July 2021
+
+## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
+
+- 中国：古巴对其出口 2.30 亿美元，自其进口 10.84 亿美元
+- 西班牙：古巴对其出口 1.25 亿美元，自其进口 7.63 亿美元
+- 美国：古巴对其出口 1755 万美元，自其进口 8.11 亿美元
+- 加拿大：古巴对其出口 3.60 亿美元，自其进口 2.78 亿美元
+- 墨西哥：古巴对其出口 618 万美元，自其进口 3.62 亿美元
+- 巴西：古巴对其出口 309 万美元，自其进口 2.83 亿美元
+- 德国：古巴对其出口 7345 万美元，自其进口 1.12 亿美元
+- 土耳其：古巴对其出口 1870 万美元，自其进口 1.60 亿美元
+- 荷兰：古巴对其出口 3034 万美元，自其进口 1.43 亿美元
+- Italy：古巴对其出口 3242 万美元，自其进口 1.26 亿美元
+- 中国澳门：古巴对其出口 1.49 亿美元，自其进口 无数据
+- 圭亚那：古巴对其出口 2 万美元，自其进口 1.14 亿美元
 
 ## 发布旅行建议的外国政府
 

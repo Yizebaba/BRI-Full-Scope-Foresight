@@ -79,7 +79,7 @@
 - 非居民专利申请（件）：110（2020 年）
 - 高技术出口占制成品出口（%）：0.93（2025 年）
 - 高技术出口（现价美元）：1087 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 3,256 篇（OpenAlex），主要学科：Medicine（1,034）、Social Sciences（547）、Agricultural and Biological Sciences（330）、Environmental Science（327）、Economics, Econometrics and Finance（116）、Immunology and Microbiology（112）、Arts and Humanities（96）、Computer Science（89）
+- 2025 年有本国作者参与的论文约 3,266 篇（OpenAlex），主要学科：Medicine（1,035）、Social Sciences（549）、Agricultural and Biological Sciences（331）、Environmental Science（329）、Economics, Econometrics and Finance（116）、Immunology and Microbiology（112）、Arts and Humanities（97）、Computer Science（88）
 - 德尼·慕克维格（Denis Mukwege）：诺贝尔和平奖，2018 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

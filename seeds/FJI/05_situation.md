@@ -7,4 +7,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-28 14:25 UTC：Green 级 EQ，Earthquake in Fiji。https://www.gdacs.org/report.aspx?eventid=1584837&episodeid=1754975&eventtype=EQ 
 - 2026-12-28 07:08 UTC：Green 级 EQ，Earthquake in Fiji。https://www.gdacs.org/report.aspx?eventid=1584752&episodeid=1754884&eventtype=EQ 

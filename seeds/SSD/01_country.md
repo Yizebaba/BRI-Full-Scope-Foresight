@@ -58,7 +58,7 @@
 
 - 科技期刊论文（篇）：17.18（2023 年）
 - 高技术出口（现价美元）：1 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 338 篇（OpenAlex），主要学科：Social Sciences（119）、Medicine（81）、Agricultural and Biological Sciences（32）、Environmental Science（27）、Business, Management and Accounting（11）、Health Professions（8）、Economics, Econometrics and Finance（7）、Nursing（7）
+- 2025 年有本国作者参与的论文约 344 篇（OpenAlex），主要学科：Social Sciences（122）、Medicine（81）、Agricultural and Biological Sciences（33）、Environmental Science（27）、Business, Management and Accounting（11）、Health Professions（8）、Economics, Econometrics and Finance（7）、Nursing（7）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SSD ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -8,7 +8,7 @@
 - 政府首脑：埃默森·姆南加古瓦（Emmerson Mnangagwa）；职位：辛巴威總統（President of Zimbabwe）
 - 立法机构：辛巴威議會（Parliament of Zimbabwe）
 - 中央银行：辛巴威儲備銀行（Reserve Bank of Zimbabwe）
-- 首都：哈拉雷（Harare）；货币：印度盧比（Indian rupee）、南非兰特（rand）、美元（United States dollar）、津巴布韦元（Zimbabwean dollar）、日元（yen）、欧元（euro）、澳大利亚元（Australian dollar）、英镑（pound sterling）、津巴布韦金（Zimbabwe ZiG）、人民币（renminbi）；官方语言：英语（English）、恩道方言（Ndau）、切瓦语（Chewa）、科萨语（Xhosa）、文达语（Venda）、卡蘭加語（Kalanga）、聪加语（Tsonga）、北恩德贝莱语（Northern Ndebele）、南比亞語（Nambya）、修納語（Shona）、汤加语（Tonga）、茨瓦纳语（Tswana）、索托语（Sesotho）、科伊桑语系（Khoisan）、Zimbabwe Sign Language、Barwe
+- 首都：哈拉雷（Harare）；货币：印度盧比（Indian rupee）、南非兰特（rand）、欧元（euro）、津巴布韦元（Zimbabwean dollar）、美元（United States dollar）、澳大利亚元（Australian dollar）、日元（yen）、英镑（pound sterling）、人民币（renminbi）、津巴布韦金（Zimbabwe ZiG）；官方语言：英语（English）、科萨语（Xhosa）、恩道方言（Ndau）、切瓦语（Chewa）、文达语（Venda）、南比亞語（Nambya）、Zimbabwe Sign Language、Barwe、科伊桑语系（Khoisan）、北恩德贝莱语（Northern Ndebele）、卡蘭加語（Kalanga）、茨瓦纳语（Tswana）、汤加语（Tonga）、修納語（Shona）、聪加语（Tsonga）、索托语（Sesotho）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 
@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：13.00（2024 年）
 - 高技术出口占制成品出口（%）：3.25（2025 年）
 - 高技术出口（现价美元）：2126 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 3,674 篇（OpenAlex），主要学科：Social Sciences（952）、Medicine（755）、Agricultural and Biological Sciences（400）、Business, Management and Accounting（259）、Environmental Science（250）、Economics, Econometrics and Finance（155）、Arts and Humanities（147）、Engineering（136）
+- 2025 年有本国作者参与的论文约 3,683 篇（OpenAlex），主要学科：Social Sciences（955）、Medicine（755）、Agricultural and Biological Sciences（401）、Business, Management and Accounting（259）、Environmental Science（250）、Economics, Econometrics and Finance（156）、Arts and Humanities（148）、Engineering（136）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/ZWE ；Wikidata https://www.wikidata.org/ （CC0）。

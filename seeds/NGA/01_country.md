@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：598（2020 年）
 - 高技术出口占制成品出口（%）：2.19（2025 年）
 - 高技术出口（现价美元）：7439 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 78,722 篇（OpenAlex），主要学科：Social Sciences（15,138）、Medicine（12,279）、Agricultural and Biological Sciences（8,895）、Environmental Science（5,946）、Business, Management and Accounting（5,393）、Engineering（4,994）、Economics, Econometrics and Finance（4,245）、Computer Science（3,374）
+- 2025 年有本国作者参与的论文约 80,441 篇（OpenAlex），主要学科：Social Sciences（15,755）、Medicine（12,410）、Agricultural and Biological Sciences（9,016）、Environmental Science（6,015）、Business, Management and Accounting（5,551）、Engineering（5,069）、Economics, Econometrics and Finance（4,333）、Computer Science（3,444）
 - 沃莱·索因卡（Wole Soyinka）：诺贝尔文学奖，1986 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

@@ -76,11 +76,12 @@
 - 非居民专利申请（件）：113（2024 年）
 - 高技术出口占制成品出口（%）：21.20（2025 年）
 - 高技术出口（现价美元）：280.64 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 29,990 篇（OpenAlex），主要学科：Social Sciences（5,201）、Medicine（4,784）、Engineering（2,737）、Agricultural and Biological Sciences（2,115）、Arts and Humanities（2,094）、Computer Science（1,589）、Environmental Science（1,393）、Physics and Astronomy（1,382）
+- 2025 年有本国作者参与的论文约 30,079 篇（OpenAlex），主要学科：Social Sciences（5,234）、Medicine（4,792）、Engineering（2,738）、Agricultural and Biological Sciences（2,115）、Arts and Humanities（2,107）、Computer Science（1,593）、Environmental Science（1,396）、Physics and Astronomy（1,382）
 - 克拉斯诺霍尔卡伊·拉斯洛（László Krasznahorkai）：诺贝尔文学奖，2025 年
 - 克拉斯诺霍尔卡伊·拉斯洛（László Krasznahorkai）：诺贝尔奖，2025 年
-- 费伦茨·克劳斯（Ferenc Krausz）：诺贝尔物理学奖，2023 年
 - 考里科·卡塔琳（Katalin Karikó）：诺贝尔生理学或医学奖，2023 年
+- 费伦茨·克劳斯（Ferenc Krausz）：诺贝尔物理学奖，2023 年
+- 考里科·卡塔琳（Katalin Karikó）：诺贝尔奖，2023 年
 - 阿夫拉姆·赫什科（Avram Hershko）：诺贝尔化学奖，2004 年
 - 凯尔泰斯·伊姆雷（Imre Kertész）：诺贝尔文学奖，2002 年
 - 凯尔泰斯·伊姆雷（Imre Kertész）：诺贝尔奖，2002 年
@@ -91,7 +92,6 @@
 - 盖欧尔格·冯·贝凯希（Georg von Békésy）：诺贝尔生理学或医学奖，1961 年
 - 乔治·德海韦西（George de Hevesy）：诺贝尔化学奖，1943 年
 - 圣捷尔吉·阿尔伯特（Albert Szent-Györgyi）：诺贝尔生理学或医学奖，1937 年
-- 菲利普·莱纳德（Philipp Lenard）：诺贝尔物理学奖，1905 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/HUN ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -18,8 +18,8 @@
 - 中国银行（Bank of China）：在贝宁出现在 1 个项目中，涉及金额约 2.11 亿美元。例：2019 年 Bank of China provides EUR 167.3 million buyer’s credit loan for Ouidah Marina Project (Linked to Project ID#9
 - 中国工商银行（ICBC）：在贝宁出现在 1 个项目中，涉及金额约 5663 万美元。例：2019 年 ICBC and Bank of China provide EUR 90 million syndicated buyer’s credit loan for Ouidah Marina Project (Linked
 - Africa Growing Together Fund：在贝宁出现在 1 个项目中，涉及金额约 5435 万美元。例：2019 年 Africa Growing Together Fund provides EUR 43.19 million loan for Kérou-Banikoara Section of Djougou-Péhunco-Ké
-- Chinese ZTE corporation：在贝宁出现在 1 个项目中，涉及金额约 342 万美元。例：2004 年 Chinese ZTE corporation donates $1.5 million in GSM and CDMA telecommunications equipment to Benin
 - 中兴通讯（ZTE）：在贝宁出现在 1 个项目中，涉及金额约 342 万美元。例：2004 年 Chinese ZTE corporation donates $1.5 million in GSM and CDMA telecommunications equipment to Benin
+- Chinese ZTE corporation：在贝宁出现在 1 个项目中，涉及金额约 342 万美元。例：2004 年 Chinese ZTE corporation donates $1.5 million in GSM and CDMA telecommunications equipment to Benin
 - 中国驻当地使领馆：在贝宁出现在 9 个项目中。例：2016 年 Chinese Embassy provides grant for China-Benin Friendship School Construction Project in Abomey (Linked to Pro；2014 年 Chinese Embassy donates office equipment to Benin Ministry of Justice；2018 年 Chinese Embassy in Benin provides grant for Benin-China Friendship Primary School Construction Project in Port
 - Guangdong Huarun Paints：在贝宁出现在 1 个项目中。例：2006 年 Guangdong Huarun Paints provides materials for Beninese Ministry
 - 汉办 / 孔子学院总部（Hanban）：在贝宁出现在 1 个项目中。例：2009 年 Hanban provides grant for establishment of Confucius Institute at University of Abomey-Calavi
@@ -35,18 +35,18 @@
 
 ## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
 
-- 印度：贝宁对其出口 6605 万美元，自其进口 8.72 亿美元
-- 中国：贝宁对其出口 1975 万美元，自其进口 6.36 亿美元
-- 法国：贝宁对其出口 3978 万美元，自其进口 3.49 亿美元
-- 孟加拉国：贝宁对其出口 3.42 亿美元，自其进口 9 万美元
-- 尼日利亚：贝宁对其出口 3175 万美元，自其进口 2.24 亿美元
-- 俄罗斯：贝宁对其出口 209 万美元，自其进口 1.36 亿美元
-- 美国：贝宁对其出口 5331 万美元，自其进口 7090 万美元
-- 新加坡：贝宁对其出口 9813 美元，自其进口 1.13 亿美元
-- 阿联酋：贝宁对其出口 2742 万美元，自其进口 7821 万美元
-- 摩洛哥：贝宁对其出口 101 万美元，自其进口 1.00 亿美元
-- 科特迪瓦：贝宁对其出口 1255 万美元，自其进口 8214 万美元
-- 土耳其：贝宁对其出口 330 万美元，自其进口 9075 万美元
+- 美国：贝宁对其出口 5437 万美元，自其进口 14.16 亿美元
+- 中国：贝宁对其出口 2019 万美元，自其进口 11.70 亿美元
+- 印度：贝宁对其出口 6790 万美元，自其进口 8.84 亿美元
+- 尼日利亚：贝宁对其出口 3165 万美元，自其进口 4.87 亿美元
+- 法国：贝宁对其出口 4094 万美元，自其进口 3.99 亿美元
+- 乌克兰：贝宁对其出口 3220 美元，自其进口 3.55 亿美元
+- 孟加拉国：贝宁对其出口 3.37 亿美元，自其进口 53 万美元
+- 俄罗斯：贝宁对其出口 211 万美元，自其进口 2.58 亿美元
+- 土耳其：贝宁对其出口 337 万美元，自其进口 2.16 亿美元
+- 新加坡：贝宁对其出口 1 万美元，自其进口 2.04 亿美元
+- 阿联酋：贝宁对其出口 2782 万美元，自其进口 1.36 亿美元
+- 摩洛哥：贝宁对其出口 142 万美元，自其进口 1.43 亿美元
 
 ## 发布旅行建议的外国政府
 

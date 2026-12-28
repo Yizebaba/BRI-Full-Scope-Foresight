@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-28 08:49 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-28 19:57 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -51,22 +51,34 @@
 周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
 - 2026-12-27 22:11 UTC，GDACS：Green 级 · Earthquake in Afghanistan，距项目 273.0 km。https://www.gdacs.org/report.aspx?eventid=1584688&episodeid=1754815&eventtype=EQ
 
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-27 00:42 UTC：Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan - https://deeparrival.com/。https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-28 11:15 UTC：Pakistan Army, FWO, Civil Administration continue restoration work on Karakoram Highway in Hunza - | Associated Press Of Pakistan
+- 2026-12-28 11:10 UTC：Snow clearance continues on Karakoram Highway at Passu and Attabad - UrduPoint
+- 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
+- 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
+- 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
+- 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
+- 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
+- 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
+
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-27 22:11 UTC，GDACS：Green 级 · Earthquake in Afghanistan，距项目 244.0 km。https://www.gdacs.org/report.aspx?eventid=1584688&episodeid=1754815&eventtype=EQ
+- 2026-12-28 17:47 UTC，GDACS：Green 级 · Earthquake in Afghanistan，距项目 283.5 km。https://www.gdacs.org/report.aspx?eventid=1584855&episodeid=1754995&eventtype=EQ
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmVuVmRHSXBFam8wNGFINHBQai1FT09VQ01QVHNIcnJlUnBsUTlXem1NejFUcFNndzg2cVo2Wng4R0pjUUc0UE5OWEE3aExOaEp0UEIxWHZjR2gyZ0FDWWxyYVhfbUdXa2s3MktwbVA1djdXRHZ3bTdqdTBQUWtYQUNjaDJPUWxQN3h3NFkzVks4X1dCMlFxNjRSV2VDUllreGhCRGdLSVVLSWFWeFR3?oc=5
+- 2026-12-28 02:54 UTC：One killed, another injured as oil tanker plunges into ravine on KKH - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3U5UU9rS3M1N2dzekY1dWh0bGhDS1FUSFZuNXJsYnZtbThVZkp1eWNlNU5uaWtWYXBycWNnYTFnZU1ad0RkQ2NyZjF1cDc5M2hXT0R2UTF2RGxNcXBhYVctR2tUeENLM2ZOclZhY3A1d0FZdlRDTlY4d1dEUFBwQUpzcWpLQTluOEl3bXpWc2R6bDhiTnI0d3J3?oc=5
+- 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
 - 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
 - 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
 - 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
-- 2026-12-21 19:00 UTC：KKH, other landslide-hit roads cleared in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMilwFBVV95cUxPUW1zLWdodUxSTEVSTzVOdHZ3S0I4SnZOVWxveVhBa0d3WlBOLUl3bC1Udi00eGVWUEJoVXN3QkQwZF9fMV9HR2pHYnkyVnNBRVJtNjhHZm9ndlBvNFJza3JVeUM3Vm82Mm5rb05jN2NTMkZfTkt5ZXVXTnhfQlpjcE54QmpSSklTTVRDSU9zTXZQUV9UQkxv?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
-- 2026-12-21 12:20 UTC：35% of Dasu-Sazin Karakoram Highway Rehabilitation Completed, Senate Told - UrduPoint
 
 ## 卡洛特水电站（720 MW）
 
@@ -84,23 +96,21 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-25 08:27 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - The Tribune。https://news.google.com/rss/articles/CBMi6wFBVV95cUxNb3JDMGZOZFhGdjE4aXdqLXRxUWtfNWtmTnFxNDU0dGVhV0stejVOVE1VOXNfeEsxYkRsM1liX21OM08zekUwVkFzV0RDV3J0bTRrZTFleUU1ZXdLQ28zOE84VmJIQXN4eDNncHlGRFNBMkxmbFZwclRZSmJaLVF3djBiWERLSGFWd3RWWmxta2VBb0RKVzJWWXJXbTVWTlNTRWpydHdCS25BbGJUQ3VGWFhXT2hXLTU3NTJjQmNHN1QzQlFBRno3Y0tUdUMtUU5VZl9BSWZXQ1VUSmo4NXB6VVRwQVNHVDJhR0RV0gHrAUFVX3lxTE1vckMwZk5kWEZ2MThpd2otdHFRa181a2ZOcXE0NTR0ZWFXSy16NU5UTVU5c194SzFiRGwzWWJfbU4zTzN6RTBWQXNXRENXcnRtNGtlMWV5RTVld0tDbzM4TzhWYkhBc3h4M2dweUZEU0EyTGZsVnByVFlKYlotUXd2MGJYREtIYVZ3dFZabG1rZUFvREpXMlZZcldtNVZOU1NFanJ0d0JLbkFsYlRDdUZYWFdPaFctNTc1MmNCY0c3VDNCUUFGejdjS1R1Qy1RTlVmX0FJZldDVVRKajg1cHpVVHBBU0dUMmFHRFU?oc=5
 - 2026-12-25 08:24 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - ANI News。https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS1GR1dLX2xPeXhGVkI1YkFUM2U5eHVTcVJtRVMwczVzbGtkUndmUERELXI1OVljMDlwc3k0M3F5ckVlN1ZpNDJVSVJvUDB1SXZzbE9GU081cE1ZdUFTeTRUWnV2UzVfMkdaU2E3RmF4M2dFbG0zcDMzdlFNbGdJWkZhT0JDbnJqdnREQ2psei00ZWd3aVdzMkhKbTNVUUZyd1VmQ1BCTFlKSE8yWlZPRUpDcjJERkxJcjdUMUkzRkRIQ0FWY3oyWEJsN0xXWTdGZ0VBTE9UQ3pxazdE?oc=5
 - 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 - 2026-12-22 06:54 UTC：Pakistan offers China additional security assurances for mining, CPEC projects following Reko Diq attack - Profit by Pakistan Today。https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2FzQ0hQSkM2Tkl3Y2NxODJxNjZ3MmdDUnhhdFM1Tm9ONS16cjd0bmhIVnVHNTB1QU1DM0lEeDlwY09adE1qVWRNMDQ5TjQ2ZlBXa2dMVXBZTFVHLV9hMGNXeEcycFljaW1QYlI5UmVlM3djMUliQlJROUVZMVp5SUVCRElmQ0VVRUxleGI5WjlkX2RDQXlqSVlmUmtRZjY2UjlpSDhfeWJuX0JBMXZGMWllUzJHWU5DNjNwX1EtMFBYbk1kSU5kN0xEeVh1MUtNRDF6VVpvVTAtd3Q1WjRGc29fMnc?oc=5
 - 2026-12-22 00:38 UTC：'Exodus' of skilled Pakistanis alarms Senate - The Express Tribune。https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5
 - 2026-12-21 22:00 UTC：Kuwaiti air defences respond to hostile missile, drone attacks - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVEbjM3SlNYTlo3Wm5raEdsMmhxQm91VzFGd2t2WnFPVktUMXF4WEV1V3RLaU0xbS1jWGE0TGRDWEppaFFRY3BHa0FFWW1TVGxJSzlIR1ltNXU3Q0V3U0Iwd1hZOVd4NWY3YjNzVHFyQi1TcHZSRV80ME94VV9LVndQT01iUUw0cEpremYzUGJpcGVSV0hYVG1uQmU3VEdG?oc=5
-- 2026-12-21 19:32 UTC：Another Newly Appointed Naib Tehsildar Reportedly Missing In Balochistan - The Friday Times。https://news.google.com/rss/articles/CBMisgFBVV95cUxPQjlYQ0RPWGNfVHNXYkR5azZPWHVPM1pPTjV0V2ZFLTJJSlNNQWl4VkhwZFlvelZFVXVtMGpNM2JEZzJmQVNZY3AyeHpjQkpXamViVEZ4Y05ITlNDbC01cTFvaVFYczI5OFZKbjkxYmZ5VUYyZFdocnpwTko0b09LRlVlMG14SjFSLUNYLW5mYzFaSllxRnZlWUpQN1ExLXNXb3V0b0Y2M19JRmp0S0hCSkxn?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-28 15:10 UTC：Has Being Outspoken Become a Crime? Taapsee Pannu Speaks Out on Treatment in Film Industry - Tapmad
 - 2026-12-27 17:52 UTC：The next task is to generate the economic activity that make - Pakistan Today
 - 2026-12-27 15:57 UTC：Pakistan Railway Upgrades Could Cut Regional Transit Time to 5 Days - Times of Islamabad
 - 2026-12-27 04:40 UTC：Cold wave grips Balochistan as Kalat freezes at -11°C - The Express Tribune
+- 2026-12-27 03:26 UTC：PVTC appoints six Chinese professors as EV technology consultants - The Nation (Pakistan )
+- 2026-12-26 21:21 UTC：Can Karachi Port Become Global Hub Amid Strait of Hormuz Crisis? - Times of Islamabad
 - 2026-12-26 20:27 UTC：Pakistan's Energy Crisis: Excess Capacity and Iranian Power - Pakistan Today
 - 2026-12-26 07:28 UTC：Karachi Trawlers take Rs200bn Worth Fish from Balochistan Annually, Fisheries Minister Claims - Balochistan Pulse
-- 2026-12-25 11:32 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
-- 2026-12-25 08:47 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
-- 2026-12-25 00:18 UTC：PM sees progress in realising Quaid's dream - The Express Tribune
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

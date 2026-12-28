@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：2,829（2024 年）
 - 高技术出口占制成品出口（%）：9.32（2025 年）
 - 高技术出口（现价美元）：11.64 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 38,143 篇（OpenAlex），主要学科：Social Sciences（7,747）、Medicine（6,312）、Physics and Astronomy（2,754）、Engineering（2,719）、Arts and Humanities（2,575）、Agricultural and Biological Sciences（2,064）、Environmental Science（2,013）、Psychology（1,421）
+- 2025 年有本国作者参与的论文约 38,186 篇（OpenAlex），主要学科：Social Sciences（7,759）、Medicine（6,320）、Physics and Astronomy（2,764）、Engineering（2,721）、Arts and Humanities（2,580）、Agricultural and Biological Sciences（2,046）、Environmental Science（2,016）、Psychology（1,431）
 - 巴勃罗·聂鲁达（Pablo Neruda）：诺贝尔文学奖，1971 年
 - 加夫列拉·米斯特拉尔（Gabriela Mistral）：诺贝尔文学奖，1945 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

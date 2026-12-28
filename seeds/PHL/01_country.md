@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：3,698（2024 年）
 - 高技术出口占制成品出口（%）：65.48（2025 年）
 - 高技术出口（现价美元）：423.36 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 33,409 篇（OpenAlex），主要学科：Social Sciences（11,632）、Medicine（3,526）、Business, Management and Accounting（2,598）、Agricultural and Biological Sciences（2,574）、Psychology（2,535）、Computer Science（1,950）、Arts and Humanities（1,522）、Engineering（1,496）
+- 2025 年有本国作者参与的论文约 33,764 篇（OpenAlex），主要学科：Social Sciences（11,829）、Medicine（3,540）、Business, Management and Accounting（2,628）、Psychology（2,570）、Agricultural and Biological Sciences（2,518）、Computer Science（1,975）、Arts and Humanities（1,563）、Engineering（1,504）
 - 玛丽亚·雷沙（Maria Ressa）：诺贝尔和平奖，2021 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

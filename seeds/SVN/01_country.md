@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：25.00（2024 年）
 - 高技术出口占制成品出口（%）：9.84（2025 年）
 - 高技术出口（现价美元）：70.65 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 18,792 篇（OpenAlex），主要学科：Social Sciences（3,092）、Medicine（2,756）、Engineering（1,864）、Arts and Humanities（1,465）、Business, Management and Accounting（1,270）、Computer Science（1,258）、Agricultural and Biological Sciences（796）、Environmental Science（747）
+- 2025 年有本国作者参与的论文约 18,822 篇（OpenAlex），主要学科：Social Sciences（3,084）、Medicine（2,765）、Engineering（1,868）、Arts and Humanities（1,468）、Business, Management and Accounting（1,274）、Computer Science（1,257）、Agricultural and Biological Sciences（801）、Environmental Science（751）
 - 邓肯·霍尔丹（Duncan Haldane）：诺贝尔物理学奖，2016 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

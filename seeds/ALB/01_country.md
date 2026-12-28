@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：1.00（2023 年）
 - 高技术出口占制成品出口（%）：1.53（2024 年）
 - 高技术出口（现价美元）：3308 万美元（2024 年）
-- 2025 年有本国作者参与的论文约 3,510 篇（OpenAlex），主要学科：Social Sciences（776）、Medicine（646）、Business, Management and Accounting（273）、Computer Science（216）、Economics, Econometrics and Finance（198）、Environmental Science（188）、Arts and Humanities（170）、Engineering（170）
+- 2025 年有本国作者参与的论文约 3,556 篇（OpenAlex），主要学科：Social Sciences（790）、Medicine（653）、Business, Management and Accounting（278）、Computer Science（218）、Economics, Econometrics and Finance（201）、Environmental Science（189）、Engineering（176）、Arts and Humanities（175）
 - 加爾各答德肋撒修女（Mother Teresa）：诺贝尔和平奖，1979 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

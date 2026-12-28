@@ -20,6 +20,21 @@
 - China's Overseas Chinese Affairs Office：在苏里南出现在 1 个项目中，涉及金额约 2 万美元。例：2014 年 China's Overseas Chinese Affairs Office donates $20,000 to the Chinese School in Suriname
 - 中国驻当地使领馆：在苏里南出现在 5 个项目中。例：2017 年 Chinese Embassy donates schoolbags to 200 students；2016 年 Chinese Embassy donates school supplies to hundreds of students in Saramacca (Linked with #70705)；2016 年 Chinese Embassy donates school supplies to 100 students in the Paramaribo Capital Region (Linked with #70703)
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 未列明地区：苏里南对其出口 32.91 亿美元，自其进口 1.28 亿美元
+- 美国：苏里南对其出口 3982 万美元，自其进口 4.95 亿美元
+- 中国：苏里南对其出口 237 万美元，自其进口 3.54 亿美元
+- 荷兰：苏里南对其出口 543 万美元，自其进口 2.46 亿美元
+- 特立尼达和多巴哥：苏里南对其出口 136 万美元，自其进口 1.02 亿美元
+- 日本：苏里南对其出口 38 万美元，自其进口 9498 万美元
+- 巴西：苏里南对其出口 136 万美元，自其进口 5067 万美元
+- Saint Lucia：苏里南对其出口 7729 美元，自其进口 4404 万美元
+- 土耳其：苏里南对其出口 18 万美元，自其进口 3793 万美元
+- 印度：苏里南对其出口 17 万美元，自其进口 3689 万美元
+- 德国：苏里南对其出口 16 万美元，自其进口 3635 万美元
+- 泰国：苏里南对其出口 11 万美元，自其进口 3549 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Suriname - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sur.html

@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：38.00（2024 年）
 - 高技术出口占制成品出口（%）：3.28（2025 年）
 - 高技术出口（现价美元）：7271 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 17,216 篇（OpenAlex），主要学科：Medicine（3,338）、Social Sciences（3,303）、Agricultural and Biological Sciences（2,428）、Environmental Science（1,398）、Business, Management and Accounting（1,364）、Economics, Econometrics and Finance（953）、Engineering（575）、Arts and Humanities（546）
+- 2025 年有本国作者参与的论文约 17,594 篇（OpenAlex），主要学科：Social Sciences（3,407）、Medicine（3,363）、Agricultural and Biological Sciences（2,442）、Business, Management and Accounting（1,454）、Environmental Science（1,417）、Economics, Econometrics and Finance（1,000）、Engineering（583）、Arts and Humanities（554）
 - 旺加里·马塔伊（Wangari Muta Maathai）：诺贝尔和平奖，2004 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

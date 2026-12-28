@@ -33,6 +33,21 @@
 - China gives US$100,000：在印度尼西亚出现在 1 个项目中，涉及金额约 25 万美元。例：2002 年 China gives US$100,000 grant to help Bali bombing victims
 - China Huadian Hongkong Company Ltd.：在印度尼西亚出现在 1 个项目中，涉及金额约 20 万美元。例：2020 年 China Huadian Hongkong Company Ltd. grants Indonesia first batch of medical supplies for COVID-19 relief (Link
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：印度尼西亚对其出口 670.38 亿美元，自其进口 875.36 亿美元
+- 美国：印度尼西亚对其出口 310.16 亿美元，自其进口 128.79 亿美元
+- 新加坡：印度尼西亚对其出口 136.99 亿美元，自其进口 191.68 亿美元
+- 日本：印度尼西亚对其出口 176.11 亿美元，自其进口 144.69 亿美元
+- 马来西亚：印度尼西亚对其出口 131.00 亿美元，自其进口 111.24 亿美元
+- 印度：印度尼西亚对其出口 183.21 亿美元，自其进口 48.31 亿美元
+- 韩国：印度尼西亚对其出口 101.45 亿美元，自其进口 78.99 亿美元
+- 越南：印度尼西亚对其出口 106.16 亿美元，自其进口 61.45 亿美元
+- 泰国：印度尼西亚对其出口 77.19 亿美元，自其进口 89.06 亿美元
+- 澳大利亚：印度尼西亚对其出口 37.34 亿美元，自其进口 93.59 亿美元
+- 菲律宾：印度尼西亚对其出口 102.22 亿美元，自其进口 18.01 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：印度尼西亚对其出口 55.42 亿美元，自其进口 44.14 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Indonesia - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.idn.html

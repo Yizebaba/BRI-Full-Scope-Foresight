@@ -79,7 +79,7 @@
 - 非居民专利申请（件）：1,661（2024 年）
 - 高技术出口占制成品出口（%）：10.14（2025 年）
 - 高技术出口（现价美元）：11.27 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 54,287 篇（OpenAlex），主要学科：Social Sciences（13,012）、Medicine（9,701）、Business, Management and Accounting（4,285）、Agricultural and Biological Sciences（4,056）、Engineering（3,546）、Arts and Humanities（3,093）、Environmental Science（3,026）、Computer Science（2,183）
+- 2025 年有本国作者参与的论文约 54,413 篇（OpenAlex），主要学科：Social Sciences（13,070）、Medicine（9,716）、Business, Management and Accounting（4,290）、Agricultural and Biological Sciences（4,027）、Engineering（3,558）、Arts and Humanities（3,102）、Environmental Science（3,036）、Computer Science（2,192）
 - 胡安·曼努埃尔·桑托斯（Juan Manuel Santos）：诺贝尔和平奖，2016 年
 - 加夫列尔·加西亚·马尔克斯（Gabriel García Márquez）：诺贝尔文学奖，1982 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

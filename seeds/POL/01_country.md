@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：90.00（2024 年）
 - 高技术出口占制成品出口（%）：14.28（2025 年）
 - 高技术出口（现价美元）：460.65 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 102,505 篇（OpenAlex），主要学科：Medicine（18,812）、Social Sciences（15,605）、Engineering（10,363）、Arts and Humanities（9,716）、Agricultural and Biological Sciences（5,482）、Computer Science（4,553）、Environmental Science（4,305）、Physics and Astronomy（4,280）
+- 2025 年有本国作者参与的论文约 102,410 篇（OpenAlex），主要学科：Medicine（18,826）、Social Sciences（15,679）、Engineering（10,389）、Arts and Humanities（9,769）、Agricultural and Biological Sciences（5,138）、Computer Science（4,564）、Environmental Science（4,307）、Physics and Astronomy（4,307）
 - 维克托·安博斯（Victor Ambros）：诺贝尔生理学或医学奖，2024 年
 - 奥尔加·托卡尔丘克（Olga Tokarczuk）：诺贝尔文学奖，2018 年
 - 维斯瓦娃·辛波斯卡（Wisława Szymborska）：诺贝尔文学奖，1996 年

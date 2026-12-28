@@ -30,6 +30,21 @@
 - Chinese Navy：在斯里兰卡出现在 1 个项目中。例：2017 年 Chinese Navy donates supplies to Sri Lanka for relief assistance after floods and landslides
 - 中国机械设备工程（CMEC）：在斯里兰卡出现在 1 个项目中。例：2018 年 CMEC donated six water purifiers to villages in East and North Central provinces of Sri Lanka
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：斯里兰卡对其出口 2.82 亿美元，自其进口 50.80 亿美元
+- 印度：斯里兰卡对其出口 10.42 亿美元，自其进口 42.74 亿美元
+- 美国：斯里兰卡对其出口 29.62 亿美元，自其进口 5.40 亿美元
+- 阿联酋：斯里兰卡对其出口 3.53 亿美元，自其进口 14.16 亿美元
+- 日本：斯里兰卡对其出口 1.87 亿美元，自其进口 11.09 亿美元
+- 英国：斯里兰卡对其出口 9.50 亿美元，自其进口 2.34 亿美元
+- 新加坡：斯里兰卡对其出口 1.52 亿美元，自其进口 9.71 亿美元
+- 德国：斯里兰卡对其出口 7.03 亿美元，自其进口 3.38 亿美元
+- 马来西亚：斯里兰卡对其出口 7646 万美元，自其进口 9.55 亿美元
+- Italy：斯里兰卡对其出口 6.72 亿美元，自其进口 2.83 亿美元
+- 印度尼西亚：斯里兰卡对其出口 6301 万美元，自其进口 5.49 亿美元
+- 泰国：斯里兰卡对其出口 9289 万美元，自其进口 4.73 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Sri Lanka - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lka.html

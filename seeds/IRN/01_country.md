@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：穆傑塔巴·哈梅內伊（Mojtaba Khamenei is dead）；职位：伊朗总统（President of Iran）
+- 国家元首：穆傑塔巴·哈梅內伊（Mojtaba Khamenei）；职位：伊朗最高领袖（Supreme Leader of Iran）
 - 政府首脑：马苏德·佩泽希齐扬（Masoud Pezeshkian）；职位：伊朗总统（President of Iran）
 - 立法机构：伊朗伊斯兰会议（Islamic Consultative Assembly）
 - 中央银行：伊朗伊斯兰共和国中央银行（Central Bank of Iran）
@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：343（2024 年）
 - 高技术出口占制成品出口（%）：1.35（2023 年）
 - 高技术出口（现价美元）：3.01 亿美元（2023 年）
-- 2025 年有本国作者参与的论文约 122,962 篇（OpenAlex），主要学科：Medicine（22,613）、Engineering（15,957）、Social Sciences（12,867）、Agricultural and Biological Sciences（7,661）、Arts and Humanities（6,791）、Environmental Science（6,055）、Materials Science（5,519）、Psychology（5,394）
+- 2025 年有本国作者参与的论文约 123,243 篇（OpenAlex），主要学科：Medicine（22,623）、Engineering（15,998）、Social Sciences（12,922）、Agricultural and Biological Sciences（7,659）、Arts and Humanities（6,816）、Environmental Science（6,062）、Materials Science（5,534）、Psychology（5,408）
 - 纳尔吉斯·穆罕默迪（Narges Mohammadi）：诺贝尔和平奖，2023 年
 - 考切尔·比尔卡尔（Caucher Birkar）：菲尔兹奖，2018 年
 - 玛丽亚姆·米尔扎哈尼（Maryam Mirzakhani）：菲尔兹奖，2014 年

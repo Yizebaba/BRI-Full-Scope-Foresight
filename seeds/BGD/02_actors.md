@@ -28,6 +28,21 @@
 - China's Yunnan：在孟加拉国出现在 1 个项目中。例：2010 年 China's Yunnan donates equipment to Bangladesh's Confucius Institute (Linked to ID #34039)
 - China Scholarship Council：在孟加拉国出现在 1 个项目中。例：2019 年 China Scholarship Council awards 52 scholarships to Bangladeshi applicants for 2019-2020 school year
 
+## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
+
+- 中国：孟加拉国对其出口 13.32 亿美元，自其进口 228.13 亿美元
+- 印度：孟加拉国对其出口 17.34 亿美元，自其进口 112.51 亿美元
+- 美国：孟加拉国对其出口 98.89 亿美元，自其进口 23.28 亿美元
+- 德国：孟加拉国对其出口 98.83 亿美元，自其进口 5.65 亿美元
+- 英国：孟加拉国对其出口 50.75 亿美元，自其进口 4.55 亿美元
+- 法国：孟加拉国对其出口 46.24 亿美元，自其进口 1.93 亿美元
+- 西班牙：孟加拉国对其出口 46.57 亿美元，自其进口 1.31 亿美元
+- 波兰：孟加拉国对其出口 44.09 亿美元，自其进口 4871 万美元
+- 印度尼西亚：孟加拉国对其出口 9592 万美元，自其进口 39.36 亿美元
+- 日本：孟加拉国对其出口 16.44 亿美元，自其进口 21.79 亿美元
+- 巴西：孟加拉国对其出口 2.82 亿美元，自其进口 27.16 亿美元
+- 新加坡：孟加拉国对其出口 1.14 亿美元，自其进口 28.69 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Bangladesh - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bgd.html

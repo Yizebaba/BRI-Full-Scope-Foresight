@@ -8,7 +8,7 @@
 - 政府首脑：西蒂韦尼·兰布卡（Sitiveni Rabuka）；职位：斐济总理（Prime Minister of Fiji）
 - 立法机构：斐济议会（Parliament of Fiji）
 - 中央银行：斐济储备银行（Reserve Bank of Fiji）
-- 首都：苏瓦（Suva）；货币：斐濟元（Fijian dollar）；官方语言：英语（English）、斐济语（Fijian）、斐济印地语（Fiji Hindi）
+- 首都：苏瓦（Suva）；货币：斐濟元（Fijian dollar）；官方语言：斐济语（Fijian）、英语（English）、斐济印地语（Fiji Hindi）
 
 ## 经济与社会指标（世界银行开放数据，各取最近一个有值的年份）
 

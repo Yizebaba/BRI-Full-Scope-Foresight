@@ -5,7 +5,7 @@
 ## 国家机构与领导人（Wikidata，现任）
 
 - 国家元首：玛哈·哇集拉隆功（Rama X of Thailand）；职位：泰国国王（King of Thailand）
-- 政府首脑：普坦·威乍耶猜（Phumtham Wechayachai）、佩通坦·钦那瓦（Paetongtarn Shinawatra）；职位：泰国总理（Prime Minister of Thailand）
+- 政府首脑：佩通坦·钦那瓦（Paetongtarn Shinawatra）、普坦·威乍耶猜（Phumtham Wechayachai）；职位：泰国总理（Prime Minister of Thailand）
 - 立法机构：泰国国会（National Assembly of Thailand）
 - 中央银行：泰国银行（Bank of Thailand）
 - 首都：曼谷（Bangkok）；货币：泰铢（baht）；官方语言：泰语（Thai）
@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：7,797（2024 年）
 - 高技术出口占制成品出口（%）：33.13（2025 年）
 - 高技术出口（现价美元）：822.74 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 74,363 篇（OpenAlex），主要学科：Social Sciences（15,122）、Medicine（12,796）、Business, Management and Accounting（7,245）、Agricultural and Biological Sciences（5,504）、Engineering（4,863）、Arts and Humanities（4,718）、Computer Science（3,467）、Psychology（2,741）
+- 2025 年有本国作者参与的论文约 74,664 篇（OpenAlex），主要学科：Social Sciences（15,177）、Medicine（12,818）、Business, Management and Accounting（7,309）、Agricultural and Biological Sciences（5,499）、Engineering（4,875）、Arts and Humanities（4,747）、Computer Science（3,481）、Psychology（2,756）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/THA ；Wikidata https://www.wikidata.org/ （CC0）。

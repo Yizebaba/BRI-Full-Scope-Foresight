@@ -23,6 +23,21 @@
 - Chinese Premier：在文莱出现在 1 个项目中。例：2010 年 Chinese Premier donates books to Universiti Brunei Darussalam (Linked to #35338)
 - 中国建筑（CSCEC）：在文莱出现在 1 个项目中。例：2017 年 CSCEC Donates Playground to Temburong District, Brunei.
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 澳大利亚：文莱对其出口 24.07 亿美元，自其进口 4.76 亿美元
+- 马来西亚：文莱对其出口 5.19 亿美元，自其进口 23.10 亿美元
+- 中国：文莱对其出口 19.12 亿美元，自其进口 4.62 亿美元
+- 新加坡：文莱对其出口 11.04 亿美元，自其进口 3.38 亿美元
+- 日本：文莱对其出口 12.96 亿美元，自其进口 6202 万美元
+- 泰国：文莱对其出口 6.53 亿美元，自其进口 9779 万美元
+- 越南：文莱对其出口 4.70 亿美元，自其进口 1.62 亿美元
+- 俄罗斯：文莱对其出口 无数据，自其进口 5.32 亿美元
+- 韩国：文莱对其出口 4.75 亿美元，自其进口 3105 万美元
+- 菲律宾：文莱对其出口 3.80 亿美元，自其进口 1.15 亿美元
+- 阿联酋：文莱对其出口 153 万美元，自其进口 4.67 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：文莱对其出口 3.77 亿美元，自其进口 1708 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Brunei - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brn.html

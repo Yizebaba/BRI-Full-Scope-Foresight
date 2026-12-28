@@ -6,7 +6,7 @@
 
 - 国家元首：李在明（Lee Jae Myung）；职位：韩国总统（President of South Korea）
 - 政府首脑：李在明（Lee Jae Myung）、韓聖淑（Han Seong-sook）；职位：韩国总统（President of South Korea）
-- 立法机构：韩国国会（National Assembly）
+- 立法机构：韩国国会（National Assembly of South Korea）
 - 中央银行：韩国银行（Bank of Korea）
 - 首都：首尔（Seoul）；货币：韩圆（won）、朝鮮文（Korean mun）；官方语言：韩国手语（Korean Sign Language）、朝鲜语（Korean）
 
@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：50,459（2024 年）
 - 高技术出口占制成品出口（%）：39.98（2025 年）
 - 高技术出口（现价美元）：2492.94 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 192,873 篇（OpenAlex），主要学科：Engineering（31,877）、Medicine（31,645）、Social Sciences（21,247）、Computer Science（18,088）、Arts and Humanities（10,865）、Materials Science（9,293）、Agricultural and Biological Sciences（7,736）、Business, Management and Accounting（7,455）
+- 2025 年有本国作者参与的论文约 192,871 篇（OpenAlex），主要学科：Engineering（31,913）、Medicine（31,637）、Social Sciences（21,257）、Computer Science（18,081）、Arts and Humanities（10,876）、Materials Science（9,284）、Agricultural and Biological Sciences（7,630）、Business, Management and Accounting（7,478）
 - 韩江（Han Kang）：诺贝尔文学奖，2024 年
 - 金大中（Kim Dae-jung）：诺贝尔和平奖，2000 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

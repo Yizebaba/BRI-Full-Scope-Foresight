@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：560（2024 年）
 - 高技术出口占制成品出口（%）：14.91（2025 年）
 - 高技术出口（现价美元）：31.08 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 47,183 篇（OpenAlex），主要学科：Medicine（12,465）、Engineering（4,804）、Social Sciences（4,794）、Computer Science（3,979）、Environmental Science（2,583）、Agricultural and Biological Sciences（2,353）、Arts and Humanities（1,851）、Physics and Astronomy（1,717）
+- 2025 年有本国作者参与的论文约 47,279 篇（OpenAlex），主要学科：Medicine（12,486）、Engineering（4,815）、Social Sciences（4,799）、Computer Science（3,988）、Environmental Science（2,589）、Agricultural and Biological Sciences（2,351）、Arts and Humanities（1,857）、Physics and Astronomy（1,734）
 - 约瑟夫·斯发基斯（Iosif Sifakis）：图灵奖，2007 年
 - 奥季塞乌斯·埃利蒂斯（Odysseas Elytis）：诺贝尔文学奖，1979 年
 - 喬治·塞菲里斯（Giorgos Seferis）：诺贝尔文学奖，1963 年

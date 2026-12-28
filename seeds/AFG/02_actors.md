@@ -17,6 +17,21 @@
 - All-China Women's Federation：在阿富汗出现在 1 个项目中。例：2002 年 All-China Women's Federation provides assistance to Afghan women
 - China to：在阿富汗出现在 1 个项目中。例：2018 年 China to provide Chinese language courses for Afghan diplomats
 
+## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
+
+- 中国：阿富汗对其出口 9223 万美元，自其进口 17.96 亿美元
+- 巴基斯坦：阿富汗对其出口 4.59 亿美元，自其进口 11.08 亿美元
+- 乌兹别克斯坦：阿富汗对其出口 1.45 亿美元，自其进口 13.48 亿美元
+- 印度：阿富汗对其出口 7.19 亿美元，自其进口 2.67 亿美元
+- 哈萨克斯坦：阿富汗对其出口 2275 万美元，自其进口 5.19 亿美元
+- 马来西亚：阿富汗对其出口 12 万美元，自其进口 4.79 亿美元
+- 土耳其：阿富汗对其出口 5976 万美元，自其进口 2.06 亿美元
+- 阿塞拜疆：阿富汗对其出口 17 万美元，自其进口 1.13 亿美元
+- 德国：阿富汗对其出口 3271 万美元，自其进口 7372 万美元
+- 保加利亚：阿富汗对其出口 9 万美元，自其进口 7933 万美元
+- 美国：阿富汗对其出口 3729 万美元，自其进口 1138 万美元
+- 韩国：阿富汗对其出口 142 万美元，自其进口 4264 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Afghanistan - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html

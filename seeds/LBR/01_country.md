@@ -68,7 +68,7 @@
 - 非居民专利申请（件）：158（2023 年）
 - 高技术出口占制成品出口（%）：0.01（2025 年）
 - 高技术出口（现价美元）：4222 美元（2025 年）
-- 2025 年有本国作者参与的论文约 312 篇（OpenAlex），主要学科：Medicine（64）、Social Sciences（64）、Engineering（30）、Agricultural and Biological Sciences（28）、Environmental Science（23）、Computer Science（18）、Business, Management and Accounting（10）、Economics, Econometrics and Finance（10）
+- 2025 年有本国作者参与的论文约 313 篇（OpenAlex），主要学科：Social Sciences（65）、Medicine（64）、Engineering（30）、Agricultural and Biological Sciences（28）、Environmental Science（23）、Computer Science（18）、Business, Management and Accounting（10）、Economics, Econometrics and Finance（10）
 - 莱伊曼·古博薇（Leymah Gbowee）：诺贝尔和平奖，2011 年
 - 埃伦·约翰逊-瑟利夫（Ellen Johnson Sirleaf）：诺贝尔和平奖，2011 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

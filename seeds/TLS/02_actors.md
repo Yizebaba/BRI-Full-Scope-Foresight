@@ -31,6 +31,21 @@
 - Hunan Province：在东帝汶出现在 1 个项目中。例：2020 年 Hunan Province provides Covid supplies to the Timor-Leste Ministry of Agriculture and Fisheries in June 2020
 - Chinese Ministry of National Defense：在东帝汶出现在 1 个项目中。例：2020 年 Chinese Ministry of National Defense donates Covid supplies to the Ministry of National Defense of Timor-Leste
 
+## 主要贸易伙伴（UN Comtrade，2023 年，本国申报）
+
+- 印度尼西亚：东帝汶对其出口 1176 万美元，自其进口 3.00 亿美元
+- 中国：东帝汶对其出口 7621 万美元，自其进口 1.29 亿美元
+- 新加坡：东帝汶对其出口 3124 万美元，自其进口 9424 万美元
+- 澳大利亚：东帝汶对其出口 2756 万美元，自其进口 6047 万美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：东帝汶对其出口 66 万美元，自其进口 8193 万美元
+- 印度：东帝汶对其出口 18 美元，自其进口 5215 万美元
+- 马来西亚：东帝汶对其出口 4 万美元，自其进口 3022 万美元
+- 美国：东帝汶对其出口 262 万美元，自其进口 2129 万美元
+- 中国香港：东帝汶对其出口 2 万美元，自其进口 2088 万美元
+- 越南：东帝汶对其出口 无数据，自其进口 1999 万美元
+- 日本：东帝汶对其出口 484 万美元，自其进口 1325 万美元
+- 巴西：东帝汶对其出口 1503 美元，自其进口 1399 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Timor-Leste - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tls.html

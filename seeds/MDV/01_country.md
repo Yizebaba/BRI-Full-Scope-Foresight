@@ -62,7 +62,7 @@
 - 科技期刊论文（篇）：31.74（2023 年）
 - 高技术出口占制成品出口（%）：0.05（2025 年）
 - 高技术出口（现价美元）：147 美元（2025 年）
-- 2025 年有本国作者参与的论文约 502 篇（OpenAlex），主要学科：Social Sciences（108）、Medicine（107）、Business, Management and Accounting（48）、Environmental Science（48）、Computer Science（42）、Engineering（30）、Biochemistry, Genetics and Molecular Biology（16）、Agricultural and Biological Sciences（14）
+- 2025 年有本国作者参与的论文约 503 篇（OpenAlex），主要学科：Social Sciences（109）、Medicine（107）、Business, Management and Accounting（48）、Environmental Science（48）、Computer Science（42）、Engineering（30）、Biochemistry, Genetics and Molecular Biology（16）、Agricultural and Biological Sciences（14）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/MDV ；Wikidata https://www.wikidata.org/ （CC0）。

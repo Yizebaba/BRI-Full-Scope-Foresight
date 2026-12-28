@@ -70,7 +70,7 @@
 - 科技期刊论文（篇）：136（2023 年）
 - 高技术出口占制成品出口（%）：0.58（2025 年）
 - 高技术出口（现价美元）：260 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 1,174 篇（OpenAlex），主要学科：Medicine（344）、Agricultural and Biological Sciences（202）、Environmental Science（131）、Social Sciences（122）、Engineering（55）、Economics, Econometrics and Finance（54）、Arts and Humanities（39）、Energy（26）
+- 2025 年有本国作者参与的论文约 1,184 篇（OpenAlex），主要学科：Medicine（345）、Agricultural and Biological Sciences（203）、Environmental Science（132）、Social Sciences（123）、Engineering（56）、Economics, Econometrics and Finance（54）、Arts and Humanities（44）、Energy（26）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/TGO ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：14.00（2023 年）
 - 高技术出口占制成品出口（%）：2.89（2025 年）
 - 高技术出口（现价美元）：5345 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 14,075 篇（OpenAlex），主要学科：Medicine（3,115）、Social Sciences（2,647）、Agricultural and Biological Sciences（1,354）、Environmental Science（1,167）、Business, Management and Accounting（1,035）、Engineering（692）、Economics, Econometrics and Finance（687）、Computer Science（499）
+- 2025 年有本国作者参与的论文约 14,099 篇（OpenAlex），主要学科：Medicine（3,118）、Social Sciences（2,655）、Agricultural and Biological Sciences（1,354）、Environmental Science（1,169）、Business, Management and Accounting（1,036）、Engineering（693）、Economics, Econometrics and Finance（689）、Computer Science（499）
 - 科菲·安南（Kofi Annan）：诺贝尔和平奖，2001 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

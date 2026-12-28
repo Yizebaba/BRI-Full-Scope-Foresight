@@ -23,6 +23,21 @@
 - 中国石油天然气集团（CNPC）：在委内瑞拉出现在 1 个项目中。例：2010 年 CNPC and PETROSIVEN donate work clothing and equipment to Venezuelan processing plant in 2005
 - [China-Venezuela Joint Fund} China：在委内瑞拉出现在 1 个项目中。例：2010 年 [China-Venezuela Joint Fund} China funds USD 1.045 Billion El Vigia (Don Luis Zambrano Thermoelectric) Power P
 
+## 主要贸易伙伴（UN Comtrade，2025 年，镜像：各国对它的申报）
+
+- 美国：委内瑞拉对其出口 39.06 亿美元，自其进口 29.99 亿美元
+- 中国：委内瑞拉对其出口 12.39 亿美元，自其进口 53.33 亿美元
+- 巴西：委内瑞拉对其出口 3.78 亿美元，自其进口 8.38 亿美元
+- 哥伦比亚：委内瑞拉对其出口 1.04 亿美元，自其进口 10.72 亿美元
+- 印度：委内瑞拉对其出口 9.06 亿美元，自其进口 2.19 亿美元
+- 西班牙：委内瑞拉对其出口 3.78 亿美元，自其进口 1.67 亿美元
+- Italy：委内瑞拉对其出口 3.32 亿美元，自其进口 1.39 亿美元
+- 土耳其：委内瑞拉对其出口 2.51 亿美元，自其进口 1.95 亿美元
+- 阿根廷：委内瑞拉对其出口 1501 万美元，自其进口 4.14 亿美元
+- 墨西哥：委内瑞拉对其出口 2517 万美元，自其进口 2.36 亿美元
+- 加拿大：委内瑞拉对其出口 2556 万美元，自其进口 2.25 亿美元
+- 荷兰：委内瑞拉对其出口 1.98 亿美元，自其进口 3596 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Venezuela - Level 3: Reconsider Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ven.html

@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：米格尔·迪亚斯-卡内尔（Miguel Díaz-Canel）；职位：古巴共和国主席（President of Cuba）
+- 国家元首：米格尔·迪亚斯-卡内尔；职位：古巴共和国主席（President of Cuba）
 - 政府首脑：曼努埃尔·马雷罗（Manuel Marrero Cruz）；职位：古巴总理（Prime Minister of Cuba）
 - 立法机构：全國人民政權代表大會（National Assembly of People's Power）
 - 中央银行：古巴中央银行（Central Bank of Cuba）
@@ -70,7 +70,7 @@
 - 非居民专利申请（件）：30.00（2024 年）
 - 高技术出口占制成品出口（%）：7.88（2022 年）
 - 高技术出口（现价美元）：1331 万美元（2022 年）
-- 2025 年有本国作者参与的论文约 5,318 篇（OpenAlex），主要学科：Social Sciences（1,373）、Medicine（1,218）、Agricultural and Biological Sciences（566）、Business, Management and Accounting（297）、Engineering（229）、Environmental Science（198）、Arts and Humanities（183）、Computer Science（162）
+- 2025 年有本国作者参与的论文约 5,388 篇（OpenAlex），主要学科：Social Sciences（1,411）、Medicine（1,232）、Agricultural and Biological Sciences（566）、Business, Management and Accounting（297）、Engineering（229）、Environmental Science（199）、Arts and Humanities（186）、Psychology（166）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/CUB ；Wikidata https://www.wikidata.org/ （CC0）。

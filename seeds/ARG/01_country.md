@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：3,146（2024 年）
 - 高技术出口占制成品出口（%）：3.79（2025 年）
 - 高技术出口（现价美元）：4.17 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 43,058 篇（OpenAlex），主要学科：Social Sciences（9,979）、Medicine（7,380）、Agricultural and Biological Sciences（4,685）、Arts and Humanities（4,275）、Environmental Science（2,208）、Engineering（1,684）、Psychology（1,368）、Earth and Planetary Sciences（1,355）
+- 2025 年有本国作者参与的论文约 42,363 篇（OpenAlex），主要学科：Social Sciences（10,024）、Medicine（7,381）、Arts and Humanities（4,303）、Agricultural and Biological Sciences（3,845）、Environmental Science（2,213）、Engineering（1,708）、Psychology（1,378）、Earth and Planetary Sciences（1,357）
 - 塞萨尔·米尔斯坦（César Milstein）：诺贝尔生理学或医学奖，1984 年
 - 阿道弗·佩雷斯·埃斯基维尔（Adolfo Pérez Esquivel）：诺贝尔和平奖，1980 年
 - 卢伊斯·弗德里科·莱洛伊尔（Luis Federico Leloir）：诺贝尔化学奖，1970 年

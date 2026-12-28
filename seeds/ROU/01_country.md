@@ -75,10 +75,9 @@
 - 非居民专利申请（件）：63.00（2024 年）
 - 高技术出口占制成品出口（%）：13.20（2025 年）
 - 高技术出口（现价美元）：110.99 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 37,019 篇（OpenAlex），主要学科：Medicine（7,169）、Social Sciences（4,972）、Engineering（3,959）、Arts and Humanities（2,614）、Computer Science（2,267）、Agricultural and Biological Sciences（2,007）、Business, Management and Accounting（1,947）、Environmental Science（1,537）
+- 2025 年有本国作者参与的论文约 37,118 篇（OpenAlex），主要学科：Medicine（7,189）、Social Sciences（4,983）、Engineering（3,966）、Arts and Humanities（2,618）、Computer Science（2,277）、Agricultural and Biological Sciences（2,012）、Business, Management and Accounting（1,949）、Environmental Science（1,539）
 - 斯特凡·W·赫尔：诺贝尔化学奖，2014 年
 - 赫塔·米勒（Herta Müller）：诺贝尔文学奖，2009 年
-- 乔治·埃米尔·帕拉德（George Emil Palade）：诺贝尔生理学或医学奖，1974 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/ROU ；Wikidata https://www.wikidata.org/ （CC0）。

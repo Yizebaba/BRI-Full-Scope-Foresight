@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：138（2024 年）
 - 高技术出口占制成品出口（%）：6.57（2025 年）
 - 高技术出口（现价美元）：2.93 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 1,235 篇（OpenAlex），主要学科：Social Sciences（368）、Medicine（255）、Arts and Humanities（95）、Agricultural and Biological Sciences（80）、Engineering（77）、Environmental Science（59）、Psychology（52）、Computer Science（45）
+- 2025 年有本国作者参与的论文约 1,239 篇（OpenAlex），主要学科：Social Sciences（368）、Medicine（255）、Arts and Humanities（96）、Agricultural and Biological Sciences（81）、Engineering（77）、Environmental Science（59）、Psychology（53）、Computer Science（46）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/SLV ；Wikidata https://www.wikidata.org/ （CC0）。

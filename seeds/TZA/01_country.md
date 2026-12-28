@@ -75,7 +75,7 @@
 - 非居民专利申请（件）：1.00（2015 年）
 - 高技术出口占制成品出口（%）：2.94（2025 年）
 - 高技术出口（现价美元）：3319 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 9,471 篇（OpenAlex），主要学科：Medicine（2,343）、Social Sciences（1,945）、Agricultural and Biological Sciences（1,100）、Environmental Science（806）、Business, Management and Accounting（535）、Economics, Econometrics and Finance（427）、Engineering（381）、Arts and Humanities（225）
+- 2025 年有本国作者参与的论文约 9,432 篇（OpenAlex），主要学科：Medicine（2,343）、Social Sciences（1,950）、Agricultural and Biological Sciences（1,052）、Environmental Science（805）、Business, Management and Accounting（535）、Economics, Econometrics and Finance（429）、Engineering（381）、Arts and Humanities（225）
 - 阿卜杜勒-拉扎克·古尔纳（Abdulrazak Gurnah）：诺贝尔文学奖，2021 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：7.00（2024 年）
 - 高技术出口占制成品出口（%）：13.50（2025 年）
 - 高技术出口（现价美元）：35.12 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 14,913 篇（OpenAlex），主要学科：Medicine（2,391）、Social Sciences（1,873）、Engineering（1,712）、Agricultural and Biological Sciences（1,299）、Computer Science（1,089）、Arts and Humanities（842）、Physics and Astronomy（768）、Business, Management and Accounting（614）
+- 2025 年有本国作者参与的论文约 14,954 篇（OpenAlex），主要学科：Medicine（2,406）、Social Sciences（1,879）、Engineering（1,716）、Agricultural and Biological Sciences（1,288）、Computer Science（1,089）、Arts and Humanities（849）、Physics and Astronomy（772）、Business, Management and Accounting（620）
 - 埃利亞斯·卡內蒂（Elias Canetti）：诺贝尔文学奖，1981 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

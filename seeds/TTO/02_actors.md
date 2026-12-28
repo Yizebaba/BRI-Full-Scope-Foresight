@@ -18,6 +18,21 @@
 - 汉办 / 孔子学院总部（Hanban）：在特立尼达和多巴哥出现在 2 个项目中。例：2013 年 Hanban funds establishment of Confucius Institute at UWI St. Augustine；2010 年 Hanban provides Chinese instructor from the Confucius Institute for University of West Indies [linked #39706]
 - Confucius Institute：在特立尼达和多巴哥出现在 1 个项目中。例：2017 年 Confucius Institute establishes scholarships for four students in Trinidad and Tobago
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 美国：特立尼达和多巴哥对其出口 19.60 亿美元，自其进口 17.09 亿美元
+- 中国：特立尼达和多巴哥对其出口 2.24 亿美元，自其进口 9.26 亿美元
+- 阿联酋：特立尼达和多巴哥对其出口 7.04 亿美元，自其进口 888 万美元
+- 巴西：特立尼达和多巴哥对其出口 2.87 亿美元，自其进口 3.86 亿美元
+- 圭亚那：特立尼达和多巴哥对其出口 4.13 亿美元，自其进口 3218 万美元
+- 荷兰：特立尼达和多巴哥对其出口 3.34 亿美元，自其进口 8697 万美元
+- 德国：特立尼达和多巴哥对其出口 1.67 亿美元，自其进口 1.94 亿美元
+- 英国：特立尼达和多巴哥对其出口 2.11 亿美元，自其进口 1.44 亿美元
+- 哥伦比亚：特立尼达和多巴哥对其出口 2.69 亿美元，自其进口 6759 万美元
+- 法国：特立尼达和多巴哥对其出口 2.47 亿美元，自其进口 6442 万美元
+- 加拿大：特立尼达和多巴哥对其出口 1.03 亿美元，自其进口 1.83 亿美元
+- 牙买加：特立尼达和多巴哥对其出口 2.29 亿美元，自其进口 3775 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Trinidad and Tobago - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html

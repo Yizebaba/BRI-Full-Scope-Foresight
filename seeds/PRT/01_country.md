@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：53.00（2024 年）
 - 高技术出口占制成品出口（%）：6.70（2025 年）
 - 高技术出口（现价美元）：45.13 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 69,014 篇（OpenAlex），主要学科：Medicine（14,079）、Social Sciences（10,051）、Engineering（6,809）、Business, Management and Accounting（4,375）、Computer Science（4,125）、Arts and Humanities（3,893）、Environmental Science（3,635）、Agricultural and Biological Sciences（3,226）
+- 2025 年有本国作者参与的论文约 69,155 篇（OpenAlex），主要学科：Medicine（14,097）、Social Sciences（10,089）、Engineering（6,821）、Business, Management and Accounting（4,386）、Computer Science（4,132）、Arts and Humanities（3,918）、Environmental Science（3,644）、Agricultural and Biological Sciences（3,188）
 - 若泽·萨拉马戈（José Saramago）：诺贝尔文学奖，1998 年
 - 安东尼奥·埃加斯·莫尼斯（António Egas Moniz）：诺贝尔生理学或医学奖，1949 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

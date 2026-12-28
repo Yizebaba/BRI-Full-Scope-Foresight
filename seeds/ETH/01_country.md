@@ -78,7 +78,7 @@
 - 非居民专利申请（件）：34.00（2024 年）
 - 高技术出口占制成品出口（%）：3.75（2023 年）
 - 高技术出口（现价美元）：986 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 19,414 篇（OpenAlex），主要学科：Medicine（5,119）、Agricultural and Biological Sciences（3,462）、Social Sciences（1,947）、Environmental Science（1,674）、Engineering（1,345）、Business, Management and Accounting（558）、Computer Science（537）、Materials Science（533）
+- 2025 年有本国作者参与的论文约 19,443 篇（OpenAlex），主要学科：Medicine（5,130）、Agricultural and Biological Sciences（3,461）、Social Sciences（1,948）、Environmental Science（1,677）、Engineering（1,347）、Business, Management and Accounting（564）、Computer Science（538）、Materials Science（534）
 - 阿比·艾哈迈德·阿里（Abiy Ahmed）：诺贝尔和平奖，2019 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

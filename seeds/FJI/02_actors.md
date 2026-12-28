@@ -25,6 +25,21 @@
 - Guangzhou Municipal People's Government：在斐济出现在 1 个项目中。例：2020 年 Guangzhou Municipal People's Government donates two buses to the Fiji Rugby Union
 - Chinese Defense Attaché：在斐济出现在 1 个项目中。例：2021 年 Chinese Defense Attaché provides soccer supplies to Fiji Army football team in November 2021
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 新加坡：斐济对其出口 2737 万美元，自其进口 7.19 亿美元
+- 中国：斐济对其出口 8932 万美元，自其进口 5.95 亿美元
+- 澳大利亚：斐济对其出口 1.32 亿美元，自其进口 4.61 亿美元
+- 新西兰：斐济对其出口 6494 万美元，自其进口 4.48 亿美元
+- 美国：斐济对其出口 1.97 亿美元，自其进口 9103 万美元
+- 日本：斐济对其出口 2353 万美元，自其进口 1.34 亿美元
+- 船用燃料：斐济对其出口 1.27 亿美元，自其进口 1896 美元
+- 印度：斐济对其出口 208 万美元，自其进口 1.09 亿美元
+- 中国香港：斐济对其出口 1214 万美元，自其进口 7862 万美元
+- 马来西亚：斐济对其出口 964 万美元，自其进口 7901 万美元
+- 泰国：斐济对其出口 341 万美元，自其进口 7619 万美元
+- 未列明地区：斐济对其出口 6833 万美元，自其进口 79 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Fiji - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.fji.html

@@ -72,7 +72,7 @@
 - 非居民专利申请（件）：91.00（2024 年）
 - 高技术出口占制成品出口（%）：0.22（2025 年）
 - 高技术出口（现价美元）：918 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 1,095 篇（OpenAlex），主要学科：Medicine（265）、Social Sciences（220）、Engineering（115）、Environmental Science（83）、Agricultural and Biological Sciences（68）、Business, Management and Accounting（51）、Computer Science（46）、Economics, Econometrics and Finance（32）
+- 2025 年有本国作者参与的论文约 1,099 篇（OpenAlex），主要学科：Medicine（267）、Social Sciences（221）、Engineering（116）、Environmental Science（82）、Agricultural and Biological Sciences（68）、Business, Management and Accounting（51）、Computer Science（46）、Economics, Econometrics and Finance（32）
 - V·S·奈波爾（V. S. Naipaul）：诺贝尔文学奖，2001 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 

@@ -70,7 +70,7 @@
 - 科技期刊论文（篇）：475（2023 年）
 - 本国居民专利申请（件）：63.00（2024 年）
 - 非居民专利申请（件）：197（2024 年）
-- 2025 年有本国作者参与的论文约 5,514 篇（OpenAlex），主要学科：Social Sciences（1,531）、Medicine（1,108）、Arts and Humanities（356）、Agricultural and Biological Sciences（335）、Business, Management and Accounting（304）、Environmental Science（284）、Psychology（190）、Engineering（188）
+- 2025 年有本国作者参与的论文约 5,537 篇（OpenAlex），主要学科：Social Sciences（1,542）、Medicine（1,112）、Arts and Humanities（358）、Agricultural and Biological Sciences（335）、Business, Management and Accounting（305）、Environmental Science（284）、Psychology（192）、Engineering（188）
 - 玛丽亚·科里纳·马查多（María Corina Machado）：诺贝尔和平奖，2025 年
 - 曼纽尔·布卢姆（Manuel Blum）：图灵奖，1995 年
 - 巴茹·贝纳塞拉夫（Baruj Benacerraf）：诺贝尔生理学或医学奖，1980 年

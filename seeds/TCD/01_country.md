@@ -69,7 +69,7 @@
 - 研发支出占 GDP（%）：0.23（2016 年）
 - 每百万人研究人员：56.72（2016 年）
 - 科技期刊论文（篇）：52.36（2023 年）
-- 2025 年有本国作者参与的论文约 492 篇（OpenAlex），主要学科：Medicine（132）、Agricultural and Biological Sciences（92）、Engineering（46）、Social Sciences（40）、Environmental Science（37）、Computer Science（22）、Earth and Planetary Sciences（15）、Energy（15）
+- 2025 年有本国作者参与的论文约 496 篇（OpenAlex），主要学科：Medicine（132）、Agricultural and Biological Sciences（92）、Engineering（46）、Social Sciences（41）、Environmental Science（37）、Computer Science（22）、Earth and Planetary Sciences（15）、Energy（15）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/TCD ；Wikidata https://www.wikidata.org/ （CC0）。

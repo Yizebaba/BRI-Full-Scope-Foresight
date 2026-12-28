@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：38.00（2024 年）
 - 高技术出口占制成品出口（%）：22.22（2025 年）
 - 高技术出口（现价美元）：563.92 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 54,061 篇（OpenAlex），主要学科：Social Sciences（7,749）、Medicine（7,198）、Engineering（6,679）、Arts and Humanities（3,637）、Agricultural and Biological Sciences（3,446）、Computer Science（3,403）、Physics and Astronomy（2,896）、Environmental Science（2,700）
+- 2025 年有本国作者参与的论文约 54,123 篇（OpenAlex），主要学科：Social Sciences（7,767）、Medicine（7,210）、Engineering（6,683）、Arts and Humanities（3,652）、Agricultural and Biological Sciences（3,437）、Computer Science（3,409）、Physics and Astronomy（2,891）、Environmental Science（2,706）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/CZE ；Wikidata https://www.wikidata.org/ （CC0）。

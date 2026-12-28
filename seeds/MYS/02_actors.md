@@ -33,6 +33,21 @@
 - Malaysia-Chinese Enterprise Association：在马来西亚出现在 1 个项目中，涉及金额约 2 万美元。例：2020 年 Malaysia-Chinese Enterprise Association donates Covid-19 Supplies to Penang State Government
 - Xiamen Municipal Government：在马来西亚出现在 1 个项目中，涉及金额约 2 万美元。例：2020 年 Xiamen Municipal Government donates 10,000 N95 face masks to Penang State Government
 
+## 主要贸易伙伴（UN Comtrade，2025 年，本国申报）
+
+- 中国：马来西亚对其出口 443.49 亿美元，自其进口 826.25 亿美元
+- 新加坡：马来西亚对其出口 583.85 亿美元，自其进口 356.68 亿美元
+- 美国：马来西亚对其出口 547.12 亿美元，自其进口 308.05 亿美元
+- 中国台湾地区（Comtrade 记作 Other Asia, nes）：马来西亚对其出口 206.24 亿美元，自其进口 338.97 亿美元
+- 日本：马来西亚对其出口 179.02 亿美元，自其进口 156.15 亿美元
+- 泰国：马来西亚对其出口 149.36 亿美元，自其进口 127.57 亿美元
+- 韩国：马来西亚对其出口 123.36 亿美元，自其进口 151.20 亿美元
+- 中国香港：马来西亚对其出口 225.19 亿美元，自其进口 47.70 亿美元
+- 印度尼西亚：马来西亚对其出口 120.23 亿美元，自其进口 146.57 亿美元
+- 越南：马来西亚对其出口 129.55 亿美元，自其进口 86.53 亿美元
+- 印度：马来西亚对其出口 122.54 亿美元，自其进口 62.92 亿美元
+- 澳大利亚：马来西亚对其出口 114.36 亿美元，自其进口 70.07 亿美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Malaysia - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mys.html

@@ -4,7 +4,7 @@
 
 ## 国家机构与领导人（Wikidata，现任）
 
-- 国家元首：查尔斯三世（Charles III）；职位：monarch of Jamaica、牙買加總督（Governor-General of Jamaica）
+- 国家元首：查尔斯三世（Charles III）；职位：牙買加總督（Governor-General of Jamaica）、monarch of Jamaica
 - 政府首脑：安德鲁·霍尔尼斯（Andrew Holness）；职位：牙买加总理（Prime Minister of Jamaica）
 - 立法机构：牙买加国会（Parliament of Jamaica）
 - 中央银行：牙买加银行（Bank of Jamaica）
@@ -72,7 +72,7 @@
 - 非居民专利申请（件）：45.00（2024 年）
 - 高技术出口占制成品出口（%）：1.54（2025 年）
 - 高技术出口（现价美元）：92 万美元（2025 年）
-- 2025 年有本国作者参与的论文约 718 篇（OpenAlex），主要学科：Social Sciences（183）、Medicine（182）、Agricultural and Biological Sciences（51）、Environmental Science（44）、Psychology（33）、Business, Management and Accounting（25）、Computer Science（25）、Economics, Econometrics and Finance（25）
+- 2025 年有本国作者参与的论文约 718 篇（OpenAlex），主要学科：Medicine（184）、Social Sciences（184）、Agricultural and Biological Sciences（47）、Environmental Science（44）、Psychology（34）、Business, Management and Accounting（25）、Computer Science（25）、Economics, Econometrics and Finance（25）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/JAM ；Wikidata https://www.wikidata.org/ （CC0）。

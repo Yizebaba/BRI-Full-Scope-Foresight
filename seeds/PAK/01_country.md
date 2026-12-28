@@ -79,7 +79,7 @@
 - 非居民专利申请（件）：499（2024 年）
 - 高技术出口占制成品出口（%）：1.70（2025 年）
 - 高技术出口（现价美元）：3.79 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 98,790 篇（OpenAlex），主要学科：Medicine（24,764）、Social Sciences（13,198）、Agricultural and Biological Sciences（7,329）、Engineering（5,856）、Computer Science（5,486）、Arts and Humanities（5,032）、Business, Management and Accounting（4,908）、Materials Science（3,778）
+- 2025 年有本国作者参与的论文约 99,212 篇（OpenAlex），主要学科：Medicine（24,805）、Social Sciences（13,324）、Agricultural and Biological Sciences（7,352）、Engineering（5,875）、Computer Science（5,551）、Arts and Humanities（5,061）、Business, Management and Accounting（4,929）、Environmental Science（3,785）
 - 玛拉拉·优素福扎伊（Malala Yousafzai）：诺贝尔和平奖，2014 年
 - 阿卜杜勒·萨拉姆（Abdus Salam）：诺贝尔物理学奖，1979 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。

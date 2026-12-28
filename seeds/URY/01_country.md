@@ -76,7 +76,7 @@
 - 非居民专利申请（件）：401（2024 年）
 - 高技术出口占制成品出口（%）：10.98（2025 年）
 - 高技术出口（现价美元）：1.85 亿美元（2025 年）
-- 2025 年有本国作者参与的论文约 5,025 篇（OpenAlex），主要学科：Social Sciences（1,129）、Medicine（949）、Agricultural and Biological Sciences（609）、Environmental Science（323）、Arts and Humanities（227）、Biochemistry, Genetics and Molecular Biology（218）、Computer Science（214）、Psychology（172）
+- 2025 年有本国作者参与的论文约 5,045 篇（OpenAlex），主要学科：Social Sciences（1,134）、Medicine（952）、Agricultural and Biological Sciences（610）、Environmental Science（323）、Arts and Humanities（228）、Biochemistry, Genetics and Molecular Biology（217）、Computer Science（216）、Psychology（174）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/URY ；Wikidata https://www.wikidata.org/ （CC0）。

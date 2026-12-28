@@ -7,4 +7,4 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-05-21 00:00 UTC：Orange 级 DR，Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador。https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR 
+- 2026-12-25 01:00 UTC：Green 级 FL，Flood in Honduras。https://www.gdacs.org/report.aspx?eventid=1104336&episodeid=1&eventtype=FL 

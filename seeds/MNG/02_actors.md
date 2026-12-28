@@ -33,6 +33,21 @@
 - Chinese government assists to：在蒙古出现在 1 个项目中。例：2016 年 Chinese government assists to build China-Mongolia Child Development Friendship Center at the 50th Kindergarte
 - Hubei Provincial Government：在蒙古出现在 1 个项目中。例：2020 年 Hubei Provincial Government donates 37,000 units of tea to Mongolia
 
+## 主要贸易伙伴（UN Comtrade，2023 年，本国申报）
+
+- 中国：蒙古对其出口 138.45 亿美元，自其进口 37.50 亿美元
+- 俄罗斯：蒙古对其出口 1.11 亿美元，自其进口 23.86 亿美元
+- 日本：蒙古对其出口 1499 万美元，自其进口 7.16 亿美元
+- 瑞士：蒙古对其出口 6.66 亿美元，自其进口 2789 万美元
+- 韩国：蒙古对其出口 1.50 亿美元，自其进口 4.15 亿美元
+- 美国：蒙古对其出口 3655 万美元，自其进口 2.82 亿美元
+- 德国：蒙古对其出口 1478 万美元，自其进口 2.11 亿美元
+- Italy：蒙古对其出口 9899 万美元，自其进口 9010 万美元
+- 越南：蒙古对其出口 557 万美元，自其进口 1.15 亿美元
+- 法国：蒙古对其出口 1137 万美元，自其进口 9342 万美元
+- 土耳其：蒙古对其出口 300 万美元，自其进口 9591 万美元
+- 波兰：蒙古对其出口 112 万美元，自其进口 9438 万美元
+
 ## 发布旅行建议的外国政府
 
 - 美国国务院：Mongolia - Level 1: Exercise Normal Precautions。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mng.html

@@ -71,7 +71,7 @@
 - 科技期刊论文（篇）：90.57（2023 年）
 - 高技术出口占制成品出口（%）：1.77（2023 年）
 - 高技术出口（现价美元）：4004 万美元（2023 年）
-- 2025 年有本国作者参与的论文约 658 篇（OpenAlex），主要学科：Medicine（311）、Agricultural and Biological Sciences（61）、Environmental Science（49）、Social Sciences（39）、Economics, Econometrics and Finance（37）、Immunology and Microbiology（33）、Biochemistry, Genetics and Molecular Biology（20）、Engineering（18）
+- 2025 年有本国作者参与的论文约 662 篇（OpenAlex），主要学科：Medicine（311）、Agricultural and Biological Sciences（61）、Environmental Science（49）、Social Sciences（39）、Economics, Econometrics and Finance（37）、Immunology and Microbiology（33）、Biochemistry, Genetics and Molecular Biology（20）、Arts and Humanities（18）
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
 
 来源：世界银行开放数据 https://data.worldbank.org/country/GAB ；Wikidata https://www.wikidata.org/ （CC0）。

@@ -77,7 +77,7 @@
 - 非居民专利申请（件）：8,678（2024 年）
 - 高技术出口占制成品出口（%）：44.26（2023 年）
 - 高技术出口（现价美元）：1327.77 亿美元（2023 年）
-- 2025 年有本国作者参与的论文约 46,422 篇（OpenAlex），主要学科：Medicine（8,833）、Engineering（6,535）、Social Sciences（4,898）、Computer Science（4,069）、Agricultural and Biological Sciences（3,786）、Business, Management and Accounting（3,463）、Environmental Science（2,237）、Economics, Econometrics and Finance（1,689）
+- 2025 年有本国作者参与的论文约 46,477 篇（OpenAlex），主要学科：Medicine（8,832）、Engineering（6,538）、Social Sciences（4,918）、Computer Science（4,080）、Agricultural and Biological Sciences（3,751）、Business, Management and Accounting（3,472）、Environmental Science（2,245）、Economics, Econometrics and Finance（1,700）
 - 吴宝珠（Ngô Bảo Châu）：菲尔兹奖，2010 年
 - 黎德寿（Le Duc Tho）：诺贝尔和平奖，1973 年
 来源：世界银行开放数据（论文数据来自美国国家科学基金会，专利来自 WIPO）；OpenAlex（CC0）；Wikidata（CC0）。
