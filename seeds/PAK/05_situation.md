@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-29 10:44 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-29 18:43 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -74,7 +74,6 @@
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
 - 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
 - 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
-- 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
@@ -100,14 +99,14 @@
 - 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-29 18:26 UTC：SOHAR Port and Gwadar Port renew MoU - Freightweek
+- 2026-12-29 18:19 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - www.dailyindependent.com.pk
+- 2026-12-29 10:53 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
 - 2026-12-29 08:15 UTC：Ahsan Iqbal Calls for Stronger Pakistan-Bangladesh Ties Amid CPEC 2.0 Push - Balochistan Pulse
 - 2026-12-29 05:48 UTC：Pakistan implements $1.6bn CPEC projects in roads, health, education sectors-INP - Independent News Pakistan
 - 2026-12-29 05:22 UTC：PVTC appoints six Chinese professors as EV technology consultants Breaking - Independent News Pakistan
-- 2026-12-29 05:02 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
 - 2026-12-28 15:10 UTC：Has Being Outspoken Become a Crime? Taapsee Pannu Speaks Out on Treatment in Film Industry - Tapmad
 - 2026-12-27 17:52 UTC：The next task is to generate the economic activity that make - Pakistan Today
-- 2026-12-27 15:57 UTC：Pakistan Railway Upgrades Could Cut Regional Transit Time to 5 Days - Times of Islamabad
-- 2026-12-27 08:31 UTC：Here’s what Pakistan’s new space projects will accomplish - The Current
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

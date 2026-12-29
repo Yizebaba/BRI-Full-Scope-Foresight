@@ -13,4 +13,3 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-28 02:10 UTC：Green 级 EQ，Earthquake in Peru。https://www.gdacs.org/report.aspx?eventid=1584725&episodeid=1754856&eventtype=EQ 
-- 2026-12-16 01:00 UTC：Green 级 FL，Flood in Peru。https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=3&eventtype=FL 

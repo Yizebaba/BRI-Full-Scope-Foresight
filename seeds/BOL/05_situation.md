@@ -12,4 +12,4 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-15 01:00 UTC：Green 级 FL，Flood in Bolivia。https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=6&eventtype=FL 
+- 2026-12-15 01:00 UTC：Green 级 FL，Flood in Bolivia。https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=7&eventtype=FL 
