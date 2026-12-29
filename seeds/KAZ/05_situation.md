@@ -12,3 +12,4 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-27 13:59 UTC：Green 级 EQ，Earthquake in Kazakhstan。https://www.gdacs.org/report.aspx?eventid=1584640&episodeid=1754753&eventtype=EQ 
+- 2026-06-21 00:00 UTC：Green 级 DR，Drought in China, Kazakhstan, Mongolia。https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=17&eventtype=DR 

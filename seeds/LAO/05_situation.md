@@ -5,7 +5,7 @@
 - 美国国务院旅行建议：Laos - Level 2: Exercise Increased Caution（Tue, 28 Jul 2026）。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lao.html 
 - World Monitor 汇总的旅行建议级别：caution
 
-# 老挝项目周边近期态势（截至 2026-12-29 02:53 UTC）
+# 老挝项目周边近期态势（截至 2026-12-29 10:44 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -20,11 +20,9 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-28 15:42 UTC：Chinese premier meets Lao PM on bilateral ties, development - Xinhua
-- 2026-12-28 10:55 UTC：Pricey flights, busy roads, endless scrolling. The biggest lessons from travel in 2026 - Web In Travel
+- 2026-12-29 02:16 UTC：Chinese premier meets Lao PM on bilateral ties, development - People's Daily Online
 - 2026-12-28 10:43 UTC：China launches nonstop high-speed train service between Shanghai and Beijing - The Star
 - 2026-12-26 14:28 UTC：Laos-China Railway Marks 5th Anniversary with Friendship Marathon in Vientiane - ຂ່າວສານປະເທດລາວ
-- 2026-12-24 01:23 UTC：Khon Kaen University Awards Former Lao Deputy PM Somsavat Lengsavad Honorary Doctorate - ຂ່າວສານປະເທດລາວ
 
 ## 南欧江梯级水电站（一期）
 
