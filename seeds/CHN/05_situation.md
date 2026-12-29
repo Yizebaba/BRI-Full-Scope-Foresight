@@ -13,8 +13,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-26 08:58 UTC：M5.1，0 km WNW of Yunjin, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq 
-- 2026-12-22 00:13 UTC：M4.5，178 km NE of Nagqu, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-26 08:58 UTC：Orange 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ 

@@ -7,13 +7,13 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in South Sudan。https://www.gdacs.org/report.aspx?eventid=1034768&episodeid=2&eventtype=WF 
-- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=1&eventtype=WF 
-- 2026-12-23 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=4&eventtype=WF 
+- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in South Sudan。https://www.gdacs.org/report.aspx?eventid=1034768&episodeid=3&eventtype=WF 
+- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=2&eventtype=WF 
+- 2026-12-23 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034764&episodeid=5&eventtype=WF 
 - 2026-12-23 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034755&episodeid=3&eventtype=WF 
 - 2026-12-20 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Central African Republic。https://www.gdacs.org/report.aspx?eventid=1034724&episodeid=8&eventtype=WF 
 - 2026-12-19 00:00 UTC：Green 级 WF，Forest fires in South Sudan。https://www.gdacs.org/report.aspx?eventid=1034766&episodeid=2&eventtype=WF 
 - 2026-12-17 00:00 UTC：Green 级 WF，Forest fires in South Sudan。https://www.gdacs.org/report.aspx?eventid=1034644&episodeid=17&eventtype=WF 
-- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=16&eventtype=WF 
+- 2026-12-13 00:00 UTC：Green 级 WF，Forest fires in South Sudan, Sudan。https://www.gdacs.org/report.aspx?eventid=1034714&episodeid=17&eventtype=WF 
 - 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in Central African Republic, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034466&episodeid=38&eventtype=WF 
 - 2026-12-12 00:00 UTC：Green 级 WF，Forest fires in South Sudan。https://www.gdacs.org/report.aspx?eventid=1034684&episodeid=11&eventtype=WF 

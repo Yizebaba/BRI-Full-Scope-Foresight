@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-28 19:57 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-29 02:53 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -78,6 +78,7 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
+- 2026-12-26 09:35 UTC：Heavy snowfall disrupts daily life, blocks roads in GB - 24 News HD
 - 2026-12-22 06:15 UTC：Pakistan vows tighter security for Chinese nationals, CPEC projects - Dunya News
 
 ## 卡洛特水电站（720 MW）
@@ -99,18 +100,16 @@
 - 2026-12-25 08:24 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - ANI News。https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS1GR1dLX2xPeXhGVkI1YkFUM2U5eHVTcVJtRVMwczVzbGtkUndmUERELXI1OVljMDlwc3k0M3F5ckVlN1ZpNDJVSVJvUDB1SXZzbE9GU081cE1ZdUFTeTRUWnV2UzVfMkdaU2E3RmF4M2dFbG0zcDMzdlFNbGdJWkZhT0JDbnJqdnREQ2psei00ZWd3aVdzMkhKbTNVUUZyd1VmQ1BCTFlKSE8yWlZPRUpDcjJERkxJcjdUMUkzRkRIQ0FWY3oyWEJsN0xXWTdGZ0VBTE9UQ3pxazdE?oc=5
 - 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 - 2026-12-22 06:54 UTC：Pakistan offers China additional security assurances for mining, CPEC projects following Reko Diq attack - Profit by Pakistan Today。https://news.google.com/rss/articles/CBMi5AFBVV95cUxNd2FzQ0hQSkM2Tkl3Y2NxODJxNjZ3MmdDUnhhdFM1Tm9ONS16cjd0bmhIVnVHNTB1QU1DM0lEeDlwY09adE1qVWRNMDQ5TjQ2ZlBXa2dMVXBZTFVHLV9hMGNXeEcycFljaW1QYlI5UmVlM3djMUliQlJROUVZMVp5SUVCRElmQ0VVRUxleGI5WjlkX2RDQXlqSVlmUmtRZjY2UjlpSDhfeWJuX0JBMXZGMWllUzJHWU5DNjNwX1EtMFBYbk1kSU5kN0xEeVh1MUtNRDF6VVpvVTAtd3Q1WjRGc29fMnc?oc=5
-- 2026-12-22 00:38 UTC：'Exodus' of skilled Pakistanis alarms Senate - The Express Tribune。https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW5rVlN4VTM4ampVbW9DZlJuSVdGdEl3emNrR1pvdGZ5emZqTUIzZVV5SFE0ZTlORGdtLVNaMXpJRW4wX0ZCc2ZabjhrWlRCdk5pWHNjUHNUU3dDR3N0NGRVa05GOHkwNjFjMzR2bmFIaV93UHVVMERTbURyeGZubjZaUkxrUdIBjgFBVV95cUxQLVA3TWg1TUdDX2N2OHZrVXExaHMwUHFxT3ZJVXAxNVp6dGdHN040Y242amJfQXItZWNGNDhiRF9jcXI5ZEp0VzRWTWZ3ajhlZTR1X1JadFItR1RNck40ZEwzNWQyMGFxUi1RVU1uRDlpY2tnelBrQThQNnFmM0NRQXh1VWhTdXBaT0pYWE9B?oc=5
-- 2026-12-21 22:00 UTC：Kuwaiti air defences respond to hostile missile, drone attacks - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmVEbjM3SlNYTlo3Wm5raEdsMmhxQm91VzFGd2t2WnFPVktUMXF4WEV1V3RLaU0xbS1jWGE0TGRDWEppaFFRY3BHa0FFWW1TVGxJSzlIR1ltNXU3Q0V3U0Iwd1hZOVd4NWY3YjNzVHFyQi1TcHZSRV80ME94VV9LVndQT01iUUw0cEpremYzUGJpcGVSV0hYVG1uQmU3VEdG?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-28 15:10 UTC：Has Being Outspoken Become a Crime? Taapsee Pannu Speaks Out on Treatment in Film Industry - Tapmad
+- 2026-12-27 18:01 UTC：Afghan border closure causes 1.5 billion dollars in trade losses: Senate told - | Associated Press Of Pakistan
 - 2026-12-27 17:52 UTC：The next task is to generate the economic activity that make - Pakistan Today
 - 2026-12-27 15:57 UTC：Pakistan Railway Upgrades Could Cut Regional Transit Time to 5 Days - Times of Islamabad
 - 2026-12-27 04:40 UTC：Cold wave grips Balochistan as Kalat freezes at -11°C - The Express Tribune
 - 2026-12-27 03:26 UTC：PVTC appoints six Chinese professors as EV technology consultants - The Nation (Pakistan )
 - 2026-12-26 21:21 UTC：Can Karachi Port Become Global Hub Amid Strait of Hormuz Crisis? - Times of Islamabad
 - 2026-12-26 20:27 UTC：Pakistan's Energy Crisis: Excess Capacity and Iranian Power - Pakistan Today
-- 2026-12-26 07:28 UTC：Karachi Trawlers take Rs200bn Worth Fish from Balochistan Annually, Fisheries Minister Claims - Balochistan Pulse
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
