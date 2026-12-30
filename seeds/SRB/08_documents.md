@@ -98,7 +98,7 @@ The Budapest–Belgrade railway connects the capital cities of Budapest, Hungary
 ### China–Yugoslavia relations
 
 China–Yugoslavia relations were historical foreign relations between China and the former Socialist Federal Republic of Yugoslavia. Upon the creation of the People's Republic of China (PRC), Yugoslav communists were quite elated and provided diplomatic support for the emergent government led by the Chinese Communist Party. During the initial phases of the Cold War, China was very critical towards Yugoslavia's perceived liberalism, lack of antagonism with the Western Bloc and Tito's market socialism. Due to these disagreements, the Chinese communists denounced their Yugoslav counterparts as revisionists. Mao Zedong, the Chairman of the PRC, launched a scathing attack on Tito's policies, claiming that Yugoslavia had joined the capitalist bloc and had abandoned socialism. Mao would denounce Tito as having strayed from Marxism–Leninism and basing his ideology on imperialism. Yugoslav communists in turn criticized the Chinese Communist Party's dogmatic and orthodox version of communism.
-However, by the end of the 1960s, the relations significantly improved due to the fallout of the Sino-Albanian split. With Albania having denounced both Yugoslavia and China, the two countries formed a good working relationship which continued till the acrimonious breakup of Yugoslavia. Yugoslavia maintained a robust partnership with China, especially in diplomacy and technology. In the 1980s Deng Xiaoping's foreign policy resembled Yugoslavia's stance of being non-aligned and non-confrontational, accompanied with Hu Yaobang's 1983 appraisal of Josip Tito's principles of independence and equality among all communist parties, and of opposing imperialism, colonialism, and hegemonism. The CCP would carefully watch Yugoslavia's market socialism and its disastrous collapse, using the Yugoslav model to create its own form of socialism, known as Socialism with Chinese characteristics. China was firmly on Slobodan Milošević's side in the Kosovo War, which would eventually culminate in strong modern day China–Serbia relations.
+However, by the end of the 1960s, the relations significantly improved due to the fallout of the Sino-Albanian split. With Albania having denounced both Yugoslavia and China, the two countries formed a good working relationship which continued till the acrimonious breakup of Yugoslavia. Yugoslavia maintained a robust partnership with China, especially in diplomacy and technology. In the 1980s Deng Xiaoping's foreign policy resembled Yugoslavia's stance of being non-aligned and non-confrontational, accompanied with Hu Yaobang's 1983 appraisal of Josip Broz Tito's principles of independence and equality among all communist parties, and of opposing imperialism, colonialism, and hegemonism. The CCP would carefully watch Yugoslavia's market socialism and its disastrous collapse, using the Yugoslav model to create its own form of socialism, known as Socialism with Chinese characteristics. China was firmly on Slobodan Milošević's side in the Kosovo War, which would eventually culminate in strong modern day China–Serbia relations.
 All six former Yugoslav republics have a broad memoranda of understanding with China on Belt and Road Initiative. China's relationship with Serbia is particularly strong. Confucius Institutes as well as China-oriented study departments have opened up in Serbia, Croatia and Slovenia.
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Yugoslavia_relations
@@ -169,31 +169,10 @@ https://openalex.org/W3093897103
 This chapter analyses the Belt and Road Initiative (BRI) between 2020 and 2026 through the lens of the political processing of global challenges. Drawing on strategic documents – including China’s 15th Five-Year Plan – and comparative case studies from Kazakhstan and Serbia, the study is anchored in the framework of global governance and the domestic filtering of norms. It examines how global standards of the Green and Digital Silk Roads enter national policy arenas, arguing that domestic institutional and political filters shape implementation outcomes. The findings reveal that the BRI is not a monolithic instrument of Chinese hegemony, but a dynamic, fragmented process actively co-created by partner states. Rather than simple compliance, local elites employ strategies of selective implementation and symbolic alignment to reinforce domestic political legitimacy and regime stability.
 
 https://doi.org/10.59862/p7k4m2xq04
-### The importance of Chinese investments in the One Belt, One Road Initiative（2017，，被引 2）
+### Western Balkan 6 Connectivity Agenda with the Belt and Road Initiative（2022，Routledge eBooks，被引 0）
 
-The 16+1 cooperation initiative, involving the People’s Republic
-of China and the 16 countries of Central and Eastern Europe, was officially
-launched in 2012. Each of the countries has its own cooperation priorities,
-but the majority of the investment projects which are part of the initiative
-is in the areas of transport infrastructure, agriculture, energy, logistics,
-health, etc. This cooperation initiative is complementary to China’s
-landmark foreign policy project, One Belt, One Road; together, they
-determine China’s attitude towards these 16 countries. Firstly, this paper
-will view the main sectors of Chinese investment throughout the countries
-of Central and Eastern Europe since 2012. This will be followed by the
-investment projects which have been completed, as well as the most recent
-announced projects and their estimated value. Five years after the official
-launching of the 16+1 cooperation initiative, it is clear that not all countries
-in the region have benefited equally from the initiative ‐ while some have
-maintained enthusiasm due to a large number of implemented projects
-and tangible results, the others are still waiting to see tax revenue flowing
-into their budgets and are growing sceptical. The authors point out that
-dominant countries such as Hungary, Poland, the Czech Republic, Romania,
-Serbia or Bulgaria have seen most of the benefits; although it is unrealistic
-to expect equal benefits to all 16 countries of Central and Eastern Europe,
-the initiative will be fully successful only if major Chinese companies gain
-a stronghold in those countries in which they were absent until now.
+In order to promote its member states in organising and coordinating infrastructure construction, the Western Balkan 6 Summit was held by the South-East Europe Transport Observatory (SEETO). In addition, the Western Balkan Summit was at a larger scale. At these two summits, a series of connectivity agendas had been proposed by the Western Balkan, which was generally called the “Western Balkan 6 Connectivity Agenda” (hereinafter referred to as “the Agenda”). “6 Western Balkan countries” means the Western Balkan countries without EU accession: Albania, Serbia, Montenegro, Bosnia–Herzegovina, Macedonia, and Kosovo. The Steering Committee of SEETO is composed of representatives of these six countries. The enlarged Western Balkan Summit was also attended by EU member states in the Western Balkan area and other relevant countries, including Croatia and Slovenia inside the Western Balkan area; and Germany, Italy, Austria, and France outside this area.
 
-https://openalex.org/W3154958098
+https://doi.org/10.4324/9781003286202-117
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

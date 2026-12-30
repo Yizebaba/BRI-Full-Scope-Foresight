@@ -53,23 +53,6 @@ The People's Republic of China has sent medical personnel to Guyana to provide m
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Guyana_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### China–Caribbean relations
-
-China plays an increasing important role of economic and developmental importance in the region and the relations with China have increased steadily over time. Historically, relations were mostly based upon trade, credits, and light investments, which have increased significantly since the 1990s. For many Caribbean nations, the increasing ties with China have been used as a way to decrease long time over-dependence on western developed nations, and as a move towards South-South cooperation alongside deepening of relations with neighbouring Latin America and Africa.
-The Overseas Chinese population, in this case Chinese Caribbeans, have been resident in the Caribbean region for centuries and have helped to make importaint contributions with cultural, trade, and political links in the region. For example, Sir Solomon Hochoy of Trinidad and Tobago and Arthur Chung of Guyana were among the first of ethnic Chinese ancestry to lead countries in the Americas.  In more modern times China has also expanded several levels of cooperation with the Caribbean nations.
-China and the Government of the Republic of Trinidad and Tobago were said to have formed an agreement where asphalt from Trinidad and Tobago would be exported to China during its construction boom in preparation for the 2008 Beijing Olympics. In exchange, China has led several construction projects in Trinidad and Tobago and the Caribbean region via Chinese owned construction companies. Trinidad and Tobago has also mooted the idea of starting direct shipments of oil and liquid natural gas direct from Trinidad and Tobago to China, to fuel the later's growing need for resources to fuel their economy.
-As the Caribbean political heads of government have had several messy run-ins with the Bush administration in the United States with respect to recent demands, China has been more sympathetic to the Caribbean position globally and has stepped up military training exercises in the Caribbean for example in direct response to several sanctions placed on governments in the Caribbean region for not following the wishes of the Bush administration.
-Several capital-works or infrastructural projects across the Caribbean region have also been financed or extended full grants by the Chinese government.
-
-来源：https://en.wikipedia.org/wiki/China%E2%80%93Caribbean_relations
-### Marco Rubio's anti-narcotics diplomacy in the Caribbean
-
-Marco Rubio’s diplomatic efforts in the Caribbean, particularly in anti-narcotics policy, have been central to his tenure as U.S. Secretary of State. During his visits in early 2025, Rubio reinforced U.S. support for regional security, ostensibly focusing on combating drug trafficking and limiting Chinese influence. On February 6, 2025, he visited Costa Rica, offering cooperation from the DEA and FBI to combat drug-related crime, while also endorsing Costa Rica’s restrictions on Chinese companies in 5G development. Rubio’s March 2025 regional tour included Guyana and Suriname, where he signed security agreements to strengthen intelligence sharing and military cooperation, linking Venezuela's territorial claims to narcotrafficking. In the Dominican Republic, he worked with President Luis Abinader to address drug trafficking and irregular migration, while announcing a memorandum of understanding for U.S. border collaboration. Additionally, Rubio’s efforts extended to Panama, where he secured commitments to audit Chinese-controlled ports and withdraw from China’s Belt and Road Initiative.
-
-来源：https://en.wikipedia.org/wiki/Marco_Rubio%27s_anti-narcotics_diplomacy_in_the_Caribbean
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-10-01 · Brief · Macro Poverty Outlook for Guyana : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099532510152639208
@@ -100,4 +83,4 @@ Marco Rubio’s diplomatic efforts in the Caribbean, particularly in anti-narcot
 - 2025-10-07 · Brief · Prosperity Data360 Gender Country Snapshots : Guyana。http://documents.worldbank.org/curated/en/099809310132545594
   摘要：This Factsheet provides an overview of the gender sector according to key performance indicators.
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

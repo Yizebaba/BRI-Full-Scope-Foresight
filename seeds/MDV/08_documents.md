@@ -142,4 +142,4 @@ The emergence of the String of Pearls is indicative of China's growing geopoliti
 - 2026-04-02 · Brief · Maldives Gender Landscape。http://documents.worldbank.org/curated/en/099049507012213356
   摘要：This briefing showcases the gender landscape in Maldives on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

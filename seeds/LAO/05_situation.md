@@ -9,7 +9,7 @@
 
 - 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR 
 
-# 老挝项目周边近期态势（截至 2026-12-30 07:07 UTC）
+# 老挝项目周边近期态势（截至 2026-12-30 15:30 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,7 +24,8 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-29 11:07 UTC：Laos proposes five directions for Mekong–Lancang cooperation - Vietnam+ (VietnamPlus)
+- 2026-12-30 08:56 UTC：Xinhua Silk Road: SW China's Yuxi local cooperation model featured at China Sustainability Solutions Showcase in Laos - The Malaysian Reserve
+- 2026-12-30 08:56 UTC：Xinhua Silk Road: SW China's Yuxi seeks to deepen exchanges and cooperation with Lao partners for higher-quality development - The Malaysian Reserve
 - 2026-12-29 02:16 UTC：Chinese premier meets Lao PM on bilateral ties, development - People's Daily Online
 - 2026-12-28 10:43 UTC：China launches nonstop high-speed train service between Shanghai and Beijing - The Star
 - 2026-12-26 14:28 UTC：Laos-China Railway Marks 5th Anniversary with Friendship Marathon in Vientiane - ຂ່າວສານປະເທດລາວ

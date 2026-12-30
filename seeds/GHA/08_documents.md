@@ -98,6 +98,8 @@ Ho, Conal Guan-Yow (February 2008a), "Living Transitions: A Primer to Chinese Pr
 
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-23 · Learning and Results Note · Ghana - Greater Accra Metropolitan Area Sanitation and Water Project（项目：GH-Ghana Greater Accra Metropolitan Area Sanitation and Water Project -- P119063）。http://documents.worldbank.org/curated/en/099122326075030283
+  摘要：The Ghana Greater Accra Metropolitan Area Sanitation and Water Project (P119063) aimed to improve access to sanitation and water supply services in the Greater Accra and Greater Kumasi Metropolitan Areas, particularly in low-income communities, and strengthen environmental sanitation management. The project received an initial IDA grant of 150 million dollar and additional financing of 125 million dollar to expand activities to Greater Kumasi. The project achieved significant results, providing 611,624 people with improved sanitation facilities and 683,949 people with improved water sources, while strengthening wastewater treatment and institutional capacity. The overall project outcome was rated Satisfactory, with High relevance, Substantial efficacy, and High efficiency. Bank performance was rated Moderately Satisfactory. Key lessons highlight the importance of targeted sanitation subsidies, municipal leadership, sustainable operation and maintenance funding, institutionalized digital monitoring, and adequate preparation for additional financing. The second additional financing of 30 million dollar was withdrawn in April 2026 after the government did not sign the agreement, leaving some sewerage works incomplete.
 - 2026-11-30 · Brief · Policy Brief: Strengthening claims management in Ghana’s National Health Insurance Scheme (NHIS)（项目：GH-Sustainable Financing for Primary Health Care in Ghana -- P173966）。http://documents.worldbank.org/curated/en/099113026144029252
   摘要：A robust claims management system is among the most important tools available to health insurance agencies around the world as they strive to improve the quality and efficiency of health care delivery. Claims management refers to the complete end-to-end process from the time a health care provider files a claim until the payment is made (or denied) by the purchasing agency. From an operational perspective, the objectives of a claims management system are (1) accuracy – the correct payment is made for the correct services; (2) timeliness – the claim is processed within the agreed time; and (3) productivity – significant claim volumes are processed within a given time. From a systems perspective, the main objective of claims management is to reduce unnecessary and inappropriate care, manage health expenditure growth, prevent and detect fraud. As part of National Health Insurance Authority’s (NHIA’s) mandate to secure the implementation of the National Health Insurance Scheme (NHIS), among other responsibilities the National Health Insurance Act (Act 852) stipulates that “to achieve the object of the Authority, the Authority shall receive, process and pay claims for services rendered by health care providers”
 - 2026-11-30 · Report · Policy Brief: Sustainable Immunization Financing in Ghana in the Context of Gavi Transition（项目：GH-Sustainable Financing for Primary Health Care in Ghana -- P173966）。http://documents.worldbank.org/curated/en/099113026144034852
@@ -122,8 +124,6 @@ Ho, Conal Guan-Yow (February 2008a), "Living Transitions: A Primer to Chinese Pr
 - 2026-09-16 · Announcement · Announcement of IFC Partners with Absa Bank Ghana and Complete Farmer to Expand Agricultural Finance in Ghana on September 16, 2026
 。http://documents.worldbank.org/curated/en/099500311252610453
   摘要：This press release announces IFC’s partnerships with Absa Bank Ghana LTD and Complete Farmer to expand access to finance across Ghana’s agricultural sector. The partnerships aim to provide smallholder farmers with financing and technology solutions, helping improve agricultural productivity, strengthen value chains, and support sustainable growth in Ghana’s agriculture sector.
-- 2026-09-03 · Brief · SNAPSHOT : The World Bank Group in Ghana, Fiscal Years 2013–23 – Country Program Evaluation（项目：GH-Ghana CPE -- P181492）。http://documents.worldbank.org/curated/en/099120509302638613
-  摘要：This is a snapshot of IEG’s evaluation that assesses the relevance, effectiveness, coherence, and sustainability of the World Bank Group’s engagement in Ghana from FY 2013 to FY23 and aims to inform the World Bank Group’s ongoing engagement in the country.
 
 ## 学术论文（OpenAlex）
 
@@ -168,4 +168,4 @@ How much and which AI does Ghana need when its challenges remain largely infrast
 
 https://doi.org/10.60690/sdwyd559
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

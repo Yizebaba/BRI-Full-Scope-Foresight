@@ -82,4 +82,4 @@ In November 2019, El Salvador permitted the opening of its first Confucius Insti
 - 2026-12-08 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Accelerate Learning in El Salvador with Digital Innovation - P511960（项目：SV-Accelerate Learning in El Salvador with Digital Innovation -- P511960）。http://documents.worldbank.org/curated/en/099120826190017894
 - 2026-12-07 · Loan Agreement · Official Documents- Loan Agreement for Loan K085-SV.pdf（项目：SV-Housing Opportunity: Governance, Affordability, and Reform in El Salvador -- P513953）。http://documents.worldbank.org/curated/en/099120726142534554
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

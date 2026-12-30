@@ -89,22 +89,6 @@ Africa–China relations
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Lesotho_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### Healthcare in Lesotho
-
-Healthcare in Lesotho is provided by several sources. The government's Ministry of Health operates district hospitals in almost every district of the country. There is also a large number of mission hospitals affiliated with numerous denominations of Christianity. The country is also served by clinics, non-governmental organizations, and community organizations.
-The World Bank reported in 2017 that the country had 
-some of the poorest health outcomes in the world. Lesotho received international aid monies to improve these outcomes, but the funds were not used to improve healthcare.
-
-来源：https://en.wikipedia.org/wiki/Healthcare_in_Lesotho
-### Maseru District Hospital
-
-Maseru District Hospital is located in Maseru, the capital city of Lesotho. The hospital was built to alleviate pressure on the busy Queen 'Mamohato Memorial Hospital. It opened in June 2024 and is expected serve 400,000 patients in Maseru and surrounding districts.
-The hospital includes several specialist departments including infectious disease, dermatology, and ophthalmology, as well as an intensive care unit and histopathology lab.
-
-来源：https://en.wikipedia.org/wiki/Maseru_District_Hospital
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-10-09 · Brief · Lesotho Poverty and Equity Brief : October 2026
@@ -136,7 +120,7 @@ https://doi.org/10.1007/978-3-032-05427-2_4
 This book gives a detailed introduction and analysis of the history, current situation, and future of private Chinese investment in Africa. Through vivid examples, it shows us the resilience of Chinese entrepreneurs, the business opportunities contained in the African continent, and the bright prospect for China–Africa cooperation under the Belt and Road Initiative (BRI). This book is composed of two parts. The first (from Chapters 1 to 4) illuminates the realities of what it looks and feels like to be inside Chinese factories in Africa. The second (Chapters 5 to 8) examines the economic, political, and social potential that these factories are unleashing (p. 8). The book delves into the impact of Chinese investment on four countries: Nigeria, Lesotho, Kenya, and Ethiopia. The author constructs a comparative theoretical analysis drawing on participant observation while working at McKinsey & Company, combined with documentary analysis of data from the World Bank, International...
 
 https://doi.org/10.1093/afraf/adab016
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 506）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -161,10 +145,10 @@ https://doi.org/10.1111/cwe.12374
 China's Belt and Road Initiative (BRI) is a mechanism through which countries can upgrade connectivity-related infrastructure, including through cross-border projects, complementing traditional sources of finance. An overarching goal of the BRI is to reduce trade costs between China and partner countries, in part by helping to integrate regional markets. The large-scale borrowing associated with BRI projects has given rise to potential debt servicing and sustainability concerns. The rate of return of BRI regional infrastructure projects depends in part on the integrity of public procurement processes and realizing value-for-money objectives. To date BRI projects financed by Chinese institutions have been largely awarded to Chinese companies. Enhancing transparency of BRI procurement processes and international cooperation among countries participating in the BRI would help achieve value for money goals and support the integration of BRI countries.
 
 https://doi.org/10.1093/wbro/lkab004
-### A Framework to Assess Debt Sustainability and Fiscal Risks under the Belt and Road Initiative（2019，World Bank, Washington, DC eBooks，被引 81）
+### A Framework to Assess Debt Sustainability and Fiscal Risks under the Belt and Road Initiative（2019，World Bank, Washington, DC eBooks，被引 82）
 
 This paper provides a framework to assess the impact of infrastructure investment expected under the Belt and Road Initiative (BRI) on the debt vulnerabilities of countries that are located on BRI transport and connectivity corridors in the absence of comprehensive and consistent information on investments and financing terms. Key assumptions relate to the amount of public and publicly guaranteed (PPG) debt financing and its terms, the size and sectoral type of identified BRI investment, and the expected impact of growth in the medium and long term of that investment. BRI debt financing is expected significantly increase PPG debt in a number of countries. The paper provides estimates for both the medium and the long term. In the medium term, defined as the period 2019-2023, debt financing of BRI investment is expected to be fully disbursed while the full growth impact of BRI related infrastructure is not entirely realized. In this initial phase, around one-third of assessed BRI-recipient countries are estimated to face elevated debt vulnerabilities post- BRI, several of which have already high debt vulnerabilities. The impact of BRI on public debt would improve over the longer term under the assumption of a sustained negative interest rate-growth differential and in the absence of the materialization of BRI related fiscal risks. Still, debt to GDP ratio is expected to remain higher in one-third of countries (11 out of 30 with available data).
 
 https://doi.org/10.1596/1813-9450-8891
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

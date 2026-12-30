@@ -69,12 +69,12 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 538）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 545）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 506）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -84,12 +84,12 @@ https://doi.org/10.24294/jipd.v3i1.1123
 This study aims to analyze if the development of infrastructure connectivity with the Belt and Road Initiative (BRI) has contributed to improving the trade integration of the country of Bosnia and Herzegovina with the regional and extra-regional partners. The paper puts Bosnia and Herzegovina in the center of the Western Balkans economy but also in the middle of a complex institutional structure, and it proposes a BRI Connectivity Intensity Index, as well as the estimation of augmented gravity models of bilateral trade flows with 14 partners between 2005 and 2023. The empirical approach includes Poisson pseudo-maximum likelihood estimation, region fixed effects, interaction specifications, excluding China, and using a robustness sample after 2010. The results from the preferred region-fixed-effects model yield a statistically significant and positive coefficient of BRI of 2.050 (p = .019), and the China-excluded specification also shows a positive and stronger coefficient for BRI. There is evidence that connectivity-related infrastructure can lower trade friction and help promote regional trade integration, especially in cases where there is a baseline lack of infrastructure. The paper adds to the BRI literature by introducing a continuous and time-varying treatment-intensity measure, instead of the traditional dummy variable, and to the gravity-model literature by incorporating infrastructure connectivity as a link to trade resilience in a small transition economy.
 
 https://doi.org/10.62900/bdc.202601023
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 232）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 231）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
@@ -110,4 +110,4 @@ China’s commercial ties with the outside world have long been symbolized by th
 
 https://openalex.org/W2514923130
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

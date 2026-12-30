@@ -110,11 +110,13 @@ In 2015, China proposed including the corridor as part of its vision for the Bel
 The proposed corridor will cover 1.65 million square kilometres, encompassing an estimated 440 million people in China's Yunnan province, Bangladesh, Myanmar, and West Bengal in Eastern India through the combination of road, rail, water, and air linkages in the region. The BCIM envisages greater market access for goods, services, and energy; elimination of non-tariff barriers; better trade facilitation; investment in infrastructure development; and joint exploration and development of mineral, water, and other natural resources.
 
 来源：https://en.wikipedia.org/wiki/BCIM_Economic_Corridor
-### Belt and Road Construction Leadership Group
+### Bulgaria–China relations
 
-The Belt and Road construction leadership group (Chinese: 国家推进“一带一路”建设工作领导小组) (also called Leading Group for Promoting the Belt and Road Initiative) is the deliberative and coordinating body of the State Council to promote the Belt and Road Initiative. State Council leader Han Zheng is the core and the China National Development and Reform Commission is the main body.
+Bulgaria–China relations are foreign relations between Bulgaria and China. Bulgaria's communist administration recognized the People's Republic of China on October 3, 1949, as the second country to do so with both countries established diplomatic relations the next day.
+Bulgaria joined the Belt and Road Initiative in 2015.
+In 2019, Bulgaria and China raised their characterization of their mutual foreign relations to a strategic partnership.
 
-来源：https://en.wikipedia.org/wiki/Belt_and_Road_Construction_Leadership_Group
+来源：https://en.wikipedia.org/wiki/Bulgaria%E2%80%93China_relations
 ### China–Suriname relations
 
 China-Suriname relations are the bilateral relations between the Republic of Suriname and the People's Republic of China. China has an embassy in Paramaribo. Suriname has an embassy in Beijing.
@@ -149,9 +151,7 @@ Green finance is officially promoted as an important feature of the Belt and Roa
 - 2026-10-09 · Brief · China Poverty and Equity Brief : October 2026
 。http://documents.worldbank.org/curated/en/099543104212530170
   摘要：By its official poverty standard, China eliminated extreme poverty in 2021. Yet, an estimated 21.3 percent of the population still lived below $8.30 a day (2021 PPP) in 2022, a higher living standard benchmark used by the World Bank to compare progress across countries. Poverty reduction at the $8.30-a-day line has broadly kept pace with economic growth. A key dynamic underpinning this close association between aggregate growth and welfare improvements has been a healthy labor market characterized by low unemployment and strong wage growth. According to official statistics, real wage growth of staff and workers in urban non-private units, establishments that account for roughly one-third of urban employment, averaged around 7.9 percent a year between 2011 and 2019. This growth nearly halved to an average of 4.1 percent between 2022 and 2025, consistent with broader signs of labor market softening as China's economic growth has slowed. Looking ahead, sustaining poverty reduction gains will depend on maintaining labor market conditions that allow the benefits of growth to continue reaching lower-income households.
-- 2026-10-01 · Brief · Macro Poverty Outlook for China : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099258110202621760
-  摘要：China’s growth slowed after a strong start to 2026, as weak consumption and property investment offset resilient exports and high-tech investment. Growth is projected at 4.5 percent in 2026 and 4.3 percent in 2027, supporting continued reductions in poverty. Rebalancing growth toward domestic demand will require stronger household support and private confidence, alongside measures to contain property and local fiscal risks.
-- 2026-10-01 · Brief · Macro Poverty Outlook for China : Annual Meetings 2026。http://documents.worldbank.org/curated/en/099506310142618761
-  摘要：China’s growth slowed after a strong start to 2026, as weak consumption and property investment offset resilient exports and high-tech investment. Growth is projected at 4.5 percent in 2026 and 4.3 percent in 2027, supporting continued reductions in poverty. Rebalancing growth toward domestic demand will require stronger household support and private confidence, alongside measures to contain property and local fiscal risks.
+- 2026-12-09 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Low Carbon Transition of Urban Mobility in Yichang (Hubei) - P172388（项目：CN-Low Carbon Transition of Urban Mobility in Yichang (Hubei) -- P172388）。http://documents.worldbank.org/curated/en/099120826201014095
+- 2026-12-09 · Project Information Document · Updated Project Information Document (PID) - Yellow River Basin Circular Rural Development Project - P518265（项目：CN-Yellow River Basin Circular Rural Development Project -- P518265）。http://documents.worldbank.org/curated/en/099120926100031746
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

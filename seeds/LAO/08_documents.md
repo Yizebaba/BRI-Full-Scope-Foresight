@@ -74,7 +74,7 @@ The economic corridor connects several cities in Southern China with the major c
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Indochina_Peninsula_economic_corridor
 ### Lancang–Mekong Cooperation
 
-Lancang-Mekong Cooperation (LMC) is a multilateral format established in 2016 for cooperation between the riparian states of the Lancang River and Mekong River. The Lancang is the part of the Mekong that flows through China. Cambodia, Laos, Myanmar, Vietnam and Thailand are five downstream countries of the Mekong River.
+Lancang-Mekong Cooperation (LMC) is a multilateral format established in 2016 for cooperation between the riparian states of the Lancang River and Mekong River. The Lancang is the part of the Mekong that flows through China, Cambodia, Laos, Myanmar, Vietnam and Thailand are five downstream countries of the Mekong River.
 
 来源：https://en.wikipedia.org/wiki/Lancang%E2%80%93Mekong_Cooperation
 
@@ -137,4 +137,4 @@ If current trajectories continue there will be no elephants left in Laos by the 
 
 https://openalex.org/W3005905567
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

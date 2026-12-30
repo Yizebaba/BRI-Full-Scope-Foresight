@@ -92,4 +92,4 @@ China-Latin America relations
 - 2026-11-04 · Climate Co-Benefits Assessment · Climate Finance Assessment (P512096)（项目：EC-Ecuador Resilient Infrastructure Project -- P512096）。http://documents.worldbank.org/curated/en/099110426161022659
 - 2026-10-28 ·  · Ecuador - Resilient Gas to Power Generation Project : Concept Environmental and Social Review Summary（项目：EC-Ecuador Resilient Gas to Power Generation Project -- P519041）。http://documents.worldbank.org/curated/en/099525012082616694
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

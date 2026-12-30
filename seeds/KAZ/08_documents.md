@@ -6,7 +6,7 @@
 
 Kazakhstan, officially the Republic of Kazakhstan, is a landlocked country situated primarily in Central Asia, with a portion of its territory extending into Eastern Europe. It borders Russia to the north and west, China to the east, Kyrgyzstan to the southeast, Uzbekistan to the south, and Turkmenistan to the southwest, and it has a coastline along the Caspian Sea. The capital is Astana, and the country's largest city and principal cultural and economic center is Almaty, which served as the capital until 1997.
 Kazakhstan is the world's ninth-largest country by land area and the largest landlocked country. Hilly plateaus and plains account for nearly half its vast territory, with lowlands composing another third; its southern and eastern frontiers are composed of mountainous regions. Kazakhstan has a population of 20.6 million and one of the lowest population densities in the world, with fewer than 8 people per square kilometre (21 people/mi2). Ethnic Kazakhs constitute a majority, while ethnic Russians form a significant minority. Officially secular, Kazakhstan is a Muslim-majority country with a sizeable Christian community.
-Kazakhstan has been inhabited since the Paleolithic era. In antiquity, various nomadic Iranian peoples such as the Saka, Massagetae, and Scythians. Turkic nomads entered the region from the sixth century onwards. In the 13th century, the area was subjugated by the Mongol Empire under Genghis Khan. Following the disintegration of the Golden Horde in the 15th century, the Kazakh Khanate was established over an area roughly corresponding with modern Kazakhstan. By the 18th century, the Kazakh Khanate had fragmented into three jüz (tribal divisions), which were gradually absorbed and conquered by the Russian Empire; by the mid-19th century, all of Kazakhstan was nominally under Russian rule. Following the 1917 Russian Revolution and subsequent Russian Civil War, it became an autonomous republic of the Russian SFSR within the Soviet Union. Its status was elevated to that of a union republic in 1936. The Soviet government settled Russians and other ethnicities in the republic, which resulted in ethnic Kazakhs being a minority during the Soviet era. Kazakhstan was the last constituent republic of the Soviet Union to declare independence in 1991 during its dissolution.
+Kazakhstan has been inhabited since the Paleolithic era. In antiquity, it was inhabited by various nomadic Iranian peoples such as the Saka, Massagetae, and Scythians. The Turkic nomads started spreading across the region from the sixth century CE onwards. In the 13th century, the area was subjugated by the Mongol Empire under Genghis Khan. Following the disintegration of the Golden Horde in the 15th century, the Kazakh Khanate was established over an area roughly corresponding with modern Kazakhstan. By the 18th century, the Kazakh Khanate had fragmented into three jüz (tribal divisions), which were gradually absorbed and conquered by the Russian Empire; by the mid-19th century, all of Kazakhstan was nominally under Russian rule. Following the 1917 Russian Revolution and subsequent Russian Civil War, it became an autonomous republic of the Russian SFSR within the Soviet Union. Its status was elevated to that of a union republic in 1936. The Soviet government settled Russians and other ethnicities in the republic, which resulted in ethnic Kazakhs being a minority during the Soviet era. Kazakhstan was the last constituent republic of the Soviet Union to declare independence in 1991 during its dissolution.
 Kazakhstan dominates Central Asia both economically and politically, accounting for 60% of the region's GDP, primarily through its oil and gas industry; it also has vast mineral resources, ranking among the highest producers of iron and silver in the world. Kazakhstan also has the highest Human Development Index ranking in the region. It is a unitary constitutional republic; however, its government is authoritarian. Nevertheless, there have been incremental efforts at democratization and political reform since the resignation of Nursultan Nazarbayev in 2019, who had led the country since independence. Kazakhstan is a member state of the United Nations (UN), World Trade Organization (WTO), the World Health Organization (WHO), Commonwealth of Independent States (CIS), Shanghai Cooperation Organization (SCO), Eurasian Economic Union (EAEU), Collective Security Treaty Organization (CSTO), Organization for Security and Cooperation in Europe (OSCE), Organization of Islamic Cooperation (OIC), Organization of Turkic States (OTS), International Organization of Turkic Culture and Special Guest status with the Council of Europe Parliamentary Assembly.
 
 来源：https://en.wikipedia.org/wiki/Kazakhstan（CC BY-SA 4.0）
@@ -168,22 +168,10 @@ Smagulova, Anar. "XVIII – XIX Centuries. In the Manuscripts of the Kazakhs of 
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Kazakhstan_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### 2017 Astana SCO summit
-
-The 2017 SCO summit  was the 17th annual summit of heads of state of the Shanghai Cooperation Organisation held between 7 - 10 June in Astana, Kazakhstan. The upgrading of the membership of India and Pakistan to full members was one of the major topics, beside from security related topics, the Belt and Road Initiative and economic cooperation.
-
-来源：https://en.wikipedia.org/wiki/2017_Astana_SCO_summit
-### China–Kyrgyzstan–Uzbekistan International Highway
-
-The China–Kyrgyzstan–Uzbekistan International Highway (CKU) is a transport corridor centered on Kyrgyzstan. It is envisioned to "interlink Pakistan, China and Kyrgyzstan, with strategic nodes extending to Uzbekistan, Tajikistan and Kazakhstan." 
-The corridor is a part of the Belt and Road Initiative and among the corridors and projects listed in a joint communiqué of state leaders attending the 2nd Belt and Road Initiative Forum in April 2019.
-
-来源：https://en.wikipedia.org/wiki/China%E2%80%93Kyrgyzstan%E2%80%93Uzbekistan_International_Highway
-
 ## 世界银行最新文件（Documents & Reports）
 
+- 2026-12-23 · Implementation Completion and Results Report · Kazakhstan - Second Irrigation and Drainage Improvement Project（项目：KZ-Second Irrigation and Drainage Improvement Project -- P086592）。http://documents.worldbank.org/curated/en/099122326114034092
+  摘要：Ratings of the Second Irrigation and Drainage Improvement Project for Kazakhstan were as follows: outcome was moderately satisfactory; Bank performance was moderately satisfactory; M&E quality was modest. Lessons and recommendations were: resolve readiness, phasing, and counterpart financing together before approval by using a phased or multiphase programmatic approach to finance ready packages and designs for later phases, securing a credible multi-year counterpart budget ring-fenced in the state budget with mitigation for currency and price risks, and agreeing disbursement arrangements such as full International Bank for Reconstruction and Development financing of eligible expenditures at design rather than as a late remedy; manage and measure irrigation as a service rather than as infrastructure by defining service standards for delivery schedules, volumes, timeliness, and equity, monitoring reliability and drainage from baseline, and using installed hydroposts and remote sensing for basin-level water accounting; ensure institutional sustainability through an explicit operating and financing model by designing indicators around enduring functions instead of named institutions, mapping responsibilities, staffing, budgets and fee flows at each level, embedding lifecycle maintenance including replacement of monitoring equipment, and linking fee levels to measured service to reinforce willingness to pay and reinvestment in operation and maintenance; sustain capacity building b
 - 2026-11-03 · Announcement · Announcement of IFC Supports Modern Agricultural Service Centers in Kazakhstan and the Kyrgyz Republic, Boosting Farm Productivity and Creating Jobs on November 3, 2026。http://documents.worldbank.org/curated/en/099229512082625708
   摘要：This press release announces on November 3, 2026, Eurasia Group secured to $33 million in financing from IFC, a member of the World Bank Group, to expand modern agricultural machinery distribution, maintenance, and farmer training networks across Kazakhstan and the Kyrgyz Republic. The investment aims to boost agricultural productivity, strengthen food security, and support an estimated 1,600 jobs, across both economies.
 - 2026-10-09 · Brief · Kazakhstan Poverty and Equity Brief : October 2026
@@ -207,12 +195,10 @@ The corridor is a part of the Belt and Road Initiative and among the corridors a
   摘要：Данная Рамочная программа партнёрства страны (CPF) представляет избранные экономические и финансовые показатели на 2026–2031 годы.
 - 2026-05-15 · Country Partnership Framework · Приложение 3. РАМОЧНАЯ СТРАТЕГИЯ ПАРТНЕРСТВА С РЕСПУБЛИКОЙ КАЗАХСТАН (СП) – Матрица результатов: Логика воздействия и краткосрочное бизнес-планирование（项目：KZ-Kazakhstan Country Partnership Framework FY26-31 -- P505543）。http://documents.worldbank.org/curated/en/099044006122637622
   摘要：Эта Рамочная рамка партнёрства страны (CPF) представляет рамки результатов: логику вмешательства и краткосрочное бизнес-планирование.
-- 2026-05-15 · Country Partnership Framework · Комплексный социально-экономический анализ по Казахстану: переход к статусу страны с высоким уровнем дохода и низкоуглеродной экономикой （项目：KZ-Kazakhstan Country Partnership Framework FY26-31 -- P505543）。http://documents.worldbank.org/curated/en/099038006122626838
-  摘要：Эта упрощённая диагностика представляет шесть приоритетов для перехода Казахстана к экономике с высоким уровнем дохода и низким уровнем углерода, обновляя анализ первого поколения Streamlined Country Diagnostic (SCD), подготовленного в 2018 году. Шесть приоритетов организованы в два столпа. Столп 1 — «Более конкурентоспособная и основанная на знаниях экономика для поддержки процветания людей», который имеет следующие приоритеты: (i) развитие более конкурентоспособных рынков, (ii) укрепление макрофискального управления и институциональной среды, и (iii) усиление человеческого капитала. Столп 2 — Усиление физического капитала для устойчивого низкоуглеродного перехода, которое имеет следующие приоритеты: (i) ускорение перехода к зеленой энергетике, (ii) укрепление связности и (iii) развитие климатически разумного управления природными ресурсами. Приоритеты должны быть инклюзивными для людей и мест, а изменение климата — пересекающимся. Определённые приоритетные направления должны выполняться одновременно и с неотложностью для повышения производительности и продвижения более справедливого пути роста.
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 232）
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 236）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
@@ -232,7 +218,7 @@ https://doi.org/10.37890/jwt.vi67.198
 （无摘要）
 
 https://doi.org/10.37178/ca-c.20.1.07
-### Kazakhstan as Logistics Linchpin in the Belt and Road Initiative（2020，Euro-Asian Studies，被引 14）
+### Kazakhstan as Logistics Linchpin in the Belt and Road Initiative（2020，Euro-Asian Studies，被引 15）
 
 （无摘要）
 
@@ -247,10 +233,10 @@ https://doi.org/10.53880/2744-2454.2023.3.1.33
 （无摘要）
 
 https://doi.org/10.1007/978-981-13-2998-2_17
-### The Belt and Road Initiative: Case of Kazakhstan（2019，Series on China's belt and road initiative，被引 5）
+### The Belt and Road Initiative: Case of Kazakhstan（2019，Series on China's Belt and Road Initiative，被引 5）
 
 （无摘要）
 
 https://doi.org/10.1142/9789811203275_0005
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

@@ -138,7 +138,7 @@ https://doi.org/10.26689/pbes.v3i6.1716
 （无摘要）
 
 https://doi.org/10.1007/978-981-97-5640-7_9
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
@@ -153,15 +153,15 @@ https://doi.org/10.4324/9780367853235-14-18
 China's Belt and Road Initiative aims to improve connectivity between China and more than 70 countries through infrastructure investment and regional cooperation. The initiative has the potential to accelerate significantly the rate of economic integration and development in the region, as trade costs decline. The goals of this paper are to (i) study the impacts of infrastructure improvements on Belt and Road Initiative and non–Belt and Road Initiative countries' trade flows, growth, and poverty; and (ii) suggest policies that would help maximize gains from the Belt and Road Initiative–induced trade cost declines. The analysis captures the trade costs reductions as a result of infrastructure improvements. The findings indicate that the Belt and Road Initiative would be largely beneficial. First, global income increases by 0.7 percent (in 2030 relative to the baseline). This translates into almost half a trillion dollars in 2014 prices and market exchange rates. The Belt and Road Initiative area captures 82 percent of the gain, with the largest percent gains in East Asia. Second, globally, the Belt and Road Initiative could contribute to lifting 8.7 million people from extreme poverty and 34 million from moderate poverty. Third, the initiative would lead to a modest increase in global carbon dioxide emissions, with a complex set of positive and negative outcomes at the national level for other types of emissions.
 
 https://doi.org/10.1596/1813-9450-8814
-### Understanding China’s Belt and Road Initiative（2024，Asia in transition，被引 76）
+### Understanding China’s Belt and Road Initiative（2024，Asia in Transition，被引 75）
 
 This open access book provokes critical thinking regarding the most ambitious Chinese project since the founding of the People’s Republic of China
 
 https://doi.org/10.1007/978-981-99-9633-9
-### Motivation behind China’s ‘One Belt, One Road’ Initiatives and Establishment of the Asian Infrastructure Investment Bank（2016，Journal of Contemporary China，被引 687）
+### Motivation behind China’s ‘One Belt, One Road’ Initiatives and Establishment of the Asian Infrastructure Investment Bank（2016，Journal of Contemporary China，被引 692）
 
 The ‘One Belt, One Road’ (OBOR) initiatives form the centerpiece of the Chinese leadership’s new foreign policy. The OBOR initiatives are a reflection of China’s ascendance in the global arena, economically, politically, and strategically. Developing inter-connectivity of infrastructure development forms a central part of China’s OBOR initiatives. The Asian Infrastructure Investment Bank (AIIB) aims to facilitate and accelerate infrastructure improvement in the region by providing capital loans and technical services. The AIIB will serve as the spearhead of China’s OBOR initiatives. The AIIB and OBOR initiatives have put China at the center of geoeconomics and geopolitics in the region and beyond, a position from which it hopes to strengthen its economic ties with other Asian countries. The new Silk Road initiatives also provide a channel for Chinese companies and capital to invest in other countries by leveraging China’s strengths in infrastructure development, financial power and manufacturing capacity. The OBOR initiatives and the AIIB could change the economic and political landscape of Asia, the most dynamic and economically vibrant region of the twenty-first century. However, China faces serious challenges, both internally and externally, in implementing these initiatives.
 
 https://doi.org/10.1080/10670564.2016.1245894
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

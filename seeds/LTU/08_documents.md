@@ -128,7 +128,7 @@ https://doi.org/10.4324/9780429031045
 the chinese one belt one road (obor) initiative often referred to as the new silk road (nsr), seems to be the greatest endeavour of our times in terms of economy, politics and logistics. the study aimed to examine the potential of poland, belarus, lithuania, latvia, estonia and russia to participate in the nsr. the method applied was comparative analysis including both quantitative and qualitative studies. the juxtaposition of data from the intensity of global integration enabled assessment of the potential negative consequences of non-participation of the countries in the nsr. in turn, the analysis of specific indicators of trade integration, the intensity of global integration and the logistics performance of the researched part of europe has made it possible to answer the question about the most promising variants of the nsr.
 
 https://doi.org/10.3846/16111699.2017.1404488
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 538）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 545）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
@@ -143,15 +143,15 @@ https://doi.org/10.26886/2524-101x.7.2.2021.2
 Republic does not agree with EU redistribution system according to refugee quotas and will defend its postition 12 Lithuanian Minister of Foreign Affairs: Lithuania is a safe and reliable country 13 Polish President Duda: "Three Seas Initiative Summit" will be held in Warsaw due to "logistics and security reasons" 14 Polish Prime Minister: Historic day of importing LNG from U.S. 15 Financial and Economic Information 15 Overview of technological innovation capacity of CEE countries 21 TAROM expects to launch direct flights to China 23 Net profits of PPF group tripled in 2016 24 Higher record of growth for annual monthly salary in Czech Republic 25 Financial Times: Macedonia featured by strong technological innvation capacity 27 Serbian Minister of Economy: FDI in 2016 exceeds 1.9 billion EUR 28 IMF urges Slovenia to reform and privatise 28 Bank of Albania: Foreign enterprises revenue increase 01 Interview 01 Croatian Deputy Prime Minister Martina Dalic: Three Seas Initiative and "Belt and Road" Initiative are complementary
 
 https://openalex.org/W7211440831
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 506）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

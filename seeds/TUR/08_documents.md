@@ -158,16 +158,16 @@ Emba Hunutlu power station is a 1320 MW coal fired power station in Turkey in Ad
 （无摘要）
 
 https://doi.org/10.2307/j.ctv1rcf2bf.16
-### Belt and Road Initiative: Challenges and Prospects for Turkey（2020，AYBU AVESIS，被引 0）
-
-（无摘要）
-
-https://openalex.org/W7132749439
 ### TURKEY AND ONE BELT ONE ROAD INITIATIVE（2018，AYBU AVESIS，被引 0）
 
 （无摘要）
 
 https://openalex.org/W7132171435
+### Belt and Road Initiative: Challenges and Prospects for Turkey（2020，AYBU AVESIS，被引 0）
+
+（无摘要）
+
+https://openalex.org/W7132749439
 ### CHINESE BELT AND ROAD INITIATIVE AND TURKEY’S MIDDLE CORRIDOR（2020，Modern Oriental Studies，被引 1）
 
 （无摘要）
@@ -194,4 +194,4 @@ https://doi.org/10.1108/apjba-09-2024-0510
 
 https://openalex.org/W7238646893
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

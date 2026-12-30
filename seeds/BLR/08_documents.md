@@ -16,7 +16,7 @@ The country has been a member of the United Nations since its founding and has j
 
 ### Belarus–China relations
 
-Relations between Belarus and the People's Republic of China have been generally positive, with Belarusian President Alexander Lukashenko advocating that Belarus should take an approach of "understanding China, learning from China, and approaching China."
+Belarus and the People's Republic of China established diplomatic relations in October 1949. Relations have been generally positive, with Belarusian President Alexander Lukashenko advocating that Belarus should take an approach of "understanding China, learning from China, and approaching China."
 
 
 == History ==
@@ -27,7 +27,7 @@ Belarus plays an essential role in the Digital Silk Road. Even in the era of Wes
 In July 2015, Belarus became an observer in the Shanghai Cooperation Organisation (SCO). Trade relations between the two countries have grown. In particular, Belarus markets agricultural and food products to China, where they have significant popularity.
 Belarus was one of 53 countries that in June 2020 supported China's Hong Kong national security law at the United Nations Human Rights Council.
 At the 2022 China–Belarus summit, the countries agreed to form an all-weather comprehensive strategic partnership. Lukashenko traveled to Beijing for the 2023 Belarus–China Summit, during which the countries agreed to create a free trade zone in Belarus in 2023. On March 1, 2023, Lukashenko and Xi jointly called for the "soonest possible" peace deal in the Russian invasion of Ukraine, stating their "deep concern about the development of the armed conflict in the European region and extreme interest in the soonest possible establishment of peace in Ukraine".
-In July 2024, Belarus became a full member in the SCO. The same month, the People's Liberation Army and the Armed Forces of Belarus conducted joint military exercises a few kilometers from the Belarus–Poland border.
+In July 2024, Belarus became a full member in the SCO. The same month, the People's Liberation Army and the Armed Forces of Belarus conducted joint military exercises a few kilometers from the Belarus–Poland border. In December 2026, Belarus Security Council State Secretary Alexander Volfovich visited China, where he met Central Political and Legal Affairs Commission Secretary Chen Wenqing, who announced an expansion of security ties with Belarus. 
 
 
 == Political stances ==
@@ -135,4 +135,4 @@ The Belt and Road Initiative (BRI), launched in 2013, is one of the most ambitio
 
 https://doi.org/10.3390/urbansci9120530
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

@@ -46,14 +46,6 @@ China's opening of diplomatic relations with Niue may be seen within the wider c
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Niue_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### Dates of establishment of diplomatic relations with the People's Republic of China
-
-Since its founding in 1949, the People's Republic of China (PRC) has had a diplomatic tug-of-war with its rival in Taiwan, the Republic of China (ROC). Throughout the Cold War, both governments claimed to be the sole legitimate government of all China and allowed countries to recognize either one or the other. Until the 1970s, most Western countries in the Western Bloc recognized the ROC while the Eastern Bloc and Third World countries generally recognized the PRC. This gradually shifted and today only 11 UN member states recognize the ROC while the PRC is recognized by the United Nations, as well as 181 UN member states (including 18 G20 member states), Cook Islands, Niue and the State of Palestine. The PRC maintains the requirement of recognizing its view of the One China policy to establish or maintain diplomatic relations.
-
-来源：https://en.wikipedia.org/wiki/Dates_of_establishment_of_diplomatic_relations_with_the_People%27s_Republic_of_China
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2015-09-15 · Working Paper · Country data report for Niue, 1996-2014。http://documents.worldbank.org/curated/en/802641468195834869
@@ -104,4 +96,4 @@ Chinese investment abroad has grown significantly in connection with the Belt an
 
 https://doi.org/10.1162/asep_a_00861
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

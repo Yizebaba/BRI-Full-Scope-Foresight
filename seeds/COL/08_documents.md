@@ -92,4 +92,4 @@ Immigration to China
 - 2026-12-03 · Announcement · Announcement of World Bank Group and BBVA Spark Partner to Expand Financing for Innovative Companies in Colombia on December 3, 2026。http://documents.worldbank.org/curated/en/099702012072653238
   摘要：This press release announces a financing deal worth up to 100 million dollar to support BBVA Spark in expanding access to credit for innovative and technology-based companies. The initiative aims to foster innovation, promote economic development, and create quality jobs in the country.
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

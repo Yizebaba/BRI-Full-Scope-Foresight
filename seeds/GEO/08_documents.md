@@ -74,7 +74,7 @@ Georgia–Hong Kong relations
 
 ## 学术论文（OpenAlex）
 
-### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 16）
+### Belt and Road Initiative: Implications for Georgia and China-Georgia Economic Relations（2017，，被引 17）
 
 （无摘要）
 
@@ -99,7 +99,7 @@ https://doi.org/10.5296/ber.v9i1.14438
 Almost two years after the Belt and Road Forum held in Tbilisi in November 2017, this article provides an overview of the development of transit infrastructure in Georgia and its relevance to the entire region. To challenge mainstream accounts of the Belt and Road Initiative, which are characterised by a bird#s eye view of logistical connectivity and geopolitical arrangements, the author focuses closely on the construction of one infrastructure project: the Georgian section of the Baku-Tbilisi-Kars railway. This project preceded the inception of the BRI, but has nevertheless come to be described as one of the key components of the middle corridor passing through Georgia. By mapping some of the conflicts and frictions that have appeared in and around the infrastructure’s development, what emerges is a much more complex picture of the making of global connections, one characterised by the intertwining of past histories and shaped by the interaction between local events and transnational relations.
 
 https://doi.org/10.3929/ethz-b-000368298
-### CAUCASIAN TANDEM AND THE BELT AND ROAD INITIATIVE（2018，Central Asia and the Caucasus，被引 8）
+### CAUCASIAN TANDEM AND THE BELT AND ROAD INITIATIVE（2018，Central Asia and the Caucasus，被引 9）
 
 The paper discusses the issues of the joint role of Azerbaijan and Georgia, or the “Caucasian Tandem,” in Beijing’s Belt and Road Initiative global project. Proceeding from the Caucasian Tandem’s experience in establishing and operating the Silk Road Transport Corridor, the chief challenges of the Silk Road Economic Belt implementation are examined. In the context of the Russian geopolitical theory of Eurasianism and the historical experience of overcoming the Moscow-driven challenges in establishing the Silk Road Transport Corridor, the article analyzes potential hindrances in implementing the segment of the Silk Road Economic Belt that should traverse the Central Caucasus. Special emphasis is placed on the Russian project of the Greater Eurasian Partnership or Community, as a more broad-scale reinterpretation of the Eurasian Economic Union, which Moscow considers an alternative to Beijing’s Belt and Road Initiative project. A comparison of the major characteristics of Russia’s and China’s economic models allowed to determine that the Eurasian Economic Union, and all the more so the Greater Eurasian Partnership or Community, is unable to compete with the Belt and Road Initiative, although it can create certain geopolitical obstacles to its implementation. The paper substantiates that in order to increase the efficiency of functioning of the Central Caucasian segment of the Silk Road Economic Belt, it is essential to transit from the alternative economic corridor paradigm (which is of a confrontational nature) to a paradigm of their mutual complementarity (which is of a healthy competitive nature). The mutual complementarity paradigm aims to harmonize the development of the corridors under consideration. Such an approach to economic corridors was once proposed to weaken the confrontational character of the transport and energy corridors traversing Russia and the Central Caucasus. The Caucasian Tandem successfully plays the role of a transport and energy hub in the S
 
@@ -109,10 +109,10 @@ https://openalex.org/W7220278652
 Georgia is the only country in the CAC region that can access markets around the world through its own seaports and thus less dependent on China’s BRI overland corridors for trade, investment and growth. Nevertheless, the Georgian government is investing in the one BRI corridor China, Europe route that passes through the Caucuses, partly because it provides a faster route to China. The potential for larger volume of Chinese transit cargo on this route may also be attractive given its desire to become a major transit and trading hub in the region. With greater people-to-people contact between China and Georgia, there could also be greater access to China’s outward FDI under the BRI that would bring with it capital, better technology as well as managerial and marketing know-how. Chinese private firms are already investing in Tbilisi, Kutaisi and other areas in the country. Georgia’s liberal investment and trade regime, especially its free trade agreements with the European Union (EU), China, Turkey, and its location, make it eminently suited for such FDI inflows, including participation in China-centric Global Value Chains (GVCs). This note assesses the potential impact of BRI over connectivity and the Georgian economy. It looks at how, if fully implemented globally, the BRI is expected to achieve better transport connections and greater economic integration of participating BRI countries, discusses improvements in Georgia’s cross-border transport, electricity and ICT infrastructure to-date, and the potential impact of the completion of BRI transport projects on lowering Georgia’s shipment time. It further looks at the likely economic impact of BRI reductions in shipment time on exports, FDI and GDP, the within-country regional distribution of that impact and how complementary polices can enhance the positive impact, mitigate risks and reduce regional inequity. Finally, it also examines the fiscal risk of scaling-up investment in BRI projects in the coming years witho
 
 https://doi.org/10.1596/34122
-### Georgia as a Transit Hub and its Increasing Potential in the Implementation of the Belt and Road Initiative（2017，，被引 5）
+### Capitalizing on the Logistical Future: Discounting Uncertainty in the Georgian Belt and Road Initiative（2025，Bristol University Press eBooks，被引 1）
 
 （无摘要）
 
-https://openalex.org/W2997395323
+https://doi.org/10.51952/9781529240665.ch011
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

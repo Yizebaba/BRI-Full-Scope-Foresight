@@ -113,25 +113,25 @@ https://doi.org/10.2478/vjeas-2018-0002
 Speaking at the 17th Annual Conference of the Chinese Institute of Food Science and Technology in Xian in October 2020, China’s top oenologist pronounced that natural wine is the future of the wine industry. While natural wine became “trendy” in the past decade, it is how wine was made in ancient times. What is natural wine, then? This tradition will be revisited, and we will explore the differences between natural, organic, and conventional wines in the vineyard and wine-making process. Perhaps, as a grape-variety-driven new world wine country, China should best look at some of its Belt and Road partners, which are old world wine countries and terroir-driven. This case study explores three countries along the Belt and Road to see how China can relate to their developments. Austria is the center of natural wine for Central Europe with a strong industry support. Its leadership in organic viticulture dates back to the Austrian philosopher, Rudolf Steiner (1861–1925), who is the founder of the biodynamic approach to agriculture. Another approach to natural wine is its neighboring Croatia with its old vines and traditional wine-making techniques but adopts a new form of marketing. Contrary to these two countries, with natural winemakers on the rise, is Slovakia, where the government has been trying to ban “unfiltered” wines along the way. In each case study, we will focus on the development of grape varietals, farming, terroir, marketing strategies, government and industry support, and challenges going forward. These countries are starting to import into China and have been well received. We will compare and contrast these elements with the China market and see how China can learn from them.
 
 https://doi.org/10.1201/9781003198147-8
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 232）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 231）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
+### Economic Policy Implications of the Belt and Road Initiative for CESEE and Austria（2018，RePEc: Research Papers in Economics，被引 18）
+
+The Belt and Road Initiative (BRI), a vision to revive the ancient 'Silk Road' by means of massive infrastructure investments throughout Eurasia and Africa, was first presented by China's President Xi Jinping in 2013. China has identified the region of Central East and Southeast Europe (CESEE) as the gateway to Western European markets. This was manifested by the investment in the Port of Piraeus (Greece) and the diplomatic initiative '16+1', comprising eleven EU Member States and five Western Balkan countries, which is interesting for Austria due to its strong economic relations with this region. The Policy Brief analyses the most recent developments in trade and investment activities of China, Austria and the EU in CESEE, which are compared to the state of infrastructure in the region in the areas of transport, energy, information and communication technology as well as finance. Overall, CESEE has a high need for infrastructure investments, particularly in the transport sector. Chinese loans and investments in the region are becoming more important, especially for the Western Balkan countries, which have limited access to EU grants. The paper concludes with seven policy areas for future cooperation between Austria and China. The Policy Note is based on a study conducted for the Embassy of the People's Republic of China in Austria.
+
+https://doi.org/10.13140/rg.2.2.21191.80806
 ### New Silk Road—A Geo-economic Assessment with a Focus on the European Region（2020，Springer eBooks，被引 4）
 
 （无摘要）
 
 https://doi.org/10.1007/978-3-030-43399-4_5
-### Economic Policy Implications of the Belt and Road Initiative for CESEE and Austria（2018，RePEc: Research Papers in Economics，被引 16）
-
-The Belt and Road Initiative (BRI), a vision to revive the ancient 'Silk Road' by means of massive infrastructure investments throughout Eurasia and Africa, was first presented by China's President Xi Jinping in 2013. China has identified the region of Central East and Southeast Europe (CESEE) as the gateway to Western European markets. This was manifested by the investment in the Port of Piraeus (Greece) and the diplomatic initiative '16+1', comprising eleven EU Member States and five Western Balkan countries, which is interesting for Austria due to its strong economic relations with this region. The Policy Brief analyses the most recent developments in trade and investment activities of China, Austria and the EU in CESEE, which are compared to the state of infrastructure in the region in the areas of transport, energy, information and communication technology as well as finance. Overall, CESEE has a high need for infrastructure investments, particularly in the transport sector. Chinese loans and investments in the region are becoming more important, especially for the Western Balkan countries, which have limited access to EU grants. The paper concludes with seven policy areas for future cooperation between Austria and China. The Policy Note is based on a study conducted for the Embassy of the People's Republic of China in Austria.
-
-https://doi.org/10.13140/rg.2.2.21191.80806
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
 https://doi.org/10.1016/j.ememar.2019.100629
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

@@ -78,17 +78,17 @@ Foreign relations of China
 
 ## 学术论文（OpenAlex）
 
-### The Belt and Road Initiative: Reshaping economic geography in Central Asia?（2020，Journal of Development Economics，被引 134）
+### The Belt and Road Initiative: Reshaping economic geography in Central Asia?（2020，Journal of Development Economics，被引 137）
 
 （无摘要）
 
 https://doi.org/10.1016/j.jdeveco.2020.102441
-### Infrastructure and the Politics of African State Agency: Shaping the Belt and Road Initiative in East Africa（2022，Chinese Political Science Review，被引 129）
+### Infrastructure and the Politics of African State Agency: Shaping the Belt and Road Initiative in East Africa（2022，Chinese Political Science Review，被引 130）
 
 Infrastructure development has experienced a political renaissance in Africa and is again at the centre of national, regional, and continental development agendas. At the same time, China has been identified by African policy-makers as a particularly suitable strategic partner. As infrastructure has become a main pillar of Sino-African cooperation, there has been growing analytical interest in the role of African actors in shaping the terms and conditions and, by extension, the implementation of infrastructure projects with Chinese participation. This follows a more general African “agency turn” in China–Africa studies, which has shifted the research focus onto the myriad ways in which African state and non-state actors shape the continent's engagements with China. This article is situated within this growing body of literature and explores different forms of African state agency in the context of Tanzania's planned Bagamoyo port, Ethiopia's Adama wind farms, and Kenya’s Lamu port. We posit a non-reductionist and social-relational ontology of the (African) state which sees the state as a multifaceted and multi-scalar institutional ensemble. We show that the extent and forms of state agency exerted are inherently interrelated with and, thus, highly contingent upon concrete institutional, economic, political, and bureaucratic contexts in which African state actors are firmly embedded. In doing so, we make the case for a context-sensitive analysis of various spheres of state agency in particular conjunctures of Sino-African engagement.
 
 https://doi.org/10.1007/s41111-022-00214-8
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 506）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
@@ -98,17 +98,17 @@ https://doi.org/10.24294/jipd.v3i1.1123
 Has the Belt and Road Initiative (BRI), launched by China in 2013, changed the perception of China among local actors in Central Asia? There are numerous internal problems and contradictions among the Central Asian countries and the region remains one of the least integrated in the world. This poses serious challenges to BRI but also offers opportunities for enhancing regional connectivity and integration. Although there has been some research and even more media coverage of BRI, little is known about how Central Asians perceive BRI. This chapter fills some of these gaps as we analyze the present state of relations between the Central Asian countries and China as well as collect and systematize perceptions of Beijing and BRI on the part of Central Asian stakeholders. The analysis focuses on economic cooperation, infrastructure and educational initiatives, as they as they are among the BRI’s main pillars. The main conclusion is that current attitudes towards China have been formed within the framework of bilateral relations that started in 1991, and there has so far been no major shift in the perception of China in Central Asia since BRI was launched. Whereas the broader public expects more economic opportunities from BRI and there has been more discussion of China’s role in Central Asia after 2013, local communities remain uninformed and weakly connected to the high-level interaction between the Chinese and Central Asian governments.
 
 https://doi.org/10.4324/9780429467172-5
-### Understanding China’s Belt and Road Initiative（2024，Asia in transition，被引 76）
+### Understanding China’s Belt and Road Initiative（2024，Asia in Transition，被引 75）
 
 This open access book provokes critical thinking regarding the most ambitious Chinese project since the founding of the People’s Republic of China
 
 https://doi.org/10.1007/978-981-99-9633-9
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 538）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 545）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 232）
+### The Belt and Road Initiative: What is in it for China?（2018，Asia & the Pacific Policy Studies，被引 236）
 
 China's outbound investment exceeded inbound investment for the first time in 2015. In years leading up this transition, a maturing demographic transition alongside slowing internal migration and diminishing returns to physical capital investment, all had a role in China's diminished competitiveness in low‐wage manufactured exports and the fading of the related growth model. In that context, the 2013 launch of the Belt and Road Initiative (BRI) took place in two stages in two developing countries, Kazakhstan and Indonesia. These launch choices, and the BRI in general are herein elaborated in terms of economic history, geography, and demography. The BRI in turn is considered to be aiming to foster the ongoing development of China, and in doing so also seeks to instigate new era development opportunity for other developing countries. One facilitation channel for the latter is China's concept of “patient capital,” essentially concessional capital, or foreign aid. For China that offers a means via which to internationalise the financial sector and also the Renminbi. Lessons from China's own use of foreign aid and economic development hence serve as an important reference for ongoing scoping of the shape and trajectory of the BRI. To that end, this article sheds light on what is in the BRI for China.
 
@@ -119,4 +119,4 @@ The search for a green and low-carbon economy has been a guide to current energy
 
 https://doi.org/10.3390/su11092682
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

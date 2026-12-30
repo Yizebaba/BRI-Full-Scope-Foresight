@@ -107,7 +107,7 @@ In August 2024, CPV general secretary Tô Lâm visited China, meeting Wang Hunin
 In April 2025, CCP General Secretary Xi Jinping visited Vietnam to reaffirm bilateral relations and to urge Vietnam to oppose "unilateral bullying" in response to US President Donald Trump's Liberation Day tariffs. Xi also met with General Secretary Tô Lâm and Vietnamese Prime Minister Phạm Minh Chính. During the visit, the two countries signed 45 agreements aimed at strengthening bilateral relations. These agreements covered a range of sectors, including supply chain integration, artificial intelligence, joint maritime patrols, and railway infrastructure development. On 30 April 2025, the 50th anniversary of the end of the Vietnam War, the PLA for the first time joined armies of Laos and Cambodia as part of Vietnam's military parade for the occasion. Vietnamese state media also disclosed for the first time that over 300,000 Chinese military personnel in North Vietnam provided assistance during the Vietnam War. On 2 September 2025, at the 80th National Day celebrations of Vietnam, the PLA joined the armies of Russia, Laos, and Cambodia in Vietnam's military parade to commemorate the day.
 In early 2026, Vietnam protested China's land reclamation and construction at Antelope Reef in the disputed Paracel Islands, where dredging and infrastructure, including plans for an airstrip and maritime facilities, could make it China's largest outpost in the South China Sea. The expansion raised regional security concerns, while China maintained its claim over the islands, reflecting ongoing tensions in the South China Sea with overlapping territorial and maritime claims.
 
-In April 2026, Tô Lâm visited China, which is the first overseas trip after he appointed as the Vietnamese president. The analysis said Lâm's visit will strengthen the China–Vietnam relationship. While meeting Lâm, Xi Jinping said that "Safeguarding the socialist system and the ruling status of the Communist Party constitutes the largest shared strategic interest of the two parties of China and Vietnam". In November 2026, Lâm visited Shenzhen to attend APEC China 2026. During the visit, he met with Xi, who told him that China and Vietnam were "comrades and brothers" and "should stand together all the more in turbulent times", while calling for cooperation on maritime issues.
+In April 2026, Tô Lâm visited China, which is the first overseas trip after he appointed as the Vietnamese president. The analysis said Lâm's visit will strengthen the China–Vietnam relationship. While meeting Lâm, Xi Jinping said that "Safeguarding the socialist system and the ruling status of the Communist Party constitutes the largest shared strategic interest of the two parties of China and Vietnam". In November 2026, Lâm visited Shenzhen to attend APEC China 2026. During the visit, he met with Xi, who told him that China and Vietnam were "comrades and brothers" and "should stand together all the more in turbulent times", while calling for cooperation on maritime issues. In December 2026, CPPCC National Committee Chairman Wang Huning visited Vietnam, where he met with various officials including General Secretary Tô Lâm, Prime Minister Lê Minh Hưng, National Assembly Chairman Trần Thanh Mẫn, Secretariat Permanent Member Trần Cẩm Tú and Vietnam Fatherland Front Chairwoman Bùi Thị Minh Hoài.
 
 
 == Economic relations ==
@@ -116,12 +116,7 @@ In 2004, China became Vietnam's largest trading partner. The trend as of 2024 is
 Vietnam's exports to China include crude oil, coal, coffee, and food, and China exports pharmaceuticals, machinery, petroleum, fertilizers, and automobile parts to Vietnam. Both nations are working to establish an "economic corridor" from China's Yunnan Province to Vietnam's northern provinces and cities and similar economic zones linking China's Guangxi Province with Vietnam's Lạng Sơn and Quang Ninh Provinces, and the cities of Hanoi and Haiphong. Air and sea links and a railway line have been opened between the countries, along with national-level seaports in the frontier provinces and regions of the two countries. Joint ventures have furthermore been launched, such as the Thai Nguyen Steel Complex, but the deal eventually fell through, resulting in the bankruptcy of state-owned Thai Nguyen Iron and Steel VSC and the withdrawal of the China Metallurgical Group Corporation from the project. Vietnam became able to export durian to China in 2022.
 Chinese investments in Vietnam have been rising since 2015, reaching US$2.17 billion in 2017.
 Vietnam joined the Belt and Road Initiative (BRI) in 2017.
-In 2018, protesters went on the streets in Vietnam against government plans to open new special economic zones, including one in Quang Ninh, near the Chinese border, which would allow 99-year land leases, citing concerns about Chinese dominance.
-In July 2025, China criticized a trade agreement that Vietnam reached with the United States, which imposed a tariff on the transshipment of non-Vietnamese good via Vietnam.
-As of 2026, Vietnam is China's biggest trading partner among the ASEAN countries.
-
-
-== Military relations
+In 2018, protesters went on the streets in Vietnam against government plans to open new special economic zones, including one in Quang Ninh, near the Chinese border, which would allow 99-year land lea
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Vietnam_relations（CC BY-SA 4.0）
 
@@ -135,7 +130,7 @@ The economic corridor connects several cities in Southern China with the major c
 来源：https://en.wikipedia.org/wiki/China%E2%80%93Indochina_Peninsula_economic_corridor
 ### Lancang–Mekong Cooperation
 
-Lancang-Mekong Cooperation (LMC) is a multilateral format established in 2016 for cooperation between the riparian states of the Lancang River and Mekong River. The Lancang is the part of the Mekong that flows through China. Cambodia, Laos, Myanmar, Vietnam and Thailand are five downstream countries of the Mekong River.
+Lancang-Mekong Cooperation (LMC) is a multilateral format established in 2016 for cooperation between the riparian states of the Lancang River and Mekong River. The Lancang is the part of the Mekong that flows through China, Cambodia, Laos, Myanmar, Vietnam and Thailand are five downstream countries of the Mekong River.
 
 来源：https://en.wikipedia.org/wiki/Lancang%E2%80%93Mekong_Cooperation
 ### Two Corridors, One Belt
@@ -219,4 +214,4 @@ https://doi.org/10.1016/j.cosust.2019.10.008
 
 https://doi.org/10.2139/ssrn.3932776
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

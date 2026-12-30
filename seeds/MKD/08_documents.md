@@ -63,7 +63,7 @@ China–Yugoslavia relations
 ### Budapest–Belgrade–Skopje–Athens railway
 
 The Budapest–Belgrade–Skopje–Athens railway, a China-CEE hallmark project (2014) of Beijing’s Belt and Road initiative, is a planned railway international connection in Central and Southeast Europe – between Budapest (Hungary), Belgrade (Serbia), Skopje (North Macedonia), Athens and its China-run port of Piraeus (Greece). Planned speed is up to 200 km/h (120 mph) depending on the sections: 160 km/h (99 mph) on the Hungarian section between Budapest and Serbia, 200 km/h (120 mph) between the Hungarian border and Belgrade and on most of the Belgrade-Niš section, while the current line between Thessaloniki and Athens is 200 km/h (120 mph) with upgrades to 160 km/h (99 mph) ongoing. The Chinese planners do not comment on the other tracks' realizable speeds. Originally, they spoke of up to 300 km/h (190 mph) throughout.
-The first section, the Budapest–Belgrade railway – a $2.89 billion, 350 km (220 mi) high-speed rail line – should have been finished in two years, but is lagging behind due to an EU investigation into possible violations of its public tendering requirements.
+The first section, the Budapest–Belgrade railway – a $2.89 billion, 350 km (220 mi) high-speed rail line –  has been finished.
 
 来源：https://en.wikipedia.org/wiki/Budapest%E2%80%93Belgrade%E2%80%93Skopje%E2%80%93Athens_railway
 ### Cooperation between China and Central and Eastern European Countries
@@ -89,12 +89,11 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
   摘要：North Macedonia has made measurable progress on gender equality over the past decade, yet the pace of change remains insufficient. The country ranked 58th on the 2024 Global Gender Gap Index, and at the current rate of improvement, it will take an estimated 57 years to achieve full gender parity. This report examines the structural drivers of gender disparities in North Macedonia's labor market, quantifies their economic costs, and analyzes the dynamics of reservation wages — the minimum pay a job seeker is willing to accept — to inform more effective policy responses.
 - 2026-06-23 · Report · Country Growth and Jobs Report - North Macedonia: Escaping the Middle-Income Trap （项目：MK-North Macedonia Growth and Jobs Report -- P507002）。http://documents.worldbank.org/curated/en/099062326092021406
   摘要：North Macedonia has achieved a remarkable economic ascent since independence, rising from lower- to upper middle-income status in under two decades. Yet for the past 17 years, the country has been stuck at that plateau. Convergence with EU income levels is slower than that of regional peers, and without reforms, GDP growth is projected to slow to just 2.4 percent by 2050 — far below the annual growth needed to fully converge with the EU within a generation.
-- 2026-06-05 · Report · FY 2026 North Macedonia Country Opinion Survey Report - Appendices。http://documents.worldbank.org/curated/en/099818106262622013
-  摘要：The Country Opinion Survey in North Macedonia assists the World Bank Group (WBG) in better understanding how stakeholders in North Macedonia perceive the WBG. It provides the WBG with systematic feedback from national and local governments, multilateral/bilateral agencies, media, academia, the private sector, and civil society in North Macedonia on 1) their views regarding the general environment in North Macedonia; 2) their overall attitudes toward the WBG in North Macedonia; 3) overall impressions of the WBG’s effectiveness and results, knowledge work and activities, and communication and information sharing in North Macedonia; and 4) their perceptions of the WBG’s future role in North Macedonia.
 - 2026-11-25 · Project Information Document · Updated Project Information Document (PID) - North Macedonia Building Resilient Integrated Digitally-Enabled Hospital and Long-Term Care Services Project - P518411（项目：MK-North Macedonia Building Resilient, Integrated, Digitally-Enabled Hospital and Long-Term Care Services Project -- P518411）。http://documents.worldbank.org/curated/en/099112526104529519
 - 2026-11-06 · Climate Co-Benefits Assessment · Climate Finance Assessment (P513182)（项目：MK-Improving Public Expenditure, Accountability and Tax Administration in North Macedonia (IMPACT) -- P513182）。http://documents.worldbank.org/curated/en/099110626132050539
 - 2026-09-24 · Implementation Completion Report Review · North Macedonia - Road Upgrading and Development Project（项目：MK-Road Upgrading and Development Project -- P149955）。http://documents.worldbank.org/curated/en/099092426125012964
 - 2026-08-25 · Agreement · Official Documents- Amendment to the Loan Agreement and Revised Withdrawal Schedule Following Cancellation for Loan 9454-MK.pdf（项目：MK-Building Effective, Transparent and Accountable Public Financial Management Institutions Project -- P176366）。http://documents.worldbank.org/curated/en/099082526091030880
+- 2026-08-14 · Program-for-Results Environmental and Social Systems Assessment · Final Environmental and Social Systems Assessment (ESSA) - Improving Public Expenditure Accountability and Tax Administration in North Macedonia (IMPACT) - P513182（项目：MK-Improving Public Expenditure, Accountability and Tax Administration in North Macedonia (IMPACT) -- P513182）。http://documents.worldbank.org/curated/en/099081426113567177
 
 ## 学术论文（OpenAlex）
 
@@ -103,12 +102,12 @@ Cooperation between China and Central and Eastern European Countries (China-CEE,
 The China Belt and Road Initiative (BRI) and the 17+1 cooperation platform, as an integral part of it, is the key framework for China's foreign policy towards most parts of the world, including the Western Balkans (WB). Through its global initiative and cooperation platform, China creates a range of opportunities for facilitating trade and increasing export, financial integration and greater Chinese investment, major infrastructure projects, as well as their funding. This chapter analyzes the real situation regarding these aspects in the WB countries, especially focused on North Macedonia. The analysis indicates that there has been some progress in co-operation, but the WB countries (excluding Serbia) have failed to maximize their interests either in bilateral co-operation or in the framework of the BRI initiative and the 17+1 platform. Conclusively, despite all the great expectations, the trade exchange, Chinese investments, and the realized infrastructure projects do not reach a significant level.
 
 https://doi.org/10.4018/978-1-7998-8021-9.ch011
-### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 232）
+### “One Belt, One Road”: China's New Global Strategy（2016，Journal of Contemporary East Asia Studies，被引 231）
 
 The “One Belt, One Road” (OBOR) initiative has been a topic of hot debate among Sinologists and pundits in recent years. What is the nature of this foreign policy and how is it implemented under the Xi Jinping administration? By examining China's OBOR initiative, this article argues that OBOR is not only a regional policy but a grand global strategy for achieving the “Chinese Dream”. While there is little chance that China will be able to create a large area of influence around the world, the potential impact on global politics cannot be overlooked.
 
 https://doi.org/10.1080/24761028.2016.11869094
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
@@ -123,20 +122,20 @@ https://openalex.org/W2514923130
 （无摘要）
 
 https://doi.org/10.1016/j.chieco.2021.101604
-### Moving the Green Belt and Road Initiative: From Words to Actions（2018，，被引 108）
+### Moving the Green Belt and Road Initiative: From Words to Actions（2018，，被引 110）
 
 （无摘要）
 
 https://openalex.org/W3016774441
+### Foreign Investment across the Belt and Road: Patterns, Determinants, and Effects（2018，World Bank, Washington, DC eBooks，被引 107）
+
+This paper examines the patterns and economic effects of foreign direct investment across the Belt and Road Initiative countries and assesses the potential role of the initiative in shaping the patterns and effects. Exploring cross-country bilateral transportation cost and foreign investment data, the analysis shows that, by reducing overall travel times and transportation costs, the proposed Belt and Road Initiative transportation network can pave the way for additional investments and increased growth in gross domestic product. But the magnitude of the effect varies significantly across source and destination countries. Aggregate foreign direct investment in Belt and Road Initiative countries is predicted to increase by around 5 percent, with regions such as Sub-Saharan Africa and East Asia and Pacific seeing greater potential gains. The increase in foreign direct investment can exert a positive effect on GDP, trade, and employment growth, especially for lower-income countries.
+
+https://doi.org/10.1596/1813-9450-8607
 ### Energy and Ecological Sustainability: Challenges and Panoramas in Belt and Road Initiative Countries（2018，Sustainability，被引 127）
 
 Innovation and globalization fosters a tendency towards multiparty collaboration and strategic contacts among nations. A similar path was followed by the Chinese administration in 2013, with its “Belt and Road Initiative” (BRI). The most important objective of the present fact-finding study was to demonstrate the links between economic growth, energy consumption, urbanization, gross fixed capital formation, trade openness, financial development and carbon emissions (ecological degradation) from a panel of 47 BRI economies, over a time span of 1980 to 2016. Dynamic panel estimations (dynamic ordinary least square (DOLS) and fully modified ordinary least square (FMOLS)) were engaged to examine the long-run links between the subjected variables. Synchronized outcomes for the full panel show that energy consumption, gross fixed capital formation, economic growth, financial development, and urbanization unfavorably led to environmental degradation (CO2 emissions). However, trade openness is negatively correlated with emissions. Furthermore, pairwise panel Granger causative estimations justified bi-directional links from all regressors towards CO2 emissions, except for trade openness, which had unidirectional ties with environmental quality. In cross-country, long-run assessments, different results were found, with CO2 emissions being greatly increased by economic growth in all countries and energy consumption in 30 countries; other predictors testified to some mixed interactions with CO2 emissions in the country-level examination. The reported investigation provides some noteworthy guiding principles and policy inferences aimed at governments and ecological supervisory administrations, suggesting assertive moves towards truncated used of carbon fossil fuels and dependency on renewable energy, establishing waste and water treatment plants, familiarizing themselves with the concept of a green economy, and making the general public aware of eco-friendly investments in BRI e
 
 https://doi.org/10.3390/su10082743
-### THE PLACE OF THE REPUBLIC OF NORTH MACEDONIA IN THE GEOPOLITICAL INTERESTS OF CHINA AFTER THE RENAMING PERIOD（2021，Horizons - International Scientific Journal，被引 0）
 
-The political and economic situation in the Republic of Nort Macedonia and the declarative commitments of the EU for the European future of the country, are a serious geopolitical challenge for the EU and an opportunity for the penetration of China's interests in the region. In fact, China's strategy is present in all Western Balkan countries and we can perceive it primarily through the One Belt One Road Initiative (OBOR) or known as the Belt and Road Initiative (BRI) and the 17+1 cooperation platform as a framework, for the implementation of Chinese projects. The above two serious projects contribute and have contributed to the change in the perception of China's foreign policy capacity. The Covid pandemic has only further strengthened China's influence globally, in the context of the global struggle for dominance in the production of vaccines against Covid 19. This paper aims to show how North Macedonia, as a small country, is positioned within the geostrategic interests of China expressed through the initiative known as the Belt and Road Initiative (BRI) and the 17+1 cooperation platform, but also in the context of the current Covid situation.
-
-https://doi.org/10.20544/horizons.a.29.2.21.p13
-
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

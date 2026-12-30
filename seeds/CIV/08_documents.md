@@ -4,7 +4,7 @@
 
 ## 国家概况（维基百科）
 
-Ivory Coast, also known as Côte d'Ivoire and officially as the Republic of Côte d'Ivoire, is a country on the southern coast of West Africa. Its capital city Yamoussoukro,  is located in the centre of the country, while its largest city and economic centre is the port city of Abidjan. It borders Guinea to the northwest, Liberia to the west, Mali to the north, Burkina Faso to the northeast, Ghana to the east, and the Atlantic Ocean's Gulf of Guinea to the south. With 33.2 million inhabitants in 2026, Ivory Coast is the third-most populous country in West Africa after Nigeria and Ghana. Its official language is French, and indigenous languages are also widely used, including Bété, Baoulé, Dyula, Dan, Anyin, and Cebaara Senufo. In total, there are around 78 languages spoken in Ivory Coast. The country has a religiously diverse population, including numerous followers of Islam, Christianity and traditional faiths often entailing animism.
+Ivory Coast or Côte d'Ivoire, officially the Republic of Côte d'Ivoire, is a country on the southern coast of West Africa. Its capital city Yamoussoukro,  is located in the centre of the country, while its largest city and economic centre is the port city of Abidjan. It borders Guinea to the northwest, Liberia to the west, Mali to the north, Burkina Faso to the northeast, Ghana to the east, and the Atlantic Ocean's Gulf of Guinea to the south. With 33.2 million inhabitants in 2026, Ivory Coast is the third-most populous country in West Africa after Nigeria and Ghana. Its official language is French, and indigenous languages are also widely used, including Bété, Baoulé, Dyula, Dan, Anyin, and Cebaara Senufo. In total, there are around 78 languages spoken in Ivory Coast. The country has a religiously diverse population, including numerous followers of Islam, Christianity and traditional faiths often entailing animism.
 Ivory Coast was traditionally home to several states, including Gyaaman, the Kong Empire, and Baoulé. The area became a protectorate of France in 1843 and was consolidated as a French colony in 1893 amid the Scramble for Africa. It achieved independence in 1960, led by Félix Houphouët-Boigny, who ruled the country until 1993. Relatively stable by regional standards, Ivory Coast established close political-economic ties with its West African neighbours while maintaining close relations with the West, especially France. Its stability was diminished by a coup d'état in 1999 and two civil wars—first between 2002 and 2007 and again during 2010–2011. It adopted a new constitution in 2016.
 Ivory Coast is a republic with strong executive power vested in its president. Through the production of coffee and cocoa, it was an economic powerhouse in West Africa during the 1960s and 1970s, then experienced an economic crisis in the 1980s, contributing to a period of political and social turmoil that extended until 2011. Ivory Coast has again experienced high economic growth since the return of peace and political stability in 2011. From 2012 to 2023, the economy grew by an average of 7.1% per year in real terms, the second-fastest rate of economic growth in Africa and fourth-fastest rate in the world. In 2023, Ivory Coast had the second-highest GDP per capita in West Africa, behind Cape Verde. Despite this, as of the most recent survey in 2016, 46.1% of the population continues to be affected by multidimensional poverty. As of 2023, Ivory Coast is the world's largest exporter of cocoa beans and has high levels of income for its region. The economy still relies heavily on agriculture, with smallholder cash-crop production predominating.
 
@@ -47,7 +47,7 @@ Trafigura has been named in or been involved in several scandals, most notably t
 
 ## 学术论文（OpenAlex）
 
-### Two Belts, One Road? - The role of Africa in Chinas's Belt & Road initiative（2018，CrossAsia-Repository (Universität Heidelberg)，被引 30）
+### Two Belts, One Road? - The role of Africa in Chinas's Belt & Road initiative（2018，CrossAsia-Repository (Universität Heidelberg)，被引 31）
 
 In the light of the EU-Africa Summit 2017 and of the G20 Summit 2017 with Africa being one of the focus areas, China’s engagement in Africa seems more relevant than ever. China’s “One Belt, One Road” initiative (OBOR) or silk road initiative is often referred to as a Eurasian infrastructure network initiative, but it is in fact much more than that. The maritime silk road is supposed to go past the coast of East Africa, where several ports are being built and will be built. Furthermore, ports are not only planned and under construction on the maritime silk road’s direct way along Africa’s east coast through Suez Canal, but also on coasts of Central and West Africa. Some of those ports are planned to be connected to Africa’s hinterland by roads and railways - in some cases all the way from the east coast to the west coast. OBOR is thus not only about Eurasia, but also to a significant extent about Africa. There even is a second belt – on the African continent (see below).
 
@@ -62,7 +62,7 @@ https://doi.org/10.1145/3345035.3345049
 The Belt and Road Initiative (BRI) has had a significant impact on China in political, economic, and cultural terms. This study focuses on the cultural domain, especially on scholarship students from the countries that signed bilateral cooperation agreements with China under the BRI. Using an integrated approach combining the difference-in-differences method and the gravity model, we explore the correlation between the BRI and the increasing number of international scholarship students funded by the Chinese government, as well as the determinants of students' decision to study in China. The panel data from 2010 to 2018 show that the launch of BRI has had a positive impact on the number of scholarship students from BRI countries. The number of scholarship recipients from non-BRI countries also increased, but at a much slower rate than those from BRI countries. The sole exception is the United States, which has trended downward for both state-funded and self-funded students.
 
 https://doi.org/10.3389/fsoc.2022.793018
-### Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda（2021，Transport Policy，被引 69）
+### Strategic locations for logistics distribution centers along the Belt and Road: Explorative analysis and research agenda（2021，Transport Policy，被引 70）
 
 （无摘要）
 
@@ -72,7 +72,7 @@ https://doi.org/10.1016/j.tranpol.2021.10.008
 The research purpose of this paper is to examine the role of the BRI in China-Africa relations and the mutual interdependence between the BRI and other forms of Chinese presence in Africa. In order to attain this goal, the method of analysis of secondary data will be employed regarding concluded agreements, trade exchange, Official Development Assistance (ODA), foreign direct investment (FDI), debt, instruments of soft power and plans for the future. The analysis allows the several conclusions to be drawn. The BRI is so flexible that it can be extended in a relatively simple way and in a short period to other African countries. The BRI is the structuring factor in China’s strategic approach to Africa and can give new impetus to Chinese trade, investment and contracts in Africa. The former institutional co-operation framework that encompassed the whole of Africa was very general and did not result in the identification of such concrete sectoral priorities as is the case with the BRI. The Initiative has exerted influence on China’s policy in Africa. There is no doubt that the Initiative’s core task in Africa is infrastructure connectivity, but one of the tasks proposed for the future is industrial relocation. If this task is accomplished, it may be fundamental for Africa’s development.
 
 https://doi.org/10.14746/ps.2019.1.10
-### Reconfiguring maritime networks due to the Belt and Road Initiative: impact on bilateral trade flows（2021，Maritime Economics & Logistics，被引 56）
+### Reconfiguring maritime networks due to the Belt and Road Initiative: impact on bilateral trade flows（2021，Maritime Economics & Logistics，被引 57）
 
 （无摘要）
 
@@ -88,4 +88,4 @@ Chinese investment abroad has grown significantly in connection with the Belt an
 
 https://doi.org/10.1162/asep_a_00861
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

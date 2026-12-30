@@ -131,4 +131,4 @@ The current Middle East situation is characterized by accelerating multi-polarit
 
 https://doi.org/10.17265/2328-2134/2016.09.003
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

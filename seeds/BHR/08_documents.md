@@ -97,7 +97,7 @@ Foreign relations of China
 The six monarchies of the Persian Gulf – Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the United Arab Emirates – present a useful case study to examine the implications of the Belt and Road Initiative (BRI) on regions. This chapter uses a level of analysis approach to understand the opportunities and challenges inherent in the BRI when approached from the perspective of the Gulf monarchies. The analysis of the impact of the BRI on the Gulf monarchies is presented at three levels: the domestic, regional, and international. The Gulf monarchies are actively involved in BRI projects to support their own development agendas, making the initiative a useful means of addressing domestic pressures for economic diversification. At the regional level, the BRI has the potential to be more problematic for the Gulf monarchies. At the international level, the GCC states must try to maintain equilibrium between cooperation with China and India.
 
 https://doi.org/10.4324/9780429202346-6
-### Balancing power and prosperity: China’s geo-economic engagement with the Gulf Cooperation Council（2024，Asian Review of Political Economy，被引 22）
+### Balancing power and prosperity: China’s geo-economic engagement with the Gulf Cooperation Council（2024，Asian Review of Political Economy，被引 23）
 
 Since the 1990s, China’s engagement beyond its geographical periphery, especially with Asian regions, has grown exceptionally, which is best evident in the Gulf sub-region and Western Asian nations. Indeed, energy-based interactions were the first to be established with Gulf Arab countries, and today, more than two decades after the Cold War, such relationships have evolved into tighter partnerships and engagement networks. Thus, in the last decade, China has increased its economic and political footprint in the Gulf region, as it has become one of the region’s largest external investors and trade partners. In its relations with the Gulf Cooperation Council (GCC) states, China faces varying challenges as each country pursues its interests, making the Chinese strategy in the region more complex. The Gulf countries have had to balance their relationship between the US as a security guarantor and China as an important economic partner. They strive to maximize their political and economic interests in the process. The main contention of this paper is that the GCC should not be viewed as a homogenous entity and that the Belt and Road Initiative (BRI) is a flexible approach designed to bolster China’s economic objectives in each Gulf country. Our research scrutinizes China’s geo-economic strategy and geopolitical aims about the Gulf States’ aspirations to maximize their economic ties with China. Against this background, this paper discusses the political and economic relationships between the People’s Republic of China and the Gulf Arab states: Bahrain, Kuwait, Qatar, Oman, the Kingdom of Saudi Arabia (KSA), and the United Arab Emirates (UAE).
 
@@ -107,22 +107,22 @@ https://doi.org/10.1007/s44216-024-00040-6
 During the transition period, economic interests came to play a role, insignificant at first, but with increasingly clear opportunities for growth. Within the Gulf monarchies, China has come to be seen as an important and reliable partner, with mutual interests across a range of issues. The Belt and Road Initiative (BRI) appears to be an important factor in China's relationships with the other three Gulf monarchies, Qatar, Kuwait, and Bahrain, although unevenly, and with less intensity. The centrality of the BRI in China's foreign policy means China's presence in the Gulf can be linked with its interests across the Indian Ocean. In terms of construction and infrastructure projects, Saudi Arabia is also the most important Gulf Cooperation Council state for China, with the greatest number of projects, the largest value of projects, and the high profile of projects such as the Mecca-Medina hajj railway.
 
 https://doi.org/10.4324/9781315142678-7
-### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 538）
+### Belt and Road Economics: Opportunities and Risks of Transport Corridors（2019，World Bank, Washington, DC eBooks，被引 545）
 
 China proposed the Belt and Road Initiative in 2013 to improve connectivity and cooperation on a transcontinental scale. This study, by a team of World Bank Group economists led by Michele Ruta, analyzes the economics of the initiative. It assesses the connectivity gaps between economies along the initiative’s corridors, examines the costs and economic effects of the infrastructure improvements proposed under the initiative, and identifies complementary policy reforms and institutions that will support welfare maximization and mitigation of risks for participating economies.
 
 https://doi.org/10.1596/978-1-4648-1392-4
-### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 502）
+### Examining the debt implications of the Belt and Road Initiative from a policy perspective（2019，Journal of Infrastructure Policy and Development，被引 506）
 
 China’s Belt and Road Initiative (BRI) hopes to deliver trillions of dollars in infrastructure financing to Asia, Europe, and Africa. If the initiative follows Chinese practices to date for infrastructure financing, which often entail lending to sovereign borrowers, then BRI raises the risk of debt distress in some borrower countries. This paper assesses the likelihood of debt problems in the 68 countries identified as potential BRI borrowers. We conclude that eight countries are at particular risk of debt distress based on an identified pipeline of project lending associated with BRI.Because this indebtedness also suggests a higher concentration in debt owed to official and quasi-official Chinese creditors, we examine Chinese policies and practices related to sustainable financing and the management of debt problems in borrower countries. Based on this evidence, we offer recommendations to improve Chinese policy in these areas. The recommendations are offered to Chinese policymakers directly, as well as to BRI’s bilateral and multilateral partners, including the IMF and World Bank.
 
 https://doi.org/10.24294/jipd.v3i1.1123
-### The Potential of Photovoltaics to Power the Belt and Road Initiative（2019，Joule，被引 171）
+### The Potential of Photovoltaics to Power the Belt and Road Initiative（2019，Joule，被引 172）
 
 （无摘要）
 
 https://doi.org/10.1016/j.joule.2019.06.006
-### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 234）
+### Belt and road initiative and Chinese firms' outward foreign direct investment（2019，Emerging Markets Review，被引 236）
 
 （无摘要）
 
@@ -133,4 +133,4 @@ China's Belt and Road Initiative aims to improve connectivity between China and 
 
 https://doi.org/10.1596/1813-9450-8814
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

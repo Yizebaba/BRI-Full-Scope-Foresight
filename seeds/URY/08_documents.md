@@ -133,4 +133,4 @@ Foreign relations of Uruguay
   摘要：This briefing showcases the gender landscape in Uruguay on key indicators helpful for monitoring gender equality and designing effective policy interventions. Gender equality fosters productivity gains, minimizes losses in wealth, reduces poverty, boosts shared prosperity, and supports green, resilient, and inclusive development.
 - 2026-12-18 · Implementation Completion Report Review · Uruguay - Uruguay DPL（项目：UY-Uruguay Green and Resilient Growth Development Policy Loan -- P179367）。http://documents.worldbank.org/curated/en/099121826152531009
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

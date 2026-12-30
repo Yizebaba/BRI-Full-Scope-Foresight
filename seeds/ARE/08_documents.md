@@ -66,25 +66,6 @@ Cardenal, Juan Pablo; Araújo, Heriberto (2011). La silenciosa conquista china (
 
 来源：https://en.wikipedia.org/wiki/China%E2%80%93United_Arab_Emirates_relations（CC BY-SA 4.0）
 
-## 与“一带一路”相关的条目（维基百科导言）
-
-### Digital Silk Road
-
-The Digital Silk Road (DSR) is the digital infrastructure component of China's Belt and Road Initiative (BRI), launched in 2013 to enhance connectivity between China and partner countries. It includes deployment of 5G networks, fiber optic cables, satellite communications, and data center facilities to support cross-border digital trade, e-commerce, and financial integration, including potential use of China's digital renminbi.
-China frames the Digital Silk Road as part of an effort to create a community of common destiny in cyberspace. A key component of the strategy is to build digital infrastructure in areas of the global south where private providers have not been willing to develop infrastructure and where local governments do not have the capacity to do so. China's willingness to develop digital infrastructure in such locations is in part due to the expectation that future population growth will be especially high in global south regions.
-The Digital Silk Road involves many actors across both China's public and private sectors.
-The DSR has expanded China's technological presence internationally through market engagement and diplomatic outreach. China's approach has evolved from providing telecommunications equipment to offering broader technology partnerships encompassing smart cities, cloud infrastructure, and artificial intelligence. 
-In the Gulf region, countries including Saudi Arabia and the United Arab Emirates have integrated Chinese firms such as Huawei, ZTE, Alibaba Cloud, and CSCEC Middle East into national digital transformation agendas, supporting smart city development, AI deployment, and sovereign cloud services. Chinese vendors are adapting to complex regulatory, security, and operational environments, emphasizing technology localization, governance co-creation, and resilience strategies to sustain influence amid China–U.S. competition.
-
-来源：https://en.wikipedia.org/wiki/Digital_Silk_Road
-### Khalifa Port
-
-Khalifa Port (Arabic: ميناء خليفة) is the Abu Dhabi Ports' flagship deepwater port. It is a gateway to Abu Dhabi and handles all of the emirate’s container traffic.  The transfer of container traffic from Zayed Port was completed in December 2012.
-Khalifa Port has a Phase 1 capacity of 2.5 million TEUs and 12 million tonnes of general cargo a year and an expected capacity of 15 million TEUs and 35 million tonnes of general cargo by 2030.
-After a three-month transition of container operations from Abu Dhabi's Zayed Port, Abu Dhabi Ports' Khalifa Port was officially inaugurated by the President of the United Arab Emirates, Sheikh Khalifa Bin Zayed Al Nahyan on 12 December 2012.
-
-来源：https://en.wikipedia.org/wiki/Khalifa_Port
-
 ## 世界银行最新文件（Documents & Reports）
 
 - 2026-10-01 · Brief · Macro Poverty Outlook for United Arab Emirates : Annual Meetings 2026 Datasheet。http://documents.worldbank.org/curated/en/099058210212621508
@@ -119,7 +100,7 @@ After a three-month transition of container operations from Abu Dhabi's Zayed Po
 
 ## 学术论文（OpenAlex）
 
-### Infrastructure Developing and Economic Growth in United Arab Emirates（2017，Business and Economic Research，被引 15）
+### Infrastructure Developing and Economic Growth in United Arab Emirates（2017，Business and Economic Research，被引 16）
 
 In the past thirty years, the United Arab Emirates non oil sector's contribution to GDP has been rising, the rise of a number of advantages of the industry, such as real estate, trade, tourism, construction, finance, shipping, processing industries. This led to the prosperity of the UAE economic market. UAE has a stable political environment and security community, and keep a good relationship with the major countries. Although the UAE is involved in some areas of conflict, but it has no impact on the overall situation. It has a wealth of oil and gas resources, is one of the most affluent countries in the region and the world, of which the government develop a comprehensive development strategy and efforts to develop non oil and gas industry. Although UAE has the most diversified economy in the GCC, the UAE's economy remains extremely reliant on petroleum(oil). With the exception of Dubai, most of the UAE is dependent on oil revenues. Petroleum and natural gascontinue to play a central role in the economy, especially in Abu Dhabi. More than 85% of the UAE's economy was based on the oil exports in 2009. While Abu Dhabi and other UAE emirates have remained relatively conservative in their approach to diversification, Dubai, which has far smaller oil reserves, was bolder in its diversification policy. In 2011, oil exports accounted for 77% of the UAE's state budget. The United Arab Emirates attaches great importance to infrastructure construction, and regard it as the basis of economic and social development. Since 70s, the UAE government has invested heavily in the construction of infrastructures, so as to create a favorable environment for foreign capital to enter Dubai. The United Arab Emirates as the most important financial and traffic center of the area, perfect legal system, has clean government and a good investment environment. Although affected by the 2009 Dubai debt crisis and the 2014 international oil prices and other unfavorable factors, but the overall e
 
@@ -160,4 +141,4 @@ The UAE is rich in oil and gas resources, has a stable investment environment, i
 
 https://doi.org/10.2991/978-94-6463-415-0_75
 
-抓取时间：2026-12-23T11:51:48Z
+抓取时间：2026-12-30T12:19:34Z

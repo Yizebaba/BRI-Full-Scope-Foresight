@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-30 07:07 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-30 15:30 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -48,10 +48,10 @@
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-27 22:11 UTC，GDACS：Green 级 · Earthquake in Afghanistan，距项目 273.0 km。https://www.gdacs.org/report.aspx?eventid=1584688&episodeid=1754815&eventtype=EQ
+周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-30 14:58 UTC：Rare Snow Leopards Spotted Near Karakoram Highway After Heavy Snowstorms - Bloom Pakistan。https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYXlFZVlNLWxmLWlZZ0VxZ01uVmRsejB3WjRLRkhJaWNFbC1ORVo4cEtKWFp0UlN2STZ6eXFocFNZNW5POXNlZVJJTFJudU5GbVQ2czlrWTFYM1F2MHgxRnhsbDRrd2RkUXZIcjBqVjl5b3oxZkc2Rk90dw?oc=5
 - 2026-12-27 00:42 UTC：Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan - https://deeparrival.com/。https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
@@ -60,9 +60,9 @@
 - 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
 - 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
 - 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
-- 2026-12-27 00:43 UTC：Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes - Dawn
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
+- 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
@@ -73,7 +73,6 @@
 - 2026-12-28 02:54 UTC：One killed, another injured as oil tanker plunges into ravine on KKH - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3U5UU9rS3M1N2dzekY1dWh0bGhDS1FUSFZuNXJsYnZtbThVZkp1eWNlNU5uaWtWYXBycWNnYTFnZU1ad0RkQ2NyZjF1cDc5M2hXT0R2UTF2RGxNcXBhYVctR2tUeENLM2ZOclZhY3A1d0FZdlRDTlY4d1dEUFBwQUpzcWpLQTluOEl3bXpWc2R6bDhiTnI0d3J3?oc=5
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
 - 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
-- 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
 - 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
@@ -87,6 +86,7 @@
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-25 08:00 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
 - 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
+- 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
 - 2026-12-24 07:27 UTC：CPEC Drives Pakistan’s Development - The Daily CPEC
 
 ## 瓜达尔港
@@ -98,13 +98,13 @@
 - 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-30 11:11 UTC：China cuts funds to Pakistan projects as security situation worsens - Social News XYZ
+- 2026-12-30 06:15 UTC：Pakistan Set to Transform SCO Ties Into Major Economic Gains - Times of Islamabad
 - 2026-12-29 18:26 UTC：SOHAR Port and Gwadar Port renew MoU - Freightweek
 - 2026-12-29 18:19 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - Daily Independent
-- 2026-12-29 17:24 UTC：Globe Soccer Awards 2026: Kylian Mbappe Named Best Player, Ronaldo Wins 'The Greatest' - Tapmad
 - 2026-12-29 10:53 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
 - 2026-12-29 08:15 UTC：Ahsan Iqbal Calls for Stronger Pakistan-Bangladesh Ties Amid CPEC 2.0 Push - Balochistan Pulse
 - 2026-12-29 05:48 UTC：Pakistan implements $1.6bn CPEC projects in roads, health, education sectors-INP - Independent News Pakistan
-- 2026-12-29 05:42 UTC：Pakistan-Russia connectivity plans open new avenues for Eurasian trade integration-INP - Independent News Pakistan
 - 2026-12-29 05:22 UTC：PVTC appoints six Chinese professors as EV technology consultants Breaking - Independent News Pakistan
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
