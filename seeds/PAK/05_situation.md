@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-30 00:23 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-30 07:07 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -74,6 +74,7 @@
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
 - 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
 - 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
+- 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
@@ -81,13 +82,11 @@
 
 ## 卡洛特水电站（720 MW）
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-27 12:29 UTC，GDACS：Green 级 · Earthquake in India，距项目 266.2 km。https://www.gdacs.org/report.aspx?eventid=1584610&episodeid=1754726&eventtype=EQ
+周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-25 08:00 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
 - 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
-- 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
 - 2026-12-24 07:27 UTC：CPEC Drives Pakistan’s Development - The Daily CPEC
 
 ## 瓜达尔港
@@ -100,13 +99,13 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-29 18:26 UTC：SOHAR Port and Gwadar Port renew MoU - Freightweek
+- 2026-12-29 18:19 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - Daily Independent
 - 2026-12-29 17:24 UTC：Globe Soccer Awards 2026: Kylian Mbappe Named Best Player, Ronaldo Wins 'The Greatest' - Tapmad
 - 2026-12-29 10:53 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
 - 2026-12-29 08:15 UTC：Ahsan Iqbal Calls for Stronger Pakistan-Bangladesh Ties Amid CPEC 2.0 Push - Balochistan Pulse
 - 2026-12-29 05:48 UTC：Pakistan implements $1.6bn CPEC projects in roads, health, education sectors-INP - Independent News Pakistan
+- 2026-12-29 05:42 UTC：Pakistan-Russia connectivity plans open new avenues for Eurasian trade integration-INP - Independent News Pakistan
 - 2026-12-29 05:22 UTC：PVTC appoints six Chinese professors as EV technology consultants Breaking - Independent News Pakistan
-- 2026-12-29 00:22 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - Daily Independent
-- 2026-12-28 15:10 UTC：Has Being Outspoken Become a Crime? Taapsee Pannu Speaks Out on Treatment in Film Industry - Tapmad
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

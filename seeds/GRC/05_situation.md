@@ -11,4 +11,3 @@
 - 2026-12-28 10:27 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584782&episodeid=1754920&eventtype=EQ 
 - 2026-12-27 22:30 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584690&episodeid=1754830&eventtype=EQ 
 - 2026-12-27 22:04 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584684&episodeid=1754808&eventtype=EQ 
-- 2026-12-27 21:06 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584671&episodeid=1754803&eventtype=EQ 

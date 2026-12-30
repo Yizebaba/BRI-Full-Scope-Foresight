@@ -9,7 +9,11 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-30 00:23 UTC）
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
+
+# 尼泊尔项目周边近期态势（截至 2026-12-30 07:07 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -25,16 +29,26 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWUFpLUhLR1dKTmFZOE9US2pHMDktdFNCT3FwdTQwRHRhRDIxYm1aempKcWVYRzFzOGpGQkNjazZ3ZzhUcHZ1RkZOcVljYmxk?oc=5
+- 2026-12-24 07:36 UTC：Nepal's authorities declare another 541 people missing in flooding dead - 1News.az。https://news.google.com/rss/articles/CBMitAFBVV95cUxQM080ZGtkb0szWWkwbFdNeU5GbFA5d09wR2FacXlQNDI5Z0FKQmwwWDRxMjNBVWJBMnVPQUk4cE5UXzJnM3pCaUttY1Zkbjl4ODFsZWhfQzZhLXAyOEtsNjJ5aFpMR3hUcWtkZl9LLUx0RFVKc29qQ0lEdV9vYXJFRm9SSTgyQ09uX2JOdmpMd1k2a1NCcUk2VVBxbmV0eVIzWDllWHFtWWM3YXNRNld2Y1JsdWk?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
 - 2026-12-24 06:44 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Hamro Patro
 - 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
-- 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - Hamro Patro
 
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
+
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-27 08:00 UTC：Nepal flash floods leave nine dead, hundreds missing - وكالة الانباء الاردنية。https://news.google.com/rss/articles/CBMinwFBVV95cUxNYTViUVlkTE93SkpsTENQaVk0b2tHVzc4Y3RwN3lGODV4di00Y05xOVl4VHVpQWFGY20yNVFCRFVZQWg0VWZzQXlGbzBCSUJNb1JscEhMTFRyeU5IVS1QVGpSeE1rTVU1ZDR0bjZNd1l3M1Q5bUV1UkZCNWlJMHgxSEhGeTlpbW5VOU1aaFI2bkV4bEY3bEN3TDg1VFNpTTg?oc=5
+- 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWUFpLUhLR1dKTmFZOE9US2pHMDktdFNCT3FwdTQwRHRhRDIxYm1aempKcWVYRzFzOGpGQkNjazZ3ZzhUcHZ1RkZOcVljYmxk?oc=5
+
+近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-29 06:58 UTC：APF seizes smuggled goods worth over Rs 1.6 million in Siraha - OnlineKhabar English News
+- 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
+- 2026-12-24 06:44 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Hamro Patro
+- 2026-12-24 06:41 UTC：Roads Department targets Syafrubesi bridge completion in seven days - OnlineKhabar English News
 
 ## 上特里苏利 3A 水电站（60 MW）
 
