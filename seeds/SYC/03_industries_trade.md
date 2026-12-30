@@ -179,9 +179,9 @@
 | 航空器、航天器（HS 88，Aircraft, spacecraft, and parts thereof） | 649 美元 | 无数据 |
 | 照相及电影用品（HS 37，Photographic or cinematographic goods） | 6 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 17 次（前 30 天 21 次），进口约 47500 公吨，出口约 16899 公吨。
-- Victoria港：靠港 17 次，进口约 47500 公吨，出口约 16899 公吨
+全国靠港 16 次（前 30 天 19 次），进口约 49927 公吨，出口约 15945 公吨。
+- Victoria港：靠港 16 次，进口约 49927 公吨，出口约 15945 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

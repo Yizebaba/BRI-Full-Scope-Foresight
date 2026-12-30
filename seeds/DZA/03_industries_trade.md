@@ -199,14 +199,14 @@
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 3697 美元 | 无数据 |
 | 木浆（HS 47，Pulp of wood or other fibrous cellulosic material; recovered (waste an） | 500 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 508 次（前 30 天 498 次），进口约 3240237 公吨，出口约 3462046 公吨。
-- Arzew港：靠港 114 次，进口约 436743 公吨，出口约 2494880 公吨
-- Alger港：靠港 101 次，进口约 539350 公吨，出口约 25958 公吨
-- Bejaia港：靠港 76 次，进口约 856501 公吨，出口约 199368 公吨
-- Skikda (Port Methanier)港：靠港 70 次，进口约 218720 公吨，出口约 520815 公吨
-- Oran港：靠港 63 次，进口约 639615 公吨，出口约 88624 公吨
-- Annaba港：靠港 38 次，进口约 116230 公吨，出口约 98590 公吨
+全国靠港 490 次（前 30 天 514 次），进口约 3351492 公吨，出口约 3279749 公吨。
+- Arzew港：靠港 109 次，进口约 533655 公吨，出口约 2391857 公吨
+- Alger港：靠港 102 次，进口约 578108 公吨，出口约 31954 公吨
+- Bejaia港：靠港 70 次，进口约 790144 公吨，出口约 143629 公吨
+- Skikda (Port Methanier)港：靠港 63 次，进口约 133384 公吨，出口约 456010 公吨
+- Oran港：靠港 60 次，进口约 640431 公吨，出口约 91984 公吨
+- Annaba港：靠港 33 次，进口约 108731 公吨，出口约 82459 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

@@ -191,10 +191,10 @@
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 无数据 | 72 美元 |
 | 锌及其制品（HS 79，Zinc and articles thereof） | 20 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 65 次（前 30 天 70 次），进口约 329811 公吨，出口约 261423 公吨。
-- Walvis Bay港：靠港 60 次，进口约 323811 公吨，出口约 248698 公吨
-- Luderitz Bay港：靠港 5 次，进口约 6000 公吨，出口约 12725 公吨
+全国靠港 61 次（前 30 天 68 次），进口约 268304 公吨，出口约 262271 公吨。
+- Walvis Bay港：靠港 55 次，进口约 267521 公吨，出口约 217555 公吨
+- Luderitz Bay港：靠港 6 次，进口约 783 公吨，出口约 44716 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

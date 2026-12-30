@@ -203,14 +203,14 @@
 | 蚕丝（HS 50，Silk） | 162 美元 | 无数据 |
 | 羊毛、动物毛（HS 51，Wool, fine or coarse animal hair; horsehair yarn and woven fabric） | 132 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 418 次（前 30 天 378 次），进口约 4615235 公吨，出口约 7262408 公吨。
-- Salalah港：靠港 163 次，进口约 2599657 公吨，出口约 3355709 公吨
-- Port of Sohar港：靠港 150 次，进口约 1686743 公吨，出口约 2357260 公吨
-- Duqm港：靠港 63 次，进口约 255144 公吨，出口约 508836 公吨
-- Qalhat LNG Terminal港：靠港 22 次，进口约 4589 公吨，出口约 995362 公吨
-- Port Sultan Qaboos港：靠港 18 次，进口约 69102 公吨，出口约 7051 公吨
-- Oman - Offshore Oil Terminal 1港：靠港 2 次，进口约 0 公吨，出口约 38190 公吨
+全国靠港 401 次（前 30 天 392 次），进口约 4379085 公吨，出口约 7303378 公吨。
+- Salalah港：靠港 157 次，进口约 2279965 公吨，出口约 3833384 公吨
+- Port of Sohar港：靠港 142 次，进口约 1743602 公吨，出口约 2071489 公吨
+- Duqm港：靠港 66 次，进口约 273886 公吨，出口约 455891 公吨
+- Qalhat LNG Terminal港：靠港 18 次，进口约 12934 公吨，出口约 916403 公吨
+- Port Sultan Qaboos港：靠港 17 次，进口约 68698 公吨，出口约 7116 公吨
+- Oman - Offshore Oil Terminal 1港：靠港 1 次，进口约 0 公吨，出口约 19095 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

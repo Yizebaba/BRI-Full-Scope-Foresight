@@ -189,12 +189,12 @@
 | 活植物、花卉（HS 06，Trees and other plants, live; bulbs, roots and the like; cut flowers a） | 445 美元 | 无数据 |
 | 其他动物产品（HS 05，Animal originated products; not elsewhere specified or included） | 23 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 69 次（前 30 天 79 次），进口约 75945 公吨，出口约 868278 公吨。
-- Port Owendo港：靠港 42 次，进口约 63766 公吨，出口约 262403 公吨
-- Port Gentil港：靠港 20 次，进口约 12179 公吨，出口约 36454 公吨
-- Gabon - Offshore Oil Terminal 3港：靠港 4 次，进口约 0 公吨，出口约 441363 公吨
+全国靠港 69 次（前 30 天 70 次），进口约 74887 公吨，出口约 733870 公吨。
+- Port Owendo港：靠港 41 次，进口约 62386 公吨，出口约 256296 公吨
+- Port Gentil港：靠港 22 次，进口约 12501 公吨，出口约 35573 公吨
+- Gabon - Offshore Oil Terminal 3港：靠港 3 次，进口约 0 公吨，出口约 313943 公吨
 - Gamba港：靠港 2 次，进口约 0 公吨，出口约 90808 公吨
 - Gabon - Offshore Oil Terminal 2港：靠港 1 次，进口约 0 公吨，出口约 37250 公吨
 - Gabon - Offshore Oil Terminal 1港：靠港 0 次，进口约 0 公吨，出口约 0 公吨

@@ -203,14 +203,14 @@
 | 谷物（HS 10，Cereals） | 38 美元 | 无数据 |
 | 编结用植物材料（HS 14，Vegetable plaiting materials; vegetable products not elsewhere specifi） | 34 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 275 次（前 30 天 262 次），进口约 1548479 公吨，出口约 249138 公吨。
-- Haina港：靠港 109 次，进口约 726582 公吨，出口约 32453 公吨
-- Caucedo港：靠港 87 次，进口约 473793 公吨，出口约 110780 公吨
-- San Pedro De Macoris港：靠港 26 次，进口约 162057 公吨，出口约 88936 公吨
-- Puerto Plata港：靠港 21 次，进口约 101512 公吨，出口约 5969 公吨
-- Santo Domingo港：靠港 20 次，进口约 67033 公吨，出口约 1574 公吨
-- Pepillo Salcedo (Manzanillo)港：靠港 7 次，进口约 10405 公吨，出口约 1903 公吨
+全国靠港 273 次（前 30 天 277 次），进口约 1432008 公吨，出口约 227436 公吨。
+- Haina港：靠港 106 次，进口约 608055 公吨，出口约 35512 公吨
+- Caucedo港：靠港 88 次，进口约 468846 公吨，出口约 97112 公吨
+- San Pedro De Macoris港：靠港 29 次，进口约 188034 公吨，出口约 80223 公吨
+- Puerto Plata港：靠港 22 次，进口约 122395 公吨，出口约 5134 公吨
+- Santo Domingo港：靠港 18 次，进口约 30420 公吨，出口约 663 公吨
+- Pepillo Salcedo (Manzanillo)港：靠港 5 次，进口约 7161 公吨，出口约 1269 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

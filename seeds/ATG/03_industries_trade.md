@@ -168,9 +168,9 @@
 | 稻草编结品（HS 46，Manufactures of straw, esparto or other plaiting materials; basketware） | 2326 美元 | 无数据 |
 | 锌及其制品（HS 79，Zinc and articles thereof） | 1600 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 26 次（前 30 天 28 次），进口约 46584 公吨，出口约 3080 公吨。
-- Port of Saint John's港：靠港 26 次，进口约 46584 公吨，出口约 3080 公吨
+全国靠港 25 次（前 30 天 31 次），进口约 55472 公吨，出口约 1891 公吨。
+- Port of Saint John's港：靠港 25 次，进口约 55472 公吨，出口约 1891 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

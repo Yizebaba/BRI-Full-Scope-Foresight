@@ -202,14 +202,14 @@
 | 软木（HS 45，Cork and articles of cork） | 1550 美元 | 无数据 |
 | 木浆（HS 47，Pulp of wood or other fibrous cellulosic material; recovered (waste an） | 700 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 867 次（前 30 天 835 次），进口约 10673597 公吨，出口约 7258595 公吨。
-- Tangier-Mediterranean港：靠港 361 次，进口约 6289282 公吨，出口约 5444375 公吨
-- Casablanca港：靠港 180 次，进口约 1315049 公吨，出口约 439691 公吨
-- Jorf Lasfar港：靠港 146 次，进口约 2069262 公吨，出口约 759359 公吨
-- Agadir港：靠港 76 次，进口约 209389 公吨，出口约 196747 公吨
-- Mohammedia港：靠港 36 次，进口约 350927 公吨，出口约 0 公吨
-- Safi港：靠港 34 次，进口约 141429 公吨，出口约 365994 公吨
+全国靠港 846 次（前 30 天 843 次），进口约 10123734 公吨，出口约 7411723 公吨。
+- Tangier-Mediterranean港：靠港 353 次，进口约 6064883 公吨，出口约 5540152 公吨
+- Casablanca港：靠港 182 次，进口约 1273689 公吨，出口约 581794 公吨
+- Jorf Lasfar港：靠港 135 次，进口约 1849989 公吨，出口约 811241 公吨
+- Agadir港：靠港 70 次，进口约 218054 公吨，出口约 149041 公吨
+- Mohammedia港：靠港 39 次，进口约 294466 公吨，出口约 0 公吨
+- Safi港：靠港 34 次，进口约 144317 公吨，出口约 280051 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

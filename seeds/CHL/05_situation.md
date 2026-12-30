@@ -15,4 +15,3 @@
 
 - 2026-12-28 07:21 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1584754&episodeid=1754887&eventtype=EQ 
 - 2026-12-27 03:28 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1584544&episodeid=1754648&eventtype=EQ 
-- 2026-12-25 01:00 UTC：Green 级 FL，Flood in Chile。https://www.gdacs.org/report.aspx?eventid=1104333&episodeid=1&eventtype=FL 

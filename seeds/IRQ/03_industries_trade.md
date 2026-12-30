@@ -203,10 +203,10 @@
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 5866 美元 | 无数据 |
 | 炸药、烟火（HS 36，Explosives; pyrotechnic products; matches; pyrophoric alloys; certain） | 4673 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 104 次（前 30 天 107 次），进口约 381601 公吨，出口约 488911 公吨。
-- Umm Qasr港：靠港 100 次，进口约 379331 公吨，出口约 319625 公吨
+全国靠港 101 次（前 30 天 101 次），进口约 222695 公吨，出口约 512080 公吨。
+- Umm Qasr港：靠港 97 次，进口约 220425 公吨，出口约 342794 公吨
 - Basrah Oil Terminal港：靠港 3 次，进口约 2270 公吨，出口约 169286 公吨
 - Al Basrah港：靠港 1 次，进口约 0 公吨，出口约 0 公吨
 

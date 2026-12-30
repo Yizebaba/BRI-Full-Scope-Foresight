@@ -203,12 +203,12 @@
 | 软木（HS 45，Cork and articles of cork） | 1 万美元 | 无数据 |
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 656 美元 | 2000 美元 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 415 次（前 30 天 426 次），进口约 2202361 公吨，出口约 1149783 公吨。
-- Colombo港：靠港 329 次，进口约 1552081 公吨，出口约 862784 公吨
-- Hambantota港：靠港 68 次，进口约 431506 公吨，出口约 242765 公吨
-- Trincomalee港：靠港 18 次，进口约 218774 公吨，出口约 44234 公吨
+全国靠港 417 次（前 30 天 417 次），进口约 2262069 公吨，出口约 1079921 公吨。
+- Colombo港：靠港 332 次，进口约 1632866 公吨，出口约 800834 公吨
+- Hambantota港：靠港 71 次，进口约 428046 公吨，出口约 257308 公吨
+- Trincomalee港：靠港 14 次，进口约 201157 公吨，出口约 21779 公吨
 - Galle港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

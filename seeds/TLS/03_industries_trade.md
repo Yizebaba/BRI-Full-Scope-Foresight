@@ -180,11 +180,11 @@
 | 树胶、树脂（HS 13，Lac; gums, resins and other vegetable saps and extracts） | 2592 美元 | 无数据 |
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 无数据 | 2028 美元 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 3 次（前 30 天 1 次），进口约 10428 公吨，出口约 527 公吨。
-- Hera port港：靠港 2 次，进口约 9047 公吨，出口约 527 公吨
-- Dili港：靠港 1 次，进口约 1381 公吨，出口约 0 公吨
+全国靠港 5 次（前 30 天 1 次），进口约 14005 公吨，出口约 4879 公吨。
+- Hera port港：靠港 3 次，进口约 8935 公吨，出口约 4868 公吨
+- Dili港：靠港 2 次，进口约 5070 公吨，出口约 11 公吨
 - Timor-Leste - Offshore Oil Terminal 1港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

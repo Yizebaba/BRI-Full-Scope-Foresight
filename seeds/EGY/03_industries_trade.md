@@ -203,14 +203,14 @@
 | 毛皮及制品（HS 43，Furskins and artificial fur; manufactures thereof） | 1 万美元 | 无数据 |
 | 炸药、烟火（HS 36，Explosives; pyrotechnic products; matches; pyrophoric alloys; certain） | 5310 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 860 次（前 30 天 991 次），进口约 9475304 公吨，出口约 7586196 公吨。
-- Alexandria港：靠港 253 次，进口约 2687492 公吨，出口约 1599926 公吨
-- Damietta港：靠港 206 次，进口约 1181200 公吨，出口约 1086194 公吨
-- El Dekheila港：靠港 137 次，进口约 1675639 公吨，出口约 600723 公吨
-- El Sokhna港：靠港 109 次，进口约 3469340 公吨，出口约 432454 公吨
-- Port Said港：靠港 54 次，进口约 284216 公吨，出口约 93508 公吨
-- Sidi Kerir港：靠港 34 次，进口约 0 公吨，出口约 3470134 公吨
+全国靠港 861 次（前 30 天 958 次），进口约 9531054 公吨，出口约 8447027 公吨。
+- Alexandria港：靠港 242 次，进口约 2650854 公吨，出口约 1481195 公吨
+- Damietta港：靠港 215 次，进口约 1480251 公吨，出口约 1104879 公吨
+- El Dekheila港：靠港 134 次，进口约 1344187 公吨，出口约 771804 公吨
+- El Sokhna港：靠港 115 次，进口约 3629302 公吨，出口约 434784 公吨
+- Port Said港：靠港 51 次，进口约 217876 公吨，出口约 100565 公吨
+- Sidi Kerir港：靠港 42 次，进口约 0 公吨，出口约 4289584 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

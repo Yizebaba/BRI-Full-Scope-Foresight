@@ -206,9 +206,9 @@
 | 编结用植物材料（HS 14，Vegetable plaiting materials; vegetable products not elsewhere specifi） | 5 万美元 | 无数据 |
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 920 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 119 次（前 30 天 131 次），进口约 431357 公吨，出口约 21420 公吨。
-- Kâmpóng Saôm港：靠港 119 次，进口约 431357 公吨，出口约 21420 公吨
+全国靠港 114 次（前 30 天 128 次），进口约 468243 公吨，出口约 66569 公吨。
+- Kâmpóng Saôm港：靠港 114 次，进口约 468243 公吨，出口约 66569 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

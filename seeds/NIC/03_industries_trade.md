@@ -192,11 +192,11 @@
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 1008 美元 | 无数据 |
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 499 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 47 次（前 30 天 47 次），进口约 426789 公吨，出口约 25682 公吨。
-- Corinto港：靠港 43 次，进口约 302244 公吨，出口约 25217 公吨
-- Puerto Sandino港：靠港 4 次，进口约 124545 公吨，出口约 465 公吨
+全国靠港 44 次（前 30 天 47 次），进口约 366881 公吨，出口约 27559 公吨。
+- Corinto港：靠港 42 次，进口约 302911 公吨，出口约 27559 公吨
+- Puerto Sandino港：靠港 2 次，进口约 63970 公吨，出口约 0 公吨
 - Puerto Cabezas港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

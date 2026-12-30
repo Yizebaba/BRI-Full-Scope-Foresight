@@ -203,9 +203,9 @@
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 1384 美元 | 无数据 |
 | 矿砂、矿渣（HS 26，Ores, slag and ash） | 无数据 | 855 美元 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 134 次（前 30 天 128 次），进口约 1514230 公吨，出口约 1129734 公吨。
-- Aqaba港：靠港 134 次，进口约 1514230 公吨，出口约 1129734 公吨
+全国靠港 137 次（前 30 天 131 次），进口约 1376153 公吨，出口约 939059 公吨。
+- Aqaba港：靠港 137 次，进口约 1376153 公吨，出口约 939059 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

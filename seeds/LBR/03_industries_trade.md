@@ -188,10 +188,10 @@
 | 树胶、树脂（HS 13，Lac; gums, resins and other vegetable saps and extracts） | 927 美元 | 无数据 |
 | 羊毛、动物毛（HS 51，Wool, fine or coarse animal hair; horsehair yarn and woven fabric） | 882 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 59 次（前 30 天 41 次），进口约 201263 公吨，出口约 1031768 公吨。
-- Buchanan港：靠港 31 次，进口约 1594 公吨，出口约 912666 公吨
-- Monrovia港：靠港 28 次，进口约 199669 公吨，出口约 119102 公吨
+全国靠港 56 次（前 30 天 42 次），进口约 182491 公吨，出口约 966217 公吨。
+- Buchanan港：靠港 32 次，进口约 1589 公吨，出口约 886447 公吨
+- Monrovia港：靠港 24 次，进口约 180902 公吨，出口约 79770 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

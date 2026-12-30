@@ -193,9 +193,9 @@
 | 稻草编结品（HS 46，Manufactures of straw, esparto or other plaiting materials; basketware） | 3932 美元 | 无数据 |
 | 镍及其制品（HS 75，Nickel and articles thereof） | 210 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 115 次（前 30 天 116 次），进口约 1031177 公吨，出口约 164978 公吨。
-- Lome港：靠港 115 次，进口约 1031177 公吨，出口约 164978 公吨
+全国靠港 115 次（前 30 天 119 次），进口约 866549 公吨，出口约 181587 公吨。
+- Lome港：靠港 115 次，进口约 866549 公吨，出口约 181587 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

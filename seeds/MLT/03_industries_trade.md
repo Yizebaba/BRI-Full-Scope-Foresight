@@ -197,10 +197,10 @@
 | 铅及其制品（HS 78，Lead and articles thereof） | 769 美元 | 无数据 |
 | 羊毛、动物毛（HS 51，Wool, fine or coarse animal hair; horsehair yarn and woven fabric） | 93 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 323 次（前 30 天 313 次），进口约 896247 公吨，出口约 507454 公吨。
-- Marsaxlokk港：靠港 206 次，进口约 794600 公吨，出口约 463800 公吨
-- Valletta港：靠港 117 次，进口约 101647 公吨，出口约 43654 公吨
+全国靠港 317 次（前 30 天 313 次），进口约 989667 公吨，出口约 553024 公吨。
+- Marsaxlokk港：靠港 199 次，进口约 875978 公吨，出口约 497826 公吨
+- Valletta港：靠港 118 次，进口约 113689 公吨，出口约 55198 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

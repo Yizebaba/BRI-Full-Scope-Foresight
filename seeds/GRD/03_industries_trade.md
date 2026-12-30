@@ -169,9 +169,9 @@
 | 乐器（HS 92，Musical instruments; parts and accessories of such articles） | 10 美元 | 无数据 |
 | 有机化学品（HS 29，Organic chemicals） | 1 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 31 次（前 30 天 28 次），进口约 32544 公吨，出口约 6057 公吨。
-- Saint George's港：靠港 31 次，进口约 32544 公吨，出口约 6057 公吨
+全国靠港 33 次（前 30 天 27 次），进口约 30150 公吨，出口约 5548 公吨。
+- Saint George's港：靠港 33 次，进口约 30150 公吨，出口约 5548 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

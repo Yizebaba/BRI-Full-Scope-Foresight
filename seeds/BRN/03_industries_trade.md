@@ -198,10 +198,10 @@
 | 其他动物产品（HS 05，Animal originated products; not elsewhere specified or included） | 61 美元 | 无数据 |
 | 锌及其制品（HS 79，Zinc and articles thereof） | 45 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 90 次（前 30 天 86 次），进口约 74274 公吨，出口约 575467 公吨。
-- Muara港：靠港 76 次，进口约 70483 公吨，出口约 541557 公吨
-- Lumut港：靠港 14 次，进口约 3791 公吨，出口约 33910 公吨
+全国靠港 88 次（前 30 天 90 次），进口约 105787 公吨，出口约 576423 公吨。
+- Muara港：靠港 76 次，进口约 99792 公吨，出口约 552790 公吨
+- Lumut港：靠港 12 次，进口约 5995 公吨，出口约 23633 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

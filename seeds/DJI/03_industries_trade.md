@@ -193,9 +193,9 @@
 | 编结用植物材料（HS 14，Vegetable plaiting materials; vegetable products not elsewhere specifi） | 1050 美元 | 无数据 |
 | 艺术品、收藏品（HS 97，Works of art; collectors' pieces and antiques） | 589 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 104 次（前 30 天 100 次），进口约 1123581 公吨，出口约 94774 公吨。
-- Djibouti港：靠港 104 次，进口约 1123581 公吨，出口约 94774 公吨
+全国靠港 96 次（前 30 天 105 次），进口约 951246 公吨，出口约 75591 公吨。
+- Djibouti港：靠港 96 次，进口约 951246 公吨，出口约 75591 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

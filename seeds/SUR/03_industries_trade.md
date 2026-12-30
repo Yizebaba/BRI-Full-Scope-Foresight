@@ -189,9 +189,9 @@
 | 动植物油脂（HS 15，Animal, vegetable or microbial fats and oils and their cleavage produc） | 240 美元 | 无数据 |
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 38 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 64 次（前 30 天 66 次），进口约 44568 公吨，出口约 34826 公吨。
-- Paramaribo港：靠港 64 次，进口约 44568 公吨，出口约 34826 公吨
+全国靠港 69 次（前 30 天 69 次），进口约 61788 公吨，出口约 26474 公吨。
+- Paramaribo港：靠港 69 次，进口约 61788 公吨，出口约 26474 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

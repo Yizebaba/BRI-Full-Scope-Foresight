@@ -203,10 +203,10 @@
 | 活动物（HS 01，Animals; live） | 300 美元 | 无数据 |
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 28 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 101 次（前 30 天 100 次），进口约 894213 公吨，出口约 165123 公吨。
-- Yangon港：靠港 99 次，进口约 506775 公吨，出口约 165123 公吨
-- Kyaukpyu港：靠港 2 次，进口约 387438 公吨，出口约 0 公吨
+全国靠港 105 次（前 30 天 100 次），进口约 952239 公吨，出口约 150030 公吨。
+- Yangon港：靠港 102 次，进口约 564801 公吨，出口约 150030 公吨
+- Kyaukpyu港：靠港 3 次，进口约 387438 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

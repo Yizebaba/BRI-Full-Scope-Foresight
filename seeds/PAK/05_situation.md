@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-29 18:43 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-30 00:23 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -59,10 +59,10 @@
 - 2026-12-28 11:10 UTC：Snow clearance continues on Karakoram Highway at Passu and Attabad - UrduPoint
 - 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
 - 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
+- 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
 - 2026-12-27 00:43 UTC：Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes - Dawn
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
-- 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
@@ -100,13 +100,13 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-29 18:26 UTC：SOHAR Port and Gwadar Port renew MoU - Freightweek
-- 2026-12-29 18:19 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - www.dailyindependent.com.pk
+- 2026-12-29 17:24 UTC：Globe Soccer Awards 2026: Kylian Mbappe Named Best Player, Ronaldo Wins 'The Greatest' - Tapmad
 - 2026-12-29 10:53 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
 - 2026-12-29 08:15 UTC：Ahsan Iqbal Calls for Stronger Pakistan-Bangladesh Ties Amid CPEC 2.0 Push - Balochistan Pulse
 - 2026-12-29 05:48 UTC：Pakistan implements $1.6bn CPEC projects in roads, health, education sectors-INP - Independent News Pakistan
 - 2026-12-29 05:22 UTC：PVTC appoints six Chinese professors as EV technology consultants Breaking - Independent News Pakistan
+- 2026-12-29 00:22 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - Daily Independent
 - 2026-12-28 15:10 UTC：Has Being Outspoken Become a Crime? Taapsee Pannu Speaks Out on Treatment in Film Industry - Tapmad
-- 2026-12-27 17:52 UTC：The next task is to generate the economic activity that make - Pakistan Today
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

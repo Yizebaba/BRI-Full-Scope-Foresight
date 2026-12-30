@@ -204,14 +204,14 @@
 | 乳品、蛋、蜂蜜（HS 04，Dairy produce; birds' eggs; natural honey; edible products of animal o） | 9 万美元 | 无数据 |
 | 武器、弹药（HS 93，Arms and ammunition; parts and accessories thereof） | 8 万美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 423 次（前 30 天 459 次），进口约 4201307 公吨，出口约 4450301 公吨。
-- Callao港：靠港 175 次，进口约 2590259 公吨，出口约 1843415 公吨
-- Paita港：靠港 49 次，进口约 56238 公吨，出口约 165028 公吨
-- Chancay港：靠港 36 次，进口约 195170 公吨，出口约 53169 公吨
-- Matarani港：靠港 28 次，进口约 123634 公吨，出口约 302452 公吨
-- Conchan Oil Terminal港：靠港 17 次，进口约 268630 公吨，出口约 100194 公吨
-- Ilo港：靠港 14 次，进口约 71805 公吨，出口约 83900 公吨
+全国靠港 434 次（前 30 天 449 次），进口约 4344168 公吨，出口约 4769577 公吨。
+- Callao港：靠港 172 次，进口约 2650191 公吨，出口约 1686744 公吨
+- Chancay港：靠港 45 次，进口约 213944 公吨，出口约 62792 公吨
+- Paita港：靠港 41 次，进口约 17466 公吨，出口约 110042 公吨
+- Matarani港：靠港 28 次，进口约 130943 公吨，出口约 248626 公吨
+- San Nicolas港：靠港 20 次，进口约 22258 公吨，出口约 1621934 公吨
+- Ilo港：靠港 19 次，进口约 76421 公吨，出口约 93320 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

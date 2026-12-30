@@ -92,13 +92,13 @@
 | 稻草编结品（HS 46，Manufactures of straw, esparto or other plaiting materials; basketware） | 3592 美元 | 无数据 |
 | 锡及其制品（HS 80，Tin; articles thereof） | 3340 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 62 次（前 30 天 51 次），进口约 390914 公吨，出口约 64840 公吨。
-- Berbera港：靠港 26 次，进口约 91493 公吨，出口约 15708 公吨
-- Mogadishu港：靠港 24 次，进口约 258853 公吨，出口约 4468 公吨
-- Bossaso港：靠港 6 次，进口约 19248 公吨，出口约 875 公吨
-- Kismayo港：靠港 5 次，进口约 21320 公吨，出口约 8950 公吨
+全国靠港 61 次（前 30 天 53 次），进口约 399038 公吨，出口约 65315 公吨。
+- Berbera港：靠港 26 次，进口约 110950 公吨，出口约 15368 公吨
+- Mogadishu港：靠港 24 次，进口约 252737 公吨，出口约 4536 公吨
+- Bossaso港：靠港 5 次，进口约 7151 公吨，出口约 875 公吨
+- Kismayo港：靠港 5 次，进口约 28200 公吨，出口约 9697 公吨
 - Garacad港：靠港 1 次，进口约 0 公吨，出口约 34839 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

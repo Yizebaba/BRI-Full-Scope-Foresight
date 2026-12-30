@@ -204,11 +204,11 @@
 | 其他动物产品（HS 05，Animal originated products; not elsewhere specified or included） | 3 万美元 | 无数据 |
 | 软木（HS 45，Cork and articles of cork） | 5876 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 9 次（前 30 天 10 次），进口约 22902 公吨，出口约 34054 公吨。
-- Shuwaikh港：靠港 8 次，进口约 22902 公吨，出口约 445 公吨
-- Shuaiba港：靠港 1 次，进口约 0 公吨，出口约 33609 公吨
+全国靠港 9 次（前 30 天 8 次），进口约 61488 公吨，出口约 10295 公吨。
+- Shuwaikh港：靠港 7 次，进口约 21259 公吨，出口约 0 公吨
+- Shuaiba港：靠港 2 次，进口约 40229 公吨，出口约 10295 公吨
 - Mina Al Zour港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 - Mina Al Ahmadi港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 

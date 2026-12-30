@@ -195,14 +195,14 @@
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 60 美元 | 无数据 |
 | 其他贱金属（HS 81，Metals; n.e.c., cermets and articles thereof） | 24 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 223 次（前 30 天 215 次），进口约 485421 公吨，出口约 1205841 公吨。
-- Point Lisas港：靠港 81 次，进口约 164321 公吨，出口约 650146 公吨
-- Pointe A Pierre港：靠港 62 次，进口约 164796 公吨，出口约 181312 公吨
-- Port of Spain港：靠港 59 次，进口约 150692 公吨，出口约 46190 公吨
-- Point Fortin港：靠港 10 次，进口约 0 公吨，出口约 199337 公吨
-- Brighton港：靠港 9 次，进口约 91 公吨，出口约 128856 公吨
-- Chaguaramas港：靠港 2 次，进口约 5521 公吨，出口约 0 公吨
+全国靠港 227 次（前 30 天 217 次），进口约 398342 公吨，出口约 1295159 公吨。
+- Point Lisas港：靠港 85 次，进口约 136092 公吨，出口约 761908 公吨
+- Port of Spain港：靠港 60 次，进口约 134033 公吨，出口约 36164 公吨
+- Pointe A Pierre港：靠港 57 次，进口约 121896 公吨，出口约 172578 公吨
+- Point Fortin港：靠港 11 次，进口约 0 公吨，出口约 213057 公吨
+- Brighton港：靠港 8 次，进口约 91 公吨，出口约 110147 公吨
+- Chaguaramas港：靠港 6 次，进口约 6230 公吨，出口约 1305 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

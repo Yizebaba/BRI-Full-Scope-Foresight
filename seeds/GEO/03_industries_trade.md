@@ -202,12 +202,12 @@
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 2990 美元 | 无数据 |
 | 软木（HS 45，Cork and articles of cork） | 2527 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 114 次（前 30 天 122 次），进口约 262770 公吨，出口约 385536 公吨。
-- Poti港：靠港 59 次，进口约 126975 公吨，出口约 100690 公吨
-- Batumi港：靠港 43 次，进口约 101397 公吨，出口约 141132 公吨
-- Kulevi Oil Terminal港：靠港 12 次，进口约 34398 公吨，出口约 143714 公吨
+全国靠港 113 次（前 30 天 120 次），进口约 271872 公吨，出口约 302612 公吨。
+- Poti港：靠港 59 次，进口约 121035 公吨，出口约 88176 公吨
+- Batumi港：靠港 41 次，进口约 103845 公吨，出口约 101287 公吨
+- Kulevi Oil Terminal港：靠港 13 次，进口约 46992 公吨，出口约 113149 公吨
 - Supsa港：靠港 0 次，进口约 0 公吨，出口约 0 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

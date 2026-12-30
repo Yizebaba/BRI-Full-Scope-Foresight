@@ -193,14 +193,14 @@
 | 编结用植物材料（HS 14，Vegetable plaiting materials; vegetable products not elsewhere specifi） | 1435 美元 | 无数据 |
 | 毛皮及制品（HS 43，Furskins and artificial fur; manufactures thereof） | 705 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 249 次（前 30 天 248 次），进口约 612051 公吨，出口约 310145 公吨。
-- Kingston港：靠港 201 次，进口约 503698 公吨，出口约 138703 公吨
-- Montego Bay港：靠港 20 次，进口约 37692 公吨，出口约 115 公吨
+全国靠港 248 次（前 30 天 261 次），进口约 672059 公吨，出口约 234113 公吨。
+- Kingston港：靠港 203 次，进口约 545840 公吨，出口约 165515 公吨
+- Montego Bay港：靠港 22 次，进口约 38054 公吨，出口约 623 公吨
 - Jamaica - Offshore Oil Terminal 1港：靠港 7 次，进口约 0 公吨，出口约 21378 公吨
-- Rocky Point港：靠港 6 次，进口约 18860 公吨，出口约 68556 公吨
-- Port Esquivel港：靠港 6 次，进口约 5998 公吨，出口约 15140 公吨
-- Rio Bueno港：靠港 5 次，进口约 44859 公吨，出口约 1557 公吨
+- Port Esquivel港：靠港 6 次，进口约 31962 公吨，出口约 8860 公吨
+- Rocky Point港：靠港 4 次，进口约 38907 公吨，出口约 36662 公吨
+- Rio Bueno港：靠港 3 次，进口约 16352 公吨，出口约 1075 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。

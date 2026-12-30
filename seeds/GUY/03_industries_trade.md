@@ -190,14 +190,14 @@
 | 蚕丝（HS 50，Silk） | 209 美元 | 无数据 |
 | 生皮及皮革（HS 41，Raw hides and skins (other than furskins) and leather） | 30 美元 | 无数据 |
 
-## 港口（IMF PortWatch，截至 2026-12-18 00:00 UTC 的近 30 天，卫星船舶信号估算）
+## 港口（IMF PortWatch，截至 2026-12-25 00:00 UTC 的近 30 天，卫星船舶信号估算）
 
-全国靠港 197 次（前 30 天 238 次），进口约 233065 公吨，出口约 2928834 公吨。
-- Georgetown港：靠港 132 次，进口约 215996 公吨，出口约 57799 公吨
-- New Amsterdam港：靠港 26 次，进口约 13332 公吨，出口约 9720 公吨
-- Linden港：靠港 16 次，进口约 3737 公吨，出口约 17384 公吨
-- Guyana - Offshore Oil Terminal 4港：靠港 8 次，进口约 0 公吨，出口约 1051901 公吨
-- Guyana - Offshore Oil Terminal 1港：靠港 6 次，进口约 0 公吨，出口约 757013 公吨
-- Guyana - Offshore Oil Terminal 2港：靠港 5 次，进口约 0 公吨，出口约 689667 公吨
+全国靠港 194 次（前 30 天 236 次），进口约 229118 公吨，出口约 3079444 公吨。
+- Georgetown港：靠港 128 次，进口约 213243 公吨，出口约 45399 公吨
+- New Amsterdam港：靠港 22 次，进口约 12025 公吨，出口约 8640 公吨
+- Linden港：靠港 20 次，进口约 3850 公吨，出口约 19513 公吨
+- Guyana - Offshore Oil Terminal 4港：靠港 8 次，进口约 0 公吨，出口约 1040977 公吨
+- Guyana - Offshore Oil Terminal 1港：靠港 6 次，进口约 0 公吨，出口约 748580 公吨
+- Guyana - Offshore Oil Terminal 2港：靠港 6 次，进口约 0 公吨，出口约 815039 公吨
 
 来源：UN Comtrade https://comtradeplus.un.org/ ；IMF PortWatch https://portwatch.imf.org/ 。金额为现价美元。
