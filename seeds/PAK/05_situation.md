@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-30 15:30 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-30 21:37 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -72,8 +72,6 @@
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-28 02:54 UTC：One killed, another injured as oil tanker plunges into ravine on KKH - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3U5UU9rS3M1N2dzekY1dWh0bGhDS1FUSFZuNXJsYnZtbThVZkp1eWNlNU5uaWtWYXBycWNnYTFnZU1ad0RkQ2NyZjF1cDc5M2hXT0R2UTF2RGxNcXBhYVctR2tUeENLM2ZOclZhY3A1d0FZdlRDTlY4d1dEUFBwQUpzcWpLQTluOEl3bXpWc2R6bDhiTnI0d3J3?oc=5
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
-- 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
-- 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
@@ -94,18 +92,21 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-30 11:50 UTC：Mohsin Naqvi Praises Forces After Three Militants Killed in Balochistan Operation - UrduPoint。https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTUyUXFsWHlSNTA5ZjkzVmNiZmZJc1NnQzEtTXdydTIxbzJVZUxmZFRrZjk1X3RsQzRaMHlYQnU4bS1mSy05QllIMmxzc0JfUjgwYWJWRHZyWkpMRHpxb29xZFVsY1pJemt5SEVoYS03dS1PUjZzM0JvTVpSUWttR2RiZFpxM1JPQlJQVFNUSEh3RUphZGdicWxNeXo?oc=5
+- 2026-12-30 11:45 UTC：Shehbaz Sharif Condemns Attack on Police Patrol in Dera Ismail Khan - UrduPoint。https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHBDaVRFb3lyd29kVERHdjRTYmhobm9ndmVDcW0ydHdMQjVXdG1Ua010aDZ6S2taRlpMSm5FbjlCalFIWkpPeTh4c1RmWDNoMFBZNWRrQ2twaTVjQjllVW1Ycm5Fem55WnFYVnNqOTJMbUlOYVhQY2FnZEVvQ1Z3MWxNME5halQ4ZzZSOFVXRzVEZkhNSktKZlJrWTk?oc=5
+- 2026-12-30 11:42 UTC：Mohsin Naqvi Condemns Attack That Killed Four Police Officers in D.I. Khan - UrduPoint。https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVp3enlTX2lIbm1qOGdsZVhZbEQtNkJsUnhVVkh5Z1R6TzNfRzkxaVdybFdzbTVxLUFET0FhTF95NmhkVC1PVDJfRDFpMDBLcUdrOXk5ZWlQdjNUcW5uVV9RR1BEZTJHdWRvSzhWRVh4WDloQWkyWmI5Zm9IdlNyTVF4UHE0SFFGT1NQdjFKNk1SMzV2SWU0dm9Daw?oc=5
+- 2026-12-30 11:24 UTC：If Iran Was Attacked Over Uranium Enrichment, What Did Cuba Do? Iranian Vice President - UrduPoint。https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUJrbFRYY3pYdzNaZ0JjcllqRVc3U2JHX3RPU0RCZFNNbDh2akR5Q0dTeFhZRV9ERW5vbFdRbk4wNUpmdkZ5SHhYR2tIY1NHRl9tNWRaZFVkSEdRZ29QeGhmT2pWNjVrTlZsUElhaFgzZU9aaDgzcEx2Y3NzeG8ydEZQbjBpOTNVWGtaR3hpNGdHQzJlR0FhbDVRWnE2b00?oc=5
 - 2026-12-25 08:24 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - ANI News。https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS1GR1dLX2xPeXhGVkI1YkFUM2U5eHVTcVJtRVMwczVzbGtkUndmUERELXI1OVljMDlwc3k0M3F5ckVlN1ZpNDJVSVJvUDB1SXZzbE9GU081cE1ZdUFTeTRUWnV2UzVfMkdaU2E3RmF4M2dFbG0zcDMzdlFNbGdJWkZhT0JDbnJqdnREQ2psei00ZWd3aVdzMkhKbTNVUUZyd1VmQ1BCTFlKSE8yWlZPRUpDcjJERkxJcjdUMUkzRkRIQ0FWY3oyWEJsN0xXWTdGZ0VBTE9UQ3pxazdE?oc=5
-- 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-30 11:11 UTC：China cuts funds to Pakistan projects as security situation worsens - Social News XYZ
-- 2026-12-30 06:15 UTC：Pakistan Set to Transform SCO Ties Into Major Economic Gains - Times of Islamabad
-- 2026-12-29 18:26 UTC：SOHAR Port and Gwadar Port renew MoU - Freightweek
-- 2026-12-29 18:19 UTC：Pakistan Army's Educational Support Opens New Opportunities for Gwadar Youth, Says Hamal Baloch - Daily Independent
-- 2026-12-29 10:53 UTC：Balochistan Opens Applications for Major 1,457-Acre Housing Scheme - Bloom Pakistan
-- 2026-12-29 08:15 UTC：Ahsan Iqbal Calls for Stronger Pakistan-Bangladesh Ties Amid CPEC 2.0 Push - Balochistan Pulse
-- 2026-12-29 05:48 UTC：Pakistan implements $1.6bn CPEC projects in roads, health, education sectors-INP - Independent News Pakistan
-- 2026-12-29 05:22 UTC：PVTC appoints six Chinese professors as EV technology consultants Breaking - Independent News Pakistan
+- 2026-12-30 17:45 UTC：RAK Ruler attends conclusion of Mohamed bin Zayed Festival for Purebred Arabian Camel Racing - UrduPoint
+- 2026-12-30 17:30 UTC：President Zardari visits Benazir Bhutto’s mausoleum in Garhi Khuda Bakhsh - UrduPoint
+- 2026-12-30 17:30 UTC：Sharjah Ruler receives congratulatory message from Kuwait’s Emir - UrduPoint
+- 2026-12-30 17:20 UTC：Gwadar council chairman urges faster work on health and education projects - UrduPoint
+- 2026-12-30 12:01 UTC：Sargodha Child Protection Bureau takes 15 children into custody - UrduPoint
+- 2026-12-30 11:50 UTC：Suthra Punjab Agency campaign urges Taxila residents to help keep area clean - UrduPoint
+- 2026-12-30 11:50 UTC：Jameel Ahmed Soomro Offers Condolences to Bereaved Families in Larkana - UrduPoint
+- 2026-12-30 11:45 UTC：University of Sargodha Expo Showcases 70 Student Projects, Including AI Applications - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

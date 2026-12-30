@@ -14,8 +14,3 @@
 
 - 2026-12-29 05:54 UTC：M4.5，93 km WNW of Aksu, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d 
 - 2026-12-26 08:58 UTC：M5.1，0 km WNW of Yunjin, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-06-21 00:00 UTC：Green 级 DR，Drought in China, Kazakhstan, Mongolia。https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=17&eventtype=DR 
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
