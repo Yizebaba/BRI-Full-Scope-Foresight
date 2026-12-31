@@ -11,7 +11,7 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=7&eventtype=WF 
+- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034773&episodeid=8&eventtype=WF 
 - 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Ethiopia。https://www.gdacs.org/report.aspx?eventid=1034790&episodeid=1&eventtype=WF 
 - 2026-12-24 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034802&episodeid=5&eventtype=WF 
 - 2026-12-20 00:00 UTC：Green 级 WF，Forest fires in Ethiopia, South Sudan。https://www.gdacs.org/report.aspx?eventid=1034820&episodeid=1&eventtype=WF 

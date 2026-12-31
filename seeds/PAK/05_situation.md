@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-31 17:49 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-31 23:25 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -92,7 +92,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-31 16:04 UTC：‘Are we not still iron brothers'; Chinese investor appeals to PM Shehbaz over Gwadar export halt - The Current。https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWRpanRKcFlCbGw3T2tiWE84LXhIRWo1ek5IRUhzelY0TGU0MU9zcHdWV1NYbzJRNXZiQ0hjRzVzMUR0dkpMYzdodTJzeFJ6VW14V0tzYWFNVWxNUXJLOXh3S3IxdExaN0RyUnV0UHVyOFd2NTJMTjFpcXo5RmlKZHI0R0xfRC1ZRXcweUZ0Rl8zMTlHMWIwY0dvd2RYNFFXQ1pkbHU2amV1ZVVqRmladmFPb0FUVUU?oc=5
+- 2026-12-31 22:04 UTC：‘Are we not still iron brothers'; Chinese investor appeals to PM Shehbaz over Gwadar export halt - The Current。https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWRpanRKcFlCbGw3T2tiWE84LXhIRWo1ek5IRUhzelY0TGU0MU9zcHdWV1NYbzJRNXZiQ0hjRzVzMUR0dkpMYzdodTJzeFJ6VW14V0tzYWFNVWxNUXJLOXh3S3IxdExaN0RyUnV0UHVyOFd2NTJMTjFpcXo5RmlKZHI0R0xfRC1ZRXcweUZ0Rl8zMTlHMWIwY0dvd2RYNFFXQ1pkbHU2amV1ZVVqRmladmFPb0FUVUU?oc=5
 - 2026-12-31 10:24 UTC：Chinese investor seeks PM help over Gwadar export halt - Investify。https://news.google.com/rss/articles/CBMingFBVV95cUxQNnBMUmVBMm5HVTJnekNsTlVhZ2NyNW9HTl90OUZYazNpQ1ZSNkNzbVc1WXlYOTVVN3AxRS1ydHpUTGlRUkEwaTVaazVmNnAza1dYMk1vTXMzTW9OWG0ydU90RXNfdU55T2wzSXZQZHFXbEZBb0FSSUVDRGlTN1ZVZU9Cd2R5NVRTTjN1NzJrTU5kQXNnejRRN3pwYlBudw?oc=5
 - 2026-12-31 10:02 UTC：Chinese investor seeks PM help over Gwadar export halt - Mettis Global。https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3gxNzFiWF9XRFB4dXp3WVRzODBMLVdCYTd2TGN2a3hxdW03NFV5LWdfc2ZMTVh1Zkt1VkV0Um9aYWxQOUE3OEVUbGR6bF9pVkI1WXd6RWhGc0l5Tl91bHY4a1p6aUVpT0xLYkVkbXJiN09pb0pRRy1ENmZQbXNYbm9HZ3VDcE1nYy1DRFp6MA?oc=5
 - 2026-12-31 08:58 UTC：Gwadar Exports Halt Again, Chinese Investor Warns of Threat to Local Jobs - Bloom Pakistan。https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2haRmlQN1otUmliU2JVbnR6LUxldXp2dm1aT0FMYnhqN1BaZHp1OEhLcG4zRFQyMHpnU3J3Vi0tQ0UxSjBoUnpVYS03VzN6TUI2amtlRXhiZDZvaUxJV3RuX1g2WGJNdnZ3NW5lTkthczhKNTNqTkpJVFFsZjI2UEhCY1dDRUk5cnplaUh0dTQwSjZ5QkhyS3ZjSXk2ZzJK?oc=5
@@ -104,14 +104,14 @@
 - 2026-12-30 06:03 UTC：Roof Collapses at Factory Workers’ Residential Building in Sheikhupura, 5 Killed, Multiple Injured - UrduPoint。https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpTdThtc0M4cUFHQTZWV193bTdWZzZ5SlRacHkwUFBhWGtOTmxiZ2RBdENXTUFES3FyWnRzczhncjgyUy1xR01LWHAyWktzbTNYbnRneXhsRlRjMTA3V29jX1dwQVhyTmtKT2d0RTZjRzJSbFdoUEtienB3ZlBoTW01Y2VHd0ZwLVhqR2lOUlhWSVBZc0dnVXFZc3RUTG5nNVdVWmNiaw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-31 17:05 UTC：SBP foreign exchange reserves rise $144 million to $22.69 billion - Profit by Pakistan Today
-- 2026-12-31 16:55 UTC：SECP calls Unity Foods shareholders’ meeting to elect seven directors - Profit by Pakistan Today
-- 2026-12-31 16:27 UTC：Pakistan Explores Direct Shipping Links With Regional Market - Profit by Pakistan Today
-- 2026-12-31 16:13 UTC：PVARA joins hands with FIA, NCCIA to strengthen digital asset oversight - Profit by Pakistan Today
-- 2026-12-31 16:02 UTC：Chinese Investor Seeks PM Intervention Over Gwadar Exports - Profit by Pakistan Today
+- 2026-12-31 20:09 UTC：Chinese company writes to PM Shehbaz about bureaucratic obstacles to Gwadar exports - The Express Tribune
+- 2026-12-31 17:47 UTC：Gwadar New Year 2027 | Balochi Music & Cultural Celebrations | Aaj News - Aaj TV
+- 2026-12-31 16:28 UTC：Pakistan Explores Direct Shipping Links With Regional Market - Profit by Pakistan Today
+- 2026-12-31 16:02 UTC：Chinese investor urges PM to intervene over Gwadar export suspension - Profit by Pakistan Today
 - 2026-12-31 16:01 UTC：Chinese investor urges PM to intervene over Gwadar export suspension - Investify
 - 2026-12-31 12:00 UTC：Pakistan explores direct shipping links with regional countries - Mettis Global
 - 2026-12-31 11:58 UTC：Chinese Investor Urges PM to Resume Gwadar Exports | Bol - Bol News
+- 2026-12-31 10:39 UTC：Junaid Anwar Chaudhry reviews plans for direct shipping services with regional countries - NewzTodays
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
