@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-31 02:27 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-31 09:47 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -44,7 +44,7 @@
 
 - 美国国务院旅行建议：Pakistan - Level 3: Reconsider Travel（发布 Tue, 16 Jun 2026）。来源：https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.pak.html 
 - 英国外交部旅行建议最近更新于 2026-12-23 16:11 UTC，更新说明：New information about political activity and updated information about dual nationals (‘Safety and security’ and ‘Getting help’ pages).。来源：https://www.gov.uk/foreign-travel-advice/pakistan 
-- IODA 近 7 天记录到全国性网络中断告警 4 条。来源：IODA 互联网中断检测（佐治亚理工），https://ioda.inetintel.cc.gatech.edu/
+- IODA 近 7 天记录到全国性网络中断告警 0 条。来源：IODA 互联网中断检测（佐治亚理工），https://ioda.inetintel.cc.gatech.edu/
 
 ## 喀喇昆仑公路改扩建（雷科特—红其拉甫）
 
@@ -59,19 +59,21 @@
 - 2026-12-28 11:10 UTC：Snow clearance continues on Karakoram Highway at Passu and Attabad - UrduPoint
 - 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
 - 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
-- 2026-12-27 01:14 UTC：Heavy snowfall batters G-B, AJK - The Express Tribune
+- 2026-12-27 00:43 UTC：Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes - Dawn
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
 - 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
-周边自然事件（地震 150 km、灾害警报 300 km、NASA 自然事件 150 km 以内）：
-- 2026-12-28 17:47 UTC，GDACS：Green 级 · Earthquake in Afghanistan，距项目 283.5 km。https://www.gdacs.org/report.aspx?eventid=1584855&episodeid=1754995&eventtype=EQ
+周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-28 02:54 UTC：One killed, another injured as oil tanker plunges into ravine on KKH - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3U5UU9rS3M1N2dzekY1dWh0bGhDS1FUSFZuNXJsYnZtbThVZkp1eWNlNU5uaWtWYXBycWNnYTFnZU1ad0RkQ2NyZjF1cDc5M2hXT0R2UTF2RGxNcXBhYVctR2tUeENLM2ZOclZhY3A1d0FZdlRDTlY4d1dEUFBwQUpzcWpLQTluOEl3bXpWc2R6bDhiTnI0d3J3?oc=5
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
+- 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
+- 2026-12-27 16:21 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
+- 2026-12-26 19:00 UTC：Man killed as landslide hits oil tanker on KKH - The News Pakistan。https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV2ZTRy05cU5ZVS00ZWFyZENQbHhYbEJ4WkM0OWNUQTlLYnBUZTVodDR4SnNiZ3lEelNrXzBLR3JiLWVlZW5PbTRUeTZjVE40bWtBM2ZuNnFFdFFfUzVkLWZabEo1X2h0WW9YSkhhV0w3dHNDREVtQm1JUG9tTllxYl9HSnA3OGNNazYw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
@@ -85,13 +87,16 @@
 - 2026-12-25 08:00 UTC：BRI at 13 projects CPEC development globally - Pakistan Observer
 - 2026-12-25 07:47 UTC：Yearender: China-Pakistan cooperation gains new dimensions as ties mark 75th anniversary - Xinhua
 - 2026-12-24 12:18 UTC：Pakistan Exports To China Reach Record $3.58 Billion As Trade Surges Over 42 Percent - Times of Islamabad
-- 2026-12-24 07:27 UTC：CPEC Drives Pakistan’s Development - The Daily CPEC
 
 ## 瓜达尔港
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-31 08:39 UTC：Gwadar Exports Halt Again, Chinese Investor Warns of Threat to Local Jobs - Bloom Pakistan。https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2haRmlQN1otUmliU2JVbnR6LUxldXp2dm1aT0FMYnhqN1BaZHp1OEhLcG4zRFQyMHpnU3J3Vi0tQ0UxSjBoUnpVYS03VzN6TUI2amtlRXhiZDZvaUxJV3RuX1g2WGJNdnZ3NW5lTkthczhKNTNqTkpJVFFsZjI2UEhCY1dDRUk5cnplaUh0dTQwSjZ5QkhyS3ZjSXk2ZzJK?oc=5
+- 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Business Recorder。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iMnJZczhhNFFhZ3BKNkExZFhySlh3eHBSVnlnX25pYXBDc2NkSnBSSldyWkc1Y0RHNlB3VXJZN29PT1FXcUdVSVFRbEw2dC1G0gFWQVVfeXFMUFB3aXZyS0hyWXNzUnc5U0JhUUxNcVpRVmpVMW50dWpKM09JN3l5WVV2RnJjMG9vbm5ELXhNZWZVZ0NfT19ESnpINkdjLWdlYlBUaUlBS0E?oc=5
+- 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Investify。https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDNETlVFRUFpSzlURnh0NFZQWjd5QWFhUGRva2tZb3RaVVJ4NGZXOGgxbE4xUUthRXdqcUlhYmtROE9ldEZHc3NaZ19YbmV4N2c0OS16YmpldUl0dGVkWEZqc0R4SHo4VVo3WVJneU00SXN2bVE2OVZXVU9IWWc0OGVhVUpHZldFY2FWTlFIWVQ5akVQTlBVcHlPY3VjVXYzWUh5MXdETzNMQk00dlItQ19aeWNEdU1mMTQxSzBFV2ZMSjA?oc=5
+- 2026-12-31 06:32 UTC：Chinese Investor Who Put $50 Million in Gwadar Writes to PM After Exports Blocked Again - ProPakistani。https://news.google.com/rss/articles/CBMivwFBVV95cUxNWU4xQUdRWFRiM1RxM2FDa3FrYWVIcS1EVmNPb0xqU2ZaT2JrVlloS04tZzZmSlNtMXhVRi10eUZwRXVTVzN0cWdsLUVBaldxY3YxZzdRb245WHBXdkl6dUc2WGNiS3BkdWxvcVZlSWw5dGtGUVM5aVhQZm1FODdNSEdsT3VPY0dDQ0FVaXFuUHltZUU5ZV9lb1JYLUFwRHNsVXVJdzFSbEpEeUk2a2J4R3dDN3pKRll0UUoxYTI4a9IBxAFBVV95cUxQYjRqc2prU2lzb251OW1Ob2tFZm5HRFl2bW95eXhrd2dsazdONmJScC1rV0padXNiVEV5bzhTZnZ0YWhkRGpQeTg1ak1BNG5IZjNqRUdDbzJKVFViWlVld2VtTmo5eURVdGJUZFFlSjB3YUJVUkRza2hybzltTm1DUVlBSy05Zy0xMGVhekhxN2dEamxWY0N0NTVMOTdEZ0N5em92LTJJTEk2Rmk3VGljbnVDTHNkU0psUGVMVG5TVWZuclJy?oc=5
 - 2026-12-30 11:54 UTC：Russia Fired 55 Missiles and Nearly 350 Drones at Ukraine: Zelensky - UrduPoint。https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUJEZ1l5U0l5MlVJV2hKM01pV0Q1ZDVvd3hiYlVlZms5R1lEWkw1THk1TmxSM1A2SHRMQ1ZUUm9TVVo0NGE3ZnI5c29hMTNIM1BVM0dmUkh2RVg3bk4tWHRWcEh2d2I2SHQwZ2dyeTJRR2RYNk16QWtpRTVuMDd6YUI5WGVPZ1k4d3JaWGhrOE9FT0dOd0Vz?oc=5
 - 2026-12-30 11:24 UTC：If Iran Was Attacked Over Uranium Enrichment, What Did Cuba Do? Iranian Vice President - UrduPoint。https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUJrbFRYY3pYdzNaZ0JjcllqRVc3U2JHX3RPU0RCZFNNbDh2akR5Q0dTeFhZRV9ERW5vbFdRbk4wNUpmdkZ5SHhYR2tIY1NHRl9tNWRaZFVkSEdRZ29QeGhmT2pWNjVrTlZsUElhaFgzZU9aaDgzcEx2Y3NzeG8ydEZQbjBpOTNVWGtaR3hpNGdHQzJlR0FhbDVRWnE2b00?oc=5
 - 2026-12-30 06:03 UTC：Roof Collapses at Factory Workers’ Residential Building in Sheikhupura, 5 Killed, Multiple Injured - UrduPoint。https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpTdThtc0M4cUFHQTZWV193bTdWZzZ5SlRacHkwUFBhWGtOTmxiZ2RBdENXTUFES3FyWnRzczhncjgyUy1xR01LWHAyWktzbTNYbnRneXhsRlRjMTA3V29jX1dwQVhyTmtKT2d0RTZjRzJSbFdoUEtienB3ZlBoTW01Y2VHd0ZwLVhqR2lOUlhWSVBZc0dnVXFZc3RUTG5nNVdVWmNiaw?oc=5
@@ -99,14 +104,14 @@
 - 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2026-12-31 09:29 UTC：Chinese Investor Urges PM to Resume Gwadar Exports | Bol - Bol News
+- 2026-12-30 19:49 UTC：Pakistan’s Air Indus Plans ATR 72-600 Turboprops Alongside Narrowbody Jets For Relaunch - Smart Aviation Asia-Pacific
 - 2026-12-30 17:20 UTC：Gwadar council chairman urges faster work on health and education projects - UrduPoint
 - 2026-12-30 11:11 UTC：China cuts funds to Pakistan projects as security situation worsens - Social News XYZ
 - 2026-12-30 06:09 UTC：PSL 12 Player Auction Likely to Be Held in Islamabad - UrduPoint
 - 2026-12-30 05:57 UTC：Former Bangladesh Captain Mashrafe Mortaza, Father Remanded for Six Days in Sabotage Case - UrduPoint
 - 2026-12-30 05:57 UTC：Peshawar Teams Begin Door-to-Door Registration of Foreign Nationals - UrduPoint
 - 2026-12-30 05:45 UTC：General Authority of Islamic Affairs, Endowments and Zakat contributes AED20 million to Operation Chivalrous Knight 3 in Gaza - UrduPoint
-- 2026-12-30 05:36 UTC：Iran War Imposed Additional Burden of Over $3.8 Billion on Pakistan: Arab News - UrduPoint
-- 2026-12-30 05:33 UTC：Tanker in the Red Sea Hit by Unknown Projectile at Saudi Aramco’s Jazan Refinery; Crew Safe - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

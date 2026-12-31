@@ -7,4 +7,4 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
-- 2026-12-23 01:00 UTC：Green 级 FL，Flood in Malaysia。https://www.gdacs.org/report.aspx?eventid=1104331&episodeid=2&eventtype=FL 
+- 2026-03-21 00:00 UTC：Orange 级 DR，Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam。https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR 

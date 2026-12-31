@@ -15,7 +15,3 @@
 
 - 2026-12-28 17:47 UTC：M4.5，18 km ESE of Jurm, Afghanistan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j 
 - 2026-12-27 22:11 UTC：M5，31 km SW of Ashkāsham, Afghanistan。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-28 17:47 UTC：Green 级 EQ，Earthquake in Afghanistan。https://www.gdacs.org/report.aspx?eventid=1584855&episodeid=1754995&eventtype=EQ 

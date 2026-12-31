@@ -7,6 +7,5 @@
 
 ## 灾害警报（GDACS，近 14 天）
 
+- 2026-12-31 04:49 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1585320&episodeid=1755512&eventtype=EQ 
 - 2026-12-30 15:26 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1585208&episodeid=1755376&eventtype=EQ 
-- 2026-12-28 11:26 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584793&episodeid=1754931&eventtype=EQ 
-- 2026-12-28 10:27 UTC：Green 级 EQ，Earthquake in Greece。https://www.gdacs.org/report.aspx?eventid=1584782&episodeid=1754920&eventtype=EQ 

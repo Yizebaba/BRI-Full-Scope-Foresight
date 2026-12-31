@@ -13,4 +13,3 @@
 
 - 2026-12-30 13:08 UTC：Green 级 EQ，Earthquake in Argentina。https://www.gdacs.org/report.aspx?eventid=1585181&episodeid=1755346&eventtype=EQ 
 - 2026-12-28 00:00 UTC：Green 级 WF，Forest fires in Argentina。https://www.gdacs.org/report.aspx?eventid=1034810&episodeid=1&eventtype=WF 
-- 2026-11-26 01:00 UTC：Green 级 FL，Flood in Argentina。https://www.gdacs.org/report.aspx?eventid=1104305&episodeid=11&eventtype=FL 
