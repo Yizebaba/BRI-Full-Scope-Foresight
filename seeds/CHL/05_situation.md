@@ -9,4 +9,3 @@
 
 - 2026-12-27 03:28 UTC：M4.7，30 km SE of Camiña, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj 
 - 2026-12-26 14:57 UTC：M5，72 km W of Diego de Almagro, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl 
-- 2026-12-24 14:41 UTC：M4.5，17 km ENE of San Clemente, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl 

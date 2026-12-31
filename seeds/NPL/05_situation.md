@@ -9,11 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
-
-# 尼泊尔项目周边近期态势（截至 2026-12-31 09:47 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-31 17:49 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -30,9 +26,6 @@
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-25 01:49 UTC：658 projects worth Rs. 240bn proposed for flood recovery - The Rising Nepal。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jWUFpLUhLR1dKTmFZOE9US2pHMDktdFNCT3FwdTQwRHRhRDIxYm1aempKcWVYRzFzOGpGQkNjazZ3ZzhUcHZ1RkZOcVljYmxk?oc=5
 
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
-
 ## 热索瓦加迪（Timure）口岸边检站
 
 周边自然事件：扫描期间没有记录。
@@ -43,31 +36,24 @@
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-29 06:58 UTC：APF seizes smuggled goods worth over Rs 1.6 million in Siraha - OnlineKhabar English News
-- 2026-12-24 11:51 UTC：Road Department to Complete Remaining Bailey Bridge in Seven Days - Ratopati
 
 ## 上特里苏利 3A 水电站（60 MW）
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-31 14:00 UTC：Nepalese authorities identify and notify families of 2 deceased South Koreans missing in flood - 재경일보。https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKVHpOdUxTVVR5OVl2MlAwS1c5OHFOaXR2TEJmTWNaeFlzdXRiUmZDS2lobTktbEFKRENHeHZPanA1akNlU09rZXR5LTAzOEhfcXc3emFFc2JOc1ZsTjNSNDd3?oc=5
+- 2026-12-31 10:06 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 - 2026-12-31 09:21 UTC：Two Found 4 Months After Nepal Floods, Seven Still Missing - news.sbs.co.kr。https://news.google.com/rss/articles/CBMibkFVX3lxTE11ZThJenJjSWsxRTVlRFowcW1RUmZXQV9iOWNpZWk4UlJETFhKbWNOS1ZKY2liQmcyamlNU3hKRzdueGZJNDBab1V1c21GV2J4Q1BpcGk2cHR3UnRYVzJaRXlFX0xYeDJaeHowVjd3?oc=5
 - 2026-12-31 06:25 UTC：Foreign Ministry: Two Bodies Recovered From Nepal Flood - 조선일보。https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTENYWGlVV3ptNk1ZUktWMUxBbFZabVExMk52THJZM19HQVVYdWhLdkFRc0VtejJXUlNjdE9sZG1Ya2RiQlpkYkVGcWtIUVQ3bFlId09SVXVldUxralp4OXFYN3NpcGdmTlpTTVNVZ0NjTFU4aWFnY2VXd0xJRFNDMW83eUtRQkYy?oc=5
 - 2026-12-31 06:14 UTC：Foreign Ministry Confirms Identities of Two Missing South Koreans Among Victims of Nepal Floods - mnews.sbs.co.kr。https://news.google.com/rss/articles/CBMimgFBVV95cUxObjd1QVdwRHk2S1A4WmJwX3lCcnFpSHJPU1l3bl9RbEg0QmlPQVFjaWhDdVhhQ3dYNzJhNFQ1eTFqZ2F3WEpoM1lEandKZzFXcGZtdUpneGFnSEJhUWVRV0J4X0w3cTU1SVBnQlliZXF5QU9WYTkyTWNqQTluamFLdTlSMDhCalFlUEVJMzlrVTlaa3NqMFREekNR?oc=5
 - 2026-12-31 06:10 UTC："Remains of Two of Nine South Koreans Missing in Nepal Identified"; Foreign Ministry Informs Families - 파이낸셜뉴스。https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHYUZFWTNGSEZnM0FMOG1ldy1PYnNQajdrV1ZNMEhMVVVjdzRCa1dpd0dNc1ZCNGhPTnlaR3ZGb0NzVGpaN1FibHc1amVMNFltR0I2NU85Qjc?oc=5
 - 2026-12-31 06:09 UTC：Nepal identifies 2 South Koreans missing after hydropower site flood - Chosunbiz。https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2ZxQ0taaUMzN291MjhwcWRGWmZ4WHY2aXpkSWtIem9tektKMVlmVlhVc2g0cWs2UllaT3NibE0tay1DQlZUTUlXanpNLVJ6STc2dFZoWHJPSGtvMVRuRkMzZGdkOTJWR21JMmY2OXR4d3FfR1d5aFZiV1NGTlRXa2FkSktPQks00gGcAUFVX3lxTE9FVndCMkJ5WGNJd2ZLTDJGQzFFZHZBTFhUTkItby1wNzN1SE9JOXVFTlF5RGJiTWtYd2ZCc2ppaExNWFh5Mm00RjZmY3JQRWJPME93WGdvZUVrU1E3Vm1uS0U4RGp3VXhDazN2NWZaMEV1ZHNyTElCNVpuOV9reTFSeHpRWkpoaXFVYlVEWG9ZTm5GSlhzbHVkQVppUw?oc=5
-- 2026-12-30 05:50 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 - 2026-12-29 02:27 UTC：Excavation Begins at Hydropower Projects Affected by the Bhotekoshi Floods - Ekantipur。https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ1gzb1ZtVjBXTzJ1TmdTbGxRRWhsdzRhU0FWal93czEyU2habXdRUWp0OURtbTlKM044bV9aWUxJQmpsY2dIU29tNHFJMEkySVdQRWRFbFVZU1FtWUU1OE1SQmdreVZwUU5hMGZVQmJPb0dfUnNnTDFTZXhMZVl4THVxVW43V2ZKMGZLSkpveWFueF80VElfVmNwSVloWldxZlU1cFZUTHhiYXZWcDhtZllNZ2VKTWR4dGhvMFdfWnVfVDNQcV9tTDdn?oc=5
 
 ## 上特里苏利 3A—加德满都 220 kV 输电线
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-24 15:38 UTC：Kathmandu Valley Faces Power Outages Amidst Rising Demand and Infrastructure Challenges - Ratopati。https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdC1oaENMNWdOWjN4OENNb3hzYTdJRFA3c3pXUTZjTkdBNEIxUzZzbEpnWlpROFNfT0Y1aXZ3SGx0Q2p5a3dtUDExZTRadDZwckZBZjVkYWhjYV83c3B3QTUxdFlVejc4MzRzeTFLRW8wRUtkMkk3OUNFeEJTd2hKc29EMWU4OU9HNlJrRkQ1d1BIdklKWGx6OTc3bTJKUnZrQzBvb2tVUmhUeC1lMV9kQXJGTE9kWEtyM1NlNXdhZkVsNHMxZnh2VThJODdMU0VYUDN0RlNRSUlzV3NtWGJmUUs3VDg?oc=5
-
-近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-31 06:30 UTC：India Allows Nepal To Import Up To 1,004 MW Of Electricity Until March 31 - MenaFN
-- 2026-12-29 00:16 UTC：Transmission Line Repairs Cannot Wait - myRepublica
 
 ## 吉隆—加德满都跨境铁路（规划）
 
