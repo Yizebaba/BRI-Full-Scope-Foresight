@@ -9,7 +9,7 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2026-12-30 21:37 UTC）
+# 尼泊尔项目周边近期态势（截至 2026-12-31 02:27 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -65,9 +65,6 @@
 ## 吉隆—加德满都跨境铁路（规划）
 
 周边自然事件：扫描期间没有记录。
-
-近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-24 01:40 UTC：China ‘committed’ to Kerung-Kathmandu railway despite Bhotekoshi floods - The Kathmandu Post。https://news.google.com/rss/articles/CBMitgFBVV95cUxOUnJMOGRPb1dZOU9MOEU1MFVpeUhHbDZEUnMzajJfN18wWnBieWpTcG9NTFdmS05zRS1VNGdiRlJHZnFpU1E4eGwtRmNfNmpBZmdkejREU1dNRDA3akZSbkZKSGR1U3U3ZXJ6elhZVGJDVzg5cDZSQTV1TjdCcWlyWmJZQmY2dDQwUmhWb2dvMkt4TTR1WXV4NGlvdXBUVzEybGJWQjlTX0Vwb2kzTURwSEljbmFRQQ?oc=5
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

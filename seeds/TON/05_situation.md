@@ -8,4 +8,4 @@
 ## 灾害警报（GDACS，近 14 天）
 
 - 2026-12-30 20:25 UTC：Green 级 EQ，Earthquake in Tonga。https://www.gdacs.org/report.aspx?eventid=1585242&episodeid=1755413&eventtype=EQ 
-- 2026-12-29 13:17 UTC：Green 级 EQ，Earthquake in Tonga。https://www.gdacs.org/report.aspx?eventid=1585024&episodeid=1755182&eventtype=EQ 
+- 2026-12-29 13:17 UTC：Green 级 EQ，Earthquake in Tonga。https://www.gdacs.org/report.aspx?eventid=1585024&episodeid=1755436&eventtype=EQ 

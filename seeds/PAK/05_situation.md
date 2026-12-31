@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2026-12-30 21:37 UTC）
+# 巴基斯坦项目周边近期态势（截至 2026-12-31 02:27 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -92,21 +92,21 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-30 11:50 UTC：Mohsin Naqvi Praises Forces After Three Militants Killed in Balochistan Operation - UrduPoint。https://news.google.com/rss/articles/CBMinAFBVV95cUxQdTUyUXFsWHlSNTA5ZjkzVmNiZmZJc1NnQzEtTXdydTIxbzJVZUxmZFRrZjk1X3RsQzRaMHlYQnU4bS1mSy05QllIMmxzc0JfUjgwYWJWRHZyWkpMRHpxb29xZFVsY1pJemt5SEVoYS03dS1PUjZzM0JvTVpSUWttR2RiZFpxM1JPQlJQVFNUSEh3RUphZGdicWxNeXo?oc=5
-- 2026-12-30 11:45 UTC：Shehbaz Sharif Condemns Attack on Police Patrol in Dera Ismail Khan - UrduPoint。https://news.google.com/rss/articles/CBMinAFBVV95cUxNRHBDaVRFb3lyd29kVERHdjRTYmhobm9ndmVDcW0ydHdMQjVXdG1Ua010aDZ6S2taRlpMSm5FbjlCalFIWkpPeTh4c1RmWDNoMFBZNWRrQ2twaTVjQjllVW1Ycm5Fem55WnFYVnNqOTJMbUlOYVhQY2FnZEVvQ1Z3MWxNME5halQ4ZzZSOFVXRzVEZkhNSktKZlJrWTk?oc=5
-- 2026-12-30 11:42 UTC：Mohsin Naqvi Condemns Attack That Killed Four Police Officers in D.I. Khan - UrduPoint。https://news.google.com/rss/articles/CBMimwFBVV95cUxNLVp3enlTX2lIbm1qOGdsZVhZbEQtNkJsUnhVVkh5Z1R6TzNfRzkxaVdybFdzbTVxLUFET0FhTF95NmhkVC1PVDJfRDFpMDBLcUdrOXk5ZWlQdjNUcW5uVV9RR1BEZTJHdWRvSzhWRVh4WDloQWkyWmI5Zm9IdlNyTVF4UHE0SFFGT1NQdjFKNk1SMzV2SWU0dm9Daw?oc=5
+- 2026-12-30 11:54 UTC：Russia Fired 55 Missiles and Nearly 350 Drones at Ukraine: Zelensky - UrduPoint。https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUJEZ1l5U0l5MlVJV2hKM01pV0Q1ZDVvd3hiYlVlZms5R1lEWkw1THk1TmxSM1A2SHRMQ1ZUUm9TVVo0NGE3ZnI5c29hMTNIM1BVM0dmUkh2RVg3bk4tWHRWcEh2d2I2SHQwZ2dyeTJRR2RYNk16QWtpRTVuMDd6YUI5WGVPZ1k4d3JaWGhrOE9FT0dOd0Vz?oc=5
 - 2026-12-30 11:24 UTC：If Iran Was Attacked Over Uranium Enrichment, What Did Cuba Do? Iranian Vice President - UrduPoint。https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUJrbFRYY3pYdzNaZ0JjcllqRVc3U2JHX3RPU0RCZFNNbDh2akR5Q0dTeFhZRV9ERW5vbFdRbk4wNUpmdkZ5SHhYR2tIY1NHRl9tNWRaZFVkSEdRZ29QeGhmT2pWNjVrTlZsUElhaFgzZU9aaDgzcEx2Y3NzeG8ydEZQbjBpOTNVWGtaR3hpNGdHQzJlR0FhbDVRWnE2b00?oc=5
+- 2026-12-30 06:03 UTC：Roof Collapses at Factory Workers’ Residential Building in Sheikhupura, 5 Killed, Multiple Injured - UrduPoint。https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpTdThtc0M4cUFHQTZWV193bTdWZzZ5SlRacHkwUFBhWGtOTmxiZ2RBdENXTUFES3FyWnRzczhncjgyUy1xR01LWHAyWktzbTNYbnRneXhsRlRjMTA3V29jX1dwQVhyTmtKT2d0RTZjRzJSbFdoUEtienB3ZlBoTW01Y2VHd0ZwLVhqR2lOUlhWSVBZc0dnVXFZc3RUTG5nNVdVWmNiaw?oc=5
 - 2026-12-25 08:24 UTC：Mounting menace raises alarm in Balochistan as teenager goes missing, seven men return home - ANI News。https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYS1GR1dLX2xPeXhGVkI1YkFUM2U5eHVTcVJtRVMwczVzbGtkUndmUERELXI1OVljMDlwc3k0M3F5ckVlN1ZpNDJVSVJvUDB1SXZzbE9GU081cE1ZdUFTeTRUWnV2UzVfMkdaU2E3RmF4M2dFbG0zcDMzdlFNbGdJWkZhT0JDbnJqdnREQ2psei00ZWd3aVdzMkhKbTNVUUZyd1VmQ1BCTFlKSE8yWlZPRUpDcjJERkxJcjdUMUkzRkRIQ0FWY3oyWEJsN0xXWTdGZ0VBTE9UQ3pxazdE?oc=5
+- 2026-12-24 21:33 UTC：What The Pasni Attack Reveals About Baloch Separatist Networks – OpEd - Eurasia Review。https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1A0TGZtOG1NQzJNUm9EcmlvLVA1VTF4cG1qdjJwRmZpSkxoRTZUWWJIUUFSdjM3bXRTbHdmbEtEekdJcDRqZ1lFM2tzQWttWFVFOGItdEhac3J5MWVKSjJPNUNmalR2UDNyMGxnQmU3N0EtNW1Fb3NOYWg4aUtIdngxcEhOZjBuQ0p6NEhXY0pxLTQyYzlPWW9BMVI0NTJCN3MySXpZSFZ4SFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2026-12-30 17:45 UTC：RAK Ruler attends conclusion of Mohamed bin Zayed Festival for Purebred Arabian Camel Racing - UrduPoint
-- 2026-12-30 17:30 UTC：President Zardari visits Benazir Bhutto’s mausoleum in Garhi Khuda Bakhsh - UrduPoint
-- 2026-12-30 17:30 UTC：Sharjah Ruler receives congratulatory message from Kuwait’s Emir - UrduPoint
 - 2026-12-30 17:20 UTC：Gwadar council chairman urges faster work on health and education projects - UrduPoint
-- 2026-12-30 12:01 UTC：Sargodha Child Protection Bureau takes 15 children into custody - UrduPoint
-- 2026-12-30 11:50 UTC：Suthra Punjab Agency campaign urges Taxila residents to help keep area clean - UrduPoint
-- 2026-12-30 11:50 UTC：Jameel Ahmed Soomro Offers Condolences to Bereaved Families in Larkana - UrduPoint
-- 2026-12-30 11:45 UTC：University of Sargodha Expo Showcases 70 Student Projects, Including AI Applications - UrduPoint
+- 2026-12-30 11:11 UTC：China cuts funds to Pakistan projects as security situation worsens - Social News XYZ
+- 2026-12-30 06:09 UTC：PSL 12 Player Auction Likely to Be Held in Islamabad - UrduPoint
+- 2026-12-30 05:57 UTC：Former Bangladesh Captain Mashrafe Mortaza, Father Remanded for Six Days in Sabotage Case - UrduPoint
+- 2026-12-30 05:57 UTC：Peshawar Teams Begin Door-to-Door Registration of Foreign Nationals - UrduPoint
+- 2026-12-30 05:45 UTC：General Authority of Islamic Affairs, Endowments and Zakat contributes AED20 million to Operation Chivalrous Knight 3 in Gaza - UrduPoint
+- 2026-12-30 05:36 UTC：Iran War Imposed Additional Burden of Over $3.8 Billion on Pakistan: Arab News - UrduPoint
+- 2026-12-30 05:33 UTC：Tanker in the Red Sea Hit by Unknown Projectile at Saudi Aramco’s Jazan Refinery; Crew Safe - UrduPoint
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 
