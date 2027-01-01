@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2027-01-01 12:35 UTC）
+# 巴基斯坦项目周边近期态势（截至 2027-01-01 20:26 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -59,6 +59,7 @@
 - 2026-12-28 11:10 UTC：Snow clearance continues on Karakoram Highway at Passu and Attabad - UrduPoint
 - 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
 - 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
+- 2026-12-27 00:43 UTC：Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes - Dawn
 - 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
 - 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
@@ -82,33 +83,33 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2027-01-01 08:34 UTC：Pakistan Pays Rs. 870 Billion to Just 10 IPPs in One Year - Bloom Pakistan
+- 2027-01-01 08:33 UTC：Pakistan Pays Rs. 870 Billion to Just 10 IPPs in One Year - Bloom Pakistan
 
 ## 瓜达尔港
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2027-01-01 10:03 UTC：Baloch activist urges Xi Jinping to halt Chinese investments in Balochistan - Tripura Chronicle。https://news.google.com/rss/articles/CBMitgFBVV95cUxPTjd2ODgtNm8zc1UzOGtEZnZrdXJTc1NLSmJGQnM4QUl2Vi1oMVJqYkIwbHNEWTJYTU5qY0NlTUFkVFROSzNWb0RyS2VvYmJqeHkwbklxVy00MWtoQUdTQVNTR2tPSkhZcHVrSlJtOW02QmJoemszRV9MNVZQa0NiWERDT0hydGJLMm8xemJjTW5TVlVrSWJ4RDRhaTZMTDVKRFBrYUFRTVBjS3NPRThEemNmbm9FQQ?oc=5
-- 2027-01-01 09:08 UTC：Donkey meat processing: Pakistan suspends Chinese company’s operations in Gwadar - Pkrevenue.com。https://news.google.com/rss/articles/CBMiekFVX3lxTE02dEFtaGRuY0VjTktLSHpnN3ZIVUZMOGc0LVVUYTktMjIyTms4Tm5ESURveFpSR0wyUXBrZG9FSVNIcU0zR0dOOTVjUUt1ZW1RZVVsdUtDalJMem0ycHhzYTF1d3JhUWJnSWhReHdES2MxSENwU1g4cmNn?oc=5
+- 2027-01-01 11:48 UTC：Donkey meat processing: Pakistan suspends Chinese company’s operations in Gwadar - Pkrevenue.com。https://news.google.com/rss/articles/CBMiekFVX3lxTE02dEFtaGRuY0VjTktLSHpnN3ZIVUZMOGc0LVVUYTktMjIyTms4Tm5ESURveFpSR0wyUXBrZG9FSVNIcU0zR0dOOTVjUUt1ZW1RZVVsdUtDalJMem0ycHhzYTF1d3JhUWJnSWhReHdES2MxSENwU1g4cmNn?oc=5
+- 2027-01-01 09:48 UTC：Baloch activist urges Xi Jinping to halt Chinese investments in Balochistan - Social News XYZ。https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUdRMEZVNzhuSlhHQ3VBZVdJd3JGaHdMZjl4UkQ1UkFxUUprdEM5azdGaWV4RENPV2N3QmVYdUJIOUpiOE1ZVjJ3M1lrNldlT19FbHM4UnA0dXpnUWVKNEVoS29McFVUZUptTnFwdmNQd2F2aTJwZVV1eEFUckRhS05selBJUGZROFNVV1E4WFB5eUk1amJrVWFIY0FjcFBDRzBfX09ncWdocVZJcHZBUjMxeUTSAbQBQVVfeXFMTXFHUTBGVTc4bkpYR0N1QWVXSXdyRmh3TGY5eFJENVJBcVFKa3RDOWs3RmlleERDT1djd0JlWHVCSDlKYjhNWVYydzNZazZXZU9fRWxzOFJwNHV6Z1FlSjRFaEtvTHBVVGVKbU5xcHZjUHdhdmkycGVVdXhBVHJEYUtObHpQSVBmUThTVVdROFhQeXlJNWpia1VhSGNBY3BQQ0cwX19PZ3FnaHFWSXB2QVIzMXlE?oc=5
 - 2027-01-01 08:12 UTC：Ministry responds to reports of Chinese Company’s operations being suspended in Gwadar - Daily Ausaf。https://news.google.com/rss/articles/CBMivgFBVV95cUxPdExGRWpfdElUYnlHdTBkRlZTRUd1ZnRlbFFia3pTOVFESm8wUnY3VlZIQkZKVFNlaGVBOWI2SjNDLVllaXdaUEJhTXk5aEhZNG5ubDhHRkhKNHRlbTJseUt0UGpIYlBtWVZXM3hlT1hnTzJ3T3dsR0JWQnNKUTdpTlJZZVhUY01vRWstVmRpZEtQNHlJUDg4R2laVFlXeXVSSlp4TFN2VzljdG5md3pGUDBtZ2NzNUZYWnQwb2V30gHDAUFVX3lxTE9WbU9IWlNxamlXbng0cTVCQ3cyM0ZQZ0lfVHIxZDIzcXRWWU82T0lQdXNfSWVld2FZMzdYZDhvNTBaYmdJd0RfcjJ1bVJYSGNVWE5YdFp0QzE5alZpWDZqMEhEeTJEMi1mYVFzbm5nenNqd1R4UEM2NTlVckVuVW5xV2VkU0hFbFhJbU5VWWhqVjZoUHlETTEzdzNvaHBHX0Nhb1BRbmlJT3hKaDlEZ25sekZjenl0dVZJQUQybEs4NS0tTQ?oc=5
 - 2026-12-31 22:04 UTC：‘Are we not still iron brothers'; Chinese investor appeals to PM Shehbaz over Gwadar export halt - The Current。https://news.google.com/rss/articles/CBMitwFBVV95cUxOZWRpanRKcFlCbGw3T2tiWE84LXhIRWo1ek5IRUhzelY0TGU0MU9zcHdWV1NYbzJRNXZiQ0hjRzVzMUR0dkpMYzdodTJzeFJ6VW14V0tzYWFNVWxNUXJLOXh3S3IxdExaN0RyUnV0UHVyOFd2NTJMTjFpcXo5RmlKZHI0R0xfRC1ZRXcweUZ0Rl8zMTlHMWIwY0dvd2RYNFFXQ1pkbHU2amV1ZVVqRmladmFPb0FUVUU?oc=5
 - 2026-12-31 10:24 UTC：Chinese investor seeks PM help over Gwadar export halt - Investify。https://news.google.com/rss/articles/CBMingFBVV95cUxQNnBMUmVBMm5HVTJnekNsTlVhZ2NyNW9HTl90OUZYazNpQ1ZSNkNzbVc1WXlYOTVVN3AxRS1ydHpUTGlRUkEwaTVaazVmNnAza1dYMk1vTXMzTW9OWG0ydU90RXNfdU55T2wzSXZQZHFXbEZBb0FSSUVDRGlTN1ZVZU9Cd2R5NVRTTjN1NzJrTU5kQXNnejRRN3pwYlBudw?oc=5
 - 2026-12-31 10:02 UTC：Chinese investor seeks PM help over Gwadar export halt - Mettis Global。https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3gxNzFiWF9XRFB4dXp3WVRzODBMLVdCYTd2TGN2a3hxdW03NFV5LWdfc2ZMTVh1Zkt1VkV0Um9aYWxQOUE3OEVUbGR6bF9pVkI1WXd6RWhGc0l5Tl91bHY4a1p6aUVpT0xLYkVkbXJiN09pb0pRRy1ENmZQbXNYbm9HZ3VDcE1nYy1DRFp6MA?oc=5
 - 2026-12-31 08:58 UTC：Gwadar Exports Halt Again, Chinese Investor Warns of Threat to Local Jobs - Bloom Pakistan。https://news.google.com/rss/articles/CBMioAFBVV95cUxQd2haRmlQN1otUmliU2JVbnR6LUxldXp2dm1aT0FMYnhqN1BaZHp1OEhLcG4zRFQyMHpnU3J3Vi0tQ0UxSjBoUnpVYS03VzN6TUI2amtlRXhiZDZvaUxJV3RuX1g2WGJNdnZ3NW5lTkthczhKNTNqTkpJVFFsZjI2UEhCY1dDRUk5cnplaUh0dTQwSjZ5QkhyS3ZjSXk2ZzJK?oc=5
-- 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Business Recorder。https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iMnJZczhhNFFhZ3BKNkExZFhySlh3eHBSVnlnX25pYXBDc2NkSnBSSldyWkc1Y0RHNlB3VXJZN29PT1FXcUdVSVFRbEw2dC1G0gFWQVVfeXFMUFB3aXZyS0hyWXNzUnc5U0JhUUxNcVpRVmpVMW50dWpKM09JN3l5WVV2RnJjMG9vbm5ELXhNZWZVZ0NfT19ESnpINkdjLWdlYlBUaUlBS0E?oc=5
+- 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Business Recorder。https://news.google.com/rss/articles/CBMivwFBVV95cUxNbmxwRUt2dUV1TE5BU2V1cXZIdy10VHN6MVRWeFJuTzF4ekZtZnZpUVZtdHpKcVM4Zm1hWFhSVmg0M1F0RXp0TGpMVERaSHJuWmhHSHoyNlVDS0hnQUpWR2QxanRBZnJrS2cxelV2eFl2Q1FRT0UzLVAzUkZSeHNUYUtkYUxmc3F5amM4MkZjXzZEVkRwQjRJbl9tRmxFcWotb00yVklqcEpaQTgxc2hVTlpPMGY0QVo0UnRlN3R4UdIBVkFVX3lxTFBQd2l2cktIcllzc1J3OVNCYVFMTXFaUVZqVTFudHVqSjNPSTd5eVlVdkZyYzBvb25uRC14TWVmVWdDX09fREp6SDZHYy1nZWJQVGlJQUtB?oc=5
 - 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Investify。https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDNETlVFRUFpSzlURnh0NFZQWjd5QWFhUGRva2tZb3RaVVJ4NGZXOGgxbE4xUUthRXdqcUlhYmtROE9ldEZHc3NaZ19YbmV4N2c0OS16YmpldUl0dGVkWEZqc0R4SHo4VVo3WVJneU00SXN2bVE2OVZXVU9IWWc0OGVhVUpHZldFY2FWTlFIWVQ5akVQTlBVcHlPY3VjVXYzWUh5MXdETzNMQk00dlItQ19aeWNEdU1mMTQxSzBFV2ZMSjA?oc=5
 - 2026-12-31 06:32 UTC：Chinese Investor Who Put $50 Million in Gwadar Writes to PM After Exports Blocked Again - ProPakistani。https://news.google.com/rss/articles/CBMivwFBVV95cUxNWU4xQUdRWFRiM1RxM2FDa3FrYWVIcS1EVmNPb0xqU2ZaT2JrVlloS04tZzZmSlNtMXhVRi10eUZwRXVTVzN0cWdsLUVBaldxY3YxZzdRb245WHBXdkl6dUc2WGNiS3BkdWxvcVZlSWw5dGtGUVM5aVhQZm1FODdNSEdsT3VPY0dDQ0FVaXFuUHltZUU5ZV9lb1JYLUFwRHNsVXVJdzFSbEpEeUk2a2J4R3dDN3pKRll0UUoxYTI4a9IBxAFBVV95cUxQYjRqc2prU2lzb251OW1Ob2tFZm5HRFl2bW95eXhrd2dsazdONmJScC1rV0padXNiVEV5bzhTZnZ0YWhkRGpQeTg1ak1BNG5IZjNqRUdDbzJKVFViWlVld2VtTmo5eURVdGJUZFFlSjB3YUJVUkRza2hybzltTm1DUVlBSy05Zy0xMGVhekhxN2dEamxWY0N0NTVMOTdEZ0N5em92LTJJTEk2Rmk3VGljbnVDTHNkU0psUGVMVG5TVWZuclJy?oc=5
 - 2026-12-30 22:19 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
 - 2026-12-30 06:03 UTC：Roof Collapses at Factory Workers’ Residential Building in Sheikhupura, 5 Killed, Multiple Injured - UrduPoint。https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpTdThtc0M4cUFHQTZWV193bTdWZzZ5SlRacHkwUFBhWGtOTmxiZ2RBdENXTUFES3FyWnRzczhncjgyUy1xR01LWHAyWktzbTNYbnRneXhsRlRjMTA3V29jX1dwQVhyTmtKT2d0RTZjRzJSbFdoUEtienB3ZlBoTW01Y2VHd0ZwLVhqR2lOUlhWSVBZc0dnVXFZc3RUTG5nNVdVWmNiaw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2027-01-01 16:17 UTC：New companies enter Gwadar Free Zone as CPEC investment gains momentum - Minute Mirror
 - 2027-01-01 12:28 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
 - 2027-01-01 11:47 UTC：Suspension of Hangeng Trade Company operations in Gwadar aimed at ensuring regulatory compliance: Ministry - The Nation (Pakistan )
 - 2027-01-01 11:16 UTC：Pakistan's donkey business in a fix as Chinese firm threatens shutdown - Moneycontrol.com
+- 2027-01-01 10:45 UTC：CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal - The Nation (Pakistan )
 - 2027-01-01 10:21 UTC：Baloch activist warns China of financial risks, urges Xi to stay away from Reko Diq project - The Times of India
-- 2027-01-01 07:45 UTC：Kohat Administration Discusses Seminary Registration Process With Religious Scholars - UrduPoint
-- 2027-01-01 07:45 UTC：Cybersecurity Task Force Sets Priorities for Critical Infrastructure Protection - UrduPoint
 - 2027-01-01 07:41 UTC：Ministry bars Chinese firm from exporting donkey meat - 24NewsHD
 - 2027-01-01 05:56 UTC：Gwadar Investor Seeks Resolution to Resume China Exports - The Daily CPEC
 

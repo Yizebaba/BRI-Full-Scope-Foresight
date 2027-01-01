@@ -29,7 +29,3 @@ cucuta metropolitan police
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-29 08:50 UTC：M4.6，6 km NNW of Cepitá, Colombia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-04-21 00:00 UTC：Orange 级 DR，Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela。https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR 
