@@ -9,7 +9,11 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2027-01-01 03:58 UTC）
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
+
+# 尼泊尔项目周边近期态势（截至 2027-01-01 12:35 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -23,7 +27,11 @@
 
 周边自然事件：扫描期间没有记录。
 
+近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-31 04:15 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
+
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2027-01-01 04:20 UTC：A Year Of Political Upheaval - The Rising Nepal
 - 2026-12-31 08:15 UTC：The mountain has shattered, and faith has flowed away. - अन्नपूर्ण पोस्ट
 
 ## 热索瓦加迪（Timure）口岸边检站
@@ -31,10 +39,13 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2026-12-31 04:15 UTC：Hundreds missing, including 47 Americans, in deadly Nepal floods, local officials say - ABC News - Breaking News, Latest News and Videos。https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNFFKbWhSWTR5S25UT01SQnE4V1Jua044M19rZmJiYzRwRHphTU1GdFBIUi1ORXl2UUF1Y0NzNG00cDVuNzZuZzFjQ0doUTF5VUg1elRPdE02V0UxNFB1U1dub1ZrMnpjR190bnJIV2VWN0ZPbTRucURXYTlkQWlHS2d0XzR4dzgxaGdCWk92OE9paV92VWIzdTlYNE5xQThPNWRzR2N3R0hjUdIBrwFBVV95cUxNYjM2dnl3U1htTjMxc1ctcjBITTVMMXlXQlFCTjNPV2cxOXF6U3BmU2xSZHZRdHI1QTJRYTB6T1kyVVJ0Y2s3UlZQUm1ZS210UUozM0F3M09Sbk1QWU9pTXVwdjBNT3lGRkhnM0NGZU5ha1BuVDJ1R1hKbVR1M0REMkVMdFpZYnhDb2RUdlNSMVpQbHEwUXV5WGxSMFp1ci16M2dzVGhnQlNpTlVHZ3Qw?oc=5
 - 2026-12-27 08:00 UTC：Nepal flash floods leave nine dead, hundreds missing - وكالة الانباء الاردنية。https://news.google.com/rss/articles/CBMinwFBVV95cUxNYTViUVlkTE93SkpsTENQaVk0b2tHVzc4Y3RwN3lGODV4di00Y05xOVl4VHVpQWFGY20yNVFCRFVZQWg0VWZzQXlGbzBCSUJNb1JscEhMTFRyeU5IVS1QVGpSeE1rTVU1ZDR0bjZNd1l3M1Q5bUV1UkZCNWlJMHgxSEhGeTlpbW5VOU1aaFI2bkV4bEY3bEN3TDg1VFNpTTg?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2027-01-01 04:20 UTC：A Year Of Political Upheaval - The Rising Nepal
 - 2026-12-31 08:15 UTC：The mountain has shattered, and faith has flowed away. - अन्नपूर्ण पोस्ट
+- 2026-12-31 05:48 UTC：Temporary Bailey bridge installation begins in Frubensi. - अन्नपूर्ण पोस्ट
 - 2026-12-29 06:58 UTC：APF seizes smuggled goods worth over Rs 1.6 million in Siraha - OnlineKhabar English News
 
 ## 上特里苏利 3A 水电站（60 MW）
@@ -43,7 +54,7 @@
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
 - 2026-12-31 19:35 UTC：Two Bodies Identified Among Nine South Koreans Missing in Nepal Floods - 조선일보。https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0U3akhpbFBrODhlRGhYRFhzaW5Zd2g5REVzclBNTW00TjVnLWI3aFFJV1FLNkhQSzJmTHoyMFdJTk1IalpONkttTi1UVFdWODJ0NzA5Q0h3bnU0MXI1c0xscURVZTVNVlUzamdvTFJxODdPWE5OLUh0UHZIYlBESG82OTc1ZFhB?oc=5
-- 2026-12-31 10:06 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
+- 2026-12-31 14:00 UTC：Nepalese authorities identify and notify families of 2 deceased South Koreans missing in flood - 재경일보。https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKVHpOdUxTVVR5OVl2MlAwS1c5OHFOaXR2TEJmTWNaeFlzdXRiUmZDS2lobTktbEFKRENHeHZPanA1akNlU09rZXR5LTAzOEhfcXc3emFFc2JOc1ZsTjNSNDd3?oc=5
 - 2026-12-31 08:30 UTC：Nepalese government notifies identification of bodies of missing South Koreans - 재경일보。https://news.google.com/rss/articles/CBMiYkFVX3lxTE16UE9ySGUxakI4MmMyQURoWDY1SnFmX1QzZl9FX1ZlV0RmQWc0RHpYb3U3eXBzSl9mUTV5Y3p2WWJnMmlqUHVjbnlTTzNxNGNRX3QwNzhoS1l0ZnFfVHB2bkRn?oc=5
 - 2026-12-31 07:07 UTC：Two of 9 South Koreans missing in Nepal floods identified after 4 months - 헤럴드경제。https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzZTBac2JHUUVtY2lJOHVOb1RoV25ZLXUzMDktVVY3bTJvSC1pV2ZwQml1YjJSSHBST3JYeXNSYTZNc1NDV1RIY3dGc2dZZmkwbHp6YUFHcw?oc=5
 - 2026-12-31 06:25 UTC：Foreign Ministry: Two Bodies Recovered From Nepal Flood - 조선일보。https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTENYWGlVV3ptNk1ZUktWMUxBbFZabVExMk52THJZM19HQVVYdWhLdkFRc0VtejJXUlNjdE9sZG1Ya2RiQlpkYkVGcWtIUVQ3bFlId09SVXVldUxralp4OXFYN3NpcGdmTlpTTVNVZ0NjTFU4aWFnY2VXd0xJRFNDMW83eUtRQkYy?oc=5
