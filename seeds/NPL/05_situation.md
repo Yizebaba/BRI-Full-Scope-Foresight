@@ -9,7 +9,11 @@
 
 - 2026-09-04 00:00 UTC：US State Dept Nepal - Level 2: Exercise Increased Caution。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.npl.html 
 
-# 尼泊尔项目周边近期态势（截至 2027-01-01 20:26 UTC）
+## 灾害警报（GDACS，近 14 天）
+
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 
+
+# 尼泊尔项目周边近期态势（截至 2027-01-02 08:24 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -24,7 +28,6 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
-- 2027-01-01 04:20 UTC：A Year Of Political Upheaval - The Rising Nepal
 - 2026-12-31 08:15 UTC：The mountain has shattered, and faith has flowed away. - अन्नपूर्ण पोस्ट
 - 2026-12-31 05:48 UTC：Temporary Bailey bridge installation begins in Frubensi. - अन्नपूर्ण पोस्ट
 
@@ -33,7 +36,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
-- 2026-12-27 08:00 UTC：Nepal flash floods leave nine dead, hundreds missing - وكالة الانباء الاردنية。https://news.google.com/rss/articles/CBMinwFBVV95cUxNYTViUVlkTE93SkpsTENQaVk0b2tHVzc4Y3RwN3lGODV4di00Y05xOVl4VHVpQWFGY20yNVFCRFVZQWg0VWZzQXlGbzBCSUJNb1JscEhMTFRyeU5IVS1QVGpSeE1rTVU1ZDR0bjZNd1l3M1Q5bUV1UkZCNWlJMHgxSEhGeTlpbW5VOU1aaFI2bkV4bEY3bEN3TDg1VFNpTTg?oc=5
+- 2027-01-02 03:59 UTC：After firefighter Loe, DNA tests confirm death of his friend Cikgu Shah in Nepal floods - Malay Mail。https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUEhQM2RqSHpzTmpnLW85RklQQXRhcDdKeWFRUS1UZ09xaGlPaXE5ZEJlWENMN3FWSHQwNWxGajllTjVTQWJPamhITEhzRHkyU2dNdTFrZGVlVmdvaWc3SHkwWmRISldiX011Z0dtQnhjSGZ1aHRfT2YwakptbXFpbHpET21ZNTZCWjNTZ0JLRGRGR2hleEwtQlJNcllmX0hkVXF0MnJuOGdlX3I4LXhuNXR4NEhiOG9leWhjSGJMdmVMLXkyUmN6TGFhRUo0bWVITGphV1ZUUDBWUS1feG0xSmxR0gHiAUFVX3lxTE1QSFAzZGpIenNOamctbzlGSVBBdGFwN0p5YVFRLVRnT3FoaU9pcTlkQmVYQ0w3cVZIdDA1bEZqOWVONVNBYk9qaEhMSHNEeTJTZ011MWtkZWVWZ29pZzdIeTBaZEhKV2JfTXVnR21CeGNIZnVodF9PZjBqSm1tcWlsekRPbVk1NkJaM1NnQktEZEZHaGV4TC1CUk1yWWZfSGRVcXQycm44Z2VfcjgteG41dHg0SGI4b2V5aGNIYkx2ZUwteTJSY3pMYWFFSjRtZUhMamFXVlRQMFZRLV94bTFKbFE?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2027-01-01 04:20 UTC：A Year Of Political Upheaval - The Rising Nepal
@@ -46,8 +49,8 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2027-01-01 21:43 UTC：Nepal: Two pulled alive from tunnel nine days after floods - DW.com。https://news.google.com/rss/articles/CBMilAFBVV95cUxPWkpnY1dtSFdKcnN3RERtaEZlemJSekRuaEY1ZW9DWFkyNndac0xHR2V1ck5seHV3RUZoWmlUQWU3ckpvenB5dUhQYmV5a3JLOWRvdnVUc1BtdmNVR2NRNFpleGFmSVJWOGJYRFl3RFFpZWVBbXJENENRam9BZU5sQnJXdF9NT243VGhBSVI1ck9NMkVs0gGUAUFVX3lxTE9nNTMwTWRlQk5JaUc4YmJGUnljNVJoT0dVVDhIaDl2ZXA3MFRqVnRVTXItVndDR3cxUTBEUDhUSDVrdHhGTy1BWktNSWFYNmNHaGlXazhCOXR5TkdmN2ZHYVE2Nnpqa1dVV0lxeUYzaHBKOVM5TW9Wb2dTaVhncGpkNHhPNnRibmVpR21nSXJiNzlxVW4?oc=5
 - 2026-12-31 19:35 UTC：Two Bodies Identified Among Nine South Koreans Missing in Nepal Floods - 조선일보。https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY0U3akhpbFBrODhlRGhYRFhzaW5Zd2g5REVzclBNTW00TjVnLWI3aFFJV1FLNkhQSzJmTHoyMFdJTk1IalpONkttTi1UVFdWODJ0NzA5Q0h3bnU0MXI1c0xscURVZTVNVlUzamdvTFJxODdPWE5OLUh0UHZIYlBESG82OTc1ZFhB?oc=5
-- 2026-12-31 14:00 UTC：Nepalese authorities identify and notify families of 2 deceased South Koreans missing in flood - 재경일보。https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKVHpOdUxTVVR5OVl2MlAwS1c5OHFOaXR2TEJmTWNaeFlzdXRiUmZDS2lobTktbEFKRENHeHZPanA1akNlU09rZXR5LTAzOEhfcXc3emFFc2JOc1ZsTjNSNDd3?oc=5
 - 2026-12-31 08:30 UTC：Nepalese government notifies identification of bodies of missing South Koreans - 재경일보。https://news.google.com/rss/articles/CBMiYkFVX3lxTE16UE9ySGUxakI4MmMyQURoWDY1SnFmX1QzZl9FX1ZlV0RmQWc0RHpYb3U3eXBzSl9mUTV5Y3p2WWJnMmlqUHVjbnlTTzNxNGNRX3QwNzhoS1l0ZnFfVHB2bkRn?oc=5
 - 2026-12-31 07:07 UTC：Two of 9 South Koreans missing in Nepal floods identified after 4 months - 헤럴드경제。https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzZTBac2JHUUVtY2lJOHVOb1RoV25ZLXUzMDktVVY3bTJvSC1pV2ZwQml1YjJSSHBST3JYeXNSYTZNc1NDV1RIY3dGc2dZZmkwbHp6YUFHcw?oc=5
 - 2026-12-31 06:25 UTC：Foreign Ministry: Two Bodies Recovered From Nepal Flood - 조선일보。https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTENYWGlVV3ptNk1ZUktWMUxBbFZabVExMk52THJZM19HQVVYdWhLdkFRc0VtejJXUlNjdE9sZG1Ya2RiQlpkYkVGcWtIUVQ3bFlId09SVXVldUxralp4OXFYN3NpcGdmTlpTTVNVZ0NjTFU4aWFnY2VXd0xJRFNDMW83eUtRQkYy?oc=5

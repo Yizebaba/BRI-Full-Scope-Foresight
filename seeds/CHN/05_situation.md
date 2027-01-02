@@ -16,3 +16,10 @@
 - 2027-01-01 21:47 UTC：M4.9，202 km NW of Oula Xiuma, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td 
 - 2026-12-29 05:54 UTC：M4.5，93 km WNW of Aksu, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d 
 - 2026-12-26 08:58 UTC：M5.1，0 km WNW of Yunjin, China。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2027-01-01 23:45 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1585584&episodeid=1755787&eventtype=EQ 
+- 2027-01-01 21:47 UTC：Green 级 EQ，Earthquake in China。https://www.gdacs.org/report.aspx?eventid=1585568&episodeid=1755773&eventtype=EQ 
+- 2026-06-21 00:00 UTC：Green 级 DR，Drought in China, Kazakhstan, Mongolia。https://www.gdacs.org/report.aspx?eventid=1027491&episodeid=17&eventtype=DR 
+- 2026-05-21 00:00 UTC：Green 级 DR，Drought in Bangladesh, Bhutan, China, India, Myanmar, Nepal, Thailand。https://www.gdacs.org/report.aspx?eventid=1027462&episodeid=7&eventtype=DR 

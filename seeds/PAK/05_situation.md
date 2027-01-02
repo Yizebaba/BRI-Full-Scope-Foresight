@@ -36,7 +36,7 @@
 - 2026-06-07 07:51 UTC：US Embassy Pakistan Demonstration Alert: June 9 Protests in Azad Kashmir。https://pk.usembassy.gov/demonstration-alert-june-9-protests-in-azad-kashmir/ 
 - 2026-04-24 03:48 UTC：US Embassy Pakistan Schedule of Fees for Consular Services。https://pk.usembassy.gov/schedule-of-fees-for-consular-services/ 
 
-# 巴基斯坦项目周边近期态势（截至 2027-01-02 01:34 UTC）
+# 巴基斯坦项目周边近期态势（截至 2027-01-02 08:24 UTC）
 
 本文件由程序从公开来源自动汇编，每条注明来源和时间，内容是来源原文的转述。
 
@@ -51,30 +51,30 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2027-01-02 03:24 UTC：Karakoram Highway Closed Again, Tourists Stranded; Avoid Unnecessary Travel in Gilgit-Baltistan and Upper Hazara - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWQ3blgzUTZxRFJSRXFrYWJCaGx3dzZOOExBNnYyYlF6UjVuZkFwREVMamprcE40Ry1DQVJjUUtVZzNVa1lZZkpLS2J2SU5FU25XMEhXQ1RFZmJjUlFTSURYQUlpTW04OEJQU2g3MGRqay1qRkYyYS12SWpiclF2Z0stVnhESVN1d1pIakNWNmpoVktVV2lwRnBfYzFkZjJf?oc=5
+- 2027-01-02 02:55 UTC：Tourists stuck, KKH blocked again as more snow forecast for GB, AJK - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE1telp6VU5INlFDZUhUazFsSXNzZERYbjVqU09NR2JDQzBKbmZodGRQa1kxcEZQbjQxaUxoSGp1YVBtckFod2Yxbg?oc=5
 - 2026-12-30 14:58 UTC：Rare Snow Leopards Spotted Near Karakoram Highway After Heavy Snowstorms - Bloom Pakistan。https://news.google.com/rss/articles/CBMie0FVX3lxTE5yYXlFZVlNLWxmLWlZZ0VxZ01uVmRsejB3WjRLRkhJaWNFbC1ORVo4cEtKWFp0UlN2STZ6eXFocFNZNW5POXNlZVJJTFJudU5GbVQ2czlrWTFYM1F2MHgxRnhsbDRrd2RkUXZIcjBqVjl5b3oxZkc2Rk90dw?oc=5
 - 2026-12-27 00:42 UTC：Karakoram Highway Blocked as Snow Halts Gilgit-Baltistan - https://deeparrival.com/。https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmR6eXREdHltODRLZ0RWY1VGZXlXR05qQTQtWTFwVk9nVU8tVTNkVUdOZ2tpOVcwY0E0OWdXN2tBTE1qaUJqc2xielJpM3RsYjFacC12Y19hdFZETDFqeVZzUmdmVFZqV3hGM3BKbEJIczI5Y1NibjNtcW5Gb1R5ZGF6UG1pT2NCWldsYVRSVGpMUkZKVzA1Mk1B?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
 - 2026-12-28 11:15 UTC：Pakistan Army, FWO, Civil Administration continue restoration work on Karakoram Highway in Hunza - | Associated Press Of Pakistan
 - 2026-12-28 11:10 UTC：Snow clearance continues on Karakoram Highway at Passu and Attabad - UrduPoint
-- 2026-12-28 08:38 UTC：Maryam Nawaz urges citizens to avoid unnecessary travel to snowfall-hit areas - ARYnews.tv
 - 2026-12-28 05:25 UTC：Heavy snowfall hits GB: Efforts to reopen Karakoram Highway continue - 24 News HD
-- 2026-12-27 00:43 UTC：Heavy snow paralyses Gilgit-Baltistan as Balochistan freezes - Dawn
-- 2026-12-26 23:27 UTC：Heavy snowfall brings GB to standstill - Daily Times
 - 2026-12-26 20:40 UTC：Heavy snowfall disrupts life across Northern Pakistan - Pakistan Connect
-- 2026-12-26 16:51 UTC：Heavy snowfall disrupts life across northern Pakistan as 30-year record broken - samaa tv
 
 ## 喀喇昆仑公路二期（塔科特—哈维连）
 
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2027-01-02 03:24 UTC：Karakoram Highway Closed Again, Tourists Stranded; Avoid Unnecessary Travel in Gilgit-Baltistan and Upper Hazara - UrduPoint。https://news.google.com/rss/articles/CBMioAFBVV95cUxPRWQ3blgzUTZxRFJSRXFrYWJCaGx3dzZOOExBNnYyYlF6UjVuZkFwREVMamprcE40Ry1DQVJjUUtVZzNVa1lZZkpLS2J2SU5FU25XMEhXQ1RFZmJjUlFTSURYQUlpTW04OEJQU2g3MGRqay1qRkYyYS12SWpiclF2Z0stVnhESVN1d1pIakNWNmpoVktVV2lwRnBfYzFkZjJf?oc=5
 - 2026-12-28 02:54 UTC：One killed, another injured as oil tanker plunges into ravine on KKH - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMimgFBVV95cUxPd3U5UU9rS3M1N2dzekY1dWh0bGhDS1FUSFZuNXJsYnZtbThVZkp1eWNlNU5uaWtWYXBycWNnYTFnZU1ad0RkQ2NyZjF1cDc5M2hXT0R2UTF2RGxNcXBhYVctR2tUeENLM2ZOclZhY3A1d0FZdlRDTlY4d1dEUFBwQUpzcWpLQTluOEl3bXpWc2R6bDhiTnI0d3J3?oc=5
 - 2026-12-27 23:43 UTC：Stranded tourists leave for home after KKH cleared of landslides in Kohistan - Dawn。https://news.google.com/rss/articles/CBMiSEFVX3lxTE9PQlZoNTRxOEpYTU03ZlJoMjFOeWRWX2ZsV2QwZnlzbVdNMGs0TnVxQjh5YzNZVkFnQ2stR2hoLWpUVk04SG5YdA?oc=5
 - 2026-12-27 19:00 UTC：Landslide-hit KKH reopened in Lower Kohistan - The News Pakistan。https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU3REN1ppQ19GUnVaSEFRVmIxVG9wZnZNbEkwLXN6eExMWDY1LXFFdnZ5ZVd2TzJxZUZ4Ty02WXEwTGxSYWhNVnRIcndqR1E5NDZSODVBQzQ2LVVtdHlaZGdlY3VnTU81cEs3a1JRalBUZUY4WlZEMFBIU3dsRHR0YUlWTXhWbWI5?oc=5
-- 2026-12-27 04:27 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - dailyindependent.com.pk。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
+- 2026-12-27 04:27 UTC：One Killed, Another Injured as Oil Tanker Plunges into Ravine on Karakoram Highway - Daily Independent。https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclhvSm9qclVwZmZ3dDhKTEtjLV9JWU1mcng5RHpXRU5PZ1BPUWhySkYzb3JSWi05ZVoyb0EtdnVYR0s4dHBwSlB2V1lJZkR4XzRZLWtyUkQ2c3RnOGdZS0M3QzFld2Zwdkd3R2NmZExyMjE0akpTR3RvdWNEQ3U3N0NNTmtGMGItU3JWck1LUEtVUTlBU3I1RTN1LTh1SHFFOTAyMGdnQWFyeE1oVEhsMTZFQjVydDJWcjdOMjJjWTZ0OUE2bWwxaw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2027-01-01 19:00 UTC：Fresh spell of rain and snowfall expected today - The News Pakistan
 - 2026-12-27 00:44 UTC：Heavy snowfall, rain disrupts life in Chitral, Hazara - Dawn
 - 2026-12-26 09:35 UTC：Heavy snowfall disrupts daily life, blocks roads in GB - 24 News HD
 
@@ -90,6 +90,7 @@
 周边自然事件：扫描期间没有记录。
 
 近 7 天新闻中与事故、灾害、安全相关的报道（标题原文）：
+- 2027-01-02 03:23 UTC：Pakistan temporarily suspends Hangeng Trade Company’s operations in Gwadar - The Nation (Pakistan )。https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ0NhTW5OM0dNdmI3dEllVHdyMXVEUzR1cE5uWERhOGtDN0hGb0pfQTVuUkFyLWJQTUVXQ1NZVzRzS1hyWmJERThPc2FxbnQxOXlqVXhURUhjT3dqbUVlbVhtYXp3T2IxM0tSREswUGdGLWlNdm9hTmw2Y0QyMjQ1VTN5Y2FlcHFSOXJQbGF2TXVmNEdoUGw4TUxGRmNyVUd2SzUwMmNJRVVUNjZsWVE?oc=5
 - 2027-01-01 11:48 UTC：Donkey meat processing: Pakistan suspends Chinese company’s operations in Gwadar - Pkrevenue.com。https://news.google.com/rss/articles/CBMiekFVX3lxTE02dEFtaGRuY0VjTktLSHpnN3ZIVUZMOGc0LVVUYTktMjIyTms4Tm5ESURveFpSR0wyUXBrZG9FSVNIcU0zR0dOOTVjUUt1ZW1RZVVsdUtDalJMem0ycHhzYTF1d3JhUWJnSWhReHdES2MxSENwU1g4cmNn?oc=5
 - 2027-01-01 09:48 UTC：Baloch activist urges Xi Jinping to halt Chinese investments in Balochistan - Social News XYZ。https://news.google.com/rss/articles/CBMitAFBVV95cUxNcUdRMEZVNzhuSlhHQ3VBZVdJd3JGaHdMZjl4UkQ1UkFxUUprdEM5azdGaWV4RENPV2N3QmVYdUJIOUpiOE1ZVjJ3M1lrNldlT19FbHM4UnA0dXpnUWVKNEVoS29McFVUZUptTnFwdmNQd2F2aTJwZVV1eEFUckRhS05selBJUGZROFNVV1E4WFB5eUk1amJrVWFIY0FjcFBDRzBfX09ncWdocVZJcHZBUjMxeUTSAbQBQVVfeXFMTXFHUTBGVTc4bkpYR0N1QWVXSXdyRmh3TGY5eFJENVJBcVFKa3RDOWs3RmlleERDT1djd0JlWHVCSDlKYjhNWVYydzNZazZXZU9fRWxzOFJwNHV6Z1FlSjRFaEtvTHBVVGVKbU5xcHZjUHdhdmkycGVVdXhBVHJEYUtObHpQSVBmUThTVVdROFhQeXlJNWpia1VhSGNBY3BQQ0cwX19PZ3FnaHFWSXB2QVIzMXlE?oc=5
 - 2027-01-01 08:12 UTC：Ministry responds to reports of Chinese Company’s operations being suspended in Gwadar - Daily Ausaf。https://news.google.com/rss/articles/CBMivgFBVV95cUxPdExGRWpfdElUYnlHdTBkRlZTRUd1ZnRlbFFia3pTOVFESm8wUnY3VlZIQkZKVFNlaGVBOWI2SjNDLVllaXdaUEJhTXk5aEhZNG5ubDhHRkhKNHRlbTJseUt0UGpIYlBtWVZXM3hlT1hnTzJ3T3dsR0JWQnNKUTdpTlJZZVhUY01vRWstVmRpZEtQNHlJUDg4R2laVFlXeXVSSlp4TFN2VzljdG5md3pGUDBtZ2NzNUZYWnQwb2V30gHDAUFVX3lxTE9WbU9IWlNxamlXbng0cTVCQ3cyM0ZQZ0lfVHIxZDIzcXRWWU82T0lQdXNfSWVld2FZMzdYZDhvNTBaYmdJd0RfcjJ1bVJYSGNVWE5YdFp0QzE5alZpWDZqMEhEeTJEMi1mYVFzbm5nenNqd1R4UEM2NTlVckVuVW5xV2VkU0hFbFhJbU5VWWhqVjZoUHlETTEzdzNvaHBHX0Nhb1BRbmlJT3hKaDlEZ25sekZjenl0dVZJQUQybEs4NS0tTQ?oc=5
@@ -100,18 +101,16 @@
 - 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Business Recorder。https://news.google.com/rss/articles/CBMivwFBVV95cUxNbmxwRUt2dUV1TE5BU2V1cXZIdy10VHN6MVRWeFJuTzF4ekZtZnZpUVZtdHpKcVM4Zm1hWFhSVmg0M1F0RXp0TGpMVERaSHJuWmhHSHoyNlVDS0hnQUpWR2QxanRBZnJrS2cxelV2eFl2Q1FRT0UzLVAzUkZSeHNUYUtkYUxmc3F5amM4MkZjXzZEVkRwQjRJbl9tRmxFcWotb00yVklqcEpaQTgxc2hVTlpPMGY0QVo0UnRlN3R4UdIBVkFVX3lxTFBQd2l2cktIcllzc1J3OVNCYVFMTXFaUVZqVTFudHVqSjNPSTd5eVlVdkZyYzBvb25uRC14TWVmVWdDX09fREp6SDZHYy1nZWJQVGlJQUtB?oc=5
 - 2026-12-31 07:40 UTC：Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe - Investify。https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTDNETlVFRUFpSzlURnh0NFZQWjd5QWFhUGRva2tZb3RaVVJ4NGZXOGgxbE4xUUthRXdqcUlhYmtROE9ldEZHc3NaZ19YbmV4N2c0OS16YmpldUl0dGVkWEZqc0R4SHo4VVo3WVJneU00SXN2bVE2OVZXVU9IWWc0OGVhVUpHZldFY2FWTlFIWVQ5akVQTlBVcHlPY3VjVXYzWUh5MXdETzNMQk00dlItQ19aeWNEdU1mMTQxSzBFV2ZMSjA?oc=5
 - 2026-12-31 06:32 UTC：Chinese Investor Who Put $50 Million in Gwadar Writes to PM After Exports Blocked Again - ProPakistani。https://news.google.com/rss/articles/CBMivwFBVV95cUxNWU4xQUdRWFRiM1RxM2FDa3FrYWVIcS1EVmNPb0xqU2ZaT2JrVlloS04tZzZmSlNtMXhVRi10eUZwRXVTVzN0cWdsLUVBaldxY3YxZzdRb245WHBXdkl6dUc2WGNiS3BkdWxvcVZlSWw5dGtGUVM5aVhQZm1FODdNSEdsT3VPY0dDQ0FVaXFuUHltZUU5ZV9lb1JYLUFwRHNsVXVJdzFSbEpEeUk2a2J4R3dDN3pKRll0UUoxYTI4a9IBxAFBVV95cUxQYjRqc2prU2lzb251OW1Ob2tFZm5HRFl2bW95eXhrd2dsazdONmJScC1rV0padXNiVEV5bzhTZnZ0YWhkRGpQeTg1ak1BNG5IZjNqRUdDbzJKVFViWlVld2VtTmo5eURVdGJUZFFlSjB3YUJVUkRza2hybzltTm1DUVlBSy05Zy0xMGVhekhxN2dEamxWY0N0NTVMOTdEZ0N5em92LTJJTEk2Rmk3VGljbnVDTHNkU0psUGVMVG5TVWZuclJy?oc=5
-- 2026-12-30 22:19 UTC：Pakistan’s Gwadar Port Dream Collapses: From Dubai Promise To Ghost Port - DD News。https://news.google.com/rss/articles/CBMinAFBVV95cUxOeG1JUUtzbGhHa2NfQ2ZVa2JsRFVwUWRrRUtZVVFCWkRSRnF6NWxhZ0VCeE5RanpKVXRNUTdMWjlEYmpZdU1WRFpJbGpjLUFDS1NMSlAxeXQ3WlpydkRxTjJ4QVhPdUY1LU1WQ1ZEMDlOanZpaEZSSDVkclQ1Rnp1X1VXWWJXZWY3X1lqZDQ0c3BEaGxrSmFaQ2dBTUo?oc=5
-- 2026-12-30 06:03 UTC：Roof Collapses at Factory Workers’ Residential Building in Sheikhupura, 5 Killed, Multiple Injured - UrduPoint。https://news.google.com/rss/articles/CBMipwFBVV95cUxQeEpTdThtc0M4cUFHQTZWV193bTdWZzZ5SlRacHkwUFBhWGtOTmxiZ2RBdENXTUFES3FyWnRzczhncjgyUy1xR01LWHAyWktzbTNYbnRneXhsRlRjMTA3V29jX1dwQVhyTmtKT2d0RTZjRzJSbFdoUEtienB3ZlBoTW01Y2VHd0ZwLVhqR2lOUlhWSVBZc0dnVXFZc3RUTG5nNVdVWmNiaw?oc=5
 
 近 7 天其他相关报道（标题原文，按项目名匹配，可能含无关报道）：
+- 2027-01-02 06:43 UTC：Chinese firm threatens to shut Gwadar donkey meat plant over export restrictions - Daily Pakistan
+- 2027-01-02 06:39 UTC：Donkey Meat Export Ban in Gwadar: Chinese Firm Threatens Factory Shutdown - Bloom Pakistan
+- 2027-01-02 05:04 UTC：Chinese firm warns it may close Gwadar meat plant - Dawn
 - 2027-01-01 16:17 UTC：New companies enter Gwadar Free Zone as CPEC investment gains momentum - Minute Mirror
 - 2027-01-01 12:28 UTC：Gwadar Eastbay Expressway Phase II Approved - The Daily CPEC
 - 2027-01-01 11:47 UTC：Suspension of Hangeng Trade Company operations in Gwadar aimed at ensuring regulatory compliance: Ministry - The Nation (Pakistan )
 - 2027-01-01 11:16 UTC：Pakistan's donkey business in a fix as Chinese firm threatens shutdown - Moneycontrol.com
 - 2027-01-01 10:45 UTC：CPEC 2.0 must drive Pakistan’s economic competitiveness: Ahsan Iqbal - The Nation (Pakistan )
-- 2027-01-01 10:21 UTC：Baloch activist warns China of financial risks, urges Xi to stay away from Reko Diq project - The Times of India
-- 2027-01-01 07:41 UTC：Ministry bars Chinese firm from exporting donkey meat - 24NewsHD
-- 2027-01-01 05:56 UTC：Gwadar Investor Seeks Resolution to Resume China Exports - The Daily CPEC
 
 ## 已核实的冲突事件（UCDP，经 World Monitor）
 

@@ -10,3 +10,7 @@
 - 2027-01-01 19:55 UTC：M4.5，9 km N of Coihueco, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy 
 - 2026-12-27 03:28 UTC：M4.7，30 km SE of Camiña, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj 
 - 2026-12-26 14:57 UTC：M5，72 km W of Diego de Almagro, Chile。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2027-01-01 19:55 UTC：Green 级 EQ，Earthquake in Chile。https://www.gdacs.org/report.aspx?eventid=1585558&episodeid=1755751&eventtype=EQ 

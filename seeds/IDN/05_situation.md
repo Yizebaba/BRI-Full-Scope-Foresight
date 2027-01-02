@@ -12,3 +12,14 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-31 11:37 UTC：M5.1，248 km ESE of Biak, Indonesia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz 
+
+## 灾害警报（GDACS，近 14 天）
+
+- 2027-01-01 07:57 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1585492&episodeid=1755685&eventtype=EQ 
+- 2026-12-31 11:37 UTC：Green 级 EQ，Earthquake in Indonesia。https://www.gdacs.org/report.aspx?eventid=1585355&episodeid=1755539&eventtype=EQ 
+- 2026-12-31 02:17 UTC：Green 级 EQ，Earthquake in South Of Java, Indonesia。https://www.gdacs.org/report.aspx?eventid=1585305&episodeid=1755486&eventtype=EQ 
+- 2026-10-24 01:00 UTC：Green 级 FL，Flood in Indonesia。https://www.gdacs.org/report.aspx?eventid=1104253&episodeid=196&eventtype=FL 
+
+## 自然事件（NASA EONET，近 30 天）
+
+- 2026-12-08 00:00 UTC：Volcanoes，Karangtang Volcano, Indonesia。https://volcano.si.edu/volcano.cfm?vn=267020 
