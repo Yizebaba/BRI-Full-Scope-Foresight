@@ -27,7 +27,7 @@
 
 ## 发布旅行建议的外国政府
 
-- 美国国务院：United Arab Emirates - Level 3: Reconsider Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html
+- 美国国务院：United Arab Emirates - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html
 - US Embassy UAE：近期发布或更新了对阿联酋的旅行建议（经 World Monitor）
 
 ## 国际与多边机构

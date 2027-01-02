@@ -28,4 +28,5 @@ cucuta metropolitan police
 
 ## 地震（USGS，M4.5+，近 7 天）
 
+- 2027-01-01 21:16 UTC：M4.5，8 km SSE of Piedecuesta, Colombia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t8 
 - 2026-12-29 08:50 UTC：M4.6，6 km NNW of Cepitá, Colombia。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g 

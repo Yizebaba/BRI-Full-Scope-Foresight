@@ -27,7 +27,7 @@
 
 ## 发布旅行建议的外国政府
 
-- 美国国务院：Bahrain - Level 3: Reconsider Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html
+- 美国国务院：Bahrain - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bhr.html
 
 ## 国际与多边机构
 

@@ -27,7 +27,7 @@
 
 ## 发布旅行建议的外国政府
 
-- 美国国务院：Saudi Arabia - Level 3: Reconsider Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html
+- 美国国务院：Saudi Arabia - Level 4: Do Not Travel。https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html
 - UK FCDO：近期发布或更新了对沙特阿拉伯的旅行建议（经 World Monitor）
 - US State Dept：近期发布或更新了对沙特阿拉伯的旅行建议（经 World Monitor）
 

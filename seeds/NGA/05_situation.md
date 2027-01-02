@@ -16,13 +16,3 @@
 ## 各国政府旅行建议更新（经 World Monitor）
 
 - 2026-10-16 14:52 UTC：UK FCDO Nigeria。https://www.gov.uk/foreign-travel-advice/nigeria 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-30 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034812&episodeid=6&eventtype=WF 
-- 2026-12-27 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034823&episodeid=2&eventtype=WF 
-- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034824&episodeid=2&eventtype=WF 
-- 2026-12-25 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034806&episodeid=4&eventtype=WF 
-- 2026-12-22 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034779&episodeid=8&eventtype=WF 
-- 2026-12-21 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034841&episodeid=1&eventtype=WF 
-- 2026-12-21 00:00 UTC：Green 级 WF，Forest fires in Nigeria。https://www.gdacs.org/report.aspx?eventid=1034808&episodeid=4&eventtype=WF 

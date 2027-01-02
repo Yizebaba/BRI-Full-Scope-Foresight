@@ -8,7 +8,3 @@
 ## 地震（USGS，M4.5+，近 7 天）
 
 - 2026-12-28 02:10 UTC：M4.6，24 km WSW of Apongo, Peru。https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8 
-
-## 灾害警报（GDACS，近 14 天）
-
-- 2026-12-16 01:00 UTC：Green 级 FL，Flood in Peru。https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=5&eventtype=FL 
